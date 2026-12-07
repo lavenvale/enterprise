@@ -59,6 +59,11 @@ export function RegistryEvidence({route,setRoute}){
     {error?<p role="status">The registry index is temporarily unavailable.</p>:!index?<p role="status">Loading registry coverage…</p>:!current?<p role="status">No registry coverage has been published.</p>:<>
       <p><strong>{number.format(index.observed_count)} imported records</strong> across {index.states.filter(item=>item.count).length} states.
         {" "}{number.format(index.browsable_count)} filed observations are browsable here. {index.limitation}</p>
+      {index.completeness&&<p>
+        <strong>Completeness audit:</strong> {number.format(index.completeness.source_registry_rows_read)} registry rows
+        and {number.format(index.completeness.graph_nodes)} named graph nodes scanned on {index.completeness.as_of}.
+        {" "}{index.completeness.complete?"All reviewed gates passed.":"Research coverage remains incomplete."}
+      </p>}
       <label>State{" "}
         <select aria-label="Registry state" value={state} onChange={e=>setRoute({state:e.target.value,report:"",page:""})}>
           {index.states.map(item=><option key={item.state} value={item.state}>{item.name}</option>)}
@@ -70,6 +75,7 @@ export function RegistryEvidence({route,setRoute}){
         {current.sources.length?<ul>{current.sources.map(item=><li key={item.key}>
           <a href={item.citation} target="_blank" rel="noreferrer">{item.key.replaceAll("-"," ")}</a>
           {" · "}{number.format(item.rows)} records · {item.status}
+          {item.evidence&&<>{" · "}<a href={item.evidence} target="_blank" rel="noreferrer">Capture evidence</a></>}
         </li>)}</ul>:<p>No records from this state are included in this release.</p>}
         {current.catalog.length>0&&<SourceAccess sources={current.catalog}/>}
       </div>

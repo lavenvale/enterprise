@@ -1,23 +1,40 @@
 [build-system]
-requires = ["setuptools>=69"]
-build-backend = "setuptools.build_meta"
+requires = ["poetry-core>=2.0,<3.0"]
+build-backend = "poetry.core.masonry.api"
 
 [project]
 name = "gvmt-registry"
 version = "0.1.0"
-description = "Provenance-first registry ingestion for the Lavenvale civic atlas"
-requires-python = ">=3.12"
+description = "Provenance-first state registry ingestion for Lavenvale Enterprise"
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
 dependencies = ["attrs>=25.1,<27", "cattrs>=25.1,<27"]
 
 [project.scripts]
 gvmt-registry = "gvmt_registry.cli:main"
-
-[tool.setuptools.packages.find]
-where = ["src"]
-
-[tool.setuptools.package-data]
-gvmt_registry = ["catalog.json", "py.typed"]
+gvmt-enterprise-audit = "gvmt_registry.compiler.completeness:main"
 
 [project.optional-dependencies]
 postgres = ["psycopg[binary]>=3.2,<4"]
 public-report = ["openpyxl>=3.1,<4", "xlrd>=2,<3", "playwright>=1.51,<2"]
+
+[tool.poetry]
+packages = [{include = "gvmt_registry", from = "pkg"}]
+include = [
+    {path = "pkg/gvmt_registry/catalog.json", format = ["sdist", "wheel"]},
+    {path = "pkg/gvmt_registry/py.typed", format = ["sdist", "wheel"]},
+]
+
+[tool.poetry.group.dev.dependencies]
+ruff = ">=0.15,<0.16"
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+src = ["pkg"]
+force-exclude = true
+
+# Keep the packaging migration byte-identical. Tighten legacy adapter checks
+# separately so provenance-sensitive capture logic isn't reformatted here.
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]
