@@ -13,6 +13,7 @@ dependencies = ["attrs>=25.1,<27", "cattrs>=25.1,<27"]
 [project.scripts]
 gvmt-registry = "gvmt_registry.cli:main"
 gvmt-enterprise-audit = "gvmt_registry.compiler.completeness:main"
+gvmt-enterprise-graph = "gvmt_registry.compiler.passes.graph_admission:main"
 
 [project.optional-dependencies]
 postgres = ["psycopg[binary]>=3.2,<4"]

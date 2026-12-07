@@ -229,3 +229,9 @@ pagination, coverage, license or restrictions, and one positive and negative
 test. An ordinary web page or an HTTP 200 is not evidence of an automation API.
 Unsupported forms and restricted services stay manual, rather than being
 circumvented. Receipts and raw archives must remain separate.
+
+### Admission questions for graph changes
+
+The completeness audit and graph admission do different jobs. Use `gvmt-enterprise-graph PROPOSALS.ndjson --known REVIEWED.json [--existing EVENTS.json]` on private reviewed inputs before adding a node or edge. Seven new questions run for each proposal: identity, kind, direction, effective date, continuity, primary evidence, and conflict/frontier disposition. A new legal entity is not the same as an alias, brand or division. The typed role pairs distinguish acquisitions and ownership from statutory absorption, spin-offs and trust breakups. Historical nodes remain; accepted proposals never rewrite the published graph automatically. Holding company and subsidiary links are not inferred from a filing role. Unrecognized predecessor/successor IDs appear in the private research frontier. A date when an event was announced does not qualify as its legal effective date.
+
+A proposal batch contains explicit `action`, reviewed parties, legal or economic kind, endpoint roles, effective date basis and evidence locators. Date, source, and role checks are not title or legal advice. Run results remain private unless reduced to reviewed, source-backed assertions.
