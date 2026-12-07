@@ -1,0 +1,30 @@
+id,name
+cik:0000050104,Andeavor
+cik:0000078214,Phillips Petroleum Company
+cik:0000093410,Chevron Corporation
+cik:0000107263,The Williams Companies Inc.
+cik:0000773910,Anadarko Petroleum Corporation
+cik:0000797468,Occidental Petroleum Corporation
+cik:0000821189,EOG Resources Inc.
+cik:0000858470,Coterra Energy Inc.
+cik:0001024401,Enron Corp.
+cik:0001035002,Valero Energy Corporation
+cik:0001090012,Devon Energy Corporation
+cik:0001163165,ConocoPhillips
+cik:0001510295,Marathon Petroleum Corporation
+cik:0001518832,WPX Energy Inc.
+cik:0001534701,Phillips 66
+cik:0001539838,Diamondback Energy Inc.
+cik:0002115436,ExxonMobil Holdings
+entity:cimarex-energy,Cimarex Energy Co.
+entity:conoco-inc,Conoco Inc.
+entity:crownrock,CrownRock L.P.
+entity:diamondback-energy-llc,Diamondback Energy LLC
+entity:dupont-historical,E.I. du Pont de Nemours and Company
+entity:encino,Encino acquisition business
+entity:endeavor-parent,Endeavor Parent LLC
+entity:grayson-mill-williston-assets,Grayson Mill Williston Basin business
+entity:kerr-mcgee-2006,Kerr-McGee Corporation
+entity:premcor,Premcor Inc.
+entity:western-gas-resources,Western Gas Resources Inc.
+entity:western-refining,Western Refining Inc.

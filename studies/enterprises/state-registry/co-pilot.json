@@ -1,0 +1,39 @@
+{
+  "state": "CO",
+  "source": "https://data.colorado.gov/Business/Business-Entity-Transaction-History/casm-dbbj",
+  "api_request": "https://data.colorado.gov/resource/casm-dbbj.json?%24select=transactionid%2Centityid%2Chistorydes%2Creceiveddate%2Ceffectivedate&%24order=transactionid&%24limit=10&%24where=entityid+%3D+%2720171040568%27",
+  "fetched_at": "2026-12-07T19:55:53.777223+00:00",
+  "response_sha256": "953765030f83fbd591e7c9d002d56fd306e3f9f116ce2aa6699b06e3fdec3efd",
+  "coverage": "Filing event index, not document images or ownership.",
+  "source_rows": 3,
+  "records": [
+    {
+      "record_kind": "filing_index_event",
+      "state": "CO",
+      "entity_id": "US-CO:20171040568",
+      "filing_id": "20171040568",
+      "filing_type": "Form a Limited Liability Company (LLC)",
+      "received_on": "2017-01-18",
+      "effective_on": "2017-01-18"
+    },
+    {
+      "record_kind": "filing_index_event",
+      "state": "CO",
+      "entity_id": "US-CO:20171040568",
+      "filing_id": "20171442625",
+      "filing_type": "Statement of Change Changing the Registered Agent Information",
+      "received_on": "2017-06-13",
+      "effective_on": "2017-06-13"
+    },
+    {
+      "record_kind": "filing_index_event",
+      "state": "CO",
+      "entity_id": "US-CO:20171040568",
+      "filing_id": "20261672720",
+      "filing_type": "Statement of Change Changing the Registered Agent Information",
+      "received_on": "2026-06-01",
+      "effective_on": "2026-06-01"
+    }
+  ],
+  "ownership_edges": []
+}

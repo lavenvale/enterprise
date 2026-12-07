@@ -1,0 +1,22 @@
+{
+  "state": "MS",
+  "source": "public-capped",
+  "publisher": "https://corp.sos.ms.gov/corpreporting/Corp/BusinessSearch3",
+  "acquisition": "official-public-export",
+  "observed_at_utc": "2026-12-07T22:08:05.705987+00:00",
+  "normalized_rows": 63,
+  "formation_date_filter": "2026-12-04",
+  "publisher_filtered_count": 63,
+  "maximum_public_rows": 300000,
+  "cap_reached": false,
+  "full_registry": false,
+  "workbook_sha256": "ee19d658a7f1df54b33be22b8de4972e68495269eceadf42a31260a73d8c2025",
+  "normalized_projection_sha256": "ec8ded0621ce00163412a0bca9bf5bf7f84354556959241a2263169c4818aab4",
+  "sqlite_sha256": "208a83f993211493238a21f494675f384ef0931743c4f70d0695322775ce2cd9",
+  "export_http_statuses": [
+    200
+  ],
+  "accounting": "Partial public report. Deduplicate against the one-day cohort using business ID before counting.",
+  "site_projection_sha256": "516496f210c21db0f9a442c695b1c6dd2de5295475ede4e5232995480e4fc69e",
+  "prior_reviewed_day_overlap": 0
+}

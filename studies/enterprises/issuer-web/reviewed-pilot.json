@@ -1,0 +1,57 @@
+[
+  {
+    "issuer_id": "entity:disney",
+    "official_url": "https://thewaltdisneycompany.com/",
+    "identity_evidence": "https://investors.thewaltdisneycompany.com/overview/default.aspx",
+    "endpoints": {
+      "investor": "https://investors.thewaltdisneycompany.com/overview/default.aspx",
+      "earnings": "https://investors.thewaltdisneycompany.com/financials/quarterly-results/default.aspx",
+      "news": "https://thewaltdisneycompany.com/press-releases/",
+      "history": "https://thewaltdisneycompany.com/news/disney100-anniversary-disney-contract/"
+    }
+  },
+  {
+    "issuer_id": "entity:alphabet",
+    "official_url": "https://abc.xyz/home/default.aspx",
+    "identity_evidence": "https://abc.xyz/investor/",
+    "endpoints": {
+      "investor": "https://abc.xyz/investor/",
+      "earnings": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/default.aspx",
+      "news": "https://abc.xyz/investor/news/",
+      "history": "https://abc.xyz/investor/founders-letters/2015/default.aspx"
+    }
+  },
+  {
+    "issuer_id": "entity:diamondback-energy",
+    "official_url": "https://www.diamondbackenergy.com/",
+    "identity_evidence": "https://www.diamondbackenergy.com/node/8741/html",
+    "endpoints": {
+      "investor": "https://www.diamondbackenergy.com/investors",
+      "earnings": "https://ir.diamondbackenergy.com/investors/financial-information/quarterly-results",
+      "news": "https://ir.diamondbackenergy.com/investors/press-releases/",
+      "history": "https://www.diamondbackenergy.com/node/8741/html"
+    }
+  },
+  {
+    "issuer_id": "entity:phillips-66",
+    "official_url": "https://www.phillips66.com/",
+    "identity_evidence": "https://investor.phillips66.com/investors/default.aspx",
+    "endpoints": {
+      "investor": "https://investor.phillips66.com/investors/default.aspx",
+      "earnings": "https://investor.phillips66.com/financial-information/",
+      "news": "https://www.phillips66.com/newsroom/",
+      "history": "https://www.phillips66.com/history/"
+    }
+  },
+  {
+    "issuer_id": "entity:marathon-petroleum",
+    "official_url": "https://www.marathonpetroleum.com/",
+    "identity_evidence": "https://www.marathonpetroleum.com/investors/",
+    "endpoints": {
+      "investor": "https://www.marathonpetroleum.com/investors/",
+      "earnings": "https://www.marathonpetroleum.com/Investors/Events-and-Presentations/",
+      "news": "https://www.marathonpetroleum.com/Newsroom/Company-News/",
+      "history": "https://www.marathonpetroleum.com/About/History/"
+    }
+  }
+]

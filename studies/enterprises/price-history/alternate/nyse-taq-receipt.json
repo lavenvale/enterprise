@@ -1,0 +1,142 @@
+{
+  "distinct_identifiers_by_sample_date": {
+    "2025-04-01": 2839,
+    "2025-04-02": 2774,
+    "2026-07-01": 11451,
+    "2026-07-02": 11495
+  },
+  "distinct_security_days": 28559,
+  "files": [
+    {
+      "bytes": 530204,
+      "date": "2026-07-01",
+      "distinct_accepted_identifiers": 5173,
+      "format_rows": 6578,
+      "full_positive_ohlc_rows": 3028,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 5926,
+      "same_date_positive_last_and_volume_rows": 5173,
+      "sha256": "400ecef2500b0e9e176edb2f2f957d729a0d33f797ae1b14516c823360d2ab18",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_AMEX_SUM_CLOSE_20260701.txt",
+      "venue": "AMEX"
+    },
+    {
+      "bytes": 535114,
+      "date": "2026-07-02",
+      "distinct_accepted_identifiers": 5144,
+      "format_rows": 6639,
+      "full_positive_ohlc_rows": 2985,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 6000,
+      "same_date_positive_last_and_volume_rows": 5144,
+      "sha256": "816c2f66d82f527ad6173c5fc08c737c9836ac584409ca1e108e80a4716795a0",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_AMEX_SUM_CLOSE_20260702.txt",
+      "venue": "AMEX"
+    },
+    {
+      "bytes": 1053995,
+      "date": "2026-07-01",
+      "distinct_accepted_identifiers": 11169,
+      "format_rows": 12641,
+      "full_positive_ohlc_rows": 11114,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 12568,
+      "same_date_positive_last_and_volume_rows": 11169,
+      "sha256": "1108f9e8d6191811f8e42b482cc582771de155d49ccefe137fcd75182858edd8",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_ARCA_SUM_CLOSE_20260701.txt",
+      "venue": "ARCA"
+    },
+    {
+      "bytes": 1054523,
+      "date": "2026-07-02",
+      "distinct_accepted_identifiers": 11239,
+      "format_rows": 12651,
+      "full_positive_ohlc_rows": 11211,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 12557,
+      "same_date_positive_last_and_volume_rows": 11239,
+      "sha256": "3e9f99641c808ef9a9d453878f8db4a371ce7da9c3ae4d32d17797741788da0e",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_ARCA_SUM_CLOSE_20260702.txt",
+      "venue": "ARCA"
+    },
+    {
+      "bytes": 318972,
+      "date": "2025-04-01",
+      "distinct_accepted_identifiers": 2839,
+      "format_rows": 4297,
+      "full_positive_ohlc_rows": 1744,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 3660,
+      "same_date_positive_last_and_volume_rows": 2839,
+      "sha256": "8f55f6e4ac49e3d98956e3e2aa87a80e9cb8f7e7ac6844677fefb7ba765f21b9",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_CHICAGO_SUM_CLOSE_20250401.txt",
+      "venue": "CHICAGO"
+    },
+    {
+      "bytes": 310631,
+      "date": "2025-04-02",
+      "distinct_accepted_identifiers": 2774,
+      "format_rows": 4196,
+      "full_positive_ohlc_rows": 1644,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 3463,
+      "same_date_positive_last_and_volume_rows": 2774,
+      "sha256": "1b8b7e916def083824027b7e8252a7ef327dbfcd1cf58c0a18f6ae4a38096d55",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_CHICAGO_SUM_CLOSE_20250402.txt",
+      "venue": "CHICAGO"
+    },
+    {
+      "bytes": 602585,
+      "date": "2026-07-01",
+      "distinct_accepted_identifiers": 5740,
+      "format_rows": 7417,
+      "full_positive_ohlc_rows": 3316,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 6576,
+      "same_date_positive_last_and_volume_rows": 5740,
+      "sha256": "e8ccd37ee3dbc1468764c7574258f74626e51aba2b7baa49f8d3f6526e18a3f4",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_NATIONAL_SUM_CLOSE_20260701.txt",
+      "venue": "NATIONAL"
+    },
+    {
+      "bytes": 593689,
+      "date": "2026-07-02",
+      "distinct_accepted_identifiers": 5690,
+      "format_rows": 7311,
+      "full_positive_ohlc_rows": 3273,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 6490,
+      "same_date_positive_last_and_volume_rows": 5690,
+      "sha256": "5d0e4e86be6a2f4b7f2a7c1ee6d0f89b41c3170fc503baebfbeed7856bcfddc2",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_NATIONAL_SUM_CLOSE_20260702.txt",
+      "venue": "NATIONAL"
+    },
+    {
+      "bytes": 766024,
+      "date": "2026-07-01",
+      "distinct_accepted_identifiers": 7961,
+      "format_rows": 9187,
+      "full_positive_ohlc_rows": 4754,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 8553,
+      "same_date_positive_last_and_volume_rows": 7961,
+      "sha256": "2148b3bc45a4af3a88a326c828e1d56fb8309e17b7c56019fc962dd24b2a9cac",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_NYSE_SUM_CLOSE_20260701.txt",
+      "venue": "NYSE"
+    },
+    {
+      "bytes": 757934,
+      "date": "2026-07-02",
+      "distinct_accepted_identifiers": 7836,
+      "format_rows": 9097,
+      "full_positive_ohlc_rows": 4633,
+      "nondata_or_malformed": 0,
+      "positive_last_rows": 8482,
+      "same_date_positive_last_and_volume_rows": 7836,
+      "sha256": "20b5c76ed1b559e8ba499fd6617fbb203cce034ad0ef805b83eafb396daac6e4",
+      "url": "https://ftp.nyse.com/Historical%20Data%20Samples/TAQ%20CLOSING%20PRICES/EQY_US_NYSE_SUM_CLOSE_20260702.txt",
+      "venue": "NYSE"
+    }
+  ],
+  "venue_security_days": 65565
+}

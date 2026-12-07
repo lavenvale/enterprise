@@ -1,0 +1,123 @@
+{
+  "random_seed": 42,
+  "restarts": 40,
+  "cohort": "December 2025 SEC 10-K nonfinancial overlap",
+  "n_issuers": 1643,
+  "n_eligible_industry_groups": 19,
+  "min_issuer_per_group": 15,
+  "features": [
+    "log10(USD annual revenue)",
+    "arcsinh(signed net margin / 0.10)"
+  ],
+  "issuer_k": 2,
+  "industry_k": 2,
+  "issuer_trials": [
+    {
+      "k": 2,
+      "inertia": 1320.5650742904156,
+      "silhouette": 0.5592634327607086,
+      "smallest_cluster": 423,
+      "eligible": true
+    },
+    {
+      "k": 3,
+      "inertia": 885.8160838122766,
+      "silhouette": 0.4057684440560967,
+      "smallest_cluster": 321,
+      "eligible": true
+    },
+    {
+      "k": 4,
+      "inertia": 670.3436441211704,
+      "silhouette": 0.378209492221409,
+      "smallest_cluster": 210,
+      "eligible": true
+    },
+    {
+      "k": 5,
+      "inertia": 563.1099187560169,
+      "silhouette": 0.3521280157932413,
+      "smallest_cluster": 200,
+      "eligible": true
+    },
+    {
+      "k": 6,
+      "inertia": 466.58902399155085,
+      "silhouette": 0.35517907102860763,
+      "smallest_cluster": 161,
+      "eligible": true
+    },
+    {
+      "k": 7,
+      "inertia": 415.14510914567137,
+      "silhouette": 0.345010738373603,
+      "smallest_cluster": 71,
+      "eligible": true
+    }
+  ],
+  "industry_trials": [
+    {
+      "k": 2,
+      "inertia": 13.030989384967048,
+      "silhouette": 0.6849903228951134,
+      "smallest_cluster": 2,
+      "eligible": true
+    },
+    {
+      "k": 3,
+      "inertia": 6.946737680318769,
+      "silhouette": 0.3946564571918918,
+      "smallest_cluster": 2,
+      "eligible": true
+    },
+    {
+      "k": 4,
+      "inertia": 5.180939243382444,
+      "silhouette": 0.4116622048698883,
+      "smallest_cluster": 2,
+      "eligible": true
+    },
+    {
+      "k": 5,
+      "inertia": 3.616828281892116,
+      "silhouette": 0.40604509369489233,
+      "smallest_cluster": 2,
+      "eligible": true
+    },
+    {
+      "k": 6,
+      "inertia": 2.200495012363571,
+      "silhouette": 0.3741537525059109,
+      "smallest_cluster": 1,
+      "eligible": false
+    }
+  ],
+  "issuer_clusters": [
+    {
+      "cluster": 1,
+      "n": 423,
+      "median_revenue_usd": 28236000.0,
+      "median_net_margin": -1.3691423519009727
+    },
+    {
+      "cluster": 2,
+      "n": 1220,
+      "median_revenue_usd": 1903020000.0,
+      "median_net_margin": 0.04875129099934712
+    }
+  ],
+  "industry_clusters": [
+    {
+      "cluster": 1,
+      "n": 2,
+      "median_revenue_usd": 179895500.0,
+      "median_net_margin": -0.23662244224119705
+    },
+    {
+      "cluster": 2,
+      "n": 17,
+      "median_revenue_usd": 1324047000.0,
+      "median_net_margin": 0.015380420287142677
+    }
+  ]
+}

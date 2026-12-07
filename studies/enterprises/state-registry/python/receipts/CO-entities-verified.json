@@ -1,0 +1,11 @@
+{
+  "state": "CO",
+  "source": "entities",
+  "normalized_rows": 3149045,
+  "provider_revision": 1796649174,
+  "source_sha256": "22463f8d43a2c56a0c215b7a6f1e89cc09220a6b384d681d0666cdb1792104f2",
+  "artifact_sha256": "d34a6b9198e2c8852519b3bdf9ef87826e73b58667569c1e9b8b1535d101f71e",
+  "artifact_run": "https://github.com/lavenvale/government/actions/runs/47912672588",
+  "status": "Published entity master imported; artifact only",
+  "scope": "Complete published entity master projection; not individual filing images or ownership."
+}

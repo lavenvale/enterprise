@@ -1,0 +1,21 @@
+naics_2022_sector,title,seed_issuer_coverage
+11,"Agriculture, Forestry, Fishing and Hunting",not_established
+21,"Mining, Quarrying, and Oil and Gas Extraction",not_established
+22,Utilities,not_established
+23,Construction,not_established
+31-33,Manufacturing,not_established
+42,Wholesale Trade,not_established
+44-45,Retail Trade,not_established
+48-49,Transportation and Warehousing,not_established
+51,Information,not_established
+52,Finance and Insurance,not_established
+53,Real Estate and Rental and Leasing,not_established
+54,"Professional, Scientific, and Technical Services",not_established
+55,Management of Companies and Enterprises,not_established
+56,Administrative and Support and Waste Management and Remediation Services,not_established
+61,Educational Services,not_established
+62,Health Care and Social Assistance,not_established
+71,"Arts, Entertainment, and Recreation",not_established
+72,Accommodation and Food Services,not_established
+81,Other Services (except Public Administration),not_established
+92,Public Administration,not_established

@@ -1,0 +1,266 @@
+{
+  "directory": "https://www.nass.org/business-services/corporate-registration",
+  "reviewed_on": "2026-12-07",
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "directory_link": "https://www.alabamainteractive.org/sos/welcome.action",
+      "automation": "unreviewed"
+    },
+    "AK": {
+      "name": "Alaska",
+      "directory_link": "https://www.commerce.alaska.gov/web/cbpl/Corporations.aspx",
+      "automation": "unreviewed"
+    },
+    "AZ": {
+      "name": "Arizona",
+      "directory_link": "http://www.azcc.gov/",
+      "automation": "unreviewed"
+    },
+    "AR": {
+      "name": "Arkansas",
+      "directory_link": "https://www.sos.arkansas.gov/business-commercial-services-bcs",
+      "automation": "unreviewed"
+    },
+    "CA": {
+      "name": "California",
+      "directory_link": "http://www.sos.ca.gov/business/be/",
+      "automation": "manual_or_bulk_order",
+      "official_source": "https://www.sos.ca.gov/administration/public-records-act-requests/business-entity-records",
+      "coverage": "Public lookup and separate bulk order workflow; no order placed."
+    },
+    "CO": {
+      "name": "Colorado",
+      "directory_link": "http://www.sos.state.co.us/pubs/business/main.html",
+      "automation": "public_api",
+      "official_source": "https://data.colorado.gov/Business/Business-Entity-Transaction-History/casm-dbbj",
+      "coverage": "Filing event index, not document images or ownership."
+    },
+    "CT": {
+      "name": "Connecticut",
+      "directory_link": "https://portal.ct.gov/SOTS/Business-Services/BSD",
+      "automation": "public_api",
+      "official_source": "https://data.ct.gov/Business/Connecticut-Business-Registry-Business-Filing-Hist/ah3s-bes7",
+      "coverage": "Filing history index; internal account key is not the public registration number; not document images or ownership."
+    },
+    "DE": {
+      "name": "Delaware",
+      "directory_link": "http://corp.delaware.gov/",
+      "automation": "unreviewed"
+    },
+    "FL": {
+      "name": "Florida",
+      "directory_link": "http://sunbiz.org/",
+      "automation": "unreviewed"
+    },
+    "GA": {
+      "name": "Georgia",
+      "directory_link": "https://sos.ga.gov/index.php/corporations",
+      "automation": "unreviewed"
+    },
+    "HI": {
+      "name": "Hawaii",
+      "directory_link": "http://cca.hawaii.gov/breg/",
+      "automation": "unreviewed"
+    },
+    "ID": {
+      "name": "Idaho",
+      "directory_link": "https://sosbiz.idaho.gov/",
+      "automation": "unreviewed"
+    },
+    "IL": {
+      "name": "Illinois",
+      "directory_link": "https://www.ilsos.gov/departments/business_services/home.html",
+      "automation": "unreviewed"
+    },
+    "IN": {
+      "name": "Indiana",
+      "directory_link": "https://inbiz.in.gov/start",
+      "automation": "unreviewed"
+    },
+    "IA": {
+      "name": "Iowa",
+      "directory_link": "http://sos.iowa.gov/business/FormsAndFees.html",
+      "automation": "unreviewed"
+    },
+    "KS": {
+      "name": "Kansas",
+      "directory_link": "https://sos.ks.gov/businesses/register-a-business.html",
+      "automation": "unreviewed"
+    },
+    "KY": {
+      "name": "Kentucky",
+      "directory_link": "http://www.sos.ky.gov/bus/Pages/default.aspx",
+      "automation": "unreviewed"
+    },
+    "LA": {
+      "name": "Louisiana",
+      "directory_link": "https://www.sos.la.gov/business-services/start-a-business",
+      "automation": "unreviewed"
+    },
+    "ME": {
+      "name": "Maine",
+      "directory_link": "https://www.maine.gov/sos/cec/corp/index.html",
+      "automation": "unreviewed"
+    },
+    "MD": {
+      "name": "Maryland",
+      "directory_link": "https://egov.maryland.gov/BusinessExpress/Account/LogOn?ReturnUrl=%2fBusinessExpress%2fUBD%2fCreate",
+      "automation": "unreviewed"
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "directory_link": "https://www.sec.state.ma.us/divisions/corporations/corporations.htm",
+      "automation": "unreviewed"
+    },
+    "MI": {
+      "name": "Michigan",
+      "directory_link": "http://www.michigan.gov/lara/0,4601,7-154-61343_35413---,00.html",
+      "automation": "unreviewed"
+    },
+    "MN": {
+      "name": "Minnesota",
+      "directory_link": "https://sos.mn.gov/business-liens/start-a-business/how-to-register-your-business/",
+      "automation": "unreviewed"
+    },
+    "MS": {
+      "name": "Mississippi",
+      "directory_link": "https://www.ms.gov/sos/onestopshop",
+      "automation": "unreviewed"
+    },
+    "MO": {
+      "name": "Missouri",
+      "directory_link": "http://www.sos.mo.gov/business/corporations/",
+      "automation": "unreviewed"
+    },
+    "MT": {
+      "name": "Montana",
+      "directory_link": "https://sosmt.gov/business/",
+      "automation": "unreviewed"
+    },
+    "NE": {
+      "name": "Nebraska",
+      "directory_link": "https://sos.nebraska.gov/business-services/new-business-information",
+      "automation": "unreviewed"
+    },
+    "NV": {
+      "name": "Nevada",
+      "directory_link": "https://www.nvsos.gov/sos/businesses",
+      "automation": "unreviewed"
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "directory_link": "https://www.sos.nh.gov/corporations-0/",
+      "automation": "unreviewed"
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "directory_link": "https://www.state.nj.us/treasury/taxation/br1.shtml",
+      "automation": "unreviewed"
+    },
+    "NM": {
+      "name": "New Mexico",
+      "directory_link": "https://enterprise.sos.nm.gov/",
+      "automation": "unreviewed"
+    },
+    "NY": {
+      "name": "New York",
+      "directory_link": "http://www.dos.ny.gov/corps/bus_entity_search.html",
+      "automation": "public_api",
+      "official_source": "https://data.ny.gov/Economic-Development/Active-Corporations-Beginning-1800/n9v6-gdp6",
+      "coverage": "Active snapshot only; filing date in New York is not necessarily formation."
+    },
+    "NC": {
+      "name": "North Carolina",
+      "directory_link": "https://www.sosnc.gov/divisions/business_registration",
+      "automation": "unreviewed"
+    },
+    "ND": {
+      "name": "North Dakota",
+      "directory_link": "http://www.nd.gov/sos/businessserv/",
+      "automation": "unreviewed"
+    },
+    "OH": {
+      "name": "Ohio",
+      "directory_link": "https://www.ohiosos.gov/business",
+      "automation": "unreviewed"
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "directory_link": "https://www.sos.ok.gov/business/default.aspx",
+      "automation": "unreviewed"
+    },
+    "OR": {
+      "name": "Oregon",
+      "directory_link": "https://sos.oregon.gov/business/register/Pages/default.aspx",
+      "automation": "public_api",
+      "official_source": "https://data.oregon.gov/business/Active-Businesses-ALL/tckn-sxa6/data",
+      "coverage": "Active snapshot; multiple role rows per registration; roles discarded."
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "directory_link": "https://file.dos.pa.gov/",
+      "automation": "unreviewed"
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "directory_link": "https://www.sos.ri.gov/divisions/business-services",
+      "automation": "unreviewed"
+    },
+    "SC": {
+      "name": "South Carolina",
+      "directory_link": "https://sos.sc.gov/online-filings/business-entities",
+      "automation": "unreviewed"
+    },
+    "SD": {
+      "name": "South Dakota",
+      "directory_link": "https://sdsos.gov/business-services/corporations/default.aspx",
+      "automation": "unreviewed"
+    },
+    "TN": {
+      "name": "Tennessee",
+      "directory_link": "https://sos.tn.gov/business-services",
+      "automation": "unreviewed"
+    },
+    "TX": {
+      "name": "Texas",
+      "directory_link": "https://www.sos.texas.gov/business/start-a-texas-business/begin",
+      "automation": "unreviewed"
+    },
+    "UT": {
+      "name": "Utah",
+      "directory_link": "http://corporations.utah.gov/",
+      "automation": "unreviewed"
+    },
+    "VT": {
+      "name": "Vermont",
+      "directory_link": "https://sos.vermont.gov/business-services/business-filings/domestic-formation/",
+      "automation": "unreviewed"
+    },
+    "VA": {
+      "name": "Virginia",
+      "directory_link": "https://www.scc.virginia.gov/businesses/",
+      "automation": "unreviewed"
+    },
+    "WA": {
+      "name": "Washington",
+      "directory_link": "http://www.sos.wa.gov/corps/",
+      "automation": "unreviewed"
+    },
+    "WV": {
+      "name": "West Virginia",
+      "directory_link": "https://business4.wv.gov/startmybusiness/pages/register-your-business.aspx",
+      "automation": "unreviewed"
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "directory_link": "https://apps.dfi.wi.gov/apps/CorpSearch/Search.aspx",
+      "automation": "unreviewed"
+    },
+    "WY": {
+      "name": "Wyoming",
+      "directory_link": "http://soswy.state.wy.us/Business/Business.aspx",
+      "automation": "unreviewed"
+    }
+  }
+}

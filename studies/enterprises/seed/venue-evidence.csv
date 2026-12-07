@@ -1,0 +1,10 @@
+venue,scope,evidence_date,status,observed_symbol_examples,source
+TXSE,primary,2026-10-05,confirmed_exchange_transfer_press_release,ET;SUN;SUNC;USAC,https://www.txse.com/press/texas-stock-exchange-celebrates-move-of-energy-transfer-partnership-s-primary-listings
+TXSE,primary,2026-12-07,directory_available_but_issuer_rows_loaded_dynamically,,https://www.txse.com/listings/all-listings
+Nasdaq Texas,dual,2026-03-05,launch_cohort_announced_not_full_current_roster,APA;ROAD;JBHT;HBAN;ACDC;NDAQ,https://ir.nasdaq.com/node/110101
+NYSE Texas,dual,2026-12-07,dual_listing_present_but_current_rows_not_ingested,,https://www.nyse.com/markets/nyse-texas
+NYSE Texas,dual,2026-09-30,sponsor_report_exceeds_130_dual_listings_not_equal_to_seed_total,,https://www.nyse.com/listings
+LTSE,primary_and_dual,2026-12-07,no_complete_machine_readable_roster_retained,,https://ltse.com/
+Green Impact Exchange,national_registration_vs_operations,2026-12-07,registration_verified_listing_operations_or_roster_not_established,,https://www.tradegix.com/
+MX2,national_registration_vs_operations,2026-12-07,registration_verified_listing_operations_or_roster_not_established,,https://memx.com/insights/introducing-mx2
+24X,national_registration_vs_operations,2026-12-07,registration_verified_primary_listing_roster_not_established,,https://www.24exchange.com/

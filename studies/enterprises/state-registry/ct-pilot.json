@@ -1,0 +1,52 @@
+{
+  "state": "CT",
+  "source": "https://data.ct.gov/Business/Connecticut-Business-Registry-Business-Filing-Hist/ah3s-bes7",
+  "api_request": "https://data.ct.gov/resource/ah3s-bes7.json?%24select=account%2Cname%2Cfiling_date%2Ceffective_date%2Ctype%2Cfiling_type&%24order=name&%24limit=4",
+  "fetched_at": "2026-12-07T19:56:49.524878+00:00",
+  "response_sha256": "40da90be09876840bb333d79462e51eb58d0699de4fdc3f5955fc3c839de2942",
+  "coverage": "Filing history index; internal account key is not the public registration number; not document images or ownership.",
+  "source_rows": 4,
+  "records": [
+    {
+      "record_kind": "filing_index_event",
+      "state": "CT",
+      "entity_id": "US-CT:account:001t000000hJuERAA0",
+      "filing_id": "0000000001",
+      "filing_type": "Certificate of Incorporation",
+      "filing_category": "Business Formation",
+      "filed_on": "1989-10-30",
+      "effective_on": null
+    },
+    {
+      "record_kind": "filing_index_event",
+      "state": "CT",
+      "entity_id": "US-CT:account:001t000000hJuERAA0",
+      "filing_id": "0000000002",
+      "filing_type": "Organization and First Report",
+      "filing_category": "First Report",
+      "filed_on": "1989-10-30",
+      "effective_on": null
+    },
+    {
+      "record_kind": "filing_index_event",
+      "state": "CT",
+      "entity_id": "US-CT:account:001t000000hJuERAA0",
+      "filing_id": "0000000003",
+      "filing_type": "Annual Report",
+      "filing_category": "Annual Report",
+      "filed_on": null,
+      "effective_on": null
+    },
+    {
+      "record_kind": "filing_index_event",
+      "state": "CT",
+      "entity_id": "US-CT:account:001t000000Xfq7GAAR",
+      "filing_id": "0000000004",
+      "filing_type": "Certificate of Incorporation",
+      "filing_category": "Business Formation",
+      "filed_on": "1974-10-17",
+      "effective_on": null
+    }
+  ],
+  "ownership_edges": []
+}

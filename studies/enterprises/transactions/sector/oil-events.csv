@@ -1,0 +1,22 @@
+source_id,target_id,date,kind,source_url,notes
+conoco-inc,conocophillips,2002-08-30,merger,https://www.sec.gov/Archives/edgar/data/1163165/000095012903001563/h03367e10vk.txt,Conoco and Phillips both became subsidiaries of the 2001 ConocoPhillips shell.
+phillips-petroleum,conocophillips,2002-08-30,merger,https://www.sec.gov/Archives/edgar/data/1163165/000095012903001563/h03367e10vk.txt,Independent constituent of same combination; contemporaneous report identifies Phillips as accounting acquirer.
+conocophillips,phillips-66,2012-04-30,divestiture,https://www.sec.gov/Archives/edgar/data/1534701/000153470113000006/psx_20121231-10k.htm,Distribution after market close; parent continued separate operations.
+marathon-oil,marathon-petroleum,2011-06-30,divestiture,https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/mpc-20241231.htm,"MPC downstream spin-off by distribution, not among the shares acquired by ConocoPhillips in 2024."
+western-refining,andeavor,2017-06-01,acquisition,https://www.sec.gov/Archives/edgar/data/50104/000005010418000054/andv201710-k.htm,Acquirer was then Tesoro; same entity later renamed Andeavor.
+andeavor,marathon-petroleum,2018-10-01,acquisition,https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/mpc-20241231.htm,Acquisition consummated; distinct from Andeavor Logistics entity.
+kerr-mcgee-2006,anadarko-petroleum,2006-08-10,acquisition,https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm,Anadarko's first of two August 2006 acquisitions.
+western-gas-resources,anadarko-petroleum,2006-08-23,acquisition,https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm,Distinct second August 2006 acquisition.
+anadarko-petroleum,occidental-petroleum,2019-08-08,acquisition,https://www.sec.gov/Archives/edgar/data/797468/000079746819000016/oxyform10q93019.htm,All outstanding shares; Anadarko survived merged with an Oxy subsidiary.
+crownrock,occidental-petroleum,2024-08-01,acquisition,https://www.sec.gov/Archives/edgar/data/797468/000162828025036189/exhibit991-8xk.htm,Legal target CrownRock L.P.
+premcor,valero-energy,2005-09-01,merger,https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm,Premcor merged into Valero per certificate; precise effective date.
+enron-corp,eog-resources,1999-08-16,divestiture,https://www.sec.gov/Archives/edgar/data/1024401/000102440101500010/ene10-k.txt,Share exchange ending parent control; no claim that equity was distributed pro rata or ownership immediately went to zero.
+encino,eog-resources,2025-08-01,acquisition,https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm,"All outstanding equity, not the historical parent Enron."
+williams-companies,wpx-energy,2011-12-31,divestiture,https://www.sec.gov/Archives/edgar/data/1518832/000119312513084857/d448908d10k.htm,"Distribution, not Dec 30 agreement date."
+wpx-energy,devon-energy,2021-01-07,acquisition,https://www.sec.gov/Archives/edgar/data/1090012/000119312521046154/d133169d8ka.htm,All-stock combination; WPX survived as subsidiary.
+cimarex-energy,coterra-energy,2021-10-01,acquisition,https://www.sec.gov/Archives/edgar/data/858470/000110465921122041/tm2129019d1_8k.htm,Subsidiary merger into Cimarex; Cabot separately renamed Coterra under same ID.
+coterra-energy,devon-energy,2026-05-07,acquisition,https://www.sec.gov/Archives/edgar/data/1090012/000119312526235632/d55276d8k.htm,All-stock merger of equals; Coterra survived as wholly owned subsidiary.
+grayson-mill-williston-assets,devon-energy,2024-09-27,asset-acquisition,https://www.sec.gov/Archives/edgar/data/1090012/000095017025103695/dvn-20250630.htm,Acquired Williston Basin business only; no claim of whole-company acquisition or dissolution.
+diamondback-energy-llc,diamondback-energy,2012-10-11,merger,https://www.sec.gov/Archives/edgar/data/1539838/000119312513251756/d548155ds1.htm,Diamondback Inc. legally survived merger with parent; start of material operations.
+endeavor-parent,diamondback-energy,2024-09-10,acquisition,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm,"10-K names Endeavor Parent LLC, not merely a brand relationship."
+dupont-historical,conoco-inc,1999-08-06,divestiture,https://www.sec.gov/Archives/edgar/data/30554/000089322002000287/w57038e10-k.htm,Completed tax-free split-off via exchange of Conoco shares for DuPont shares; separate from earlier minority IPO.

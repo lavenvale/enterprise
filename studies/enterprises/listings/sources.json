@@ -1,0 +1,183 @@
+{
+  "source_url": "https://www.sec.gov/files/company_tickers_exchange.json",
+  "source_documentation": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data",
+  "retrieved_utc": "2026-12-07T16:47:05+00:00",
+  "http_last_modified": "Fri, 04 Dec 2026 21:03:27 GMT",
+  "raw_source_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
+  "normalized_csv_sha256": "d4efc1f2034c0bdd535443c9a00c5566289f09da16bb048fa2edc5ed091b02a2",
+  "source_rows": 10341,
+  "distinct_exchange_symbol_cik_rows": 10341,
+  "distinct_ciks": 7952,
+  "ambiguous_exchange_symbol_pairs": 0,
+  "exchange_counts": {
+    "(not supplied)": {
+      "associations": 153,
+      "distinct_ciks": 151
+    },
+    "CBOE": {
+      "associations": 44,
+      "distinct_ciks": 22
+    },
+    "NYSE": {
+      "associations": 3249,
+      "distinct_ciks": 2576
+    },
+    "Nasdaq": {
+      "associations": 4336,
+      "distinct_ciks": 3442
+    },
+    "OTC": {
+      "associations": 2545,
+      "distinct_ciks": 2009
+    },
+    "TXSE": {
+      "associations": 14,
+      "distinct_ciks": 10
+    }
+  },
+  "exact_anchor_cik_matches": [
+    {
+      "company_id": "alphabet",
+      "cik": "0001652044",
+      "associations": [
+        {
+          "ticker": "GOOG",
+          "exchange": "Nasdaq"
+        },
+        {
+          "ticker": "GOOGL",
+          "exchange": "Nasdaq"
+        },
+        {
+          "ticker": "GOOGM",
+          "exchange": "Nasdaq"
+        },
+        {
+          "ticker": "GOOGN",
+          "exchange": "Nasdaq"
+        }
+      ]
+    },
+    {
+      "company_id": "amazon",
+      "cik": "0001018724",
+      "associations": [
+        {
+          "ticker": "AMZN",
+          "exchange": "Nasdaq"
+        }
+      ]
+    },
+    {
+      "company_id": "chevron",
+      "cik": "0000093410",
+      "associations": [
+        {
+          "ticker": "CVX",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "company_id": "disney",
+      "cik": "0001744489",
+      "associations": [
+        {
+          "ticker": "DIS",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "company_id": "disney-legacy",
+      "cik": "0001001039",
+      "associations": []
+    },
+    {
+      "company_id": "exxonmobil",
+      "cik": "0000034088",
+      "associations": []
+    },
+    {
+      "company_id": "exxonmobil-holdings",
+      "cik": "0002115436",
+      "associations": [
+        {
+          "ticker": "XOM",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "company_id": "google",
+      "cik": "0001288776",
+      "associations": []
+    },
+    {
+      "company_id": "jpmorgan-chase",
+      "cik": "0000019617",
+      "associations": [
+        {
+          "ticker": "AMJB",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM-PC",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM-PD",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM-PJ",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM-PK",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM-PL",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM-PM",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "VYLD",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "company_id": "meta",
+      "cik": "0001326801",
+      "associations": [
+        {
+          "ticker": "META",
+          "exchange": "Nasdaq"
+        },
+        {
+          "ticker": "METAM",
+          "exchange": "Nasdaq"
+        }
+      ]
+    },
+    {
+      "company_id": "microsoft",
+      "cik": "0000789019",
+      "associations": [
+        {
+          "ticker": "MSFT",
+          "exchange": "Nasdaq"
+        }
+      ]
+    }
+  ]
+}

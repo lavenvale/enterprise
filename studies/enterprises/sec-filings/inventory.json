@@ -1,0 +1,16 @@
+{
+  "study_cutoff": "2026-12-07",
+  "requested_quarters": 136,
+  "archived_quarters": 136,
+  "missing_quarters": [],
+  "valid_quarter_rows": 26823878,
+  "study_cutoff_annual_rows": 26823878,
+  "first_indexed_filing": "1993-02-11",
+  "latest_indexed_filing": "2026-12-04",
+  "malformed_rows": 0,
+  "scope_spill_rows": 0,
+  "repeated_quarter_rows": 105,
+  "archive_gzip_bytes": 351811225,
+  "filing_documents_downloaded_by_inventory": 0,
+  "source_rows_without_company_name": 2
+}

@@ -1,0 +1,36 @@
+{
+  "source": "CT-master",
+  "dataset": "https://data.ct.gov/d/n7gp-d28j",
+  "label": "Connecticut Business Registry - Business Master",
+  "coverage": "Registry legal entity snapshot, active and inactive",
+  "version": "Mon, 07 Dec 2026 09:59:54 GMT",
+  "expected_rows": 1311827,
+  "fields": [
+    "id",
+    "name",
+    "business_type",
+    "status",
+    "sub_status",
+    "accountnumber",
+    "citizenship",
+    "date_registration",
+    "dissolution_date",
+    "state_or_territory_formation"
+  ],
+  "parts": [
+    {
+      "url": "https://data.ct.gov/resource/n7gp-d28j.csv?%24select=id%2Cname%2Cbusiness_type%2Cstatus%2Csub_status%2Caccountnumber%2Ccitizenship%2Cdate_registration%2Cdissolution_date%2Cstate_or_territory_formation&%24order=id%2C%3Aid&%24limit=25000&%24offset=0",
+      "rows": 25000,
+      "file": "offset-000000000.csv.gz",
+      "csv_sha256": "563f337001347d9c8de9caf563d117777a1674ac871a49e6143a2c546d93e13f"
+    },
+    {
+      "url": "https://data.ct.gov/resource/n7gp-d28j.csv?%24select=id%2Cname%2Cbusiness_type%2Cstatus%2Csub_status%2Caccountnumber%2Ccitizenship%2Cdate_registration%2Cdissolution_date%2Cstate_or_territory_formation&%24order=id%2C%3Aid&%24limit=25000&%24offset=25000",
+      "rows": 25000,
+      "file": "offset-000025000.csv.gz",
+      "csv_sha256": "446720cff439c01e95774df95e9269d1710009ba08756eda7e8f0fe0fdd3b0f9"
+    }
+  ],
+  "imported_rows": 50000,
+  "complete": false
+}

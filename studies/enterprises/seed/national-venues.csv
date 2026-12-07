@@ -1,0 +1,30 @@
+registered_venue,official_website,directory_code,non_etf_unclassified,etf,test,exact_cik_links,scope_notes
+24X National Exchange LLC,https://www.24exchange.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+BOX Exchange LLC,https://boxoptions.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Cboe BYX Exchange, Inc.",https://markets.cboe.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Cboe BZX Exchange, Inc.",https://markets.cboe.com/,BZX,4,1690,2,44,Nasdaq Trader counts below include security types that are not companies
+"Cboe C2 Exchange, Inc.",http://www.cboe.com,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Cboe EDGA Exchange, Inc.",https://markets.cboe.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Cboe EDGX Exchange, Inc.",https://markets.cboe.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Cboe Exchange, Inc.",http://www.cboe.com,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Green Impact Exchange, LLC",https://www.tradegix.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+Investors Exchange LLC,https://www.iextrading.com/,IEXG,0,0,3,0,Nasdaq Trader counts below include security types that are not companies
+"Long-Term Stock Exchange, Inc.",https://ltse.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"MEMX, LLC",https://memx.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+Miami International Securities Exchange,http://www.miaxoptions.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"MIAX Emerald, LLC",http://www.miaxoptions.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"MIAX PEARL, LLC",http://www.miaxoptions.com/,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"MIAX Sapphire, LLC",https://www.miaxglobal.com,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+MX2 LLC,https://memx.com/insights/introducing-mx2,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Nasdaq GEMX, LLC",https://www.nasdaq.com/solutions/nasdaq-gemx,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Nasdaq ISE, LLC",https://www.nasdaq.com/solutions/nasdaq-ise,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Nasdaq MRX, LLC",https://www.nasdaq.com/solutions/nasdaq-mrx,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+Nasdaq PHLX LLC,https://www.nasdaq.com/solutions/nasdaq-phlx,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+"Nasdaq Texas, LLC",https://www.nasdaq.com/solutions/nasdaq-tx-stock-market,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero; independent dual listing sources exist; dual listing edges not exhaustively enumerated
+The Nasdaq Stock Market,http://www.nasdaq.com,XNAS,4293,1302,8,4313,Nasdaq Trader counts below include security types that are not companies
+New York Stock Exchange LLC,http://www.nyse.com,XNYS,2778,81,12,2296,Nasdaq Trader counts below include security types that are not companies
+"NYSE Arca, Inc.",https://www.nyse.com/markets/nyse-arca,ARCX,17,2770,3,144,Nasdaq Trader counts below include security types that are not companies
+"NYSE Texas, Inc.",https://www.nyse.com/markets/nyse-texas,XNYS_TEXAS,0,0,1,0,Nasdaq Trader counts below include security types that are not companies; independent dual listing sources exist; dual listing edges not exhaustively enumerated
+NYSE American LLC,https://www.nyse.com/markets/nyse-american,XNYS_AMERICAN,307,0,5,272,Nasdaq Trader counts below include security types that are not companies
+"NYSE National, Inc.",https://www.nyse.com/markets/nyse-national,,,,,,no machine-readable primary listing evidence in this seed; not a verified zero
+Texas Stock Exchange LLC,https://www.txse.com/,TXSE,14,13,4,11,Nasdaq Trader counts below include security types that are not companies; confirmed separate primary listing venue by exchange's October 2026 issuer announcement

@@ -1,0 +1,12 @@
+{
+  "naics_assignment_performed": false,
+  "sec_sic_codes_observed": 355,
+  "seed_ciks": 9413,
+  "source_repository_path": "studies/enterprises/clusters/sec-issuer-observations.csv.gz",
+  "source_sha256": "e049738f41b3baea2f6e254865c6c64cf12e28d85e84dc11186eea6148b2414c",
+  "status_counts": {
+    "code_not_in_sec_dictionary": 157,
+    "documented_sec_sic": 4267,
+    "no_fiscal_window_observation": 4989
+  }
+}

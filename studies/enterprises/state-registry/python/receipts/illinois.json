@@ -1,0 +1,91 @@
+{
+  "state": "IL",
+  "source": "https://www.ilsos.gov/data/bus-serv-home.html",
+  "complete_for_four_downloads": true,
+  "data": {
+    "corporation": {
+      "master_rows": 1991426,
+      "named_rows": 1991426,
+      "status_codes": {
+        "00": 458996,
+        "01": 11761,
+        "03": 54,
+        "04": 225,
+        "05": 90,
+        "06": 41103,
+        "07": 76937,
+        "08": 1367035,
+        "09": 26366,
+        "10": 3931,
+        "11": 282,
+        "12": 252,
+        "13": 13,
+        "14": 9,
+        "15": 2942,
+        "16": 1408,
+        "17": 22
+      },
+      "survivor_candidate_ids": 19250
+    },
+    "llc": {
+      "master_rows": 1530688,
+      "named_rows": 1530688,
+      "status_codes": {
+        "00": 618919,
+        "01": 12766,
+        "02": 83372,
+        "03": 2205,
+        "04": 1216,
+        "05": 139,
+        "06": 33753,
+        "07": 36713,
+        "08": 117519,
+        "09": 612111,
+        "10": 4288,
+        "11": 6890,
+        "12": 451,
+        "13": 213,
+        "14": 57,
+        "15": 76
+      },
+      "survivor_candidate_ids": 0
+    }
+  },
+  "files": {
+    "cdxallnam.zip": {
+      "source": "https://apps.ilsos.gov/data/bs/cdxallnam.zip",
+      "sha256": "2e80c63bd0cfe550dbc930ad8dd46aa355ec2b3fd40b24c4ee2e976d1c1f96ad",
+      "run_date": "20261206"
+    },
+    "cdxallmst.zip": {
+      "source": "https://apps.ilsos.gov/data/bs/cdxallmst.zip",
+      "sha256": "a1e7805b27be6d203e6cd819d5388a316630e3a521564a944af07c66b3f58bf8",
+      "run_date": "20261206"
+    },
+    "llcallnam.zip": {
+      "source": "https://apps.ilsos.gov/data/bs/llcallnam.zip",
+      "sha256": "d3a959924a6cc9271adb278fb9725087252f610f3caf9e5773b9aec42098e8ca",
+      "run_date": "20261206"
+    },
+    "llcallmst.zip": {
+      "source": "https://apps.ilsos.gov/data/bs/llcallmst.zip",
+      "sha256": "2b4555450c2d07a6f30a598f69d18cedb39acde73708e582e41df0698da60ba0",
+      "run_date": "20261206"
+    }
+  },
+  "columns": [
+    "entity_id",
+    "legal_name",
+    "jurisdiction_code",
+    "type_code",
+    "status_code",
+    "initial_qualification_date",
+    "status_transaction_date",
+    "survivor_candidate_id"
+  ],
+  "government_schema": {
+    "corporations": "https://www.ilsos.gov/content/dam/data/bs/proc_corp_data.pdf",
+    "llcs": "https://www.ilsos.gov/content/dam/data/bs/proc_llc_data.pdf"
+  },
+  "notes": "This is entity and status coverage from master/name feeds. Candidate surplus/survivor numbers are not ownership and require legal continuity validation."
+}

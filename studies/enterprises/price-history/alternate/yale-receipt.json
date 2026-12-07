@@ -1,0 +1,17 @@
+{
+  "bytes": 2848762,
+  "frequency": "monthly",
+  "from_month": "1815-01",
+  "months": 1332,
+  "observations": 68850,
+  "security_columns": 671,
+  "sha256": "6abd5ff91733fb607c6fde687e127cb19b1991675c72759b2fe25a64b2294aeb",
+  "source": "https://som.yale.edu/sites/default/files/2022-02/nyse-monthly-price-1815-1925-updated-2021-09-04-with-labels.csv",
+  "source_class_counts": {
+    "Debt": 3,
+    "Equity": 25159,
+    "NA": 19,
+    "unlabeled": 43669
+  },
+  "to_month": "1925-12"
+}

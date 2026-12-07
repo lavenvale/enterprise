@@ -1,0 +1,21 @@
+company_id,period_start,period_end,published,fiscal_period,eps,source,detail
+amazon,2023-10-01,2023-12-31,2024-02-01,Q4,1.00,https://ir.aboutamazon.com/news-release/news-release-details/2024/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx,GAAP quarter
+amazon,2024-10-01,2024-12-31,2025-02-06,Q4,1.86,https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx,GAAP quarter
+amazon,2025-10-01,2025-12-31,2026-02-05,Q4,1.95,https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/,GAAP quarter
+alphabet,2025-10-01,2025-12-31,2026-02-04,Q4,2.82,https://www.sec.gov/Archives/edgar/data/1652044/000165204426000012/googexhibit991q42025.htm,Consolidated diluted share only
+chevron,2024-10-01,2024-12-31,2025-01-31,Q4,1.84,https://www.chevron.com/newsroom/2025/q1/chevron-reports-q4-2024-results,GAAP quarter
+chevron,2025-10-01,2025-12-31,2026-01-30,Q4,1.39,https://www.chevron.com/newsroom/2026/q1/chevron-reports-fourth-quarter-2025-results,GAAP quarter
+disney,2024-06-30,2024-09-28,2024-11-14,Q4,0.25,https://investors.thewaltdisneycompany.com/news/news-details/2024/The-Walt-Disney-Company-Reports-Fourth-Quarter-and-Full-Year-Earnings-for-Fiscal-2024-11-14-2024/default.aspx,GAAP quarter
+disney,2025-06-29,2025-09-27,2025-11-13,Q4,0.73,https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-reports-fourth-quarter-and-full-year-earnings-for-fiscal-2025/,GAAP quarter
+exxonmobil,2024-10-01,2024-12-31,2025-01-31,Q4,1.72,https://corporate.exxonmobil.com/news/news-releases/2025/0131_exxonmobil-announces-2024-results,GAAP quarter
+exxonmobil,2025-10-01,2025-12-31,2026-01-30,Q4,1.53,https://corporate.exxonmobil.com/news/news-releases/2026/0130-exxonmobil-announces-2025-results,GAAP quarter
+jpmorgan-chase,2025-10-01,2025-12-31,2026-01-13,Q4,4.63,https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2025/4th-quarter/d868c7ef-1670-465d-ba75-c2b36ddbcc6b.pdf,GAAP quarter
+jpmorgan-chase,2026-07-01,2026-09-30,2026-10-13,Q3,5.57,https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/6c1f8114-1be4-4174-8292-f75bbb59bc21.pdf,GAAP quarter; accepted 8-K index separately verifies same-day ordering
+meta,2024-10-01,2024-12-31,2025-01-29,Q4,8.02,https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results/,GAAP quarter; Class A and B share calculation
+meta,2025-10-01,2025-12-31,2026-01-28,Q4,8.88,https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/,GAAP quarter; Class A and B share calculation
+microsoft,2024-04-01,2024-06-30,2024-07-30,Q4,2.95,https://www.microsoft.com/en-us/investor/earnings/fy-2024-q4/press-release-webcast,GAAP quarter
+microsoft,2025-04-01,2025-06-30,2025-07-30,Q4,3.65,https://www.microsoft.com/en-us/Investor/earnings/fy-2025-Q4/press-release-webcast,GAAP quarter
+microsoft,2026-04-01,2026-06-30,2026-07-29,Q4,4.81,https://www.sec.gov/Archives/edgar/data/789019/000119312526323632/msft-ex99_1.htm,GAAP quarter
+chevron,2023-10-01,2023-12-31,2024-02-02,Q4,1.22,https://www.chevron.com/newsroom/2024/q1/chevron-reports-4q-2023-results,GAAP quarter
+jpmorgan-chase,2024-10-01,2024-12-31,2025-01-15,Q4,4.81,https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2024/4th-quarter/36b3c0a4-3ecd-422e-8167-0a31372f3438.pdf,GAAP quarter
+disney,2026-06-28,2026-10-03,2026-11-17,Q4,1.51,https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-financial-reconciliations.pdf,As reported GAAP diluted EPS for the 14-week fiscal quarter

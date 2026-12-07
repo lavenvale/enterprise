@@ -1,0 +1,83 @@
+{
+  "cutoff": "2026-12-07",
+  "observations": 176,
+  "inputs": [
+    {
+      "company_id": "alphabet",
+      "cik": 1652044,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+      "observations": 11
+    },
+    {
+      "company_id": "amazon",
+      "cik": 1018724,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+      "observations": 19
+    },
+    {
+      "company_id": "chevron",
+      "cik": 93410,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json",
+      "sha256": "43eaec6a9fa044700a81b6c2283acf92d0e29e710c1c33150429ef5e68e70336",
+      "observations": 19
+    },
+    {
+      "company_id": "disney",
+      "cik": 1744489,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "sha256": "e1ec77cdb22f421ebc1d9c03c4a46526ad642a668682e50a9e8cdf262c81b210",
+      "observations": 8
+    },
+    {
+      "company_id": "disney-legacy",
+      "cik": 1001039,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001001039.json",
+      "sha256": "ec0616296890c8861dfd9d3c3c9f8862c1d77b928c9814bae47ee9549713bc85",
+      "observations": 12
+    },
+    {
+      "company_id": "exxonmobil",
+      "cik": 34088,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000034088.json",
+      "sha256": "9b95535419e5662e3deed01de803e83deead477a4c81316e1c45186368fdd8b8",
+      "observations": 19
+    },
+    {
+      "company_id": "exxonmobil-holdings",
+      "cik": 2115436,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "sha256": "a645889498c0edf616388372a882fc895a0ed1e6f0e5e3892b99388302552d21",
+      "observations": 0
+    },
+    {
+      "company_id": "google",
+      "cik": 1288776,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001288776.json",
+      "sha256": "45576607661d9bc4055baf922c8a8995f04b866f871ff30a55567f01081f9056",
+      "observations": 8
+    },
+    {
+      "company_id": "jpmorgan-chase",
+      "cik": 19617,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "sha256": "e7be391e437a0721488c98c7521c4596d0f71d98cca215e56a8fed4b56318e30",
+      "observations": 19
+    },
+    {
+      "company_id": "meta",
+      "cik": 1326801,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+      "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
+      "observations": 16
+    },
+    {
+      "company_id": "microsoft",
+      "cik": 789019,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "observations": 19
+    }
+  ]
+}

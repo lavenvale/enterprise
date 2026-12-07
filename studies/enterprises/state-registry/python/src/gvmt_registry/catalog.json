@@ -1,0 +1,1243 @@
+{
+  "directory": "https://www.nass.org/business-services/corporate-registration",
+  "reviewed_on": "2026-12-07",
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "directory_link": "https://www.alabamainteractive.org/sos/welcome.action",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Alabama registry",
+          "access": "manual",
+          "citation": "https://www.sos.alabama.gov/government-records/business-entity-records",
+          "coverage": "Interactive and records-request routes; historical corporation files are a separate archive."
+        }
+      ]
+    },
+    "AK": {
+      "name": "Alaska",
+      "directory_link": "https://www.commerce.alaska.gov/web/cbpl/Corporations.aspx",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "corporations",
+          "title": "Alaska Corporations Download",
+          "access": "csv",
+          "citation": "https://www.commerce.alaska.gov/cbp/main/",
+          "url": "https://www.commerce.alaska.gov/cbp/DBDownloads/CorporationsDownload.CSV",
+          "coverage": "Official downloadable corporations extract; intermittent anti-bot response. Only import an approved downloaded CSV; coverage date not confirmed.",
+          "fields": {
+            "registry_identifier": "ENTITYNUMBER",
+            "legal_name": "LEGALNAME",
+            "entity_type": "CORPTYPE",
+            "status": "STATUS",
+            "registry_filed_on": "AKFORMEDDATE",
+            "jurisdiction": "HOMESTATE"
+          },
+          "kind": "registration",
+          "order": null,
+          "numeric_key": false,
+          "namespace": "registry"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Arizona",
+      "directory_link": "http://www.azcc.gov/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Arizona registry",
+          "access": "order",
+          "citation": "https://azcc.gov/corporations",
+          "coverage": "Arizona Corporation Commission offers paid extracts."
+        }
+      ]
+    },
+    "AR": {
+      "name": "Arkansas",
+      "directory_link": "https://www.sos.arkansas.gov/business-commercial-services-bcs",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Arkansas registry",
+          "access": "order",
+          "citation": "https://bcs.sos.arkansas.gov/data-requests",
+          "coverage": "Agency data request; confirm terms and price."
+        }
+      ]
+    },
+    "CA": {
+      "name": "California",
+      "directory_link": "http://www.sos.ca.gov/business/be/",
+      "automation": "manual_or_bulk_order",
+      "official_source": "https://www.sos.ca.gov/administration/public-records-act-requests/business-entity-records",
+      "coverage": "Public lookup and separate bulk order workflow; no order placed."
+    },
+    "CO": {
+      "name": "Colorado",
+      "directory_link": "http://www.sos.state.co.us/pubs/business/main.html",
+      "automation": "public_api",
+      "official_source": "https://data.colorado.gov/Business/Business-Entity-Transaction-History/casm-dbbj",
+      "coverage": "Filing event index, not document images or ownership.",
+      "sources": [
+        {
+          "key": "filings",
+          "title": "Transaction history",
+          "access": "api",
+          "citation": "https://data.colorado.gov/d/casm-dbbj",
+          "url": "https://data.colorado.gov/resource/casm-dbbj.json",
+          "coverage": "Filing event index, not document images or ownership.",
+          "fields": {
+            "registry_identifier": "entityid",
+            "filing_identifier": "transactionid",
+            "filing_type": "historydes",
+            "filed_on": "receiveddate",
+            "effective_on": "effectivedate"
+          },
+          "order": "transactionid",
+          "kind": "filing_index_event",
+          "namespace": "registry",
+          "numeric_key": false,
+          "grouped": false
+        },
+        {
+          "key": "entities",
+          "title": "Colorado business entities",
+          "access": "api",
+          "citation": "https://data.colorado.gov/d/4ykn-tg5h",
+          "url": "https://data.colorado.gov/resource/4ykn-tg5h.json",
+          "coverage": "Current and inactive entity records; not filing images.",
+          "fields": {
+            "registry_identifier": "entityid",
+            "legal_name": "entityname",
+            "status": "entitystatus",
+            "entity_type": "entitytype",
+            "registry_filed_on": "entityformdate",
+            "jurisdiction": "jurisdictonofformation"
+          },
+          "kind": "registration",
+          "order": "entityid",
+          "numeric_key": false,
+          "namespace": "registry"
+        }
+      ]
+    },
+    "CT": {
+      "name": "Connecticut",
+      "directory_link": "https://portal.ct.gov/SOTS/Business-Services/BSD",
+      "automation": "public_api",
+      "official_source": "https://data.ct.gov/Business/Connecticut-Business-Registry-Business-Filing-Hist/ah3s-bes7",
+      "coverage": "Filing history index; internal account key is not the public registration number; not document images or ownership.",
+      "sources": [
+        {
+          "key": "filings",
+          "title": "Filing history",
+          "access": "api",
+          "citation": "https://data.ct.gov/d/ah3s-bes7",
+          "url": "https://data.ct.gov/resource/ah3s-bes7.json",
+          "coverage": "Filing history index; internal account key is not the public registration number; not document images or ownership.",
+          "fields": {
+            "registry_identifier": "account",
+            "filing_identifier": "name",
+            "filing_type": "filing_type",
+            "filed_on": "filing_date",
+            "effective_on": "effective_date"
+          },
+          "order": "name",
+          "kind": "filing_index_event",
+          "namespace": "account",
+          "numeric_key": false,
+          "grouped": false
+        },
+        {
+          "key": "entities",
+          "title": "Connecticut Business Registry \u2013 Business Master",
+          "access": "api",
+          "citation": "https://data.ct.gov/d/n7gp-d28j",
+          "url": "https://data.ct.gov/resource/n7gp-d28j.json",
+          "coverage": "State master, separate from filing index; public ID and internal filing join key must not be conflated.",
+          "fields": {
+            "registry_identifier": "accountnumber",
+            "legal_name": "name",
+            "entity_type": "business_type",
+            "status": "status",
+            "registry_filed_on": "date_registration",
+            "jurisdiction": "state_or_territory_formation"
+          },
+          "kind": "registration",
+          "order": "accountnumber",
+          "numeric_key": true,
+          "namespace": "registry"
+        }
+      ]
+    },
+    "DE": {
+      "name": "Delaware",
+      "directory_link": "http://corp.delaware.gov/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Delaware corporate registry",
+          "access": "manual",
+          "citation": "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
+          "coverage": "Interactive registry explicitly forbids mining and automated tools. Free entity details do not include current status. Revenue licensing data is a separate, incomplete class of observation; it is not the corporate registry."
+        }
+      ]
+    },
+    "FL": {
+      "name": "Florida",
+      "directory_link": "http://sunbiz.org/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Florida registry",
+          "access": "public_login",
+          "citation": "https://dos.fl.gov/sunbiz/other-services/data-downloads/",
+          "coverage": "Sunbiz offers quarterly bulk and daily additions via documented public login; do not use the interactive lookup as a bulk API."
+        }
+      ]
+    },
+    "GA": {
+      "name": "Georgia",
+      "directory_link": "https://sos.ga.gov/index.php/corporations",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Georgia registry",
+          "access": "manual",
+          "citation": "https://sos.ga.gov/page/georgia-open-records",
+          "coverage": "Secretary of State records request; no anonymous bulk export verified."
+        }
+      ]
+    },
+    "HI": {
+      "name": "Hawaii",
+      "directory_link": "http://cca.hawaii.gov/breg/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Hawaii registry",
+          "access": "order",
+          "citation": "https://www.cca.hawaii.gov/breg/online/",
+          "coverage": "Subscriber access or paid custom list."
+        }
+      ]
+    },
+    "ID": {
+      "name": "Idaho",
+      "directory_link": "https://sosbiz.idaho.gov/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Idaho registry",
+          "access": "manual",
+          "citation": "https://sos.idaho.gov/sosbiz-help/",
+          "coverage": "Interactive public lookup; no verified anonymous corporate bulk route."
+        }
+      ]
+    },
+    "IL": {
+      "name": "Illinois",
+      "directory_link": "https://www.ilsos.gov/departments/business_services/home.html",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "corporation",
+          "title": "Illinois corporation files",
+          "access": "csv",
+          "citation": "https://www.ilsos.gov/data/bus-serv-home.html",
+          "coverage": "Master and legal name fixed-width files, converted to projected CSV by the documented importer. Status and survival candidates are not ownership.",
+          "fields": {
+            "registry_identifier": "entity_id",
+            "legal_name": "legal_name",
+            "jurisdiction": "jurisdiction_code",
+            "entity_type": "type_code",
+            "status": "status_code",
+            "registry_filed_on": "initial_qualification_date",
+            "status_recorded_on": "status_transaction_date",
+            "survivor_identifier": "survivor_candidate_id"
+          },
+          "namespace": "corporation",
+          "identifier_prefix": "US-IL:corporation:"
+        },
+        {
+          "key": "llc",
+          "title": "Illinois llc files",
+          "access": "csv",
+          "citation": "https://www.ilsos.gov/data/bus-serv-home.html",
+          "coverage": "Master and legal name fixed-width files, converted to projected CSV by the documented importer. Status and survival candidates are not ownership.",
+          "fields": {
+            "registry_identifier": "entity_id",
+            "legal_name": "legal_name",
+            "jurisdiction": "jurisdiction_code",
+            "entity_type": "type_code",
+            "status": "status_code",
+            "registry_filed_on": "initial_qualification_date",
+            "status_recorded_on": "status_transaction_date",
+            "survivor_identifier": "survivor_candidate_id"
+          },
+          "namespace": "llc",
+          "identifier_prefix": "US-IL:llc:"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Indiana",
+      "directory_link": "https://inbiz.in.gov/start",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Indiana corporate registry",
+          "access": "order",
+          "citation": "https://inbiz.in.gov/inbiz/bulkdataservices/index",
+          "coverage": "INBiz bulk account and order."
+        }
+      ]
+    },
+    "IA": {
+      "name": "Iowa",
+      "directory_link": "http://sos.iowa.gov/business/FormsAndFees.html",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "active",
+          "title": "Active Iowa Business Entities",
+          "access": "csv",
+          "citation": "https://data.iowa.gov/catalog/dataset/554",
+          "url": "https://idh-be.iowa.gov/api/v1/datasets/554/rows.csv",
+          "coverage": "Active entities only. Published by Iowa Secretary of State, CC BY; archive may return ZIP. Extract only the CSV and project business fields.",
+          "fields": {
+            "registry_identifier": "corp_number",
+            "legal_name": "legal_name",
+            "entity_type": "corporation_type",
+            "registry_filed_on": "effective_date"
+          },
+          "kind": "registration",
+          "order": null,
+          "numeric_key": false,
+          "namespace": "registry"
+        }
+      ]
+    },
+    "KS": {
+      "name": "Kansas",
+      "directory_link": "https://sos.ks.gov/businesses/register-a-business.html",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Kansas corporate registry",
+          "access": "order",
+          "citation": "https://www.sos.ks.gov/forms/Elections/RAR.pdf",
+          "coverage": "Paid signed request; ask for current corporate database terms."
+        }
+      ]
+    },
+    "KY": {
+      "name": "Kentucky",
+      "directory_link": "http://www.sos.ky.gov/bus/Pages/default.aspx",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Kentucky registry",
+          "access": "public_login",
+          "citation": "https://www.sos.ky.gov/bus/Pages/Bulk-Data-Service.aspx",
+          "coverage": "Bulk may be free for noncommercial use; state account/subscriber agreement required."
+        }
+      ]
+    },
+    "LA": {
+      "name": "Louisiana",
+      "directory_link": "https://www.sos.la.gov/business-services/start-a-business",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Louisiana registry",
+          "access": "order",
+          "citation": "https://static.sos.la.gov/COAPI/Commercial_API_Guide.pdf",
+          "coverage": "Production Commercial API requires a paid credential; test data is not registry coverage."
+        }
+      ]
+    },
+    "ME": {
+      "name": "Maine",
+      "directory_link": "https://www.maine.gov/sos/cec/corp/index.html",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Maine corporate registry",
+          "access": "order",
+          "citation": "https://www.maine.gov/sos/corporations-commissions/bulk-data",
+          "coverage": "InforME administers Corporate Data bulk downloads; agency listed price $300."
+        }
+      ]
+    },
+    "MD": {
+      "name": "Maryland",
+      "directory_link": "https://egov.maryland.gov/BusinessExpress/Account/LogOn?ReturnUrl=%2fBusinessExpress%2fUBD%2fCreate",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Maryland corporate registry",
+          "access": "order",
+          "citation": "https://dat.maryland.gov/pages/services.aspx",
+          "coverage": "SDAT sells the corporate charter master file through SpecPrint, including registration information and later amendment dates/types for select entities. No free official bulk feed confirmed."
+        }
+      ]
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "directory_link": "https://www.sec.state.ma.us/divisions/corporations/corporations.htm",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Massachusetts corporate registry",
+          "access": "manual",
+          "citation": "https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx",
+          "coverage": "Official individual corporation search and public records request route; no official free machine-readable statewide file confirmed. Ask for the existing corporate entity export and fee quote."
+        }
+      ]
+    },
+    "MI": {
+      "name": "Michigan",
+      "directory_link": "http://www.michigan.gov/lara/0,4601,7-154-61343_35413---,00.html",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Michigan corporate registry",
+          "access": "manual",
+          "citation": "https://www.michigan.gov/en/lara/bureau-list/cscl/corps",
+          "coverage": "Search by individual entity; no free bulk route verified."
+        }
+      ]
+    },
+    "MN": {
+      "name": "Minnesota",
+      "directory_link": "https://sos.mn.gov/business-liens/start-a-business/how-to-register-your-business/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Minnesota corporate registry",
+          "access": "public_login",
+          "citation": "https://sos.mn.gov/business-liens/business-liens-data/business-data-available/",
+          "coverage": "Noncommercial research access requires a form and user account."
+        }
+      ]
+    },
+    "MS": {
+      "name": "Mississippi",
+      "directory_link": "https://www.ms.gov/sos/onestopshop",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Mississippi registry",
+          "access": "manual",
+          "citation": "https://corp.sos.ms.gov/corpreporting/Corp/BusinessSearch3",
+          "coverage": "Interactive formation/status filtering and manual Excel export."
+        },
+        {
+          "key": "reviewed-day",
+          "title": "Mississippi verified date cohort",
+          "access": "csv",
+          "citation": "https://corp.sos.ms.gov/corpreporting/Corp/BusinessSearch3",
+          "coverage": "Curated, manually reconciled one-day official report projection, not the agency bulk file. The reported date and domicile are preserved in the receipt CSV; neither a qualification date nor a jurisdiction is inferred.",
+          "fields": {
+            "registry_identifier": "business_id",
+            "legal_name": "legal_name",
+            "entity_type": "entity_type",
+            "status": "status"
+          },
+          "kind": "registration",
+          "order": null,
+          "numeric_key": false,
+          "namespace": "registry"
+        },
+        {
+          "key": "official-full",
+          "title": "Mississippi Secretary of State full export",
+          "access": "csv",
+          "citation": "https://corp.sos.ms.gov/corpreporting/Corp/BusinessSearch3",
+          "coverage": "Agency-supplied bulk CSV only, verified against the agency's scope and row count. The bounded public report and this source are distinct.",
+          "fields": {
+            "registry_identifier": "business_id",
+            "legal_name": "legal_name",
+            "entity_type": "entity_type",
+            "status": "status",
+            "domicile": "domicile",
+            "registry_reported_formation_on": "reported_formation_on"
+          },
+          "kind": "registration",
+          "order": null,
+          "numeric_key": false,
+          "namespace": "registry"
+        },
+        {
+          "key": "public-capped",
+          "title": "Mississippi official capped Excel report",
+          "access": "csv",
+          "citation": "https://corp.sos.ms.gov/corpreporting/Corp/BusinessSearch3",
+          "coverage": "At most 300,000 rows from the unfiltered public report; not evidence of all statewide records or filing history.",
+          "fields": {
+            "registry_identifier": "business_id",
+            "legal_name": "legal_name",
+            "entity_type": "entity_type",
+            "status": "status",
+            "domicile": "domicile",
+            "registry_reported_formation_on": "reported_formation_on"
+          },
+          "kind": "registration",
+          "order": null,
+          "numeric_key": false,
+          "namespace": "registry"
+        }
+      ]
+    },
+    "MO": {
+      "name": "Missouri",
+      "directory_link": "http://www.sos.mo.gov/business/corporations/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Missouri corporate registry",
+          "access": "manual",
+          "citation": "https://www.sos.mo.gov/business/formsAndServices",
+          "coverage": "Public interactive search confirmed; current bulk order terms not confirmed."
+        }
+      ]
+    },
+    "MT": {
+      "name": "Montana",
+      "directory_link": "https://sosmt.gov/business/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Montana registry",
+          "access": "order",
+          "citation": "https://sosmt.gov/Business/fees/",
+          "coverage": "Bulk records are priced per record."
+        }
+      ]
+    },
+    "NE": {
+      "name": "Nebraska",
+      "directory_link": "https://sos.nebraska.gov/business-services/new-business-information",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Nebraska corporate registry",
+          "access": "order",
+          "citation": "https://sos.nebraska.gov/business-services/corporate-and-business",
+          "coverage": "Paid bulk database."
+        }
+      ]
+    },
+    "NV": {
+      "name": "Nevada",
+      "directory_link": "https://www.nvsos.gov/sos/businesses",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Nevada registry",
+          "access": "manual",
+          "citation": "https://nvsos.gov/sos/businesses",
+          "coverage": "ORION reporting; business bulk terms not verified. UCC data is separate."
+        }
+      ]
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "directory_link": "https://www.sos.nh.gov/corporations-0/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "New Hampshire corporate registry",
+          "access": "manual",
+          "citation": "https://quickstart.sos.nh.gov/online/BusinessInquire",
+          "coverage": "Official interactive dashboard provides active businesses by ZIP or county and individual filing lookup. No documented free statewide API or bulk export confirmed."
+        }
+      ]
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "directory_link": "https://www.state.nj.us/treasury/taxation/br1.shtml",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "New Jersey corporate registry",
+          "access": "manual",
+          "citation": "https://www.njportal.com/dor/businessrecords/EntityDocs/BusinessList.aspx",
+          "coverage": "Treasury's interactive Business Entity List has an original filing date-range search and list download pathway. No anonymous bulk/API endpoint or all-history export independently confirmed."
+        }
+      ]
+    },
+    "NM": {
+      "name": "New Mexico",
+      "directory_link": "https://enterprise.sos.nm.gov/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "New Mexico registry",
+          "access": "manual",
+          "citation": "https://enterprise.sos.nm.gov/",
+          "coverage": "Interactive registry access; UCC bulk is not the business registry."
+        }
+      ]
+    },
+    "NY": {
+      "name": "New York",
+      "directory_link": "http://www.dos.ny.gov/corps/bus_entity_search.html",
+      "automation": "public_api",
+      "official_source": "https://data.ny.gov/Economic-Development/Active-Corporations-Beginning-1800/n9v6-gdp6",
+      "coverage": "Active snapshot only; filing date in New York is not necessarily formation.",
+      "sources": [
+        {
+          "key": "active",
+          "title": "Active corporations",
+          "access": "api",
+          "citation": "https://data.ny.gov/d/n9v6-gdp6",
+          "url": "https://data.ny.gov/resource/n9v6-gdp6.json",
+          "coverage": "Active snapshot only; filing date in New York is not necessarily formation.",
+          "fields": {
+            "registry_identifier": "dos_id",
+            "legal_name": "current_entity_name",
+            "entity_type": "entity_type",
+            "jurisdiction": "jurisdiction",
+            "registry_filed_on": "initial_dos_filing_date"
+          },
+          "order": "dos_id",
+          "kind": "registration",
+          "namespace": "registry",
+          "numeric_key": false,
+          "grouped": false
+        },
+        {
+          "key": "all-filings",
+          "title": "Corporations and Other Entities: All Filings",
+          "access": "csv",
+          "citation": "https://data.ny.gov/d/63wc-4exh",
+          "url": "https://data.ny.gov/resource/63wc-4exh.json",
+          "coverage": "Electronic filing index; no document images. Film identifier scope must be checked before claiming completeness.",
+          "fields": {
+            "registry_identifier": "corpid_num",
+            "filing_identifier": "film_num",
+            "filing_type": "documenttype",
+            "filed_on": "date_filed",
+            "effective_on": "eff_date"
+          },
+          "kind": "filing_index_event",
+          "order": null,
+          "numeric_key": false,
+          "namespace": "registry"
+        }
+      ]
+    },
+    "NC": {
+      "name": "North Carolina",
+      "directory_link": "https://www.sosnc.gov/divisions/business_registration",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "North Carolina registry",
+          "access": "order",
+          "citation": "https://www.sosnc.gov/manual/assets/sos/pdf/data_subscriptions.pdf",
+          "coverage": "Paid Business Registration Master Files."
+        }
+      ]
+    },
+    "ND": {
+      "name": "North Dakota",
+      "directory_link": "http://www.nd.gov/sos/businessserv/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "North Dakota corporate registry",
+          "access": "order",
+          "citation": "https://www.sos.nd.gov/services/data-list-requests",
+          "coverage": "Paid list request, with SFTP access as documented."
+        }
+      ]
+    },
+    "OH": {
+      "name": "Ohio",
+      "directory_link": "https://www.ohiosos.gov/business",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Ohio corporate registry",
+          "access": "order",
+          "citation": "https://www.ohiosos.gov/assets/200.pdf",
+          "coverage": "Order bulk data; interactive dashboard is separate."
+        },
+        {
+          "key": "foreign-for-profit",
+          "title": "Foreign For Profit",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0010R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "foreign-nonprofit",
+          "title": "Foreign Nonprofit",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0030R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "foreign-professional",
+          "title": "Foreign Professional",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0040R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "domestic-for-profit",
+          "title": "Domestic For Profit",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0050R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "domestic-nonprofit",
+          "title": "Domestic Nonprofit",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0070R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "domestic-professional",
+          "title": "Domestic Professional",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0080R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "foreign-llc",
+          "title": "Foreign Llc",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0090R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "domestic-llc",
+          "title": "Domestic Llc",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0100R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "foreign-lp",
+          "title": "Foreign Lp",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0110R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "domestic-lp",
+          "title": "Domestic Lp",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0120R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "mergers-consolidations",
+          "title": "Mergers Consolidations",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0210R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": true,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "dissolutions-withdrawals",
+          "title": "Dissolutions Withdrawals",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0220R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "cancellations",
+          "title": "Cancellations",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0230R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "reinstatements",
+          "title": "Reinstatements",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0240R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        },
+        {
+          "key": "amendments-corrections",
+          "title": "Amendments Corrections",
+          "access": "csv",
+          "kind": "filing_index_event",
+          "citation": "https://www.ohiosos.gov/business/business-reports",
+          "url": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0250R.TXT",
+          "coverage": "One rotating monthly report. Effective date as reported, not a verified filing or ownership start date. Reproduce projection with tools/ohio_monthly.py.",
+          "grouped": false,
+          "fields": {
+            "registry_identifier": "registry_id",
+            "filing_identifier": "document_id",
+            "legal_name": "legal_name",
+            "effective_on": "effective_date",
+            "filing_type": "filing_type",
+            "other_registry_identifier": "other_charter"
+          }
+        }
+      ]
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "directory_link": "https://www.sos.ok.gov/business/default.aspx",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Oklahoma registry",
+          "access": "order",
+          "citation": "https://oklahoma.gov/sos/businesses/business-services/bulk-orders.html",
+          "coverage": "Paid bulk master and weekly extracts."
+        }
+      ]
+    },
+    "OR": {
+      "name": "Oregon",
+      "directory_link": "https://sos.oregon.gov/business/register/Pages/default.aspx",
+      "automation": "public_api",
+      "official_source": "https://data.oregon.gov/business/Active-Businesses-ALL/tckn-sxa6/data",
+      "coverage": "Active snapshot; multiple role rows per registration; roles discarded.",
+      "sources": [
+        {
+          "key": "active",
+          "title": "Active businesses",
+          "access": "api",
+          "citation": "https://data.oregon.gov/d/tckn-sxa6",
+          "url": "https://data.oregon.gov/resource/tckn-sxa6.json",
+          "coverage": "Active snapshot; multiple role rows per registration; roles discarded.",
+          "fields": {
+            "registry_identifier": "registry_number",
+            "legal_name": "business_name",
+            "entity_type": "entity_type",
+            "jurisdiction": "jurisdiction",
+            "registry_filed_on": "registry_date"
+          },
+          "order": "registry_number",
+          "kind": "registration",
+          "namespace": "registry",
+          "numeric_key": false,
+          "grouped": true
+        },
+        {
+          "key": "inactive-request",
+          "title": "Oregon inactive business special search",
+          "access": "manual",
+          "citation": "https://sos.oregon.gov/business/Documents/special-services/603-business-special-search.pdf",
+          "coverage": "Special request; not part of the public active snapshot."
+        }
+      ]
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "directory_link": "https://file.dos.pa.gov/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "active",
+          "title": "Distinct Registered Businesses in PA",
+          "access": "api",
+          "citation": "https://data.pa.gov/d/3urc-uaba",
+          "url": "https://data.pa.gov/resource/3urc-uaba.json",
+          "coverage": "Filtered distinct current registration view; excludes full filing documents and inactive history.",
+          "fields": {
+            "registry_identifier": "filing_number",
+            "legal_name": "business_name",
+            "entity_type": "typeofbusinessregistration"
+          },
+          "kind": "registration",
+          "order": "filing_number",
+          "numeric_key": false,
+          "namespace": "registry"
+        }
+      ]
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "directory_link": "https://www.sos.ri.gov/divisions/business-services",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Rhode Island corporate registry",
+          "access": "order",
+          "citation": "https://www.sos.ri.gov/divisions/business-services/business-data-hub/data-subscription",
+          "coverage": "State lists $250 active and $50 inactive corporate database file, separately. A subscription also requires its signed agreement and SFTP."
+        }
+      ]
+    },
+    "SC": {
+      "name": "South Carolina",
+      "directory_link": "https://sos.sc.gov/online-filings/business-entities",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "South Carolina registry",
+          "access": "manual",
+          "citation": "https://www.sos.sc.gov/index.php/online-filings/business-entities",
+          "coverage": "Interactive entity lookup and document request."
+        }
+      ]
+    },
+    "SD": {
+      "name": "South Dakota",
+      "directory_link": "https://sdsos.gov/business-services/corporations/default.aspx",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "South Dakota corporate registry",
+          "access": "order",
+          "citation": "https://sdsos.gov/Business-Services/database-downloads.aspx",
+          "coverage": "Database request form or subscription."
+        }
+      ]
+    },
+    "TN": {
+      "name": "Tennessee",
+      "directory_link": "https://sos.tn.gov/business-services",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Tennessee registry",
+          "access": "manual",
+          "citation": "https://sos.tn.gov/business-services",
+          "coverage": "Paid full-file route reported; current terms not verified."
+        }
+      ]
+    },
+    "TX": {
+      "name": "Texas",
+      "directory_link": "https://www.sos.texas.gov/business/start-a-texas-business/begin",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Texas registry",
+          "access": "order",
+          "citation": "https://www.sos.state.tx.us/corp/forms/boc/SOSDirect-helpme-2017.pdf",
+          "coverage": "SOSDirect paid bulk. Franchise taxpayer data is not the corporate registry."
+        }
+      ]
+    },
+    "UT": {
+      "name": "Utah",
+      "directory_link": "http://corporations.utah.gov/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Utah registry",
+          "access": "order",
+          "citation": "https://secure.utah.gov/datarequest/businesses/index.html",
+          "coverage": "Subscriber full file priced by record."
+        }
+      ]
+    },
+    "VT": {
+      "name": "Vermont",
+      "directory_link": "https://sos.vermont.gov/business-services/business-filings/domestic-formation/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Vermont corporate registry",
+          "access": "manual",
+          "citation": "https://bizfilings.vermont.gov/business/businesssearch",
+          "coverage": "SOS's public records route refers researchers to the business registry or copies/certificates. No documented free statewide bulk file confirmed."
+        }
+      ]
+    },
+    "VA": {
+      "name": "Virginia",
+      "directory_link": "https://www.scc.virginia.gov/businesses/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "mergers",
+          "title": "Virginia SCC Merger Records",
+          "access": "csv",
+          "citation": "https://data.virginia.gov/dataset/merger",
+          "url": "https://data.virginia.gov/dataset/f4954f3f-0c0f-4d3e-9f20-6d80e20ffc90/resource/dc561c6f-45e7-464d-bf51-bc36e63baa2b/download/merger.csv",
+          "coverage": "Published DMV-era SCC merger table, Dec 2024 snapshot; a merger event is not ongoing ownership.",
+          "fields": {
+            "registry_identifier": "EntityID",
+            "filing_type": "MergerType",
+            "effective_on": "EffDate",
+            "survivor_identifier": "SurvivorID",
+            "foreign_name": "ForeignName"
+          },
+          "kind": "merger_index_event",
+          "order": null,
+          "numeric_key": false,
+          "namespace": "registry"
+        },
+        {
+          "key": "llc",
+          "title": "Virginia SCC LLC extract",
+          "access": "csv",
+          "citation": "https://data.virginia.gov/dataset/llc",
+          "url": "https://data.virginia.gov/dataset/cdb25eb3-b177-42c6-97e9-be2b170fd778/resource/6d55efe1-1784-414a-a38e-ce1f6b4be5fe/download/llc.csv",
+          "coverage": "Dec 2, 2024 LLC export. Published file has 1,048,575 rows (spreadsheet ceiling); not a proven complete statewide census.",
+          "fields": {
+            "registry_identifier": "EntityID",
+            "legal_name": "Name",
+            "status": "Status",
+            "registry_filed_on": "IncorpDate",
+            "jurisdiction": "IncorpState"
+          },
+          "grouped": true
+        }
+      ]
+    },
+    "WA": {
+      "name": "Washington",
+      "directory_link": "http://www.sos.wa.gov/corps/",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Washington registry",
+          "access": "manual",
+          "citation": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/online-filing-system-tools-resources",
+          "coverage": "Official interactive export; no independent public machine endpoint verified."
+        }
+      ]
+    },
+    "WV": {
+      "name": "West Virginia",
+      "directory_link": "https://business4.wv.gov/startmybusiness/pages/register-your-business.aspx",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "West Virginia registry",
+          "access": "order",
+          "citation": "https://apps.wv.gov/SOS/BulkData/RegistrationInformation.aspx",
+          "coverage": "Bulk portal account, agreement and purchases."
+        }
+      ]
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "directory_link": "https://apps.dfi.wi.gov/apps/CorpSearch/Search.aspx",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Wisconsin corporate registry",
+          "access": "order",
+          "citation": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/CorpDataServices.aspx",
+          "coverage": "Paid export and agreement."
+        }
+      ]
+    },
+    "WY": {
+      "name": "Wyoming",
+      "directory_link": "http://soswy.state.wy.us/Business/Business.aspx",
+      "automation": "unreviewed",
+      "sources": [
+        {
+          "key": "registry",
+          "title": "Wyoming registry",
+          "access": "order",
+          "citation": "https://sos.wyo.gov/Business/Docs/BusinessFees.pdf",
+          "coverage": "Business database subscription."
+        }
+      ]
+    }
+  }
+}

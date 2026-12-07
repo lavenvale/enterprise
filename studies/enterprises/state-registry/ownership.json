@@ -1,0 +1,27 @@
+{
+  "roots": ["CIK:0001035002", "CIK:0000916540"],
+  "entities": {
+    "CIK:0001035002": "Valero Energy Corporation",
+    "CIK:0000916540": "Darling Ingredients Inc.",
+    "DISCLOSED:DE:diamond-alternative": "Diamond Alternative Energy, LLC",
+    "DISCLOSED:DE:darling-green": "Darling Green Energy LLC",
+    "DISCLOSED:DE:dgd-holdings": "Diamond Green Diesel Holdings LLC",
+    "DISCLOSED:DE:dgd": "Diamond Green Diesel LLC"
+  },
+  "sources": {
+    "darling-2016-q2": "https://www.sec.gov/Archives/edgar/data/916540/000091654016000052/dar-20160702x10q.htm",
+    "dgd-2024-financials": "https://www.sec.gov/Archives/edgar/data/916540/000091654025000008/ex991dgdfy2024fin.htm",
+    "dgd-2025-agreement": "https://www.sec.gov/Archives/edgar/data/916540/000091654025000008/ex1013-fourthamendedandres.htm",
+    "darling-2025-q3": "https://www.sec.gov/Archives/edgar/data/916540/000091654025000031/dar-20250927.htm"
+  },
+  "claims": [
+    ["DISCLOSED:DE:diamond-alternative","DISCLOSED:DE:dgd-holdings","member","2011-01-21",null,"dgd-2024-financials","Note 1, Nature of Operations; JV formation"],
+    ["DISCLOSED:DE:darling-green","DISCLOSED:DE:dgd-holdings","member","2011-01-21",null,"dgd-2024-financials","Note 1, Nature of Operations; JV formation"],
+    ["DISCLOSED:DE:dgd-holdings","DISCLOSED:DE:dgd","wholly_owned_subsidiary","2011-05-31",100,"darling-2016-q2","Investment in Unconsolidated Subsidiaries; JV facility agreement"],
+    ["CIK:0001035002","DISCLOSED:DE:diamond-alternative","indirect_wholly_owned_subsidiary","2024-12-31",100,"dgd-2024-financials","Note 1, Nature of Operations"],
+    ["DISCLOSED:DE:dgd-holdings","DISCLOSED:DE:dgd","wholly_owned_subsidiary","2024-12-31",100,"dgd-2024-financials","Note 1, Nature of Operations"],
+    ["DISCLOSED:DE:diamond-alternative","DISCLOSED:DE:dgd-holdings","member","2025-01-01",50,"dgd-2025-agreement","Schedule A; unit percentage"],
+    ["DISCLOSED:DE:darling-green","DISCLOSED:DE:dgd-holdings","member","2025-01-01",50,"dgd-2025-agreement","Schedule A; unit percentage"],
+    ["CIK:0000916540","DISCLOSED:DE:darling-green","wholly_owned_subsidiary","2023-06-15",100,"darling-2025-q3","Note 7; 2023 DGD Loan Agreement"]
+  ]
+}
