@@ -14,10 +14,15 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          ref: refs/heads/main
+      - name: Check out the exact Enterprise revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --branch main "https://github.com/${GITHUB_REPOSITORY}.git" .
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - name: Import the allowlisted corporate source tree
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -40,4 +45,5 @@ jobs:
           test -f studies/enterprises/state-registry/python/pyproject.toml
           git add -- studies/enterprises
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import pinned Lavenvale corporate research and provenance'
+          gh auth setup-git --hostname github.com
           git push origin "HEAD:$ref"
