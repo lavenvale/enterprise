@@ -133,3 +133,20 @@ test("comparison grid preserves individual share links and icon playback control
     expect(parseFloat(widths[1])/parseFloat(widths[0])).toBeCloseTo(80/60,1);
   }
 });
+
+test("plot typography is shared and playback targets stay usable",async({page})=>{
+  await page.goto("/studies/enterprises-monthly/");
+  const gallery=page.locator(".gallery");
+  const selector=gallery.locator("select").first();
+  const play=gallery.locator(".gallery-controls button").first();
+  await expect(selector).toBeVisible();
+  await expect(play).toBeVisible();
+  const size=await selector.evaluate(el=>getComputedStyle(el).fontSize);
+  expect(size).toBe("16px");
+  expect(await play.evaluate(el=>getComputedStyle(el).fontSize)).toBe(size);
+  const coarse=await page.evaluate(()=>matchMedia("(pointer: coarse), (max-width: 680px)").matches);
+  expect((await play.boundingBox()).height).toBeGreaterThanOrEqual(coarse?44:32);
+  const icon=play.locator("svg");
+  await expect(icon).toBeVisible();
+  if(await icon.count())expect((await icon.boundingBox()).width).toBe(14);
+});
