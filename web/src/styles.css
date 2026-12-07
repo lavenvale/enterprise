@@ -80,3 +80,37 @@ nav a{padding:.3rem .58rem;border-radius:.24rem;border:0}nav a[aria-current]{bac
 .enterprise-logo{display:block;width:2.4rem;height:2.4rem}
 .static-share{width:min(60%,65rem);margin:.65rem auto 0;display:flex;justify-content:flex-end;align-items:center;gap:.65rem}
 @media(max-width:680px){.view-links{flex-wrap:wrap;gap:.1rem clamp(.05rem,2vw,.7rem)}.view-links a{padding-inline:.39rem}}
+
+/* Shared control tokens. Keep layout compact without reducing touch targets. */
+:root {
+  --atlas-control-text: 1rem;
+  --atlas-control-line: 1.2;
+  --atlas-control-target: 2rem;
+  --atlas-control-glyph: .875rem;
+}
+main :is(.controls, .gallery, .ring-guide, .directory-scope, .registry-evidence)
+  :is(button, select),
+main :is(.playback-speed, .figure-selection, .native-selections, .gallery-range),
+button.plot-icon {
+  font-size: var(--atlas-control-text);
+  line-height: var(--atlas-control-line);
+}
+main :is(.controls, .gallery, .ring-guide, .directory-scope, .registry-evidence)
+  :is(button, select) {
+  min-block-size: var(--atlas-control-target);
+}
+button.plot-icon {
+  inline-size: var(--atlas-control-target);
+  min-inline-size: var(--atlas-control-target);
+  block-size: var(--atlas-control-target);
+  min-block-size: var(--atlas-control-target);
+  padding: 0;
+}
+button.plot-icon > svg {
+  inline-size: var(--atlas-control-glyph);
+  block-size: var(--atlas-control-glyph);
+  flex: none;
+}
+@media (pointer: coarse), (max-width: 680px) {
+  :root { --atlas-control-target: 2.75rem; }
+}
