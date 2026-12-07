@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Lavenvale Enterprise</title>
+  <rect x="1" y="1" width="46" height="46" rx="11" fill="#F8F4FC" stroke="#D7C2E8" stroke-width="2"/>
+  <path d="M24 15v5m0 8v3m0-6h-8l-4 7m12-7h8l4 7" fill="none" stroke="#76508F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="12" r="4" fill="#4B2F66"/>
+  <circle cx="24" cy="25" r="4.5" fill="#634079"/>
+  <circle cx="11" cy="34" r="3.5" fill="#8B67AE"/>
+  <circle cx="24" cy="35" r="3.5" fill="#8B67AE"/>
+  <circle cx="37" cy="34" r="3.5" fill="#8B67AE"/>
+</svg>

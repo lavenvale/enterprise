@@ -79,6 +79,30 @@ class RegistryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             page_url(source, 100, "12' OR 1=1")
 
+    def test_ct_source_preserves_distinct_publisher_rows_for_one_legal_id(self):
+        adapter = get_adapter("CT")
+        source = adapter.source("entities")
+        self.assertEqual(source.order, "id")
+        self.assertFalse(source.numeric_key)
+        with tempfile.TemporaryDirectory() as scratch:
+            path = Path(scratch) / "ct.csv"
+            path.write_text(
+                "id,accountnumber,name,business_type,status,date_registration,state_or_territory_formation\n"
+                "001A,7,Company A,Corp,Active,2020-01-01,CT\n"
+                "001B,7,Company A,Corp,Active,2020-01-01,CT\n"
+            )
+            store = Store.sqlite(":memory:")
+            self.addCleanup(store.connection.close)
+            result = ingest_csv(store, adapter, source, path, batch=1)
+            self.assertEqual(result["accepted"], 2)
+            self.assertEqual(store.counts()["registry_record"], 2)
+            first, second = (adapter.project(source, {"id": locator, "accountnumber": "7"}) for locator in ("001A", "001B"))
+            self.assertEqual(first.entity_key, second.entity_key)
+            self.assertNotEqual(first.record_key, second.record_key)
+            self.assertEqual(first.source_record_identifier, "001A")
+            with self.assertRaisesRegex(ValueError, "source row identifier"):
+                adapter.project(source, {"accountnumber": "7"})
+
     def test_csv_source_receipts_and_revision_guard(self):
         with tempfile.TemporaryDirectory() as scratch:
             path = Path(scratch) / "business.csv"

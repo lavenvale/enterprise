@@ -1,0 +1,12 @@
+.lineage-index{margin:1.75rem 0;padding:clamp(.8rem,3vw,1.25rem);border:1px solid var(--line);background:var(--light)}
+.lineage-index-body{margin-top:1rem}
+.lineage-index-body input[type=search]{display:block;width:min(100%,27rem);margin:.3rem 0}
+.issuer-index-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem}
+.issuer-index-grid ul{padding-inline-start:1.25rem}
+.issuer-index-grid button{text-align:left;overflow-wrap:anywhere}
+.issuer-index-grid button[aria-pressed=true]{font-weight:700}
+.issuer-receipt{min-width:0;overflow-wrap:anywhere}
+.issuer-receipt dl div{display:flex;justify-content:space-between;gap:.5rem;border-bottom:1px solid var(--line)}
+.issuer-receipt dt{text-transform:capitalize}
+.issuer-receipt details,.lineage-index-body>details{margin-top:.4rem}
+@media(max-width:680px){.issuer-index-grid{grid-template-columns:1fr}.issuer-index-grid>ul{max-height:16rem;overflow:auto}}

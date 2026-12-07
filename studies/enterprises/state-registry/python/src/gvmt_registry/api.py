@@ -59,6 +59,9 @@ class ConfiguredAdapter:
             identity = identity.removeprefix(source.identifier_prefix)
             values["registry_identifier"] = identity
         filing = values.get("filing_identifier")
+        source_record_id = values.get("source_record_identifier")
+        if "source_record_identifier" in values and not source_record_id:
+            raise ValueError("The source row identifier is missing.")
         if not identity or (source.kind is Kind.FILING and not filing):
             return None
         clean = {}
@@ -71,6 +74,9 @@ class ConfiguredAdapter:
                     invalid_dates[key_name] = value
                 clean[key_name] = None
         key = f"{identity}:{filing}" if filing else identity
+        if source_record_id:
+            # Keep publisher rows distinct without inventing new legal entities.
+            key = f"source-row:{source_record_id}"
         # Grouped entity snapshots can have multiple factual variants for one ID.
         # Preserve differences rather than picking silently based on API response order.
         if source.grouped or source.kind is Kind.MERGER:

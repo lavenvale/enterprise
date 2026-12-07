@@ -1,0 +1,45 @@
+.gallery{margin:1.25rem 0 2rem;border-top:1px solid var(--line);padding-top:1rem}
+.gallery h2{font-size:1.8rem}.gallery h3{font-size:1.4rem}
+.figure-selection{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-weight:600}
+.figure-selection select{min-width:0;max-width:100%;padding:.35rem .45rem;background:var(--lv-purple-25);border:1px solid var(--accent);color:var(--ink);border-radius:.2rem}
+.gallery-panel{border:1px solid var(--line);padding:clamp(.65rem,2vw,1.2rem);background:var(--lv-purple-25)}
+.gallery-panel>p:last-child{margin:1rem 0 0}
+.gallery-count{margin:.45rem 0}.study-figure{margin:0}
+.plot-screen{width:100%;min-width:0;background:white;border:1px solid var(--line);padding:.4rem}
+.native-plot{min-height:395px;width:100%}.plot-screen .plot{min-height:26rem}
+.study-figure figcaption{margin:.55rem 0;color:var(--ink)}
+.gallery-controls{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap;margin:.7rem 0}
+.gallery-range{display:block;margin:.55rem 0 .75rem}.gallery-range span{display:block}.gallery-range input{display:block;width:100%;margin:.35rem 0;accent-color:var(--accent)}
+.native-selections{display:grid;gap:.35rem}
+.gallery-series{margin:.3rem 0;border:1px solid var(--line);display:flex;gap:.65rem;flex-wrap:wrap;font-size:.9rem}.gallery-series label{display:flex;align-items:center;gap:.25rem}.gallery-series input{accent-color:var(--accent);margin:0}
+.gallery-values{display:grid;grid-template-columns:1fr auto;gap:.15rem .65rem;margin:.6rem 0;max-width:24rem}.gallery-values dd{margin:0;text-align:right}
+.gallery-context{list-style:none;padding:0;margin:.5rem 0}.gallery-context time{font-variant-numeric:tabular-nums;font-weight:600}
+.native-records{margin:.6rem 0}.native-records summary{cursor:pointer}.native-records-table{width:100%;overflow:auto;max-height:18rem}
+.native-records-table td{border-bottom:1px solid var(--line);padding:.15rem .45rem}
+@media(max-width:680px){.native-plot{min-height:380px}.plot-screen .plot{min-height:21rem}.plot-screen{padding:.24rem}}
+
+/* Give square matrices a square canvas; Plotly constrains the axes inside the margins. */
+.native-plot.native-plot-square{height:auto;min-height:0;aspect-ratio:1;width:100%;max-width:48rem;margin-inline:auto}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,31rem),1fr));align-items:start;gap:1rem}
+.gallery-grid-slot{min-width:0}
+.gallery-grid-placeholder{min-height:26rem;border:1px solid var(--line);padding:clamp(.65rem,2vw,1.2rem);background:var(--lv-purple-25)}
+
+/* Keep reading lines narrower than the chart canvas. */
+.library.studies-library{width:100%;max-width:none;padding:clamp(1rem,3vw,3rem) 0}
+.studies-library .study-copy{width:60%;max-width:none;margin-inline:auto}
+.studies-library .gallery-panel,.studies-library .gallery-grid{width:80%;margin-inline:auto}
+.studies-library .gallery-panel>.gallery-card-copy,
+.studies-library .gallery-panel>p,
+.studies-library .study-figure>figcaption{width:75%;margin-inline:auto}
+.studies-library .gallery-grid .gallery-panel,
+.studies-library .gallery-grid .gallery-card-copy,
+.studies-library .gallery-grid .gallery-panel>p,
+.studies-library .gallery-grid figcaption{width:100%}
+.studies-library .gallery-panel>p:last-child{margin-inline:auto}
+.studies-library .gallery-scrubber{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.65rem}
+.studies-library .gallery-scrubber input{min-width:0;margin:0;accent-color:var(--accent)}
+@media(max-width:680px){
+  .studies-library .study-copy,.studies-library .gallery-panel,.studies-library .gallery-grid{width:calc(100% - 2rem)}
+  .studies-library .gallery-panel>.gallery-card-copy,.studies-library .gallery-panel>p,.studies-library .study-figure>figcaption{width:100%}
+  .studies-library .gallery-grid .gallery-panel{width:100%}
+}

@@ -167,11 +167,12 @@
             "entity_type": "business_type",
             "status": "status",
             "registry_filed_on": "date_registration",
-            "jurisdiction": "state_or_territory_formation"
+            "jurisdiction": "state_or_territory_formation",
+            "source_record_identifier": "id"
           },
           "kind": "registration",
-          "order": "accountnumber",
-          "numeric_key": true,
+          "order": "id",
+          "numeric_key": false,
           "namespace": "registry"
         }
       ]

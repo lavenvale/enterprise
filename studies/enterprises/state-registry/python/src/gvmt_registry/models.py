@@ -59,6 +59,7 @@ class Record:
     registry_identifier: str
     namespace: str
     record_key: str
+    source_record_identifier: str | None = None
     legal_name: str | None = None
     entity_type: str | None = None
     jurisdiction: str | None = None

@@ -1,0 +1,96 @@
+name: Enterprise atlas · Pages
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: enterprise-pages-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  verify:
+    name: Verify Enterprise atlas
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out the exact revision in the repository's native Git format
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --no-checkout --depth=1 "https://github.com/${GITHUB_REPOSITORY}.git" .
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Install registry package and test offline
+        if: hashFiles('studies/enterprises/state-registry/python/pyproject.toml') != ''
+        run: |
+          python -m pip install './studies/enterprises/state-registry/python[public-report]'
+          python -m unittest discover -s studies/enterprises/state-registry/python/tests -q
+      - name: Export source-controlled enterprise evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          revision="$(git rev-parse HEAD)"
+          python3 web/scripts/export.py --study studies/enterprises --revision "$revision"
+          python3 web/scripts/export_gallery.py --study studies/enterprises --revision "$revision"
+          install -Dm0644 studies/enterprises/fonts/EBGaramond.ttf web/public/fonts/EBGaramond.ttf
+          install -Dm0644 studies/enterprises/fonts/OFL.txt web/public/fonts/OFL.txt
+          python -m gvmt_registry.site_export site             --study studies/enterprises/state-registry/python             --output web/public/data/registry --snapshot-date "$(date -u +%F)"
+      - name: Install locked frontend dependencies
+        run: npm ci --ignore-scripts
+        working-directory: web
+      - name: Run frontend tests
+        run: npm test
+        working-directory: web
+      - name: Build the website
+        run: npm run build
+        working-directory: web
+      - name: Configure a browser for verification
+        working-directory: web
+        shell: bash
+        run: |
+          set -euo pipefail
+          if chrome="$(command -v google-chrome)"; then
+            "$chrome" --version
+            echo "PLAYWRIGHT_CHROMIUM_EXECUTABLE=$chrome" >> "$GITHUB_ENV"
+          else
+            npm exec -- playwright install chromium --only-shell
+          fi
+      - name: Verify the website in a browser
+        run: npm run test:browser
+        working-directory: web
+      - name: Upload verified Pages artifact
+        if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: web/dist
+
+  publish:
+    name: Deploy Enterprise atlas
+    if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.release.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - name: Publish verified artifact
+        id: release
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

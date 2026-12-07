@@ -1,0 +1,10 @@
+.registry-evidence{min-width:0;margin:2rem 0;padding:clamp(.8rem,2vw,1.4rem);background:#fff;border:1px solid var(--line)}
+.registry-source-block{margin-block:1rem}
+.registry-source-block h3{margin-bottom:.2rem}
+.registry-evidence select{font:inherit;max-width:100%}
+.registry-pagination{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:.65rem 0}
+.registry-table{overflow-x:auto;margin-block:.65rem;border:1px solid var(--line);max-width:100%}
+.registry-table table{width:100%;border-collapse:collapse}
+.registry-table th,.registry-table td{text-align:start;padding:.4rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
+.registry-table tbody tr:nth-child(even){background:var(--lv-purple-25)}
+.registry-table time{white-space:nowrap}

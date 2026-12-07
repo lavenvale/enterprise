@@ -1,8 +1,5 @@
 name: Import pinned corporate studies
 on:
-  push:
-    branches: [main]
-    paths: [.github/workflows/import-pinned-studies.yml]
   workflow_dispatch:
 permissions:
   contents: write

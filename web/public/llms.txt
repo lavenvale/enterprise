@@ -1,0 +1,2 @@
+# Lavenvale Enterprise
+This public site requests no automated crawling, indexing, AI training, or AI input. See /robots.txt.
