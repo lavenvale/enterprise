@@ -93,8 +93,8 @@ def main():
     p.add_argument("--preview", action="store_true", help="Label working-tree snapshots that may include unstaged evidence")
     p.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[1] / "public/data")
     args = p.parse_args()
-    if not re.fullmatch(r"[a-f0-9]{40}", args.revision):
-        p.error("--revision must be the exact 40-character source commit")
+    if not re.fullmatch(r"[a-f0-9]{40}(?:[a-f0-9]{24})?", args.revision):
+        p.error("--revision must be the full 40- or 64-character source commit")
     root = args.study
     ns = {"g": "http://graphml.graphdrawing.org/xmlns"}
     tree = ET.parse(root / "enterprises.graphml")

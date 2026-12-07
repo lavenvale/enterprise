@@ -89,7 +89,7 @@ test("studies draw from native records, never image or video assets",async({page
   await expect(gallery.getByTestId("native-study-plot").locator(".main-svg").first()).toBeAttached();
   await selector.selectOption("enterprise-cluster");
   await expect(gallery.getByTestId("native-study-plot").locator(".main-svg").first()).toBeAttached();
-  await expect(gallery.getByRole("link",{name:"Original study evidence"})).toHaveAttribute("href",/^https:\/\/github\.com\/lavenvale\/enterprise\/blob\/[0-9a-f]{40}\//);
+  await expect(gallery.getByRole("link",{name:"Original study evidence"})).toHaveAttribute("href",/^https:\/\/github\.com\/lavenvale\/enterprise\/blob\/[0-9a-f]{40}(?:[0-9a-f]{24})?\//);
   expect(seen.filter(u=>u.includes("/gallery/")).some(u=>/\.(png|gif|mp4|webm|svg)(\?|$)/.test(u))).toBe(false);
 });
 

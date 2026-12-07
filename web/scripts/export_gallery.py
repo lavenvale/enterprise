@@ -55,7 +55,7 @@ def main():
     parser.add_argument("--revision", required=True)
     parser.add_argument("--out", type=Path, default=WEB / "public/gallery")
     args = parser.parse_args()
-    if not re.fullmatch("[a-f0-9]{40}", args.revision):
+    if not re.fullmatch("[a-f0-9]{40}(?:[a-f0-9]{24})?", args.revision):
         parser.error("--revision must be a complete Git source ID")
 
     config = json.loads((WEB / "scripts/gallery-sources.json").read_text(encoding="utf-8"))
