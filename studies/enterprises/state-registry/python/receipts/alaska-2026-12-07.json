@@ -1,0 +1,29 @@
+{
+  "state": "AK",
+  "source": "corporations-download",
+  "citation": "https://www.commerce.alaska.gov/cbp/main/DbDownload/CorporationsDownload",
+  "coverage": "Publisher corporate download; observed Good Standing, Non-Compliant and Active Name only; not full historical registry or filing images.",
+  "captured_at": "2026-12-07T22:57:27.027128+00:00",
+  "source_rows": 103982,
+  "normalized_rows": 103982,
+  "distinct_ids": 103982,
+  "rejected": 0,
+  "status_counts": {
+    "Active Name": 3287,
+    "Good Standing": 97313,
+    "Non-Compliant": 3382
+  },
+  "source_sha256": "372ac6eadef85197e80e918e03c6bcdcafdb7de226787e56b693dc43e9909a6f",
+  "source_bytes": 43353190,
+  "projection_sha256": "2ceec07854d6ed7fac8a2b7b5503e42c50f98efb6fad0d06f1b9454c83537ce7",
+  "retained_fields": [
+    "ENTITYNUMBER",
+    "LEGALNAME",
+    "CORPTYPE",
+    "STATUS",
+    "AKFORMEDDATE",
+    "HOMESTATE"
+  ],
+  "integrity": "ok",
+  "historical_registry_complete": false
+}
