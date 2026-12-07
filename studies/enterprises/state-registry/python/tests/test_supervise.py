@@ -49,3 +49,28 @@ class SupervisorTests(unittest.TestCase):
             with self.subTest(header=header):
                 exc = HTTPError("https://example.test", 429, "Too Many Requests", {"Retry-After": header}, None)
                 self.assertEqual(retry_at(exc, start, 1), start + timedelta(hours=2))
+
+    def test_filing_source_uses_system_ids_in_identity_and_cursor(self):
+        from urllib.parse import parse_qs, urlsplit
+
+        from gvmt_registry.transport import page_url
+
+        for code in ("CO", "CT"):
+            adapter = get_adapter(code)
+            source = adapter.source("filings")
+            fields = source.fields
+            records = [
+                adapter.project(source, {
+                    fields["filing_identifier"]: "same-filing",
+                    fields["registry_identifier"]: "1234",
+                    fields["source_record_identifier"]: row,
+                })
+                for row in ("row-x~y", "row-x~z")
+            ]
+            self.assertNotEqual(records[0].record_key, records[1].record_key)
+            self.assertEqual(records[0].entity_key, records[1].entity_key)
+            query = parse_qs(urlsplit(page_url(source, 25, "row-x~z")).query)
+            self.assertEqual(query["$order"], [":id"])
+            self.assertIn(":id > 'row-x~z'", query["$where"][0])
+            with self.assertRaises(ValueError):
+                page_url(source, 25, "row-x~z' OR 'a")

@@ -97,9 +97,10 @@
             "filing_identifier": "transactionid",
             "filing_type": "historydes",
             "filed_on": "receiveddate",
-            "effective_on": "effectivedate"
+            "effective_on": "effectivedate",
+            "source_record_identifier": ":id"
           },
-          "order": "transactionid",
+          "order": ":id",
           "kind": "filing_index_event",
           "namespace": "registry",
           "numeric_key": false,
@@ -146,9 +147,10 @@
             "filing_identifier": "name",
             "filing_type": "filing_type",
             "filed_on": "filing_date",
-            "effective_on": "effective_date"
+            "effective_on": "effective_date",
+            "source_record_identifier": ":id"
           },
-          "order": "name",
+          "order": ":id",
           "kind": "filing_index_event",
           "namespace": "account",
           "numeric_key": false,

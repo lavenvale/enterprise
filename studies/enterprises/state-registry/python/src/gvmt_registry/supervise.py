@@ -86,6 +86,10 @@ def collect(root, adapter, source, pages, page_size, recheck):
             result["integrity_ok"] = store.execute("PRAGMA quick_check").fetchone()[0] == "ok"
             if not result["integrity_ok"]:
                 result.update(status="blocked", error="SQLite integrity check failed.")
+            elif "source_record_identifier" in (source.fields or {}) and (
+                result["normalized_rows"] != checkpoint["source_rows"] or checkpoint["rejected"]
+            ):
+                result.update(status="blocked", error="Publisher system rows did not reconcile with the local ledger.")
     result["checked_at"] = datetime.now(UTC).isoformat()
     write_json(status_path, result)
     return result
