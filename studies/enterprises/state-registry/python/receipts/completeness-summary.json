@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-07",
+  "graph_nodes": 154,
+  "source_registry_rows_read": 11709455,
+  "states_with_registry_rows": 6,
+  "provisional_candidates": 11482541,
+  "canonical_companies": 0,
+  "complete": false,
+  "company_questions": 18,
+  "dataset_questions": 2,
+  "scope": "Only supplied ledgers and the named graph; not all hosted repositories, state registries or companies."
+}

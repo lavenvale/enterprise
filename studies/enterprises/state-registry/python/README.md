@@ -2,8 +2,11 @@
 
 `gvmt_registry` is a uniform Python API, CLI and ledger for collecting U.S. company registrations, filing metadata and **separately sourced** corporate relationships. It imports one adapter per state; a module without a machine-readable source returns an access status and verified follow-up rather than pretending to fetch data.
 
+Run these commands from this directory with Python 3.12 and Poetry 2.3.4. The installable package lives under `pkg/gvmt_registry/`, with state adapters in `states/`; `tools/` holds source recipes and `tests/` holds offline fixtures.
+
 ```sh
-python -m pip install '.[postgres]'
+poetry sync --extras postgres
+eval "$(poetry env activate)"
 gvmt-registry catalog
 gvmt-registry catalog VA
 gvmt-registry pull NY active enterprise.sqlite --page-size 10000 --max-pages 1
@@ -60,7 +63,7 @@ gvmt-registry counts restored.sqlite
 
 Migration copies schema version, rows, evidence, receipts and checkpoints by stable keys with bounded batches and one destination transaction. Repeating it is idempotent on unchanged records. Use an empty destination for exact snapshot comparison; existing data is not deleted. The CI integration test checks every table in both directions against a disposable PostgreSQL service. No database server needs to run for ordinary SQLite ingestion.
 
-Run `python -m unittest discover -s tests -v` locally. The live PostgreSQL check runs when `GVMT_TEST_POSTGRES_DSN` points to an empty test database. Large registry extracts and their SQLite stores are kept outside Git; publish minimal source receipts, code and curated evidence. Authorization to access a portal does not imply its underlying document images are open for reuse.
+Run `poetry sync --extras public-report` and `poetry run python -m unittest discover -s tests -v` locally. Check the source with `poetry run ruff check pkg tests tools`. The live PostgreSQL check runs when `GVMT_TEST_POSTGRES_DSN` points to an empty test database. Large registry extracts and their SQLite stores are kept outside Git; publish minimal source receipts, code and curated evidence. Authorization to access a portal does not imply its underlying document images are open for reuse.
 
 ## Ohio monthly filing supplement
 
@@ -82,7 +85,8 @@ The PR includes the complete projected Ohio monthly reporting release under `sit
 ```sh
 # For a checked-in snapshot, from the repository root:
 study=studies/enterprises/state-registry/python
-python -m pip install "$study"
+poetry sync --extras postgres
+eval "$(poetry env activate)"
 python -m gvmt_registry.site_export site --study "$study" --output web/public/data/registry --snapshot-date 2026-12-07
 ```
 
@@ -131,7 +135,8 @@ than add the previously reviewed-day sample when reporting statewide coverage.
 ### Capped Mississippi public workbook
 
 ```sh
-python -m pip install '.[public-report]'
+poetry sync --extras postgres
+eval "$(poetry env activate)"
 python -m playwright install chromium
 python tools/mississippi_public.py /path/to/new-private-capture
 ```
@@ -207,3 +212,20 @@ database; a changed publisher revision requires a new snapshot workspace. Keep
 both provenances separate. Exhaustion describes the configured public projection,
 not the whole state or a publisher count reconciliation. File-based, account-gated,
 and paid sources stay in their documented intake paths, not this API pass.
+
+### Blocking company research checklist
+
+`gvmt-enterprise-audit audit` scans the graph and every supplied stable, read-only
+SQLite ledger. It has 18 company questions and two dataset questions. Distinct
+source observations are not automatically distinct companies; reviewed crosswalks
+and evidence decisions can be supplied separately. The audit exits 1 until all
+required gates are resolved. It exits 2 if an input cannot be read. Use `queue`
+against a private work database to resume unresolved candidates. Only the
+aggregate and verified aggregate capture receipts belong in site output.
+
+Before adding a connector, document the public source contract: publisher,
+documented URL and method, source/session requirements, schema, limits,
+pagination, coverage, license or restrictions, and one positive and negative
+test. An ordinary web page or an HTTP 200 is not evidence of an automation API.
+Unsupported forms and restricted services stay manual, rather than being
+circumvented. Receipts and raw archives must remain separate.

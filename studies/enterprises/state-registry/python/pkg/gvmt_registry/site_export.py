@@ -5,6 +5,7 @@ import base64
 import gzip
 import hashlib
 import json
+import re
 import sqlite3
 import tempfile
 from collections import Counter, defaultdict
@@ -110,7 +111,38 @@ def mississippi_pages(receipts, output, checkpoint, full, capped):
     return dict(pages), counts
 
 
+def apply_capture_promotions(sources, promotions):
+    """Replace exact prior source cohorts; never add a replacement twice."""
+    seen = set()
+    for item in promotions:
+        state, key = item["state"], item["key"]
+        current = [source for source in sources[state] if source["key"] == key]
+        expected = item["prior_rows"]
+        if (
+            state not in STATES
+            or (state, key) in seen
+            or len(current) != bool(expected)
+            or sum(source["rows"] for source in current) != expected
+            or type(item["rows"]) is not int
+            or item["rows"] < expected
+            or re.fullmatch("[a-f0-9]{64}", item["sha256"]) is None
+            or not item["evidence"].startswith("https://github.com/lavenvale/")
+        ):
+            raise ValueError("Capture promotion does not reconcile with the projected source.")
+        seen.add((state, key))
+        sources[state] = [source for source in sources[state] if source["key"] != key] + [
+            {
+                "key": key,
+                "rows": item["rows"],
+                "status": item["status"],
+                "source_revision": item["official_revision"],
+                "evidence": item["evidence"],
+            }
+        ]
+
+
 def export_site(study, output, snapshot_date, *, checkpoint=None, mississippi_full=None, mississippi_capped=None):
+    study = study.resolve()
     receipts = study / "receipts"
     core = json.loads((receipts / "ingestion-summary.json").read_text())
     ohio = json.loads((receipts / "ohio-monthly.json").read_text())
@@ -142,6 +174,9 @@ def export_site(study, output, snapshot_date, *, checkpoint=None, mississippi_fu
         )
     for item in ohio["reports"]:
         sources["OH"].append({"key": item["source"], "rows": item["normalized_rows"], "status": "Monthly report imported"})
+    capture_file = receipts / "published-capture-promotions.json"
+    if capture_file.is_file():
+        apply_capture_promotions(sources, json.loads(capture_file.read_text()))
     states = []
     for code in STATES:
         configured = DATA["states"][code]
@@ -176,6 +211,8 @@ def export_site(study, output, snapshot_date, *, checkpoint=None, mississippi_fu
         pages[f"{state}:{source}"] = paths
     ledger = json.loads((study.parent / "ownership.json").read_text())
     jsonfile(output / "ownership.json", ledger)
+    completeness_path = receipts / "completeness-summary.json"
+    completeness = json.loads(completeness_path.read_text()) if completeness_path.is_file() else None
     jsonfile(
         output / "index.json",
         {
@@ -186,7 +223,8 @@ def export_site(study, output, snapshot_date, *, checkpoint=None, mississippi_fu
             "browsable_count": len(rows) + sum(ms_counts.values()),
             "pages": pages,
             "claims": len(ledger["claims"]),
-            "limitation": "Counts are filing or registry rows recorded in these extracts, not unique businesses or nationwide totals.",
+            "completeness": completeness,
+            "limitation": "Verified source rows include receipts for full published feeds and partial extracts. Only the browsable subset is hosted here; neither figure counts unique businesses.",
         },
     )
 

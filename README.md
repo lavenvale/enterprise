@@ -13,14 +13,15 @@ An interactive atlas of U.S. corporate formation and dissolution, ownership and 
 
 ## Build
 
-From the repository root, with Python 3.12 and Node 24:
+From the repository root, with Python 3.12, Poetry 2.3.4, and Node 24:
 
 ```sh
-python -m pip install './studies/enterprises/state-registry/python[public-report]'
-python -m unittest discover -s studies/enterprises/state-registry/python/tests -q
+registry_project=studies/enterprises/state-registry/python
+poetry --project "$registry_project" sync --extras public-report
+poetry --project "$registry_project" run python -m unittest discover -s "$registry_project/tests" -q
 python web/scripts/export.py --study studies/enterprises --revision "$(git rev-parse HEAD)"
 python web/scripts/export_gallery.py --study studies/enterprises --revision "$(git rev-parse HEAD)"
-python -m gvmt_registry.site_export site --study studies/enterprises/state-registry/python \
+poetry --project "$registry_project" run python -m gvmt_registry.site_export site --study studies/enterprises/state-registry/python \
   --output web/public/data/registry --snapshot-date "$(date -u +%F)"
 mkdir -p web/public/fonts
 cp studies/enterprises/fonts/{EBGaramond.ttf,OFL.txt} web/public/fonts/

@@ -11,6 +11,9 @@ concurrency:
   group: enterprise-pages-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
+env:
+  REGISTRY_PROJECT: studies/enterprises/state-registry/python
+
 jobs:
   verify:
     name: Verify Enterprise atlas
@@ -33,11 +36,14 @@ jobs:
           node-version: 24
           cache: npm
           cache-dependency-path: web/package-lock.json
-      - name: Install registry package and test offline
-        if: hashFiles('studies/enterprises/state-registry/python/pyproject.toml') != ''
+      - name: Verify the locked Poetry package offline
         run: |
-          python -m pip install './studies/enterprises/state-registry/python[public-report]'
-          python -m unittest discover -s studies/enterprises/state-registry/python/tests -q
+          python -m pip install 'poetry==2.3.4'
+          poetry --project "$REGISTRY_PROJECT" check --lock
+          poetry --project "$REGISTRY_PROJECT" sync --extras public-report
+          poetry --directory "$REGISTRY_PROJECT" run ruff check pkg tests tools
+          poetry --project "$REGISTRY_PROJECT" run python -m unittest discover -s "$REGISTRY_PROJECT/tests" -q
+          poetry --project "$REGISTRY_PROJECT" build
       - name: Export source-controlled enterprise evidence
         shell: bash
         run: |
@@ -47,7 +53,7 @@ jobs:
           python3 web/scripts/export_gallery.py --study studies/enterprises --revision "$revision"
           install -Dm0644 studies/enterprises/fonts/EBGaramond.ttf web/public/fonts/EBGaramond.ttf
           install -Dm0644 studies/enterprises/fonts/OFL.txt web/public/fonts/OFL.txt
-          python -m gvmt_registry.site_export site             --study studies/enterprises/state-registry/python             --output web/public/data/registry --snapshot-date "$(date -u +%F)"
+          poetry --project "$REGISTRY_PROJECT" run python -m gvmt_registry.site_export site --study "$REGISTRY_PROJECT" --output web/public/data/registry --snapshot-date "$(date -u +%F)"
       - name: Install locked frontend dependencies
         run: npm ci --ignore-scripts
         working-directory: web
