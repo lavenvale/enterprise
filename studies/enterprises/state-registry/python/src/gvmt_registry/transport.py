@@ -65,7 +65,7 @@ def page_url(source: Source, size: int, cursor=None):
     else:
         params["$where"] = f"{source.order} IS NOT NULL"
         if cursor is not None:
-            if not re.fullmatch(r"[A-Za-z0-9_.:-]{1,100}", str(cursor)):
+            if not re.fullmatch(r"[A-Za-z0-9_.:~-]{1,100}", str(cursor)):
                 raise ValueError("Invalid source keyset cursor.")
             if source.numeric_key and not str(cursor).isdigit():
                 raise ValueError("Numeric cursor is not an integer.")
