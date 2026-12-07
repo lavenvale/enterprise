@@ -1,0 +1,199 @@
+"""Export only public enterprise display records; no raw-market archives."""
+
+import argparse
+import csv
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import xml.etree.ElementTree as ET
+import zlib
+from datetime import date
+from pathlib import Path
+from urllib.parse import urlsplit
+
+REPO = "https://github.com/lavenvale/enterprise"
+
+
+def read_csv(file):
+    with file.open(encoding="utf-8-sig", newline="") as source:
+        yield from csv.DictReader(source)
+
+
+def put(path, value):
+    path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def export_lineage(study, output):
+    builder = study / "lineage/build_index.py"
+    if not builder.is_file():
+        return
+    dest = output / "lineage"
+    dest.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run([sys.executable, str(builder), "--study", str(study), "--out", tmp], check=True, stdout=subprocess.DEVNULL)
+        raw = json.loads((Path(tmp) / "index.json").read_text())
+    entries = []
+    shards = {}
+    for row in raw["companies"]:
+        key = row["id"]
+        shard = f"records-{zlib.crc32(key.encode()) % 64:02d}"
+        entries.append(
+            {
+                "id": key,
+                "name": row["name"],
+                "cik": row["cik"],
+                "tickers": sorted({ticker for _exchange, ticker in row["tickers"] if ticker}),
+                "reviewed": any(label in row["roles"] for label in ("named lineage", "sector research tranche")),
+                "shard": shard,
+            }
+        )
+        shards.setdefault(shard, {})[key] = row
+    for name, rows in sorted(shards.items()):
+        put(dest / (name + ".json"), rows)
+    put(dest / "directory.json", {"summary": raw["summary"], "entries": entries, "sectors": raw["sectors"]})
+
+
+def antitrust_outcomes(path, known, cutoff):
+    """Read verified court outcomes, never infer them from case mentions or merger edges."""
+    allowed = {"dissolution-order", "consent-decree", "district-court-judgment", "appellate-ruling"}
+    if not path.exists():
+        return {}
+    grouped, seen = {}, set()
+    for record in read_csv(path):
+        company = record.pop("company_id")
+        key = (company, record["case_id"])
+        host = urlsplit(record["source_url"])
+        decision = date.fromisoformat(record["date"]).isoformat()
+        vacated = record.get("vacated_on") or ""
+        if (
+            company not in known
+            or key in seen
+            or record["outcome"] not in allowed
+            or decision != record["date"]
+            or decision > cutoff
+            or not record["case"]
+            or host.scheme != "https"
+            or not host.hostname
+            or bool(host.username or host.password)
+            or (vacated and (date.fromisoformat(vacated).isoformat() != vacated or not decision < vacated <= cutoff))
+        ):
+            raise ValueError(f"Invalid antitrust evidence for {key}")
+        seen.add(key)
+        grouped.setdefault(company, []).append({name: value for name, value in record.items() if value})
+    return {company: sorted(records, key=lambda row: (row["date"], row["case_id"])) for company, records in grouped.items()}
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--study", type=Path, required=True)
+    p.add_argument("--revision", required=True)
+    p.add_argument("--preview", action="store_true", help="Label working-tree snapshots that may include unstaged evidence")
+    p.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[1] / "public/data")
+    args = p.parse_args()
+    if not re.fullmatch(r"[a-f0-9]{40}(?:[a-f0-9]{24})?", args.revision):
+        p.error("--revision must be the full 40- or 64-character source commit")
+    root = args.study
+    ns = {"g": "http://graphml.graphdrawing.org/xmlns"}
+    tree = ET.parse(root / "enterprises.graphml")
+    keys = {e.attrib["id"]: e.attrib["attr.name"] for e in tree.findall("g:key", ns)}
+
+    def fields(n):
+        return {keys[e.attrib["key"]]: e.text for e in n.findall("g:data", ns)}
+
+    nodes = []
+    for tag in tree.findall(".//g:node", ns):
+        f = fields(tag)
+        node = {k: f[k] for k in ("name", "state", "state_basis", "source_url") if f.get(k)}
+        node.update(id=tag.attrib["id"], x=float(f["x"]), y=float(f["y"]), label_x=float(f["label_x"]), label_y=float(f["label_y"]))
+        nodes.append(node)
+    edges = []
+    for edge in tree.findall(".//g:edge", ns):
+        f = fields(edge)
+        f.update(source=edge.attrib["source"], target=edge.attrib["target"])
+        edges.append(f)
+    history = {}
+    transactions = root / "transactions"
+    for path in [
+        transactions / "historical-entities.csv",
+        transactions / "formation-and-breakups.csv",
+        transactions / "closure-events.csv",
+        *sorted((transactions / "sector").glob("*-entities.csv")),
+    ]:
+        for row in read_csv(path):
+            history.setdefault(row["company_id"], []).append({k: row[k] for k in ["date", "event", "source_url", "notes"]})
+    annual, market_caps = {}, {}
+    for row in read_csv(root / "financials/observations.csv"):
+        fields2 = ["as_of", "period_end", "currency", "revenue", "profit", "revenue_source", "profit_source"]
+        if row["revenue"] or row["profit"]:
+            annual.setdefault(row["company_id"], []).append({k: row[k] for k in fields2})
+        if row["market_cap"] and row["market_date"] and row["market_source"] and row["currency"] == "USD":
+            caps = ["market_cap", "market_date", "as_of", "currency", "market_source"]
+            market_caps.setdefault(row["company_id"], []).append({k: row[k] for k in caps})
+    pe = {}
+    for row in read_csv(root / "financials/quarterly/pe-at-dated-closes.csv"):
+        if row["status"] == "ttm_known_at_dated_close" and row["pe_ratio"]:
+            pe.setdefault(row["company_id"], []).append({k: row[k] for k in ["date", "pe_ratio", "source", "symbol", "ttm_eps"]})
+    earnings = {}
+    for row in read_csv(root / "financials/quarterly/events.csv"):
+        if row["status"] in {"quarterly_earnings_observed_price_not_carried", "annual_not_a_quarter"}:
+            earnings.setdefault(row["company_id"], set()).add(row["date"])
+    audit = json.loads((root / "graph-audit.json").read_text())
+    population = json.loads((root / "population/year-to-date.json").read_text())
+    cutoff = audit["as_of"]
+    sec = json.loads((root / "sec-filings/inventory.json").read_text())
+    wiki = json.loads((root / "price-history/wiki/manifest.json").read_text())
+    yale = json.loads((root / "price-history/alternate/yale-receipt.json").read_text())
+    coverage = {
+        "sec": {"from": sec["first_indexed_filing"], "through": sec["latest_indexed_filing"]},
+        "wiki": {"from": wiki["first_date"], "through": wiki["last_date"]},
+        "yale": {"from": yale["from_month"], "through": yale["to_month"]},
+    }
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", cutoff):
+        raise ValueError("Missing ISO cutoff in graph-audit.json")
+    nodes.sort(key=lambda e: e["id"])
+    edges.sort(key=lambda e: (e["date"], e["source"], e["target"], e["kind"]))
+    outcomes = antitrust_outcomes(transactions / "antitrust-outcomes.csv", {node["id"] for node in nodes}, cutoff)
+    for node in nodes:
+        i = node["id"]
+        node.update(
+            antitrust=outcomes.get(i, []),
+            history=sorted(history.get(i, []), key=lambda e: e["date"]),
+            annual=sorted(annual.get(i, []), key=lambda e: (e["as_of"], e["period_end"])),
+            market_caps=sorted(market_caps.get(i, []), key=lambda e: (e["market_date"], e["as_of"])),
+            pe=sorted(pe.get(i, []), key=lambda e: e["date"]),
+            earnings=sorted(earnings.get(i, [])),
+        )
+    members = {v["id"] for v in nodes}
+    if len(members) != len(nodes) or any(e["date"] > cutoff or not {e["source"], e["target"]} <= members for e in edges):
+        raise ValueError("Invalid lineage endpoints or dates")
+    if any(e["date"] > cutoff for n in nodes for e in n["history"] + n["pe"]):
+        raise ValueError("Observed evidence is newer than the research cutoff")
+    args.out.mkdir(parents=True, exist_ok=True)
+    put(
+        args.out / "archive.json",
+        {
+            "schema": 1,
+            "start": "1776-01-01",
+            "cutoff": cutoff,
+            "revision": args.revision,
+            "coverage": coverage,
+            "preview": args.preview,
+            "source": f"{REPO}/tree/{args.revision}/studies/enterprises",
+            "nodes": nodes,
+            "edges": edges,
+            "scale": audit["ring_scale_maxima"],
+        },
+    )
+    put(args.out / "enterprise-population.json", population)
+    export_lineage(root, args.out)
+    fonts = args.out.parent / "fonts"
+    fonts.mkdir(exist_ok=True)
+    for name in ("EBGaramond.ttf", "OFL.txt"):
+        shutil.copyfile(root / "fonts" / name, fonts / name)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,39 @@
+{
+  "scope_period_end": "20251231",
+  "eligible_10k_filers": 4424,
+  "distinct_accessions": 4424,
+  "snapshot": {
+    "sec_quarters": [
+      {
+        "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q1.zip",
+        "sha256": "d18c01c615da8f5cd46273b0dacaeee5b1163f4089171da0f84153a5f3c362f6"
+      },
+      {
+        "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q2.zip",
+        "sha256": "d7c815395cd420cfbe09b29dbae73a45406c5d0652d5ae1859ae11ea2e22df77"
+      },
+      {
+        "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q3.zip",
+        "sha256": "b6ebdc56b78526a6423f5b99f6e355afcb0510e7264324300ee5f0d3bd1bad21"
+      }
+    ],
+    "sic_dictionary": {
+      "url": "https://www.sec.gov/search-filings/standard-industrial-classification-sic-code-list",
+      "sha256": "b24adf1dd4d423b21ba9ded51937b7a1b9b3fc8bc4be18cca30c95884c91944d"
+    },
+    "exchange_associations": {
+      "path": "../listings/exchange-associations.csv.gz",
+      "sha256": "beb51036573ebc981825b313a4cde4fd2e921c1a0d4c392d33813bc3a481c15e",
+      "observed": "2026-12-07T16:47:05+00:00"
+    }
+  },
+  "normalized_csv_sha256": "7ca10468d2d4c1bbbf869da6932f636774ffc86c8154360409754b5bfcf7ef88",
+  "statuses": {
+    "finance_insurance_real_estate": 1026,
+    "fit": 1643,
+    "missing_or_ambiguous_annual_metrics": 628,
+    "no_current_national_exchange_match": 982,
+    "revenue_below_1m": 107,
+    "unknown_sic": 38
+  }
+}

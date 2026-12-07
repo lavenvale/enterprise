@@ -1,0 +1,21 @@
+{
+  "state": "NY",
+  "source": "https://data.ny.gov/Economic-Development/Active-Corporations-Beginning-1800/n9v6-gdp6",
+  "api_request": "https://data.ny.gov/resource/n9v6-gdp6.json?%24select=dos_id%2Ccurrent_entity_name%2Centity_type%2Cjurisdiction%2Cinitial_dos_filing_date&%24order=dos_id&%24limit=10&%24where=dos_id+%3D+%274424185%27",
+  "fetched_at": "2026-12-07T19:55:53.061019+00:00",
+  "response_sha256": "6f601c809c053dd6c9469e5034c2c50f3fb5808e6360943f67f12207139300b4",
+  "coverage": "Active snapshot only; filing date in New York is not necessarily formation.",
+  "source_rows": 1,
+  "records": [
+    {
+      "record_kind": "active_registry_snapshot",
+      "state": "NY",
+      "entity_id": "US-NY:4424185",
+      "legal_name": "BUTCHY'S WINE & SPIRITS, INC.",
+      "entity_type": "DOMESTIC BUSINESS CORPORATION",
+      "declared_jurisdiction": "New York",
+      "registry_filed_on": "2013-06-27"
+    }
+  ],
+  "ownership_edges": []
+}

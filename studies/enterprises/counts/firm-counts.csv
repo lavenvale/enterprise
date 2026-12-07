@@ -1,0 +1,3000 @@
+series,year,geography,geography_id,firms,precision,status
+bds_employer_firms,1978,Alabama,01,54680,1,reported
+bds_employer_firms,1979,Alabama,01,56228,1,reported
+bds_employer_firms,1980,Alabama,01,55902,1,reported
+bds_employer_firms,1981,Alabama,01,55370,1,reported
+bds_employer_firms,1982,Alabama,01,53714,1,reported
+bds_employer_firms,1983,Alabama,01,53814,1,reported
+bds_employer_firms,1984,Alabama,01,57420,1,reported
+bds_employer_firms,1985,Alabama,01,58435,1,reported
+bds_employer_firms,1986,Alabama,01,59638,1,reported
+bds_employer_firms,1987,Alabama,01,60936,1,reported
+bds_employer_firms,1988,Alabama,01,62232,1,reported
+bds_employer_firms,1989,Alabama,01,63369,1,reported
+bds_employer_firms,1990,Alabama,01,64305,1,reported
+bds_employer_firms,1991,Alabama,01,64055,1,reported
+bds_employer_firms,1992,Alabama,01,64662,1,reported
+bds_employer_firms,1993,Alabama,01,66336,1,reported
+bds_employer_firms,1994,Alabama,01,68215,1,reported
+bds_employer_firms,1995,Alabama,01,70164,1,reported
+bds_employer_firms,1996,Alabama,01,71049,1,reported
+bds_employer_firms,1997,Alabama,01,71664,1,reported
+bds_employer_firms,1998,Alabama,01,72228,1,reported
+bds_employer_firms,1999,Alabama,01,72231,1,reported
+bds_employer_firms,2000,Alabama,01,71652,1,reported
+bds_employer_firms,2001,Alabama,01,70622,1,reported
+bds_employer_firms,2002,Alabama,01,70694,1,reported
+bds_employer_firms,2003,Alabama,01,71006,1,reported
+bds_employer_firms,2004,Alabama,01,71887,1,reported
+bds_employer_firms,2005,Alabama,01,72505,1,reported
+bds_employer_firms,2006,Alabama,01,73340,1,reported
+bds_employer_firms,2007,Alabama,01,74187,1,reported
+bds_employer_firms,2008,Alabama,01,73330,1,reported
+bds_employer_firms,2009,Alabama,01,71156,1,reported
+bds_employer_firms,2010,Alabama,01,69381,1,reported
+bds_employer_firms,2011,Alabama,01,68329,1,reported
+bds_employer_firms,2012,Alabama,01,68004,1,reported
+bds_employer_firms,2013,Alabama,01,67615,1,reported
+bds_employer_firms,2014,Alabama,01,67517,1,reported
+bds_employer_firms,2015,Alabama,01,67442,1,reported
+bds_employer_firms,2016,Alabama,01,68087,1,reported
+bds_employer_firms,2017,Alabama,01,68265,1,reported
+bds_employer_firms,2018,Alabama,01,68246,1,reported
+bds_employer_firms,2019,Alabama,01,68736,1,reported
+bds_employer_firms,2020,Alabama,01,68371,1,reported
+bds_employer_firms,2021,Alabama,01,69639,1,reported
+bds_employer_firms,2022,Alabama,01,70912,1,reported
+bds_employer_firms,2023,Alabama,01,71429,1,reported
+bds_employer_firms,1978,Alaska,02,7127,1,reported
+bds_employer_firms,1979,Alaska,02,7330,1,reported
+bds_employer_firms,1980,Alaska,02,7327,1,reported
+bds_employer_firms,1981,Alaska,02,7677,1,reported
+bds_employer_firms,1982,Alaska,02,8115,1,reported
+bds_employer_firms,1983,Alaska,02,9174,1,reported
+bds_employer_firms,1984,Alaska,02,10243,1,reported
+bds_employer_firms,1985,Alaska,02,10568,1,reported
+bds_employer_firms,1986,Alaska,02,10569,1,reported
+bds_employer_firms,1987,Alaska,02,10002,1,reported
+bds_employer_firms,1988,Alaska,02,10011,1,reported
+bds_employer_firms,1989,Alaska,02,10319,1,reported
+bds_employer_firms,1990,Alaska,02,10612,1,reported
+bds_employer_firms,1991,Alaska,02,10817,1,reported
+bds_employer_firms,1992,Alaska,02,10982,1,reported
+bds_employer_firms,1993,Alaska,02,11297,1,reported
+bds_employer_firms,1994,Alaska,02,11658,1,reported
+bds_employer_firms,1995,Alaska,02,12052,1,reported
+bds_employer_firms,1996,Alaska,02,12232,1,reported
+bds_employer_firms,1997,Alaska,02,12430,1,reported
+bds_employer_firms,1998,Alaska,02,12724,1,reported
+bds_employer_firms,1999,Alaska,02,12787,1,reported
+bds_employer_firms,2000,Alaska,02,12799,1,reported
+bds_employer_firms,2001,Alaska,02,12738,1,reported
+bds_employer_firms,2002,Alaska,02,12850,1,reported
+bds_employer_firms,2003,Alaska,02,13072,1,reported
+bds_employer_firms,2004,Alaska,02,13398,1,reported
+bds_employer_firms,2005,Alaska,02,13573,1,reported
+bds_employer_firms,2006,Alaska,02,13801,1,reported
+bds_employer_firms,2007,Alaska,02,13839,1,reported
+bds_employer_firms,2008,Alaska,02,13679,1,reported
+bds_employer_firms,2009,Alaska,02,13563,1,reported
+bds_employer_firms,2010,Alaska,02,13603,1,reported
+bds_employer_firms,2011,Alaska,02,13619,1,reported
+bds_employer_firms,2012,Alaska,02,13719,1,reported
+bds_employer_firms,2013,Alaska,02,13799,1,reported
+bds_employer_firms,2014,Alaska,02,13824,1,reported
+bds_employer_firms,2015,Alaska,02,13916,1,reported
+bds_employer_firms,2016,Alaska,02,14020,1,reported
+bds_employer_firms,2017,Alaska,02,13983,1,reported
+bds_employer_firms,2018,Alaska,02,14056,1,reported
+bds_employer_firms,2019,Alaska,02,14113,1,reported
+bds_employer_firms,2020,Alaska,02,14106,1,reported
+bds_employer_firms,2021,Alaska,02,14451,1,reported
+bds_employer_firms,2022,Alaska,02,14667,1,reported
+bds_employer_firms,2023,Alaska,02,14857,1,reported
+bds_employer_firms,1978,Arizona,04,40660,1,reported
+bds_employer_firms,1979,Arizona,04,42672,1,reported
+bds_employer_firms,1980,Arizona,04,44624,1,reported
+bds_employer_firms,1981,Arizona,04,46265,1,reported
+bds_employer_firms,1982,Arizona,04,47214,1,reported
+bds_employer_firms,1983,Arizona,04,49266,1,reported
+bds_employer_firms,1984,Arizona,04,53154,1,reported
+bds_employer_firms,1985,Arizona,04,56223,1,reported
+bds_employer_firms,1986,Arizona,04,58630,1,reported
+bds_employer_firms,1987,Arizona,04,60565,1,reported
+bds_employer_firms,1988,Arizona,04,62096,1,reported
+bds_employer_firms,1989,Arizona,04,62717,1,reported
+bds_employer_firms,1990,Arizona,04,63628,1,reported
+bds_employer_firms,1991,Arizona,04,64194,1,reported
+bds_employer_firms,1992,Arizona,04,65036,1,reported
+bds_employer_firms,1993,Arizona,04,67133,1,reported
+bds_employer_firms,1994,Arizona,04,69841,1,reported
+bds_employer_firms,1995,Arizona,04,72551,1,reported
+bds_employer_firms,1996,Arizona,04,74457,1,reported
+bds_employer_firms,1997,Arizona,04,76606,1,reported
+bds_employer_firms,1998,Arizona,04,78049,1,reported
+bds_employer_firms,1999,Arizona,04,79583,1,reported
+bds_employer_firms,2000,Arizona,04,80453,1,reported
+bds_employer_firms,2001,Arizona,04,81664,1,reported
+bds_employer_firms,2002,Arizona,04,82247,1,reported
+bds_employer_firms,2003,Arizona,04,83813,1,reported
+bds_employer_firms,2004,Arizona,04,86329,1,reported
+bds_employer_firms,2005,Arizona,04,89489,1,reported
+bds_employer_firms,2006,Arizona,04,94775,1,reported
+bds_employer_firms,2007,Arizona,04,97302,1,reported
+bds_employer_firms,2008,Arizona,04,96436,1,reported
+bds_employer_firms,2009,Arizona,04,91525,1,reported
+bds_employer_firms,2010,Arizona,04,88673,1,reported
+bds_employer_firms,2011,Arizona,04,87773,1,reported
+bds_employer_firms,2012,Arizona,04,87971,1,reported
+bds_employer_firms,2013,Arizona,04,88748,1,reported
+bds_employer_firms,2014,Arizona,04,89711,1,reported
+bds_employer_firms,2015,Arizona,04,90991,1,reported
+bds_employer_firms,2016,Arizona,04,92782,1,reported
+bds_employer_firms,2017,Arizona,04,94323,1,reported
+bds_employer_firms,2018,Arizona,04,95957,1,reported
+bds_employer_firms,2019,Arizona,04,97589,1,reported
+bds_employer_firms,2020,Arizona,04,98832,1,reported
+bds_employer_firms,2021,Arizona,04,102450,1,reported
+bds_employer_firms,2022,Arizona,04,105880,1,reported
+bds_employer_firms,2023,Arizona,04,107886,1,reported
+bds_employer_firms,1978,Arkansas,05,36580,1,reported
+bds_employer_firms,1979,Arkansas,05,37386,1,reported
+bds_employer_firms,1980,Arkansas,05,37412,1,reported
+bds_employer_firms,1981,Arkansas,05,37051,1,reported
+bds_employer_firms,1982,Arkansas,05,36447,1,reported
+bds_employer_firms,1983,Arkansas,05,37122,1,reported
+bds_employer_firms,1984,Arkansas,05,39255,1,reported
+bds_employer_firms,1985,Arkansas,05,39571,1,reported
+bds_employer_firms,1986,Arkansas,05,39824,1,reported
+bds_employer_firms,1987,Arkansas,05,39904,1,reported
+bds_employer_firms,1988,Arkansas,05,40141,1,reported
+bds_employer_firms,1989,Arkansas,05,40533,1,reported
+bds_employer_firms,1990,Arkansas,05,41360,1,reported
+bds_employer_firms,1991,Arkansas,05,41212,1,reported
+bds_employer_firms,1992,Arkansas,05,41673,1,reported
+bds_employer_firms,1993,Arkansas,05,43087,1,reported
+bds_employer_firms,1994,Arkansas,05,44200,1,reported
+bds_employer_firms,1995,Arkansas,05,45421,1,reported
+bds_employer_firms,1996,Arkansas,05,45815,1,reported
+bds_employer_firms,1997,Arkansas,05,46076,1,reported
+bds_employer_firms,1998,Arkansas,05,46073,1,reported
+bds_employer_firms,1999,Arkansas,05,46100,1,reported
+bds_employer_firms,2000,Arkansas,05,46208,1,reported
+bds_employer_firms,2001,Arkansas,05,45630,1,reported
+bds_employer_firms,2002,Arkansas,05,46049,1,reported
+bds_employer_firms,2003,Arkansas,05,46569,1,reported
+bds_employer_firms,2004,Arkansas,05,47225,1,reported
+bds_employer_firms,2005,Arkansas,05,47592,1,reported
+bds_employer_firms,2006,Arkansas,05,47932,1,reported
+bds_employer_firms,2007,Arkansas,05,48092,1,reported
+bds_employer_firms,2008,Arkansas,05,47525,1,reported
+bds_employer_firms,2009,Arkansas,05,46680,1,reported
+bds_employer_firms,2010,Arkansas,05,46201,1,reported
+bds_employer_firms,2011,Arkansas,05,45765,1,reported
+bds_employer_firms,2012,Arkansas,05,45708,1,reported
+bds_employer_firms,2013,Arkansas,05,45563,1,reported
+bds_employer_firms,2014,Arkansas,05,45450,1,reported
+bds_employer_firms,2015,Arkansas,05,45388,1,reported
+bds_employer_firms,2016,Arkansas,05,45694,1,reported
+bds_employer_firms,2017,Arkansas,05,45819,1,reported
+bds_employer_firms,2018,Arkansas,05,45933,1,reported
+bds_employer_firms,2019,Arkansas,05,46188,1,reported
+bds_employer_firms,2020,Arkansas,05,46088,1,reported
+bds_employer_firms,2021,Arkansas,05,46777,1,reported
+bds_employer_firms,2022,Arkansas,05,47291,1,reported
+bds_employer_firms,2023,Arkansas,05,47875,1,reported
+bds_employer_firms,1978,California,06,388398,1,reported
+bds_employer_firms,1979,California,06,411751,1,reported
+bds_employer_firms,1980,California,06,424709,1,reported
+bds_employer_firms,1981,California,06,433401,1,reported
+bds_employer_firms,1982,California,06,430722,1,reported
+bds_employer_firms,1983,California,06,438902,1,reported
+bds_employer_firms,1984,California,06,462353,1,reported
+bds_employer_firms,1985,California,06,476452,1,reported
+bds_employer_firms,1986,California,06,490778,1,reported
+bds_employer_firms,1987,California,06,504402,1,reported
+bds_employer_firms,1988,California,06,517133,1,reported
+bds_employer_firms,1989,California,06,528215,1,reported
+bds_employer_firms,1990,California,06,541644,1,reported
+bds_employer_firms,1991,California,06,539337,1,reported
+bds_employer_firms,1992,California,06,531518,1,reported
+bds_employer_firms,1993,California,06,526574,1,reported
+bds_employer_firms,1994,California,06,526641,1,reported
+bds_employer_firms,1995,California,06,531577,1,reported
+bds_employer_firms,1996,California,06,536734,1,reported
+bds_employer_firms,1997,California,06,542404,1,reported
+bds_employer_firms,1998,California,06,553436,1,reported
+bds_employer_firms,1999,California,06,561198,1,reported
+bds_employer_firms,2000,California,06,569105,1,reported
+bds_employer_firms,2001,California,06,574491,1,reported
+bds_employer_firms,2002,California,06,578004,1,reported
+bds_employer_firms,2003,California,06,587014,1,reported
+bds_employer_firms,2004,California,06,595745,1,reported
+bds_employer_firms,2005,California,06,606436,1,reported
+bds_employer_firms,2006,California,06,624038,1,reported
+bds_employer_firms,2007,California,06,631940,1,reported
+bds_employer_firms,2008,California,06,625520,1,reported
+bds_employer_firms,2009,California,06,608810,1,reported
+bds_employer_firms,2010,California,06,597479,1,reported
+bds_employer_firms,2011,California,06,598168,1,reported
+bds_employer_firms,2012,California,06,606523,1,reported
+bds_employer_firms,2013,California,06,612090,1,reported
+bds_employer_firms,2014,California,06,623004,1,reported
+bds_employer_firms,2015,California,06,633030,1,reported
+bds_employer_firms,2016,California,06,644397,1,reported
+bds_employer_firms,2017,California,06,652550,1,reported
+bds_employer_firms,2018,California,06,661397,1,reported
+bds_employer_firms,2019,California,06,672173,1,reported
+bds_employer_firms,2020,California,06,685122,1,reported
+bds_employer_firms,2021,California,06,683804,1,reported
+bds_employer_firms,2022,California,06,718289,1,reported
+bds_employer_firms,2023,California,06,725847,1,reported
+bds_employer_firms,1978,Colorado,08,56022,1,reported
+bds_employer_firms,1979,Colorado,08,58728,1,reported
+bds_employer_firms,1980,Colorado,08,60585,1,reported
+bds_employer_firms,1981,Colorado,08,61978,1,reported
+bds_employer_firms,1982,Colorado,08,63007,1,reported
+bds_employer_firms,1983,Colorado,08,64865,1,reported
+bds_employer_firms,1984,Colorado,08,68517,1,reported
+bds_employer_firms,1985,Colorado,08,69713,1,reported
+bds_employer_firms,1986,Colorado,08,70193,1,reported
+bds_employer_firms,1987,Colorado,08,70190,1,reported
+bds_employer_firms,1988,Colorado,08,70349,1,reported
+bds_employer_firms,1989,Colorado,08,70857,1,reported
+bds_employer_firms,1990,Colorado,08,72371,1,reported
+bds_employer_firms,1991,Colorado,08,73801,1,reported
+bds_employer_firms,1992,Colorado,08,75467,1,reported
+bds_employer_firms,1993,Colorado,08,79408,1,reported
+bds_employer_firms,1994,Colorado,08,83434,1,reported
+bds_employer_firms,1995,Colorado,08,87274,1,reported
+bds_employer_firms,1996,Colorado,08,89456,1,reported
+bds_employer_firms,1997,Colorado,08,91834,1,reported
+bds_employer_firms,1998,Colorado,08,94569,1,reported
+bds_employer_firms,1999,Colorado,08,96486,1,reported
+bds_employer_firms,2000,Colorado,08,98332,1,reported
+bds_employer_firms,2001,Colorado,08,100135,1,reported
+bds_employer_firms,2002,Colorado,08,100738,1,reported
+bds_employer_firms,2003,Colorado,08,102361,1,reported
+bds_employer_firms,2004,Colorado,08,104204,1,reported
+bds_employer_firms,2005,Colorado,08,106937,1,reported
+bds_employer_firms,2006,Colorado,08,110015,1,reported
+bds_employer_firms,2007,Colorado,08,112049,1,reported
+bds_employer_firms,2008,Colorado,08,111758,1,reported
+bds_employer_firms,2009,Colorado,08,108704,1,reported
+bds_employer_firms,2010,Colorado,08,106694,1,reported
+bds_employer_firms,2011,Colorado,08,106385,1,reported
+bds_employer_firms,2012,Colorado,08,107375,1,reported
+bds_employer_firms,2013,Colorado,08,108949,1,reported
+bds_employer_firms,2014,Colorado,08,110986,1,reported
+bds_employer_firms,2015,Colorado,08,113172,1,reported
+bds_employer_firms,2016,Colorado,08,115786,1,reported
+bds_employer_firms,2017,Colorado,08,118012,1,reported
+bds_employer_firms,2018,Colorado,08,120242,1,reported
+bds_employer_firms,2019,Colorado,08,121912,1,reported
+bds_employer_firms,2020,Colorado,08,122309,1,reported
+bds_employer_firms,2021,Colorado,08,125816,1,reported
+bds_employer_firms,2022,Colorado,08,127773,1,reported
+bds_employer_firms,2023,Colorado,08,127843,1,reported
+bds_employer_firms,1978,Connecticut,09,56335,1,reported
+bds_employer_firms,1979,Connecticut,09,58441,1,reported
+bds_employer_firms,1980,Connecticut,09,59285,1,reported
+bds_employer_firms,1981,Connecticut,09,59775,1,reported
+bds_employer_firms,1982,Connecticut,09,59662,1,reported
+bds_employer_firms,1983,Connecticut,09,60884,1,reported
+bds_employer_firms,1984,Connecticut,09,63583,1,reported
+bds_employer_firms,1985,Connecticut,09,64968,1,reported
+bds_employer_firms,1986,Connecticut,09,67055,1,reported
+bds_employer_firms,1987,Connecticut,09,69428,1,reported
+bds_employer_firms,1988,Connecticut,09,71838,1,reported
+bds_employer_firms,1989,Connecticut,09,72982,1,reported
+bds_employer_firms,1990,Connecticut,09,72301,1,reported
+bds_employer_firms,1991,Connecticut,09,69636,1,reported
+bds_employer_firms,1992,Connecticut,09,67974,1,reported
+bds_employer_firms,1993,Connecticut,09,68274,1,reported
+bds_employer_firms,1994,Connecticut,09,68665,1,reported
+bds_employer_firms,1995,Connecticut,09,69658,1,reported
+bds_employer_firms,1996,Connecticut,09,69459,1,reported
+bds_employer_firms,1997,Connecticut,09,69474,1,reported
+bds_employer_firms,1998,Connecticut,09,69756,1,reported
+bds_employer_firms,1999,Connecticut,09,69599,1,reported
+bds_employer_firms,2000,Connecticut,09,69732,1,reported
+bds_employer_firms,2001,Connecticut,09,69197,1,reported
+bds_employer_firms,2002,Connecticut,09,68651,1,reported
+bds_employer_firms,2003,Connecticut,09,68267,1,reported
+bds_employer_firms,2004,Connecticut,09,68835,1,reported
+bds_employer_firms,2005,Connecticut,09,69164,1,reported
+bds_employer_firms,2006,Connecticut,09,69362,1,reported
+bds_employer_firms,2007,Connecticut,09,68878,1,reported
+bds_employer_firms,2008,Connecticut,09,68063,1,reported
+bds_employer_firms,2009,Connecticut,09,66193,1,reported
+bds_employer_firms,2010,Connecticut,09,65027,1,reported
+bds_employer_firms,2011,Connecticut,09,64168,1,reported
+bds_employer_firms,2012,Connecticut,09,64409,1,reported
+bds_employer_firms,2013,Connecticut,09,64187,1,reported
+bds_employer_firms,2014,Connecticut,09,64009,1,reported
+bds_employer_firms,2015,Connecticut,09,63778,1,reported
+bds_employer_firms,2016,Connecticut,09,64459,1,reported
+bds_employer_firms,2017,Connecticut,09,63601,1,reported
+bds_employer_firms,2018,Connecticut,09,63159,1,reported
+bds_employer_firms,2019,Connecticut,09,63081,1,reported
+bds_employer_firms,2020,Connecticut,09,62457,1,reported
+bds_employer_firms,2021,Connecticut,09,62037,1,reported
+bds_employer_firms,2022,Connecticut,09,63214,1,reported
+bds_employer_firms,2023,Connecticut,09,63314,1,reported
+bds_employer_firms,1978,Delaware,10,9914,1,reported
+bds_employer_firms,1979,Delaware,10,10315,1,reported
+bds_employer_firms,1980,Delaware,10,10353,1,reported
+bds_employer_firms,1981,Delaware,10,10352,1,reported
+bds_employer_firms,1982,Delaware,10,10382,1,reported
+bds_employer_firms,1983,Delaware,10,10793,1,reported
+bds_employer_firms,1984,Delaware,10,11166,1,reported
+bds_employer_firms,1985,Delaware,10,11500,1,reported
+bds_employer_firms,1986,Delaware,10,12094,1,reported
+bds_employer_firms,1987,Delaware,10,12493,1,reported
+bds_employer_firms,1988,Delaware,10,12996,1,reported
+bds_employer_firms,1989,Delaware,10,13588,1,reported
+bds_employer_firms,1990,Delaware,10,14078,1,reported
+bds_employer_firms,1991,Delaware,10,14221,1,reported
+bds_employer_firms,1992,Delaware,10,14193,1,reported
+bds_employer_firms,1993,Delaware,10,14628,1,reported
+bds_employer_firms,1994,Delaware,10,14941,1,reported
+bds_employer_firms,1995,Delaware,10,15413,1,reported
+bds_employer_firms,1996,Delaware,10,15605,1,reported
+bds_employer_firms,1997,Delaware,10,15967,1,reported
+bds_employer_firms,1998,Delaware,10,16466,1,reported
+bds_employer_firms,1999,Delaware,10,16828,1,reported
+bds_employer_firms,2000,Delaware,10,17283,1,reported
+bds_employer_firms,2001,Delaware,10,17614,1,reported
+bds_employer_firms,2002,Delaware,10,17520,1,reported
+bds_employer_firms,2003,Delaware,10,17786,1,reported
+bds_employer_firms,2004,Delaware,10,18172,1,reported
+bds_employer_firms,2005,Delaware,10,18345,1,reported
+bds_employer_firms,2006,Delaware,10,18360,1,reported
+bds_employer_firms,2007,Delaware,10,18105,1,reported
+bds_employer_firms,2008,Delaware,10,17825,1,reported
+bds_employer_firms,2009,Delaware,10,17341,1,reported
+bds_employer_firms,2010,Delaware,10,17124,1,reported
+bds_employer_firms,2011,Delaware,10,16984,1,reported
+bds_employer_firms,2012,Delaware,10,16864,1,reported
+bds_employer_firms,2013,Delaware,10,16883,1,reported
+bds_employer_firms,2014,Delaware,10,16977,1,reported
+bds_employer_firms,2015,Delaware,10,17146,1,reported
+bds_employer_firms,2016,Delaware,10,17490,1,reported
+bds_employer_firms,2017,Delaware,10,17549,1,reported
+bds_employer_firms,2018,Delaware,10,17775,1,reported
+bds_employer_firms,2019,Delaware,10,18082,1,reported
+bds_employer_firms,2020,Delaware,10,18959,1,reported
+bds_employer_firms,2021,Delaware,10,19621,1,reported
+bds_employer_firms,2022,Delaware,10,20235,1,reported
+bds_employer_firms,2023,Delaware,10,20713,1,reported
+bds_employer_firms,1978,District of Columbia,11,13401,1,reported
+bds_employer_firms,1979,District of Columbia,11,13699,1,reported
+bds_employer_firms,1980,District of Columbia,11,13733,1,reported
+bds_employer_firms,1981,District of Columbia,11,13743,1,reported
+bds_employer_firms,1982,District of Columbia,11,13729,1,reported
+bds_employer_firms,1983,District of Columbia,11,14187,1,reported
+bds_employer_firms,1984,District of Columbia,11,14219,1,reported
+bds_employer_firms,1985,District of Columbia,11,14009,1,reported
+bds_employer_firms,1986,District of Columbia,11,14257,1,reported
+bds_employer_firms,1987,District of Columbia,11,14321,1,reported
+bds_employer_firms,1988,District of Columbia,11,14468,1,reported
+bds_employer_firms,1989,District of Columbia,11,14498,1,reported
+bds_employer_firms,1990,District of Columbia,11,14270,1,reported
+bds_employer_firms,1991,District of Columbia,11,14204,1,reported
+bds_employer_firms,1992,District of Columbia,11,14040,1,reported
+bds_employer_firms,1993,District of Columbia,11,14122,1,reported
+bds_employer_firms,1994,District of Columbia,11,14269,1,reported
+bds_employer_firms,1995,District of Columbia,11,14385,1,reported
+bds_employer_firms,1996,District of Columbia,11,14380,1,reported
+bds_employer_firms,1997,District of Columbia,11,14262,1,reported
+bds_employer_firms,1998,District of Columbia,11,14373,1,reported
+bds_employer_firms,1999,District of Columbia,11,14348,1,reported
+bds_employer_firms,2000,District of Columbia,11,14398,1,reported
+bds_employer_firms,2001,District of Columbia,11,14306,1,reported
+bds_employer_firms,2002,District of Columbia,11,14637,1,reported
+bds_employer_firms,2003,District of Columbia,11,14602,1,reported
+bds_employer_firms,2004,District of Columbia,11,14880,1,reported
+bds_employer_firms,2005,District of Columbia,11,14992,1,reported
+bds_employer_firms,2006,District of Columbia,11,15286,1,reported
+bds_employer_firms,2007,District of Columbia,11,15341,1,reported
+bds_employer_firms,2008,District of Columbia,11,15335,1,reported
+bds_employer_firms,2009,District of Columbia,11,15280,1,reported
+bds_employer_firms,2010,District of Columbia,11,15355,1,reported
+bds_employer_firms,2011,District of Columbia,11,15511,1,reported
+bds_employer_firms,2012,District of Columbia,11,15638,1,reported
+bds_employer_firms,2013,District of Columbia,11,15807,1,reported
+bds_employer_firms,2014,District of Columbia,11,15968,1,reported
+bds_employer_firms,2015,District of Columbia,11,16197,1,reported
+bds_employer_firms,2016,District of Columbia,11,16455,1,reported
+bds_employer_firms,2017,District of Columbia,11,16569,1,reported
+bds_employer_firms,2018,District of Columbia,11,16795,1,reported
+bds_employer_firms,2019,District of Columbia,11,16918,1,reported
+bds_employer_firms,2020,District of Columbia,11,16904,1,reported
+bds_employer_firms,2021,District of Columbia,11,16841,1,reported
+bds_employer_firms,2022,District of Columbia,11,17307,1,reported
+bds_employer_firms,2023,District of Columbia,11,17380,1,reported
+bds_employer_firms,1978,Florida,12,165147,1,reported
+bds_employer_firms,1979,Florida,12,175106,1,reported
+bds_employer_firms,1980,Florida,12,183784,1,reported
+bds_employer_firms,1981,Florida,12,191886,1,reported
+bds_employer_firms,1982,Florida,12,194370,1,reported
+bds_employer_firms,1983,Florida,12,203807,1,reported
+bds_employer_firms,1984,Florida,12,216231,1,reported
+bds_employer_firms,1985,Florida,12,224674,1,reported
+bds_employer_firms,1986,Florida,12,234208,1,reported
+bds_employer_firms,1987,Florida,12,242559,1,reported
+bds_employer_firms,1988,Florida,12,251811,1,reported
+bds_employer_firms,1989,Florida,12,258849,1,reported
+bds_employer_firms,1990,Florida,12,265749,1,reported
+bds_employer_firms,1991,Florida,12,265272,1,reported
+bds_employer_firms,1992,Florida,12,269098,1,reported
+bds_employer_firms,1993,Florida,12,278626,1,reported
+bds_employer_firms,1994,Florida,12,285280,1,reported
+bds_employer_firms,1995,Florida,12,291189,1,reported
+bds_employer_firms,1996,Florida,12,295067,1,reported
+bds_employer_firms,1997,Florida,12,297634,1,reported
+bds_employer_firms,1998,Florida,12,301721,1,reported
+bds_employer_firms,1999,Florida,12,303571,1,reported
+bds_employer_firms,2000,Florida,12,304306,1,reported
+bds_employer_firms,2001,Florida,12,308143,1,reported
+bds_employer_firms,2002,Florida,12,313450,1,reported
+bds_employer_firms,2003,Florida,12,323475,1,reported
+bds_employer_firms,2004,Florida,12,340394,1,reported
+bds_employer_firms,2005,Florida,12,355534,1,reported
+bds_employer_firms,2006,Florida,12,370319,1,reported
+bds_employer_firms,2007,Florida,12,373532,1,reported
+bds_employer_firms,2008,Florida,12,361574,1,reported
+bds_employer_firms,2009,Florida,12,347180,1,reported
+bds_employer_firms,2010,Florida,12,344347,1,reported
+bds_employer_firms,2011,Florida,12,347020,1,reported
+bds_employer_firms,2012,Florida,12,355871,1,reported
+bds_employer_firms,2013,Florida,12,362091,1,reported
+bds_employer_firms,2014,Florida,12,368185,1,reported
+bds_employer_firms,2015,Florida,12,376405,1,reported
+bds_employer_firms,2016,Florida,12,385850,1,reported
+bds_employer_firms,2017,Florida,12,392432,1,reported
+bds_employer_firms,2018,Florida,12,399390,1,reported
+bds_employer_firms,2019,Florida,12,407354,1,reported
+bds_employer_firms,2020,Florida,12,411656,1,reported
+bds_employer_firms,2021,Florida,12,432492,1,reported
+bds_employer_firms,2022,Florida,12,445440,1,reported
+bds_employer_firms,2023,Florida,12,455648,1,reported
+bds_employer_firms,1978,Georgia,13,82160,1,reported
+bds_employer_firms,1979,Georgia,13,84883,1,reported
+bds_employer_firms,1980,Georgia,13,85940,1,reported
+bds_employer_firms,1981,Georgia,13,86874,1,reported
+bds_employer_firms,1982,Georgia,13,86244,1,reported
+bds_employer_firms,1983,Georgia,13,89248,1,reported
+bds_employer_firms,1984,Georgia,13,95283,1,reported
+bds_employer_firms,1985,Georgia,13,99184,1,reported
+bds_employer_firms,1986,Georgia,13,102919,1,reported
+bds_employer_firms,1987,Georgia,13,105718,1,reported
+bds_employer_firms,1988,Georgia,13,109041,1,reported
+bds_employer_firms,1989,Georgia,13,111732,1,reported
+bds_employer_firms,1990,Georgia,13,113388,1,reported
+bds_employer_firms,1991,Georgia,13,112787,1,reported
+bds_employer_firms,1992,Georgia,13,114426,1,reported
+bds_employer_firms,1993,Georgia,13,118505,1,reported
+bds_employer_firms,1994,Georgia,13,122163,1,reported
+bds_employer_firms,1995,Georgia,13,126403,1,reported
+bds_employer_firms,1996,Georgia,13,129654,1,reported
+bds_employer_firms,1997,Georgia,13,131935,1,reported
+bds_employer_firms,1998,Georgia,13,135157,1,reported
+bds_employer_firms,1999,Georgia,13,137449,1,reported
+bds_employer_firms,2000,Georgia,13,138492,1,reported
+bds_employer_firms,2001,Georgia,13,139809,1,reported
+bds_employer_firms,2002,Georgia,13,141434,1,reported
+bds_employer_firms,2003,Georgia,13,144271,1,reported
+bds_employer_firms,2004,Georgia,13,148403,1,reported
+bds_employer_firms,2005,Georgia,13,152026,1,reported
+bds_employer_firms,2006,Georgia,13,157004,1,reported
+bds_employer_firms,2007,Georgia,13,160348,1,reported
+bds_employer_firms,2008,Georgia,13,158301,1,reported
+bds_employer_firms,2009,Georgia,13,151824,1,reported
+bds_employer_firms,2010,Georgia,13,148601,1,reported
+bds_employer_firms,2011,Georgia,13,147369,1,reported
+bds_employer_firms,2012,Georgia,13,147920,1,reported
+bds_employer_firms,2013,Georgia,13,148978,1,reported
+bds_employer_firms,2014,Georgia,13,150245,1,reported
+bds_employer_firms,2015,Georgia,13,152389,1,reported
+bds_employer_firms,2016,Georgia,13,155311,1,reported
+bds_employer_firms,2017,Georgia,13,157642,1,reported
+bds_employer_firms,2018,Georgia,13,159736,1,reported
+bds_employer_firms,2019,Georgia,13,162157,1,reported
+bds_employer_firms,2020,Georgia,13,163651,1,reported
+bds_employer_firms,2021,Georgia,13,171781,1,reported
+bds_employer_firms,2022,Georgia,13,175445,1,reported
+bds_employer_firms,2023,Georgia,13,177543,1,reported
+bds_employer_firms,1978,Hawaii,15,15767,1,reported
+bds_employer_firms,1979,Hawaii,15,16762,1,reported
+bds_employer_firms,1980,Hawaii,15,17605,1,reported
+bds_employer_firms,1981,Hawaii,15,18082,1,reported
+bds_employer_firms,1982,Hawaii,15,17949,1,reported
+bds_employer_firms,1983,Hawaii,15,18637,1,reported
+bds_employer_firms,1984,Hawaii,15,18970,1,reported
+bds_employer_firms,1985,Hawaii,15,19068,1,reported
+bds_employer_firms,1986,Hawaii,15,19383,1,reported
+bds_employer_firms,1987,Hawaii,15,19878,1,reported
+bds_employer_firms,1988,Hawaii,15,20489,1,reported
+bds_employer_firms,1989,Hawaii,15,20944,1,reported
+bds_employer_firms,1990,Hawaii,15,21582,1,reported
+bds_employer_firms,1991,Hawaii,15,21892,1,reported
+bds_employer_firms,1992,Hawaii,15,21769,1,reported
+bds_employer_firms,1993,Hawaii,15,21756,1,reported
+bds_employer_firms,1994,Hawaii,15,21769,1,reported
+bds_employer_firms,1995,Hawaii,15,21870,1,reported
+bds_employer_firms,1996,Hawaii,15,21691,1,reported
+bds_employer_firms,1997,Hawaii,15,21623,1,reported
+bds_employer_firms,1998,Hawaii,15,21649,1,reported
+bds_employer_firms,1999,Hawaii,15,21572,1,reported
+bds_employer_firms,2000,Hawaii,15,21768,1,reported
+bds_employer_firms,2001,Hawaii,15,22064,1,reported
+bds_employer_firms,2002,Hawaii,15,22232,1,reported
+bds_employer_firms,2003,Hawaii,15,22659,1,reported
+bds_employer_firms,2004,Hawaii,15,23118,1,reported
+bds_employer_firms,2005,Hawaii,15,23553,1,reported
+bds_employer_firms,2006,Hawaii,15,24161,1,reported
+bds_employer_firms,2007,Hawaii,15,24301,1,reported
+bds_employer_firms,2008,Hawaii,15,23987,1,reported
+bds_employer_firms,2009,Hawaii,15,23560,1,reported
+bds_employer_firms,2010,Hawaii,15,23126,1,reported
+bds_employer_firms,2011,Hawaii,15,22807,1,reported
+bds_employer_firms,2012,Hawaii,15,22686,1,reported
+bds_employer_firms,2013,Hawaii,15,22731,1,reported
+bds_employer_firms,2014,Hawaii,15,22708,1,reported
+bds_employer_firms,2015,Hawaii,15,22743,1,reported
+bds_employer_firms,2016,Hawaii,15,22961,1,reported
+bds_employer_firms,2017,Hawaii,15,23014,1,reported
+bds_employer_firms,2018,Hawaii,15,23159,1,reported
+bds_employer_firms,2019,Hawaii,15,23326,1,reported
+bds_employer_firms,2020,Hawaii,15,23022,1,reported
+bds_employer_firms,2021,Hawaii,15,22130,1,reported
+bds_employer_firms,2022,Hawaii,15,22986,1,reported
+bds_employer_firms,2023,Hawaii,15,23176,1,reported
+bds_employer_firms,1978,Idaho,16,17468,1,reported
+bds_employer_firms,1979,Idaho,16,17785,1,reported
+bds_employer_firms,1980,Idaho,16,17844,1,reported
+bds_employer_firms,1981,Idaho,16,17626,1,reported
+bds_employer_firms,1982,Idaho,16,17239,1,reported
+bds_employer_firms,1983,Idaho,16,17551,1,reported
+bds_employer_firms,1984,Idaho,16,18424,1,reported
+bds_employer_firms,1985,Idaho,16,18562,1,reported
+bds_employer_firms,1986,Idaho,16,18674,1,reported
+bds_employer_firms,1987,Idaho,16,18737,1,reported
+bds_employer_firms,1988,Idaho,16,19003,1,reported
+bds_employer_firms,1989,Idaho,16,19397,1,reported
+bds_employer_firms,1990,Idaho,16,20477,1,reported
+bds_employer_firms,1991,Idaho,16,20804,1,reported
+bds_employer_firms,1992,Idaho,16,21492,1,reported
+bds_employer_firms,1993,Idaho,16,22342,1,reported
+bds_employer_firms,1994,Idaho,16,23656,1,reported
+bds_employer_firms,1995,Idaho,16,24667,1,reported
+bds_employer_firms,1996,Idaho,16,25343,1,reported
+bds_employer_firms,1997,Idaho,16,26119,1,reported
+bds_employer_firms,1998,Idaho,16,26696,1,reported
+bds_employer_firms,1999,Idaho,16,27268,1,reported
+bds_employer_firms,2000,Idaho,16,27594,1,reported
+bds_employer_firms,2001,Idaho,16,27875,1,reported
+bds_employer_firms,2002,Idaho,16,28186,1,reported
+bds_employer_firms,2003,Idaho,16,29108,1,reported
+bds_employer_firms,2004,Idaho,16,30213,1,reported
+bds_employer_firms,2005,Idaho,16,31777,1,reported
+bds_employer_firms,2006,Idaho,16,33886,1,reported
+bds_employer_firms,2007,Idaho,16,35168,1,reported
+bds_employer_firms,2008,Idaho,16,34549,1,reported
+bds_employer_firms,2009,Idaho,16,32658,1,reported
+bds_employer_firms,2010,Idaho,16,31944,1,reported
+bds_employer_firms,2011,Idaho,16,31130,1,reported
+bds_employer_firms,2012,Idaho,16,31248,1,reported
+bds_employer_firms,2013,Idaho,16,31490,1,reported
+bds_employer_firms,2014,Idaho,16,32211,1,reported
+bds_employer_firms,2015,Idaho,16,32794,1,reported
+bds_employer_firms,2016,Idaho,16,33503,1,reported
+bds_employer_firms,2017,Idaho,16,34111,1,reported
+bds_employer_firms,2018,Idaho,16,35359,1,reported
+bds_employer_firms,2019,Idaho,16,36699,1,reported
+bds_employer_firms,2020,Idaho,16,37605,1,reported
+bds_employer_firms,2021,Idaho,16,39362,1,reported
+bds_employer_firms,2022,Idaho,16,40926,1,reported
+bds_employer_firms,2023,Idaho,16,41589,1,reported
+bds_employer_firms,1978,Illinois,17,179188,1,reported
+bds_employer_firms,1979,Illinois,17,182534,1,reported
+bds_employer_firms,1980,Illinois,17,182852,1,reported
+bds_employer_firms,1981,Illinois,17,182492,1,reported
+bds_employer_firms,1982,Illinois,17,180203,1,reported
+bds_employer_firms,1983,Illinois,17,183223,1,reported
+bds_employer_firms,1984,Illinois,17,186381,1,reported
+bds_employer_firms,1985,Illinois,17,187361,1,reported
+bds_employer_firms,1986,Illinois,17,190045,1,reported
+bds_employer_firms,1987,Illinois,17,191935,1,reported
+bds_employer_firms,1988,Illinois,17,195535,1,reported
+bds_employer_firms,1989,Illinois,17,198788,1,reported
+bds_employer_firms,1990,Illinois,17,202697,1,reported
+bds_employer_firms,1991,Illinois,17,202501,1,reported
+bds_employer_firms,1992,Illinois,17,202880,1,reported
+bds_employer_firms,1993,Illinois,17,206745,1,reported
+bds_employer_firms,1994,Illinois,17,210255,1,reported
+bds_employer_firms,1995,Illinois,17,214368,1,reported
+bds_employer_firms,1996,Illinois,17,215647,1,reported
+bds_employer_firms,1997,Illinois,17,216941,1,reported
+bds_employer_firms,1998,Illinois,17,219962,1,reported
+bds_employer_firms,1999,Illinois,17,220530,1,reported
+bds_employer_firms,2000,Illinois,17,220860,1,reported
+bds_employer_firms,2001,Illinois,17,219947,1,reported
+bds_employer_firms,2002,Illinois,17,218472,1,reported
+bds_employer_firms,2003,Illinois,17,219808,1,reported
+bds_employer_firms,2004,Illinois,17,222620,1,reported
+bds_employer_firms,2005,Illinois,17,224878,1,reported
+bds_employer_firms,2006,Illinois,17,227899,1,reported
+bds_employer_firms,2007,Illinois,17,228534,1,reported
+bds_employer_firms,2008,Illinois,17,226207,1,reported
+bds_employer_firms,2009,Illinois,17,220842,1,reported
+bds_employer_firms,2010,Illinois,17,217948,1,reported
+bds_employer_firms,2011,Illinois,17,217505,1,reported
+bds_employer_firms,2012,Illinois,17,218472,1,reported
+bds_employer_firms,2013,Illinois,17,218219,1,reported
+bds_employer_firms,2014,Illinois,17,218155,1,reported
+bds_employer_firms,2015,Illinois,17,219596,1,reported
+bds_employer_firms,2016,Illinois,17,221163,1,reported
+bds_employer_firms,2017,Illinois,17,220926,1,reported
+bds_employer_firms,2018,Illinois,17,220582,1,reported
+bds_employer_firms,2019,Illinois,17,220416,1,reported
+bds_employer_firms,2020,Illinois,17,218378,1,reported
+bds_employer_firms,2021,Illinois,17,218884,1,reported
+bds_employer_firms,2022,Illinois,17,222586,1,reported
+bds_employer_firms,2023,Illinois,17,222365,1,reported
+bds_employer_firms,1978,Indiana,18,81468,1,reported
+bds_employer_firms,1979,Indiana,18,83761,1,reported
+bds_employer_firms,1980,Indiana,18,83694,1,reported
+bds_employer_firms,1981,Indiana,18,82925,1,reported
+bds_employer_firms,1982,Indiana,18,81622,1,reported
+bds_employer_firms,1983,Indiana,18,83255,1,reported
+bds_employer_firms,1984,Indiana,18,85865,1,reported
+bds_employer_firms,1985,Indiana,18,86538,1,reported
+bds_employer_firms,1986,Indiana,18,88150,1,reported
+bds_employer_firms,1987,Indiana,18,89663,1,reported
+bds_employer_firms,1988,Indiana,18,91525,1,reported
+bds_employer_firms,1989,Indiana,18,93408,1,reported
+bds_employer_firms,1990,Indiana,18,95144,1,reported
+bds_employer_firms,1991,Indiana,18,95178,1,reported
+bds_employer_firms,1992,Indiana,18,95768,1,reported
+bds_employer_firms,1993,Indiana,18,98018,1,reported
+bds_employer_firms,1994,Indiana,18,100129,1,reported
+bds_employer_firms,1995,Indiana,18,102353,1,reported
+bds_employer_firms,1996,Indiana,18,103088,1,reported
+bds_employer_firms,1997,Indiana,18,103553,1,reported
+bds_employer_firms,1998,Indiana,18,104591,1,reported
+bds_employer_firms,1999,Indiana,18,104347,1,reported
+bds_employer_firms,2000,Indiana,18,103917,1,reported
+bds_employer_firms,2001,Indiana,18,103152,1,reported
+bds_employer_firms,2002,Indiana,18,103401,1,reported
+bds_employer_firms,2003,Indiana,18,103723,1,reported
+bds_employer_firms,2004,Indiana,18,104815,1,reported
+bds_employer_firms,2005,Indiana,18,104932,1,reported
+bds_employer_firms,2006,Indiana,18,105929,1,reported
+bds_employer_firms,2007,Indiana,18,105803,1,reported
+bds_employer_firms,2008,Indiana,18,104289,1,reported
+bds_employer_firms,2009,Indiana,18,101349,1,reported
+bds_employer_firms,2010,Indiana,18,99583,1,reported
+bds_employer_firms,2011,Indiana,18,98511,1,reported
+bds_employer_firms,2012,Indiana,18,98600,1,reported
+bds_employer_firms,2013,Indiana,18,98013,1,reported
+bds_employer_firms,2014,Indiana,18,97403,1,reported
+bds_employer_firms,2015,Indiana,18,97712,1,reported
+bds_employer_firms,2016,Indiana,18,98232,1,reported
+bds_employer_firms,2017,Indiana,18,98667,1,reported
+bds_employer_firms,2018,Indiana,18,99077,1,reported
+bds_employer_firms,2019,Indiana,18,99194,1,reported
+bds_employer_firms,2020,Indiana,18,98704,1,reported
+bds_employer_firms,2021,Indiana,18,99916,1,reported
+bds_employer_firms,2022,Indiana,18,101669,1,reported
+bds_employer_firms,2023,Indiana,18,102872,1,reported
+bds_employer_firms,1978,Iowa,19,55872,1,reported
+bds_employer_firms,1979,Iowa,19,56781,1,reported
+bds_employer_firms,1980,Iowa,19,56682,1,reported
+bds_employer_firms,1981,Iowa,19,56389,1,reported
+bds_employer_firms,1982,Iowa,19,54670,1,reported
+bds_employer_firms,1983,Iowa,19,54838,1,reported
+bds_employer_firms,1984,Iowa,19,55930,1,reported
+bds_employer_firms,1985,Iowa,19,54532,1,reported
+bds_employer_firms,1986,Iowa,19,53648,1,reported
+bds_employer_firms,1987,Iowa,19,53392,1,reported
+bds_employer_firms,1988,Iowa,19,53840,1,reported
+bds_employer_firms,1989,Iowa,19,54334,1,reported
+bds_employer_firms,1990,Iowa,19,55074,1,reported
+bds_employer_firms,1991,Iowa,19,55168,1,reported
+bds_employer_firms,1992,Iowa,19,55492,1,reported
+bds_employer_firms,1993,Iowa,19,56198,1,reported
+bds_employer_firms,1994,Iowa,19,56939,1,reported
+bds_employer_firms,1995,Iowa,19,57687,1,reported
+bds_employer_firms,1996,Iowa,19,57883,1,reported
+bds_employer_firms,1997,Iowa,19,57943,1,reported
+bds_employer_firms,1998,Iowa,19,58614,1,reported
+bds_employer_firms,1999,Iowa,19,58464,1,reported
+bds_employer_firms,2000,Iowa,19,58330,1,reported
+bds_employer_firms,2001,Iowa,19,57527,1,reported
+bds_employer_firms,2002,Iowa,19,57291,1,reported
+bds_employer_firms,2003,Iowa,19,57588,1,reported
+bds_employer_firms,2004,Iowa,19,58003,1,reported
+bds_employer_firms,2005,Iowa,19,58321,1,reported
+bds_employer_firms,2006,Iowa,19,58239,1,reported
+bds_employer_firms,2007,Iowa,19,58239,1,reported
+bds_employer_firms,2008,Iowa,19,57569,1,reported
+bds_employer_firms,2009,Iowa,19,56781,1,reported
+bds_employer_firms,2010,Iowa,19,56362,1,reported
+bds_employer_firms,2011,Iowa,19,55907,1,reported
+bds_employer_firms,2012,Iowa,19,56139,1,reported
+bds_employer_firms,2013,Iowa,19,55596,1,reported
+bds_employer_firms,2014,Iowa,19,55497,1,reported
+bds_employer_firms,2015,Iowa,19,55742,1,reported
+bds_employer_firms,2016,Iowa,19,55944,1,reported
+bds_employer_firms,2017,Iowa,19,55862,1,reported
+bds_employer_firms,2018,Iowa,19,56278,1,reported
+bds_employer_firms,2019,Iowa,19,56154,1,reported
+bds_employer_firms,2020,Iowa,19,55939,1,reported
+bds_employer_firms,2021,Iowa,19,56287,1,reported
+bds_employer_firms,2022,Iowa,19,56530,1,reported
+bds_employer_firms,2023,Iowa,19,56436,1,reported
+bds_employer_firms,1978,Kansas,20,46140,1,reported
+bds_employer_firms,1979,Kansas,20,47453,1,reported
+bds_employer_firms,1980,Kansas,20,47691,1,reported
+bds_employer_firms,1981,Kansas,20,47857,1,reported
+bds_employer_firms,1982,Kansas,20,47375,1,reported
+bds_employer_firms,1983,Kansas,20,48156,1,reported
+bds_employer_firms,1984,Kansas,20,49938,1,reported
+bds_employer_firms,1985,Kansas,20,49851,1,reported
+bds_employer_firms,1986,Kansas,20,49628,1,reported
+bds_employer_firms,1987,Kansas,20,49313,1,reported
+bds_employer_firms,1988,Kansas,20,50062,1,reported
+bds_employer_firms,1989,Kansas,20,50231,1,reported
+bds_employer_firms,1990,Kansas,20,50164,1,reported
+bds_employer_firms,1991,Kansas,20,49769,1,reported
+bds_employer_firms,1992,Kansas,20,50056,1,reported
+bds_employer_firms,1993,Kansas,20,51080,1,reported
+bds_employer_firms,1994,Kansas,20,52163,1,reported
+bds_employer_firms,1995,Kansas,20,53030,1,reported
+bds_employer_firms,1996,Kansas,20,53346,1,reported
+bds_employer_firms,1997,Kansas,20,53793,1,reported
+bds_employer_firms,1998,Kansas,20,54488,1,reported
+bds_employer_firms,1999,Kansas,20,54521,1,reported
+bds_employer_firms,2000,Kansas,20,54589,1,reported
+bds_employer_firms,2001,Kansas,20,54236,1,reported
+bds_employer_firms,2002,Kansas,20,54126,1,reported
+bds_employer_firms,2003,Kansas,20,54423,1,reported
+bds_employer_firms,2004,Kansas,20,55135,1,reported
+bds_employer_firms,2005,Kansas,20,55542,1,reported
+bds_employer_firms,2006,Kansas,20,55680,1,reported
+bds_employer_firms,2007,Kansas,20,55755,1,reported
+bds_employer_firms,2008,Kansas,20,55154,1,reported
+bds_employer_firms,2009,Kansas,20,54236,1,reported
+bds_employer_firms,2010,Kansas,20,53525,1,reported
+bds_employer_firms,2011,Kansas,20,52698,1,reported
+bds_employer_firms,2012,Kansas,20,52640,1,reported
+bds_employer_firms,2013,Kansas,20,52254,1,reported
+bds_employer_firms,2014,Kansas,20,52411,1,reported
+bds_employer_firms,2015,Kansas,20,52426,1,reported
+bds_employer_firms,2016,Kansas,20,52638,1,reported
+bds_employer_firms,2017,Kansas,20,52300,1,reported
+bds_employer_firms,2018,Kansas,20,52070,1,reported
+bds_employer_firms,2019,Kansas,20,51867,1,reported
+bds_employer_firms,2020,Kansas,20,51415,1,reported
+bds_employer_firms,2021,Kansas,20,52077,1,reported
+bds_employer_firms,2022,Kansas,20,52470,1,reported
+bds_employer_firms,2023,Kansas,20,52865,1,reported
+bds_employer_firms,1978,Kentucky,21,51487,1,reported
+bds_employer_firms,1979,Kentucky,21,53174,1,reported
+bds_employer_firms,1980,Kentucky,21,52898,1,reported
+bds_employer_firms,1981,Kentucky,21,52619,1,reported
+bds_employer_firms,1982,Kentucky,21,52028,1,reported
+bds_employer_firms,1983,Kentucky,21,52213,1,reported
+bds_employer_firms,1984,Kentucky,21,54907,1,reported
+bds_employer_firms,1985,Kentucky,21,55357,1,reported
+bds_employer_firms,1986,Kentucky,21,56221,1,reported
+bds_employer_firms,1987,Kentucky,21,57037,1,reported
+bds_employer_firms,1988,Kentucky,21,57929,1,reported
+bds_employer_firms,1989,Kentucky,21,59027,1,reported
+bds_employer_firms,1990,Kentucky,21,59909,1,reported
+bds_employer_firms,1991,Kentucky,21,59478,1,reported
+bds_employer_firms,1992,Kentucky,21,59605,1,reported
+bds_employer_firms,1993,Kentucky,21,60830,1,reported
+bds_employer_firms,1994,Kentucky,21,61850,1,reported
+bds_employer_firms,1995,Kentucky,21,63158,1,reported
+bds_employer_firms,1996,Kentucky,21,63518,1,reported
+bds_employer_firms,1997,Kentucky,21,64108,1,reported
+bds_employer_firms,1998,Kentucky,21,64942,1,reported
+bds_employer_firms,1999,Kentucky,21,65140,1,reported
+bds_employer_firms,2000,Kentucky,21,64848,1,reported
+bds_employer_firms,2001,Kentucky,21,64685,1,reported
+bds_employer_firms,2002,Kentucky,21,64547,1,reported
+bds_employer_firms,2003,Kentucky,21,64575,1,reported
+bds_employer_firms,2004,Kentucky,21,65210,1,reported
+bds_employer_firms,2005,Kentucky,21,65604,1,reported
+bds_employer_firms,2006,Kentucky,21,65967,1,reported
+bds_employer_firms,2007,Kentucky,21,65882,1,reported
+bds_employer_firms,2008,Kentucky,21,64833,1,reported
+bds_employer_firms,2009,Kentucky,21,63417,1,reported
+bds_employer_firms,2010,Kentucky,21,62508,1,reported
+bds_employer_firms,2011,Kentucky,21,61684,1,reported
+bds_employer_firms,2012,Kentucky,21,61602,1,reported
+bds_employer_firms,2013,Kentucky,21,61693,1,reported
+bds_employer_firms,2014,Kentucky,21,62157,1,reported
+bds_employer_firms,2015,Kentucky,21,62175,1,reported
+bds_employer_firms,2016,Kentucky,21,62215,1,reported
+bds_employer_firms,2017,Kentucky,21,61789,1,reported
+bds_employer_firms,2018,Kentucky,21,60781,1,reported
+bds_employer_firms,2019,Kentucky,21,61101,1,reported
+bds_employer_firms,2020,Kentucky,21,60433,1,reported
+bds_employer_firms,2021,Kentucky,21,60398,1,reported
+bds_employer_firms,2022,Kentucky,21,61296,1,reported
+bds_employer_firms,2023,Kentucky,21,61917,1,reported
+bds_employer_firms,1978,Louisiana,22,61238,1,reported
+bds_employer_firms,1979,Louisiana,22,64268,1,reported
+bds_employer_firms,1980,Louisiana,22,65187,1,reported
+bds_employer_firms,1981,Louisiana,22,66794,1,reported
+bds_employer_firms,1982,Louisiana,22,68122,1,reported
+bds_employer_firms,1983,Louisiana,22,69621,1,reported
+bds_employer_firms,1984,Louisiana,22,71641,1,reported
+bds_employer_firms,1985,Louisiana,22,71268,1,reported
+bds_employer_firms,1986,Louisiana,22,70224,1,reported
+bds_employer_firms,1987,Louisiana,22,67063,1,reported
+bds_employer_firms,1988,Louisiana,22,66021,1,reported
+bds_employer_firms,1989,Louisiana,22,65234,1,reported
+bds_employer_firms,1990,Louisiana,22,65683,1,reported
+bds_employer_firms,1991,Louisiana,22,65682,1,reported
+bds_employer_firms,1992,Louisiana,22,66239,1,reported
+bds_employer_firms,1993,Louisiana,22,67921,1,reported
+bds_employer_firms,1994,Louisiana,22,69381,1,reported
+bds_employer_firms,1995,Louisiana,22,70668,1,reported
+bds_employer_firms,1996,Louisiana,22,71690,1,reported
+bds_employer_firms,1997,Louisiana,22,72475,1,reported
+bds_employer_firms,1998,Louisiana,22,73393,1,reported
+bds_employer_firms,1999,Louisiana,22,73226,1,reported
+bds_employer_firms,2000,Louisiana,22,72776,1,reported
+bds_employer_firms,2001,Louisiana,22,72600,1,reported
+bds_employer_firms,2002,Louisiana,22,73080,1,reported
+bds_employer_firms,2003,Louisiana,22,73706,1,reported
+bds_employer_firms,2004,Louisiana,22,74521,1,reported
+bds_employer_firms,2005,Louisiana,22,74680,1,reported
+bds_employer_firms,2006,Louisiana,22,72023,1,reported
+bds_employer_firms,2007,Louisiana,22,74763,1,reported
+bds_employer_firms,2008,Louisiana,22,74804,1,reported
+bds_employer_firms,2009,Louisiana,22,74494,1,reported
+bds_employer_firms,2010,Louisiana,22,74003,1,reported
+bds_employer_firms,2011,Louisiana,22,73652,1,reported
+bds_employer_firms,2012,Louisiana,22,73961,1,reported
+bds_employer_firms,2013,Louisiana,22,73987,1,reported
+bds_employer_firms,2014,Louisiana,22,74023,1,reported
+bds_employer_firms,2015,Louisiana,22,73905,1,reported
+bds_employer_firms,2016,Louisiana,22,73800,1,reported
+bds_employer_firms,2017,Louisiana,22,73558,1,reported
+bds_employer_firms,2018,Louisiana,22,73602,1,reported
+bds_employer_firms,2019,Louisiana,22,73814,1,reported
+bds_employer_firms,2020,Louisiana,22,73168,1,reported
+bds_employer_firms,2021,Louisiana,22,73917,1,reported
+bds_employer_firms,2022,Louisiana,22,74791,1,reported
+bds_employer_firms,2023,Louisiana,22,75251,1,reported
+bds_employer_firms,1978,Maine,23,19833,1,reported
+bds_employer_firms,1979,Maine,23,20418,1,reported
+bds_employer_firms,1980,Maine,23,20343,1,reported
+bds_employer_firms,1981,Maine,23,20239,1,reported
+bds_employer_firms,1982,Maine,23,19912,1,reported
+bds_employer_firms,1983,Maine,23,20189,1,reported
+bds_employer_firms,1984,Maine,23,21589,1,reported
+bds_employer_firms,1985,Maine,23,22360,1,reported
+bds_employer_firms,1986,Maine,23,23459,1,reported
+bds_employer_firms,1987,Maine,23,24773,1,reported
+bds_employer_firms,1988,Maine,23,25973,1,reported
+bds_employer_firms,1989,Maine,23,26833,1,reported
+bds_employer_firms,1990,Maine,23,26367,1,reported
+bds_employer_firms,1991,Maine,23,25558,1,reported
+bds_employer_firms,1992,Maine,23,25295,1,reported
+bds_employer_firms,1993,Maine,23,25673,1,reported
+bds_employer_firms,1994,Maine,23,26077,1,reported
+bds_employer_firms,1995,Maine,23,26725,1,reported
+bds_employer_firms,1996,Maine,23,27125,1,reported
+bds_employer_firms,1997,Maine,23,27576,1,reported
+bds_employer_firms,1998,Maine,23,28242,1,reported
+bds_employer_firms,1999,Maine,23,28829,1,reported
+bds_employer_firms,2000,Maine,23,29188,1,reported
+bds_employer_firms,2001,Maine,23,29287,1,reported
+bds_employer_firms,2002,Maine,23,29167,1,reported
+bds_employer_firms,2003,Maine,23,29527,1,reported
+bds_employer_firms,2004,Maine,23,29982,1,reported
+bds_employer_firms,2005,Maine,23,30311,1,reported
+bds_employer_firms,2006,Maine,23,30659,1,reported
+bds_employer_firms,2007,Maine,23,30708,1,reported
+bds_employer_firms,2008,Maine,23,30106,1,reported
+bds_employer_firms,2009,Maine,23,28976,1,reported
+bds_employer_firms,2010,Maine,23,28768,1,reported
+bds_employer_firms,2011,Maine,23,28359,1,reported
+bds_employer_firms,2012,Maine,23,28247,1,reported
+bds_employer_firms,2013,Maine,23,28125,1,reported
+bds_employer_firms,2014,Maine,23,28224,1,reported
+bds_employer_firms,2015,Maine,23,28416,1,reported
+bds_employer_firms,2016,Maine,23,29104,1,reported
+bds_employer_firms,2017,Maine,23,29147,1,reported
+bds_employer_firms,2018,Maine,23,29334,1,reported
+bds_employer_firms,2019,Maine,23,29529,1,reported
+bds_employer_firms,2020,Maine,23,29565,1,reported
+bds_employer_firms,2021,Maine,23,29881,1,reported
+bds_employer_firms,2022,Maine,23,30471,1,reported
+bds_employer_firms,2023,Maine,23,30735,1,reported
+bds_employer_firms,1978,Maryland,24,59514,1,reported
+bds_employer_firms,1979,Maryland,24,61656,1,reported
+bds_employer_firms,1980,Maryland,24,62605,1,reported
+bds_employer_firms,1981,Maryland,24,63193,1,reported
+bds_employer_firms,1982,Maryland,24,63194,1,reported
+bds_employer_firms,1983,Maryland,24,65766,1,reported
+bds_employer_firms,1984,Maryland,24,68625,1,reported
+bds_employer_firms,1985,Maryland,24,70998,1,reported
+bds_employer_firms,1986,Maryland,24,74630,1,reported
+bds_employer_firms,1987,Maryland,24,77247,1,reported
+bds_employer_firms,1988,Maryland,24,80062,1,reported
+bds_employer_firms,1989,Maryland,24,82579,1,reported
+bds_employer_firms,1990,Maryland,24,84690,1,reported
+bds_employer_firms,1991,Maryland,24,83726,1,reported
+bds_employer_firms,1992,Maryland,24,83819,1,reported
+bds_employer_firms,1993,Maryland,24,85535,1,reported
+bds_employer_firms,1994,Maryland,24,86906,1,reported
+bds_employer_firms,1995,Maryland,24,89025,1,reported
+bds_employer_firms,1996,Maryland,24,89384,1,reported
+bds_employer_firms,1997,Maryland,24,90117,1,reported
+bds_employer_firms,1998,Maryland,24,91107,1,reported
+bds_employer_firms,1999,Maryland,24,91667,1,reported
+bds_employer_firms,2000,Maryland,24,91954,1,reported
+bds_employer_firms,2001,Maryland,24,92706,1,reported
+bds_employer_firms,2002,Maryland,24,93687,1,reported
+bds_employer_firms,2003,Maryland,24,95298,1,reported
+bds_employer_firms,2004,Maryland,24,97483,1,reported
+bds_employer_firms,2005,Maryland,24,99358,1,reported
+bds_employer_firms,2006,Maryland,24,101468,1,reported
+bds_employer_firms,2007,Maryland,24,101735,1,reported
+bds_employer_firms,2008,Maryland,24,99994,1,reported
+bds_employer_firms,2009,Maryland,24,96977,1,reported
+bds_employer_firms,2010,Maryland,24,95632,1,reported
+bds_employer_firms,2011,Maryland,24,94813,1,reported
+bds_employer_firms,2012,Maryland,24,95637,1,reported
+bds_employer_firms,2013,Maryland,24,95774,1,reported
+bds_employer_firms,2014,Maryland,24,95934,1,reported
+bds_employer_firms,2015,Maryland,24,96099,1,reported
+bds_employer_firms,2016,Maryland,24,97125,1,reported
+bds_employer_firms,2017,Maryland,24,97218,1,reported
+bds_employer_firms,2018,Maryland,24,97538,1,reported
+bds_employer_firms,2019,Maryland,24,98013,1,reported
+bds_employer_firms,2020,Maryland,24,97573,1,reported
+bds_employer_firms,2021,Maryland,24,98103,1,reported
+bds_employer_firms,2022,Maryland,24,100104,1,reported
+bds_employer_firms,2023,Maryland,24,100768,1,reported
+bds_employer_firms,1978,Massachusetts,25,96003,1,reported
+bds_employer_firms,1979,Massachusetts,25,98318,1,reported
+bds_employer_firms,1980,Massachusetts,25,99436,1,reported
+bds_employer_firms,1981,Massachusetts,25,100388,1,reported
+bds_employer_firms,1982,Massachusetts,25,100473,1,reported
+bds_employer_firms,1983,Massachusetts,25,102837,1,reported
+bds_employer_firms,1984,Massachusetts,25,107752,1,reported
+bds_employer_firms,1985,Massachusetts,25,110924,1,reported
+bds_employer_firms,1986,Massachusetts,25,114559,1,reported
+bds_employer_firms,1987,Massachusetts,25,118132,1,reported
+bds_employer_firms,1988,Massachusetts,25,121866,1,reported
+bds_employer_firms,1989,Massachusetts,25,123371,1,reported
+bds_employer_firms,1990,Massachusetts,25,120470,1,reported
+bds_employer_firms,1991,Massachusetts,25,115010,1,reported
+bds_employer_firms,1992,Massachusetts,25,112847,1,reported
+bds_employer_firms,1993,Massachusetts,25,113989,1,reported
+bds_employer_firms,1994,Massachusetts,25,115833,1,reported
+bds_employer_firms,1995,Massachusetts,25,118314,1,reported
+bds_employer_firms,1996,Massachusetts,25,119069,1,reported
+bds_employer_firms,1997,Massachusetts,25,121207,1,reported
+bds_employer_firms,1998,Massachusetts,25,123187,1,reported
+bds_employer_firms,1999,Massachusetts,25,125429,1,reported
+bds_employer_firms,2000,Massachusetts,25,126848,1,reported
+bds_employer_firms,2001,Massachusetts,25,127066,1,reported
+bds_employer_firms,2002,Massachusetts,25,126399,1,reported
+bds_employer_firms,2003,Massachusetts,25,128598,1,reported
+bds_employer_firms,2004,Massachusetts,25,127400,1,reported
+bds_employer_firms,2005,Massachusetts,25,126650,1,reported
+bds_employer_firms,2006,Massachusetts,25,128277,1,reported
+bds_employer_firms,2007,Massachusetts,25,127607,1,reported
+bds_employer_firms,2008,Massachusetts,25,125570,1,reported
+bds_employer_firms,2009,Massachusetts,25,122420,1,reported
+bds_employer_firms,2010,Massachusetts,25,120908,1,reported
+bds_employer_firms,2011,Massachusetts,25,120752,1,reported
+bds_employer_firms,2012,Massachusetts,25,122171,1,reported
+bds_employer_firms,2013,Massachusetts,25,122580,1,reported
+bds_employer_firms,2014,Massachusetts,25,123279,1,reported
+bds_employer_firms,2015,Massachusetts,25,123787,1,reported
+bds_employer_firms,2016,Massachusetts,25,125922,1,reported
+bds_employer_firms,2017,Massachusetts,25,126619,1,reported
+bds_employer_firms,2018,Massachusetts,25,127075,1,reported
+bds_employer_firms,2019,Massachusetts,25,128122,1,reported
+bds_employer_firms,2020,Massachusetts,25,127975,1,reported
+bds_employer_firms,2021,Massachusetts,25,125892,1,reported
+bds_employer_firms,2022,Massachusetts,25,129866,1,reported
+bds_employer_firms,2023,Massachusetts,25,131145,1,reported
+bds_employer_firms,1978,Michigan,26,127352,1,reported
+bds_employer_firms,1979,Michigan,26,131082,1,reported
+bds_employer_firms,1980,Michigan,26,130959,1,reported
+bds_employer_firms,1981,Michigan,26,129729,1,reported
+bds_employer_firms,1982,Michigan,26,126896,1,reported
+bds_employer_firms,1983,Michigan,26,130051,1,reported
+bds_employer_firms,1984,Michigan,26,135321,1,reported
+bds_employer_firms,1985,Michigan,26,138031,1,reported
+bds_employer_firms,1986,Michigan,26,140957,1,reported
+bds_employer_firms,1987,Michigan,26,143508,1,reported
+bds_employer_firms,1988,Michigan,26,147056,1,reported
+bds_employer_firms,1989,Michigan,26,151008,1,reported
+bds_employer_firms,1990,Michigan,26,153829,1,reported
+bds_employer_firms,1991,Michigan,26,153732,1,reported
+bds_employer_firms,1992,Michigan,26,153455,1,reported
+bds_employer_firms,1993,Michigan,26,156451,1,reported
+bds_employer_firms,1994,Michigan,26,159504,1,reported
+bds_employer_firms,1995,Michigan,26,163499,1,reported
+bds_employer_firms,1996,Michigan,26,165358,1,reported
+bds_employer_firms,1997,Michigan,26,166882,1,reported
+bds_employer_firms,1998,Michigan,26,168484,1,reported
+bds_employer_firms,1999,Michigan,26,168425,1,reported
+bds_employer_firms,2000,Michigan,26,168501,1,reported
+bds_employer_firms,2001,Michigan,26,167344,1,reported
+bds_employer_firms,2002,Michigan,26,165700,1,reported
+bds_employer_firms,2003,Michigan,26,165834,1,reported
+bds_employer_firms,2004,Michigan,26,166914,1,reported
+bds_employer_firms,2005,Michigan,26,167066,1,reported
+bds_employer_firms,2006,Michigan,26,167229,1,reported
+bds_employer_firms,2007,Michigan,26,164604,1,reported
+bds_employer_firms,2008,Michigan,26,160630,1,reported
+bds_employer_firms,2009,Michigan,26,155066,1,reported
+bds_employer_firms,2010,Michigan,26,151538,1,reported
+bds_employer_firms,2011,Michigan,26,150743,1,reported
+bds_employer_firms,2012,Michigan,26,151467,1,reported
+bds_employer_firms,2013,Michigan,26,151231,1,reported
+bds_employer_firms,2014,Michigan,26,151171,1,reported
+bds_employer_firms,2015,Michigan,26,151922,1,reported
+bds_employer_firms,2016,Michigan,26,153350,1,reported
+bds_employer_firms,2017,Michigan,26,153152,1,reported
+bds_employer_firms,2018,Michigan,26,153477,1,reported
+bds_employer_firms,2019,Michigan,26,153178,1,reported
+bds_employer_firms,2020,Michigan,26,151711,1,reported
+bds_employer_firms,2021,Michigan,26,150656,1,reported
+bds_employer_firms,2022,Michigan,26,154206,1,reported
+bds_employer_firms,2023,Michigan,26,155861,1,reported
+bds_employer_firms,1978,Minnesota,27,67986,1,reported
+bds_employer_firms,1979,Minnesota,27,70716,1,reported
+bds_employer_firms,1980,Minnesota,27,71638,1,reported
+bds_employer_firms,1981,Minnesota,27,71769,1,reported
+bds_employer_firms,1982,Minnesota,27,71090,1,reported
+bds_employer_firms,1983,Minnesota,27,72590,1,reported
+bds_employer_firms,1984,Minnesota,27,75774,1,reported
+bds_employer_firms,1985,Minnesota,27,76390,1,reported
+bds_employer_firms,1986,Minnesota,27,77111,1,reported
+bds_employer_firms,1987,Minnesota,27,78136,1,reported
+bds_employer_firms,1988,Minnesota,27,79644,1,reported
+bds_employer_firms,1989,Minnesota,27,81151,1,reported
+bds_employer_firms,1990,Minnesota,27,82883,1,reported
+bds_employer_firms,1991,Minnesota,27,83465,1,reported
+bds_employer_firms,1992,Minnesota,27,84167,1,reported
+bds_employer_firms,1993,Minnesota,27,86794,1,reported
+bds_employer_firms,1994,Minnesota,27,89166,1,reported
+bds_employer_firms,1995,Minnesota,27,91245,1,reported
+bds_employer_firms,1996,Minnesota,27,92779,1,reported
+bds_employer_firms,1997,Minnesota,27,94540,1,reported
+bds_employer_firms,1998,Minnesota,27,97011,1,reported
+bds_employer_firms,1999,Minnesota,27,98215,1,reported
+bds_employer_firms,2000,Minnesota,27,99240,1,reported
+bds_employer_firms,2001,Minnesota,27,99873,1,reported
+bds_employer_firms,2002,Minnesota,27,99770,1,reported
+bds_employer_firms,2003,Minnesota,27,101321,1,reported
+bds_employer_firms,2004,Minnesota,27,103298,1,reported
+bds_employer_firms,2005,Minnesota,27,104696,1,reported
+bds_employer_firms,2006,Minnesota,27,106078,1,reported
+bds_employer_firms,2007,Minnesota,27,105835,1,reported
+bds_employer_firms,2008,Minnesota,27,103972,1,reported
+bds_employer_firms,2009,Minnesota,27,101410,1,reported
+bds_employer_firms,2010,Minnesota,27,100253,1,reported
+bds_employer_firms,2011,Minnesota,27,99852,1,reported
+bds_employer_firms,2012,Minnesota,27,100262,1,reported
+bds_employer_firms,2013,Minnesota,27,100279,1,reported
+bds_employer_firms,2014,Minnesota,27,100792,1,reported
+bds_employer_firms,2015,Minnesota,27,101394,1,reported
+bds_employer_firms,2016,Minnesota,27,102226,1,reported
+bds_employer_firms,2017,Minnesota,27,102534,1,reported
+bds_employer_firms,2018,Minnesota,27,102100,1,reported
+bds_employer_firms,2019,Minnesota,27,102019,1,reported
+bds_employer_firms,2020,Minnesota,27,101637,1,reported
+bds_employer_firms,2021,Minnesota,27,102744,1,reported
+bds_employer_firms,2022,Minnesota,27,103681,1,reported
+bds_employer_firms,2023,Minnesota,27,103804,1,reported
+bds_employer_firms,1978,Mississippi,28,35908,1,reported
+bds_employer_firms,1979,Mississippi,28,37112,1,reported
+bds_employer_firms,1980,Mississippi,28,37475,1,reported
+bds_employer_firms,1981,Mississippi,28,37112,1,reported
+bds_employer_firms,1982,Mississippi,28,36062,1,reported
+bds_employer_firms,1983,Mississippi,28,36372,1,reported
+bds_employer_firms,1984,Mississippi,28,38440,1,reported
+bds_employer_firms,1985,Mississippi,28,38436,1,reported
+bds_employer_firms,1986,Mississippi,28,38947,1,reported
+bds_employer_firms,1987,Mississippi,28,39010,1,reported
+bds_employer_firms,1988,Mississippi,28,39172,1,reported
+bds_employer_firms,1989,Mississippi,28,39505,1,reported
+bds_employer_firms,1990,Mississippi,28,39987,1,reported
+bds_employer_firms,1991,Mississippi,28,39801,1,reported
+bds_employer_firms,1992,Mississippi,28,40023,1,reported
+bds_employer_firms,1993,Mississippi,28,41062,1,reported
+bds_employer_firms,1994,Mississippi,28,41698,1,reported
+bds_employer_firms,1995,Mississippi,28,42529,1,reported
+bds_employer_firms,1996,Mississippi,28,42940,1,reported
+bds_employer_firms,1997,Mississippi,28,43287,1,reported
+bds_employer_firms,1998,Mississippi,28,43723,1,reported
+bds_employer_firms,1999,Mississippi,28,43797,1,reported
+bds_employer_firms,2000,Mississippi,28,43283,1,reported
+bds_employer_firms,2001,Mississippi,28,42693,1,reported
+bds_employer_firms,2002,Mississippi,28,42948,1,reported
+bds_employer_firms,2003,Mississippi,28,43287,1,reported
+bds_employer_firms,2004,Mississippi,28,43687,1,reported
+bds_employer_firms,2005,Mississippi,28,43718,1,reported
+bds_employer_firms,2006,Mississippi,28,43401,1,reported
+bds_employer_firms,2007,Mississippi,28,44125,1,reported
+bds_employer_firms,2008,Mississippi,28,43650,1,reported
+bds_employer_firms,2009,Mississippi,28,42705,1,reported
+bds_employer_firms,2010,Mississippi,28,42147,1,reported
+bds_employer_firms,2011,Mississippi,28,41755,1,reported
+bds_employer_firms,2012,Mississippi,28,41394,1,reported
+bds_employer_firms,2013,Mississippi,28,41125,1,reported
+bds_employer_firms,2014,Mississippi,28,41087,1,reported
+bds_employer_firms,2015,Mississippi,28,40925,1,reported
+bds_employer_firms,2016,Mississippi,28,40941,1,reported
+bds_employer_firms,2017,Mississippi,28,40832,1,reported
+bds_employer_firms,2018,Mississippi,28,40797,1,reported
+bds_employer_firms,2019,Mississippi,28,40790,1,reported
+bds_employer_firms,2020,Mississippi,28,40403,1,reported
+bds_employer_firms,2021,Mississippi,28,40955,1,reported
+bds_employer_firms,2022,Mississippi,28,41254,1,reported
+bds_employer_firms,2023,Mississippi,28,41438,1,reported
+bds_employer_firms,1978,Missouri,29,81195,1,reported
+bds_employer_firms,1979,Missouri,29,83817,1,reported
+bds_employer_firms,1980,Missouri,29,83773,1,reported
+bds_employer_firms,1981,Missouri,29,83619,1,reported
+bds_employer_firms,1982,Missouri,29,81824,1,reported
+bds_employer_firms,1983,Missouri,29,83961,1,reported
+bds_employer_firms,1984,Missouri,29,86775,1,reported
+bds_employer_firms,1985,Missouri,29,88164,1,reported
+bds_employer_firms,1986,Missouri,29,89892,1,reported
+bds_employer_firms,1987,Missouri,29,91486,1,reported
+bds_employer_firms,1988,Missouri,29,93097,1,reported
+bds_employer_firms,1989,Missouri,29,95091,1,reported
+bds_employer_firms,1990,Missouri,29,96697,1,reported
+bds_employer_firms,1991,Missouri,29,96032,1,reported
+bds_employer_firms,1992,Missouri,29,96507,1,reported
+bds_employer_firms,1993,Missouri,29,98639,1,reported
+bds_employer_firms,1994,Missouri,29,100679,1,reported
+bds_employer_firms,1995,Missouri,29,102637,1,reported
+bds_employer_firms,1996,Missouri,29,103306,1,reported
+bds_employer_firms,1997,Missouri,29,103284,1,reported
+bds_employer_firms,1998,Missouri,29,104378,1,reported
+bds_employer_firms,1999,Missouri,29,104565,1,reported
+bds_employer_firms,2000,Missouri,29,104604,1,reported
+bds_employer_firms,2001,Missouri,29,103389,1,reported
+bds_employer_firms,2002,Missouri,29,104132,1,reported
+bds_employer_firms,2003,Missouri,29,105773,1,reported
+bds_employer_firms,2004,Missouri,29,108251,1,reported
+bds_employer_firms,2005,Missouri,29,110103,1,reported
+bds_employer_firms,2006,Missouri,29,109431,1,reported
+bds_employer_firms,2007,Missouri,29,108815,1,reported
+bds_employer_firms,2008,Missouri,29,107064,1,reported
+bds_employer_firms,2009,Missouri,29,104397,1,reported
+bds_employer_firms,2010,Missouri,29,103490,1,reported
+bds_employer_firms,2011,Missouri,29,101298,1,reported
+bds_employer_firms,2012,Missouri,29,101163,1,reported
+bds_employer_firms,2013,Missouri,29,103076,1,reported
+bds_employer_firms,2014,Missouri,29,105296,1,reported
+bds_employer_firms,2015,Missouri,29,107538,1,reported
+bds_employer_firms,2016,Missouri,29,109729,1,reported
+bds_employer_firms,2017,Missouri,29,109875,1,reported
+bds_employer_firms,2018,Missouri,29,104019,1,reported
+bds_employer_firms,2019,Missouri,29,104315,1,reported
+bds_employer_firms,2020,Missouri,29,103169,1,reported
+bds_employer_firms,2021,Missouri,29,104163,1,reported
+bds_employer_firms,2022,Missouri,29,104621,1,reported
+bds_employer_firms,2023,Missouri,29,102345,1,reported
+bds_employer_firms,1978,Montana,30,17389,1,reported
+bds_employer_firms,1979,Montana,30,17972,1,reported
+bds_employer_firms,1980,Montana,30,17985,1,reported
+bds_employer_firms,1981,Montana,30,18123,1,reported
+bds_employer_firms,1982,Montana,30,17893,1,reported
+bds_employer_firms,1983,Montana,30,18362,1,reported
+bds_employer_firms,1984,Montana,30,19305,1,reported
+bds_employer_firms,1985,Montana,30,19242,1,reported
+bds_employer_firms,1986,Montana,30,19077,1,reported
+bds_employer_firms,1987,Montana,30,19030,1,reported
+bds_employer_firms,1988,Montana,30,19091,1,reported
+bds_employer_firms,1989,Montana,30,19125,1,reported
+bds_employer_firms,1990,Montana,30,19520,1,reported
+bds_employer_firms,1991,Montana,30,19654,1,reported
+bds_employer_firms,1992,Montana,30,20095,1,reported
+bds_employer_firms,1993,Montana,30,20517,1,reported
+bds_employer_firms,1994,Montana,30,21233,1,reported
+bds_employer_firms,1995,Montana,30,21922,1,reported
+bds_employer_firms,1996,Montana,30,22424,1,reported
+bds_employer_firms,1997,Montana,30,22942,1,reported
+bds_employer_firms,1998,Montana,30,23499,1,reported
+bds_employer_firms,1999,Montana,30,23699,1,reported
+bds_employer_firms,2000,Montana,30,23951,1,reported
+bds_employer_firms,2001,Montana,30,24197,1,reported
+bds_employer_firms,2002,Montana,30,24299,1,reported
+bds_employer_firms,2003,Montana,30,24913,1,reported
+bds_employer_firms,2004,Montana,30,25768,1,reported
+bds_employer_firms,2005,Montana,30,26494,1,reported
+bds_employer_firms,2006,Montana,30,27547,1,reported
+bds_employer_firms,2007,Montana,30,28301,1,reported
+bds_employer_firms,2008,Montana,30,28140,1,reported
+bds_employer_firms,2009,Montana,30,27148,1,reported
+bds_employer_firms,2010,Montana,30,26798,1,reported
+bds_employer_firms,2011,Montana,30,26485,1,reported
+bds_employer_firms,2012,Montana,30,26782,1,reported
+bds_employer_firms,2013,Montana,30,26976,1,reported
+bds_employer_firms,2014,Montana,30,27116,1,reported
+bds_employer_firms,2015,Montana,30,27498,1,reported
+bds_employer_firms,2016,Montana,30,27697,1,reported
+bds_employer_firms,2017,Montana,30,27795,1,reported
+bds_employer_firms,2018,Montana,30,28105,1,reported
+bds_employer_firms,2019,Montana,30,28394,1,reported
+bds_employer_firms,2020,Montana,30,28744,1,reported
+bds_employer_firms,2021,Montana,30,29594,1,reported
+bds_employer_firms,2022,Montana,30,30309,1,reported
+bds_employer_firms,2023,Montana,30,30773,1,reported
+bds_employer_firms,1978,Nebraska,31,31277,1,reported
+bds_employer_firms,1979,Nebraska,31,32342,1,reported
+bds_employer_firms,1980,Nebraska,31,32349,1,reported
+bds_employer_firms,1981,Nebraska,31,32378,1,reported
+bds_employer_firms,1982,Nebraska,31,31870,1,reported
+bds_employer_firms,1983,Nebraska,31,32331,1,reported
+bds_employer_firms,1984,Nebraska,31,33374,1,reported
+bds_employer_firms,1985,Nebraska,31,33016,1,reported
+bds_employer_firms,1986,Nebraska,31,32610,1,reported
+bds_employer_firms,1987,Nebraska,31,32521,1,reported
+bds_employer_firms,1988,Nebraska,31,32932,1,reported
+bds_employer_firms,1989,Nebraska,31,33259,1,reported
+bds_employer_firms,1990,Nebraska,31,33607,1,reported
+bds_employer_firms,1991,Nebraska,31,33621,1,reported
+bds_employer_firms,1992,Nebraska,31,33927,1,reported
+bds_employer_firms,1993,Nebraska,31,34386,1,reported
+bds_employer_firms,1994,Nebraska,31,34931,1,reported
+bds_employer_firms,1995,Nebraska,31,35344,1,reported
+bds_employer_firms,1996,Nebraska,31,35465,1,reported
+bds_employer_firms,1997,Nebraska,31,35763,1,reported
+bds_employer_firms,1998,Nebraska,31,36095,1,reported
+bds_employer_firms,1999,Nebraska,31,36242,1,reported
+bds_employer_firms,2000,Nebraska,31,36469,1,reported
+bds_employer_firms,2001,Nebraska,31,36530,1,reported
+bds_employer_firms,2002,Nebraska,31,36595,1,reported
+bds_employer_firms,2003,Nebraska,31,36950,1,reported
+bds_employer_firms,2004,Nebraska,31,37311,1,reported
+bds_employer_firms,2005,Nebraska,31,37612,1,reported
+bds_employer_firms,2006,Nebraska,31,37789,1,reported
+bds_employer_firms,2007,Nebraska,31,37829,1,reported
+bds_employer_firms,2008,Nebraska,31,37624,1,reported
+bds_employer_firms,2009,Nebraska,31,37347,1,reported
+bds_employer_firms,2010,Nebraska,31,37311,1,reported
+bds_employer_firms,2011,Nebraska,31,37074,1,reported
+bds_employer_firms,2012,Nebraska,31,37382,1,reported
+bds_employer_firms,2013,Nebraska,31,37333,1,reported
+bds_employer_firms,2014,Nebraska,31,37790,1,reported
+bds_employer_firms,2015,Nebraska,31,38089,1,reported
+bds_employer_firms,2016,Nebraska,31,38547,1,reported
+bds_employer_firms,2017,Nebraska,31,38790,1,reported
+bds_employer_firms,2018,Nebraska,31,38710,1,reported
+bds_employer_firms,2019,Nebraska,31,38739,1,reported
+bds_employer_firms,2020,Nebraska,31,38700,1,reported
+bds_employer_firms,2021,Nebraska,31,39533,1,reported
+bds_employer_firms,2022,Nebraska,31,39873,1,reported
+bds_employer_firms,2023,Nebraska,31,40134,1,reported
+bds_employer_firms,1978,Nevada,32,14693,1,reported
+bds_employer_firms,1979,Nevada,32,15730,1,reported
+bds_employer_firms,1980,Nevada,32,16361,1,reported
+bds_employer_firms,1981,Nevada,32,16899,1,reported
+bds_employer_firms,1982,Nevada,32,17046,1,reported
+bds_employer_firms,1983,Nevada,32,17311,1,reported
+bds_employer_firms,1984,Nevada,32,18451,1,reported
+bds_employer_firms,1985,Nevada,32,18874,1,reported
+bds_employer_firms,1986,Nevada,32,19371,1,reported
+bds_employer_firms,1987,Nevada,32,20243,1,reported
+bds_employer_firms,1988,Nevada,32,21155,1,reported
+bds_employer_firms,1989,Nevada,32,22339,1,reported
+bds_employer_firms,1990,Nevada,32,23422,1,reported
+bds_employer_firms,1991,Nevada,32,24139,1,reported
+bds_employer_firms,1992,Nevada,32,24470,1,reported
+bds_employer_firms,1993,Nevada,32,25275,1,reported
+bds_employer_firms,1994,Nevada,32,26720,1,reported
+bds_employer_firms,1995,Nevada,32,28181,1,reported
+bds_employer_firms,1996,Nevada,32,29096,1,reported
+bds_employer_firms,1997,Nevada,32,30552,1,reported
+bds_employer_firms,1998,Nevada,32,32037,1,reported
+bds_employer_firms,1999,Nevada,32,33293,1,reported
+bds_employer_firms,2000,Nevada,32,34260,1,reported
+bds_employer_firms,2001,Nevada,32,34937,1,reported
+bds_employer_firms,2002,Nevada,32,35544,1,reported
+bds_employer_firms,2003,Nevada,32,37047,1,reported
+bds_employer_firms,2004,Nevada,32,38714,1,reported
+bds_employer_firms,2005,Nevada,32,40332,1,reported
+bds_employer_firms,2006,Nevada,32,42517,1,reported
+bds_employer_firms,2007,Nevada,32,43621,1,reported
+bds_employer_firms,2008,Nevada,32,43254,1,reported
+bds_employer_firms,2009,Nevada,32,41687,1,reported
+bds_employer_firms,2010,Nevada,32,40652,1,reported
+bds_employer_firms,2011,Nevada,32,40467,1,reported
+bds_employer_firms,2012,Nevada,32,40941,1,reported
+bds_employer_firms,2013,Nevada,32,41468,1,reported
+bds_employer_firms,2014,Nevada,32,42492,1,reported
+bds_employer_firms,2015,Nevada,32,43591,1,reported
+bds_employer_firms,2016,Nevada,32,44730,1,reported
+bds_employer_firms,2017,Nevada,32,45352,1,reported
+bds_employer_firms,2018,Nevada,32,46563,1,reported
+bds_employer_firms,2019,Nevada,32,47421,1,reported
+bds_employer_firms,2020,Nevada,32,48276,1,reported
+bds_employer_firms,2021,Nevada,32,50104,1,reported
+bds_employer_firms,2022,Nevada,32,52610,1,reported
+bds_employer_firms,2023,Nevada,32,53623,1,reported
+bds_employer_firms,1978,New Hampshire,33,17626,1,reported
+bds_employer_firms,1979,New Hampshire,33,18429,1,reported
+bds_employer_firms,1980,New Hampshire,33,18525,1,reported
+bds_employer_firms,1981,New Hampshire,33,18762,1,reported
+bds_employer_firms,1982,New Hampshire,33,18770,1,reported
+bds_employer_firms,1983,New Hampshire,33,19394,1,reported
+bds_employer_firms,1984,New Hampshire,33,20967,1,reported
+bds_employer_firms,1985,New Hampshire,33,22277,1,reported
+bds_employer_firms,1986,New Hampshire,33,24014,1,reported
+bds_employer_firms,1987,New Hampshire,33,25689,1,reported
+bds_employer_firms,1988,New Hampshire,33,26844,1,reported
+bds_employer_firms,1989,New Hampshire,33,27145,1,reported
+bds_employer_firms,1990,New Hampshire,33,26181,1,reported
+bds_employer_firms,1991,New Hampshire,33,24945,1,reported
+bds_employer_firms,1992,New Hampshire,33,24632,1,reported
+bds_employer_firms,1993,New Hampshire,33,24918,1,reported
+bds_employer_firms,1994,New Hampshire,33,25509,1,reported
+bds_employer_firms,1995,New Hampshire,33,26362,1,reported
+bds_employer_firms,1996,New Hampshire,33,26935,1,reported
+bds_employer_firms,1997,New Hampshire,33,27429,1,reported
+bds_employer_firms,1998,New Hampshire,33,28069,1,reported
+bds_employer_firms,1999,New Hampshire,33,28383,1,reported
+bds_employer_firms,2000,New Hampshire,33,28524,1,reported
+bds_employer_firms,2001,New Hampshire,33,28597,1,reported
+bds_employer_firms,2002,New Hampshire,33,28458,1,reported
+bds_employer_firms,2003,New Hampshire,33,28606,1,reported
+bds_employer_firms,2004,New Hampshire,33,29118,1,reported
+bds_employer_firms,2005,New Hampshire,33,29405,1,reported
+bds_employer_firms,2006,New Hampshire,33,29620,1,reported
+bds_employer_firms,2007,New Hampshire,33,29471,1,reported
+bds_employer_firms,2008,New Hampshire,33,28970,1,reported
+bds_employer_firms,2009,New Hampshire,33,28027,1,reported
+bds_employer_firms,2010,New Hampshire,33,27747,1,reported
+bds_employer_firms,2011,New Hampshire,33,27392,1,reported
+bds_employer_firms,2012,New Hampshire,33,27508,1,reported
+bds_employer_firms,2013,New Hampshire,33,27419,1,reported
+bds_employer_firms,2014,New Hampshire,33,27350,1,reported
+bds_employer_firms,2015,New Hampshire,33,27350,1,reported
+bds_employer_firms,2016,New Hampshire,33,27713,1,reported
+bds_employer_firms,2017,New Hampshire,33,27586,1,reported
+bds_employer_firms,2018,New Hampshire,33,27692,1,reported
+bds_employer_firms,2019,New Hampshire,33,27927,1,reported
+bds_employer_firms,2020,New Hampshire,33,27860,1,reported
+bds_employer_firms,2021,New Hampshire,33,27883,1,reported
+bds_employer_firms,2022,New Hampshire,33,28548,1,reported
+bds_employer_firms,2023,New Hampshire,33,28617,1,reported
+bds_employer_firms,1978,New Jersey,34,129443,1,reported
+bds_employer_firms,1979,New Jersey,34,134106,1,reported
+bds_employer_firms,1980,New Jersey,34,136249,1,reported
+bds_employer_firms,1981,New Jersey,34,136904,1,reported
+bds_employer_firms,1982,New Jersey,34,136674,1,reported
+bds_employer_firms,1983,New Jersey,34,140132,1,reported
+bds_employer_firms,1984,New Jersey,34,144970,1,reported
+bds_employer_firms,1985,New Jersey,34,149041,1,reported
+bds_employer_firms,1986,New Jersey,34,153536,1,reported
+bds_employer_firms,1987,New Jersey,34,158334,1,reported
+bds_employer_firms,1988,New Jersey,34,162771,1,reported
+bds_employer_firms,1989,New Jersey,34,164968,1,reported
+bds_employer_firms,1990,New Jersey,34,165007,1,reported
+bds_employer_firms,1991,New Jersey,34,160722,1,reported
+bds_employer_firms,1992,New Jersey,34,158964,1,reported
+bds_employer_firms,1993,New Jersey,34,161567,1,reported
+bds_employer_firms,1994,New Jersey,34,163321,1,reported
+bds_employer_firms,1995,New Jersey,34,167685,1,reported
+bds_employer_firms,1996,New Jersey,34,169043,1,reported
+bds_employer_firms,1997,New Jersey,34,171554,1,reported
+bds_employer_firms,1998,New Jersey,34,174670,1,reported
+bds_employer_firms,1999,New Jersey,34,175457,1,reported
+bds_employer_firms,2000,New Jersey,34,175886,1,reported
+bds_employer_firms,2001,New Jersey,34,176775,1,reported
+bds_employer_firms,2002,New Jersey,34,176366,1,reported
+bds_employer_firms,2003,New Jersey,34,177000,1,reported
+bds_employer_firms,2004,New Jersey,34,179444,1,reported
+bds_employer_firms,2005,New Jersey,34,181234,1,reported
+bds_employer_firms,2006,New Jersey,34,183888,1,reported
+bds_employer_firms,2007,New Jersey,34,183338,1,reported
+bds_employer_firms,2008,New Jersey,34,180027,1,reported
+bds_employer_firms,2009,New Jersey,34,173544,1,reported
+bds_employer_firms,2010,New Jersey,34,170231,1,reported
+bds_employer_firms,2011,New Jersey,34,169039,1,reported
+bds_employer_firms,2012,New Jersey,34,170862,1,reported
+bds_employer_firms,2013,New Jersey,34,171131,1,reported
+bds_employer_firms,2014,New Jersey,34,171070,1,reported
+bds_employer_firms,2015,New Jersey,34,170445,1,reported
+bds_employer_firms,2016,New Jersey,34,171728,1,reported
+bds_employer_firms,2017,New Jersey,34,171470,1,reported
+bds_employer_firms,2018,New Jersey,34,171446,1,reported
+bds_employer_firms,2019,New Jersey,34,172394,1,reported
+bds_employer_firms,2020,New Jersey,34,171064,1,reported
+bds_employer_firms,2021,New Jersey,34,168318,1,reported
+bds_employer_firms,2022,New Jersey,34,173772,1,reported
+bds_employer_firms,2023,New Jersey,34,175347,1,reported
+bds_employer_firms,1978,New Mexico,35,22404,1,reported
+bds_employer_firms,1979,New Mexico,35,23064,1,reported
+bds_employer_firms,1980,New Mexico,35,23254,1,reported
+bds_employer_firms,1981,New Mexico,35,23485,1,reported
+bds_employer_firms,1982,New Mexico,35,23585,1,reported
+bds_employer_firms,1983,New Mexico,35,24557,1,reported
+bds_employer_firms,1984,New Mexico,35,25750,1,reported
+bds_employer_firms,1985,New Mexico,35,26033,1,reported
+bds_employer_firms,1986,New Mexico,35,26333,1,reported
+bds_employer_firms,1987,New Mexico,35,26346,1,reported
+bds_employer_firms,1988,New Mexico,35,26510,1,reported
+bds_employer_firms,1989,New Mexico,35,26831,1,reported
+bds_employer_firms,1990,New Mexico,35,27446,1,reported
+bds_employer_firms,1991,New Mexico,35,27687,1,reported
+bds_employer_firms,1992,New Mexico,35,27906,1,reported
+bds_employer_firms,1993,New Mexico,35,28849,1,reported
+bds_employer_firms,1994,New Mexico,35,29765,1,reported
+bds_employer_firms,1995,New Mexico,35,30571,1,reported
+bds_employer_firms,1996,New Mexico,35,30952,1,reported
+bds_employer_firms,1997,New Mexico,35,31067,1,reported
+bds_employer_firms,1998,New Mexico,35,31454,1,reported
+bds_employer_firms,1999,New Mexico,35,31335,1,reported
+bds_employer_firms,2000,New Mexico,35,31144,1,reported
+bds_employer_firms,2001,New Mexico,35,31119,1,reported
+bds_employer_firms,2002,New Mexico,35,31273,1,reported
+bds_employer_firms,2003,New Mexico,35,31707,1,reported
+bds_employer_firms,2004,New Mexico,35,32264,1,reported
+bds_employer_firms,2005,New Mexico,35,32736,1,reported
+bds_employer_firms,2006,New Mexico,35,33533,1,reported
+bds_employer_firms,2007,New Mexico,35,33941,1,reported
+bds_employer_firms,2008,New Mexico,35,33705,1,reported
+bds_employer_firms,2009,New Mexico,35,32844,1,reported
+bds_employer_firms,2010,New Mexico,35,31970,1,reported
+bds_employer_firms,2011,New Mexico,35,31634,1,reported
+bds_employer_firms,2012,New Mexico,35,31616,1,reported
+bds_employer_firms,2013,New Mexico,35,31461,1,reported
+bds_employer_firms,2014,New Mexico,35,31290,1,reported
+bds_employer_firms,2015,New Mexico,35,31150,1,reported
+bds_employer_firms,2016,New Mexico,35,31023,1,reported
+bds_employer_firms,2017,New Mexico,35,30944,1,reported
+bds_employer_firms,2018,New Mexico,35,30878,1,reported
+bds_employer_firms,2019,New Mexico,35,31046,1,reported
+bds_employer_firms,2020,New Mexico,35,30791,1,reported
+bds_employer_firms,2021,New Mexico,35,30460,1,reported
+bds_employer_firms,2022,New Mexico,35,31159,1,reported
+bds_employer_firms,2023,New Mexico,35,31579,1,reported
+bds_employer_firms,1978,New York,36,313829,1,reported
+bds_employer_firms,1979,New York,36,318651,1,reported
+bds_employer_firms,1980,New York,36,319242,1,reported
+bds_employer_firms,1981,New York,36,319817,1,reported
+bds_employer_firms,1982,New York,36,317011,1,reported
+bds_employer_firms,1983,New York,36,324036,1,reported
+bds_employer_firms,1984,New York,36,330819,1,reported
+bds_employer_firms,1985,New York,36,336697,1,reported
+bds_employer_firms,1986,New York,36,342545,1,reported
+bds_employer_firms,1987,New York,36,346958,1,reported
+bds_employer_firms,1988,New York,36,352610,1,reported
+bds_employer_firms,1989,New York,36,356828,1,reported
+bds_employer_firms,1990,New York,36,356311,1,reported
+bds_employer_firms,1991,New York,36,349469,1,reported
+bds_employer_firms,1992,New York,36,343831,1,reported
+bds_employer_firms,1993,New York,36,344725,1,reported
+bds_employer_firms,1994,New York,36,345065,1,reported
+bds_employer_firms,1995,New York,36,349729,1,reported
+bds_employer_firms,1996,New York,36,350750,1,reported
+bds_employer_firms,1997,New York,36,354014,1,reported
+bds_employer_firms,1998,New York,36,360104,1,reported
+bds_employer_firms,1999,New York,36,361919,1,reported
+bds_employer_firms,2000,New York,36,364323,1,reported
+bds_employer_firms,2001,New York,36,366559,1,reported
+bds_employer_firms,2002,New York,36,367053,1,reported
+bds_employer_firms,2003,New York,36,372011,1,reported
+bds_employer_firms,2004,New York,36,377046,1,reported
+bds_employer_firms,2005,New York,36,381550,1,reported
+bds_employer_firms,2006,New York,36,385289,1,reported
+bds_employer_firms,2007,New York,36,386607,1,reported
+bds_employer_firms,2008,New York,36,386786,1,reported
+bds_employer_firms,2009,New York,36,383246,1,reported
+bds_employer_firms,2010,New York,36,384077,1,reported
+bds_employer_firms,2011,New York,36,386187,1,reported
+bds_employer_firms,2012,New York,36,392118,1,reported
+bds_employer_firms,2013,New York,36,394909,1,reported
+bds_employer_firms,2014,New York,36,397272,1,reported
+bds_employer_firms,2015,New York,36,398948,1,reported
+bds_employer_firms,2016,New York,36,403160,1,reported
+bds_employer_firms,2017,New York,36,403544,1,reported
+bds_employer_firms,2018,New York,36,403743,1,reported
+bds_employer_firms,2019,New York,36,404870,1,reported
+bds_employer_firms,2020,New York,36,397641,1,reported
+bds_employer_firms,2021,New York,36,385880,1,reported
+bds_employer_firms,2022,New York,36,398971,1,reported
+bds_employer_firms,2023,New York,36,402077,1,reported
+bds_employer_firms,1978,North Carolina,37,88862,1,reported
+bds_employer_firms,1979,North Carolina,37,92374,1,reported
+bds_employer_firms,1980,North Carolina,37,92914,1,reported
+bds_employer_firms,1981,North Carolina,37,93170,1,reported
+bds_employer_firms,1982,North Carolina,37,92092,1,reported
+bds_employer_firms,1983,North Carolina,37,95056,1,reported
+bds_employer_firms,1984,North Carolina,37,101694,1,reported
+bds_employer_firms,1985,North Carolina,37,105338,1,reported
+bds_employer_firms,1986,North Carolina,37,109100,1,reported
+bds_employer_firms,1987,North Carolina,37,111871,1,reported
+bds_employer_firms,1988,North Carolina,37,115456,1,reported
+bds_employer_firms,1989,North Carolina,37,118684,1,reported
+bds_employer_firms,1990,North Carolina,37,121691,1,reported
+bds_employer_firms,1991,North Carolina,37,120586,1,reported
+bds_employer_firms,1992,North Carolina,37,120939,1,reported
+bds_employer_firms,1993,North Carolina,37,123565,1,reported
+bds_employer_firms,1994,North Carolina,37,127086,1,reported
+bds_employer_firms,1995,North Carolina,37,131563,1,reported
+bds_employer_firms,1996,North Carolina,37,134507,1,reported
+bds_employer_firms,1997,North Carolina,37,138432,1,reported
+bds_employer_firms,1998,North Carolina,37,141587,1,reported
+bds_employer_firms,1999,North Carolina,37,143872,1,reported
+bds_employer_firms,2000,North Carolina,37,144609,1,reported
+bds_employer_firms,2001,North Carolina,37,145560,1,reported
+bds_employer_firms,2002,North Carolina,37,145758,1,reported
+bds_employer_firms,2003,North Carolina,37,147003,1,reported
+bds_employer_firms,2004,North Carolina,37,150189,1,reported
+bds_employer_firms,2005,North Carolina,37,153350,1,reported
+bds_employer_firms,2006,North Carolina,37,157059,1,reported
+bds_employer_firms,2007,North Carolina,37,159658,1,reported
+bds_employer_firms,2008,North Carolina,37,158706,1,reported
+bds_employer_firms,2009,North Carolina,37,152595,1,reported
+bds_employer_firms,2010,North Carolina,37,150216,1,reported
+bds_employer_firms,2011,North Carolina,37,148754,1,reported
+bds_employer_firms,2012,North Carolina,37,149422,1,reported
+bds_employer_firms,2013,North Carolina,37,149525,1,reported
+bds_employer_firms,2014,North Carolina,37,149938,1,reported
+bds_employer_firms,2015,North Carolina,37,151782,1,reported
+bds_employer_firms,2016,North Carolina,37,154855,1,reported
+bds_employer_firms,2017,North Carolina,37,157390,1,reported
+bds_employer_firms,2018,North Carolina,37,159822,1,reported
+bds_employer_firms,2019,North Carolina,37,162204,1,reported
+bds_employer_firms,2020,North Carolina,37,163706,1,reported
+bds_employer_firms,2021,North Carolina,37,168067,1,reported
+bds_employer_firms,2022,North Carolina,37,173080,1,reported
+bds_employer_firms,2023,North Carolina,37,175992,1,reported
+bds_employer_firms,1978,North Dakota,38,13253,1,reported
+bds_employer_firms,1979,North Dakota,38,13905,1,reported
+bds_employer_firms,1980,North Dakota,38,14029,1,reported
+bds_employer_firms,1981,North Dakota,38,14141,1,reported
+bds_employer_firms,1982,North Dakota,38,14048,1,reported
+bds_employer_firms,1983,North Dakota,38,14252,1,reported
+bds_employer_firms,1984,North Dakota,38,14790,1,reported
+bds_employer_firms,1985,North Dakota,38,14533,1,reported
+bds_employer_firms,1986,North Dakota,38,14419,1,reported
+bds_employer_firms,1987,North Dakota,38,14435,1,reported
+bds_employer_firms,1988,North Dakota,38,14633,1,reported
+bds_employer_firms,1989,North Dakota,38,14707,1,reported
+bds_employer_firms,1990,North Dakota,38,14735,1,reported
+bds_employer_firms,1991,North Dakota,38,14619,1,reported
+bds_employer_firms,1992,North Dakota,38,14602,1,reported
+bds_employer_firms,1993,North Dakota,38,14870,1,reported
+bds_employer_firms,1994,North Dakota,38,15133,1,reported
+bds_employer_firms,1995,North Dakota,38,15377,1,reported
+bds_employer_firms,1996,North Dakota,38,15441,1,reported
+bds_employer_firms,1997,North Dakota,38,15304,1,reported
+bds_employer_firms,1998,North Dakota,38,15439,1,reported
+bds_employer_firms,1999,North Dakota,38,15371,1,reported
+bds_employer_firms,2000,North Dakota,38,15253,1,reported
+bds_employer_firms,2001,North Dakota,38,15173,1,reported
+bds_employer_firms,2002,North Dakota,38,15035,1,reported
+bds_employer_firms,2003,North Dakota,38,15100,1,reported
+bds_employer_firms,2004,North Dakota,38,15370,1,reported
+bds_employer_firms,2005,North Dakota,38,15536,1,reported
+bds_employer_firms,2006,North Dakota,38,15637,1,reported
+bds_employer_firms,2007,North Dakota,38,15776,1,reported
+bds_employer_firms,2008,North Dakota,38,15842,1,reported
+bds_employer_firms,2009,North Dakota,38,15846,1,reported
+bds_employer_firms,2010,North Dakota,38,16046,1,reported
+bds_employer_firms,2011,North Dakota,38,16318,1,reported
+bds_employer_firms,2012,North Dakota,38,16983,1,reported
+bds_employer_firms,2013,North Dakota,38,17345,1,reported
+bds_employer_firms,2014,North Dakota,38,17707,1,reported
+bds_employer_firms,2015,North Dakota,38,17934,1,reported
+bds_employer_firms,2016,North Dakota,38,17724,1,reported
+bds_employer_firms,2017,North Dakota,38,17504,1,reported
+bds_employer_firms,2018,North Dakota,38,17411,1,reported
+bds_employer_firms,2019,North Dakota,38,17526,1,reported
+bds_employer_firms,2020,North Dakota,38,17505,1,reported
+bds_employer_firms,2021,North Dakota,38,17594,1,reported
+bds_employer_firms,2022,North Dakota,38,17717,1,reported
+bds_employer_firms,2023,North Dakota,38,17941,1,reported
+bds_employer_firms,1978,Ohio,39,155785,1,reported
+bds_employer_firms,1979,Ohio,39,159909,1,reported
+bds_employer_firms,1980,Ohio,39,159944,1,reported
+bds_employer_firms,1981,Ohio,39,159115,1,reported
+bds_employer_firms,1982,Ohio,39,156355,1,reported
+bds_employer_firms,1983,Ohio,39,158071,1,reported
+bds_employer_firms,1984,Ohio,39,163290,1,reported
+bds_employer_firms,1985,Ohio,39,164302,1,reported
+bds_employer_firms,1986,Ohio,39,167003,1,reported
+bds_employer_firms,1987,Ohio,39,169812,1,reported
+bds_employer_firms,1988,Ohio,39,173355,1,reported
+bds_employer_firms,1989,Ohio,39,176448,1,reported
+bds_employer_firms,1990,Ohio,39,178212,1,reported
+bds_employer_firms,1991,Ohio,39,177504,1,reported
+bds_employer_firms,1992,Ohio,39,177200,1,reported
+bds_employer_firms,1993,Ohio,39,180253,1,reported
+bds_employer_firms,1994,Ohio,39,183292,1,reported
+bds_employer_firms,1995,Ohio,39,187015,1,reported
+bds_employer_firms,1996,Ohio,39,187600,1,reported
+bds_employer_firms,1997,Ohio,39,188460,1,reported
+bds_employer_firms,1998,Ohio,39,190329,1,reported
+bds_employer_firms,1999,Ohio,39,190040,1,reported
+bds_employer_firms,2000,Ohio,39,189597,1,reported
+bds_employer_firms,2001,Ohio,39,187923,1,reported
+bds_employer_firms,2002,Ohio,39,186693,1,reported
+bds_employer_firms,2003,Ohio,39,186493,1,reported
+bds_employer_firms,2004,Ohio,39,187034,1,reported
+bds_employer_firms,2005,Ohio,39,186643,1,reported
+bds_employer_firms,2006,Ohio,39,186141,1,reported
+bds_employer_firms,2007,Ohio,39,183664,1,reported
+bds_employer_firms,2008,Ohio,39,179410,1,reported
+bds_employer_firms,2009,Ohio,39,173901,1,reported
+bds_employer_firms,2010,Ohio,39,170202,1,reported
+bds_employer_firms,2011,Ohio,39,168602,1,reported
+bds_employer_firms,2012,Ohio,39,168665,1,reported
+bds_employer_firms,2013,Ohio,39,167458,1,reported
+bds_employer_firms,2014,Ohio,39,166713,1,reported
+bds_employer_firms,2015,Ohio,39,166588,1,reported
+bds_employer_firms,2016,Ohio,39,166653,1,reported
+bds_employer_firms,2017,Ohio,39,165455,1,reported
+bds_employer_firms,2018,Ohio,39,164861,1,reported
+bds_employer_firms,2019,Ohio,39,164973,1,reported
+bds_employer_firms,2020,Ohio,39,163514,1,reported
+bds_employer_firms,2021,Ohio,39,165071,1,reported
+bds_employer_firms,2022,Ohio,39,167160,1,reported
+bds_employer_firms,2023,Ohio,39,167526,1,reported
+bds_employer_firms,1978,Oklahoma,40,52011,1,reported
+bds_employer_firms,1979,Oklahoma,40,53946,1,reported
+bds_employer_firms,1980,Oklahoma,40,54901,1,reported
+bds_employer_firms,1981,Oklahoma,40,56360,1,reported
+bds_employer_firms,1982,Oklahoma,40,57826,1,reported
+bds_employer_firms,1983,Oklahoma,40,58934,1,reported
+bds_employer_firms,1984,Oklahoma,40,60619,1,reported
+bds_employer_firms,1985,Oklahoma,40,59783,1,reported
+bds_employer_firms,1986,Oklahoma,40,58192,1,reported
+bds_employer_firms,1987,Oklahoma,40,56062,1,reported
+bds_employer_firms,1988,Oklahoma,40,55486,1,reported
+bds_employer_firms,1989,Oklahoma,40,55596,1,reported
+bds_employer_firms,1990,Oklahoma,40,56252,1,reported
+bds_employer_firms,1991,Oklahoma,40,56717,1,reported
+bds_employer_firms,1992,Oklahoma,40,57014,1,reported
+bds_employer_firms,1993,Oklahoma,40,58433,1,reported
+bds_employer_firms,1994,Oklahoma,40,59627,1,reported
+bds_employer_firms,1995,Oklahoma,40,60628,1,reported
+bds_employer_firms,1996,Oklahoma,40,61084,1,reported
+bds_employer_firms,1997,Oklahoma,40,61612,1,reported
+bds_employer_firms,1998,Oklahoma,40,62369,1,reported
+bds_employer_firms,1999,Oklahoma,40,62222,1,reported
+bds_employer_firms,2000,Oklahoma,40,61961,1,reported
+bds_employer_firms,2001,Oklahoma,40,61749,1,reported
+bds_employer_firms,2002,Oklahoma,40,62304,1,reported
+bds_employer_firms,2003,Oklahoma,40,62700,1,reported
+bds_employer_firms,2004,Oklahoma,40,63591,1,reported
+bds_employer_firms,2005,Oklahoma,40,64314,1,reported
+bds_employer_firms,2006,Oklahoma,40,65182,1,reported
+bds_employer_firms,2007,Oklahoma,40,65752,1,reported
+bds_employer_firms,2008,Oklahoma,40,65924,1,reported
+bds_employer_firms,2009,Oklahoma,40,65657,1,reported
+bds_employer_firms,2010,Oklahoma,40,64910,1,reported
+bds_employer_firms,2011,Oklahoma,40,64644,1,reported
+bds_employer_firms,2012,Oklahoma,40,65155,1,reported
+bds_employer_firms,2013,Oklahoma,40,65520,1,reported
+bds_employer_firms,2014,Oklahoma,40,65871,1,reported
+bds_employer_firms,2015,Oklahoma,40,65933,1,reported
+bds_employer_firms,2016,Oklahoma,40,65600,1,reported
+bds_employer_firms,2017,Oklahoma,40,65408,1,reported
+bds_employer_firms,2018,Oklahoma,40,65459,1,reported
+bds_employer_firms,2019,Oklahoma,40,65827,1,reported
+bds_employer_firms,2020,Oklahoma,40,65331,1,reported
+bds_employer_firms,2021,Oklahoma,40,65996,1,reported
+bds_employer_firms,2022,Oklahoma,40,66480,1,reported
+bds_employer_firms,2023,Oklahoma,40,66967,1,reported
+bds_employer_firms,1978,Oregon,41,50134,1,reported
+bds_employer_firms,1979,Oregon,41,52455,1,reported
+bds_employer_firms,1980,Oregon,41,53427,1,reported
+bds_employer_firms,1981,Oregon,41,53563,1,reported
+bds_employer_firms,1982,Oregon,41,51531,1,reported
+bds_employer_firms,1983,Oregon,41,51716,1,reported
+bds_employer_firms,1984,Oregon,41,54383,1,reported
+bds_employer_firms,1985,Oregon,41,54968,1,reported
+bds_employer_firms,1986,Oregon,41,56404,1,reported
+bds_employer_firms,1987,Oregon,41,57416,1,reported
+bds_employer_firms,1988,Oregon,41,58555,1,reported
+bds_employer_firms,1989,Oregon,41,60098,1,reported
+bds_employer_firms,1990,Oregon,41,61249,1,reported
+bds_employer_firms,1991,Oregon,41,61682,1,reported
+bds_employer_firms,1992,Oregon,41,62712,1,reported
+bds_employer_firms,1993,Oregon,41,64386,1,reported
+bds_employer_firms,1994,Oregon,41,67228,1,reported
+bds_employer_firms,1995,Oregon,41,69315,1,reported
+bds_employer_firms,1996,Oregon,41,70660,1,reported
+bds_employer_firms,1997,Oregon,41,71792,1,reported
+bds_employer_firms,1998,Oregon,41,72997,1,reported
+bds_employer_firms,1999,Oregon,41,73447,1,reported
+bds_employer_firms,2000,Oregon,41,73635,1,reported
+bds_employer_firms,2001,Oregon,41,73798,1,reported
+bds_employer_firms,2002,Oregon,41,73514,1,reported
+bds_employer_firms,2003,Oregon,41,74880,1,reported
+bds_employer_firms,2004,Oregon,41,76341,1,reported
+bds_employer_firms,2005,Oregon,41,78683,1,reported
+bds_employer_firms,2006,Oregon,41,81112,1,reported
+bds_employer_firms,2007,Oregon,41,82635,1,reported
+bds_employer_firms,2008,Oregon,41,82098,1,reported
+bds_employer_firms,2009,Oregon,41,78654,1,reported
+bds_employer_firms,2010,Oregon,41,77433,1,reported
+bds_employer_firms,2011,Oregon,41,77041,1,reported
+bds_employer_firms,2012,Oregon,41,77544,1,reported
+bds_employer_firms,2013,Oregon,41,78342,1,reported
+bds_employer_firms,2014,Oregon,41,79364,1,reported
+bds_employer_firms,2015,Oregon,41,80950,1,reported
+bds_employer_firms,2016,Oregon,41,82660,1,reported
+bds_employer_firms,2017,Oregon,41,83732,1,reported
+bds_employer_firms,2018,Oregon,41,85154,1,reported
+bds_employer_firms,2019,Oregon,41,85701,1,reported
+bds_employer_firms,2020,Oregon,41,85853,1,reported
+bds_employer_firms,2021,Oregon,41,85959,1,reported
+bds_employer_firms,2022,Oregon,41,88251,1,reported
+bds_employer_firms,2023,Oregon,41,88326,1,reported
+bds_employer_firms,1978,Pennsylvania,42,177755,1,reported
+bds_employer_firms,1979,Pennsylvania,42,182569,1,reported
+bds_employer_firms,1980,Pennsylvania,42,181884,1,reported
+bds_employer_firms,1981,Pennsylvania,42,179335,1,reported
+bds_employer_firms,1982,Pennsylvania,42,176891,1,reported
+bds_employer_firms,1983,Pennsylvania,42,180159,1,reported
+bds_employer_firms,1984,Pennsylvania,42,184526,1,reported
+bds_employer_firms,1985,Pennsylvania,42,186153,1,reported
+bds_employer_firms,1986,Pennsylvania,42,191670,1,reported
+bds_employer_firms,1987,Pennsylvania,42,196202,1,reported
+bds_employer_firms,1988,Pennsylvania,42,201481,1,reported
+bds_employer_firms,1989,Pennsylvania,42,205979,1,reported
+bds_employer_firms,1990,Pennsylvania,42,209270,1,reported
+bds_employer_firms,1991,Pennsylvania,42,207581,1,reported
+bds_employer_firms,1992,Pennsylvania,42,205455,1,reported
+bds_employer_firms,1993,Pennsylvania,42,206067,1,reported
+bds_employer_firms,1994,Pennsylvania,42,205834,1,reported
+bds_employer_firms,1995,Pennsylvania,42,208953,1,reported
+bds_employer_firms,1996,Pennsylvania,42,208543,1,reported
+bds_employer_firms,1997,Pennsylvania,42,209888,1,reported
+bds_employer_firms,1998,Pennsylvania,42,212227,1,reported
+bds_employer_firms,1999,Pennsylvania,42,212310,1,reported
+bds_employer_firms,2000,Pennsylvania,42,212797,1,reported
+bds_employer_firms,2001,Pennsylvania,42,212314,1,reported
+bds_employer_firms,2002,Pennsylvania,42,211987,1,reported
+bds_employer_firms,2003,Pennsylvania,42,212696,1,reported
+bds_employer_firms,2004,Pennsylvania,42,215154,1,reported
+bds_employer_firms,2005,Pennsylvania,42,216403,1,reported
+bds_employer_firms,2006,Pennsylvania,42,216624,1,reported
+bds_employer_firms,2007,Pennsylvania,42,215984,1,reported
+bds_employer_firms,2008,Pennsylvania,42,214002,1,reported
+bds_employer_firms,2009,Pennsylvania,42,210997,1,reported
+bds_employer_firms,2010,Pennsylvania,42,208070,1,reported
+bds_employer_firms,2011,Pennsylvania,42,207346,1,reported
+bds_employer_firms,2012,Pennsylvania,42,208231,1,reported
+bds_employer_firms,2013,Pennsylvania,42,207558,1,reported
+bds_employer_firms,2014,Pennsylvania,42,207123,1,reported
+bds_employer_firms,2015,Pennsylvania,42,206903,1,reported
+bds_employer_firms,2016,Pennsylvania,42,208189,1,reported
+bds_employer_firms,2017,Pennsylvania,42,207435,1,reported
+bds_employer_firms,2018,Pennsylvania,42,207343,1,reported
+bds_employer_firms,2019,Pennsylvania,42,208529,1,reported
+bds_employer_firms,2020,Pennsylvania,42,207745,1,reported
+bds_employer_firms,2021,Pennsylvania,42,205854,1,reported
+bds_employer_firms,2022,Pennsylvania,42,210907,1,reported
+bds_employer_firms,2023,Pennsylvania,42,211009,1,reported
+bds_employer_firms,1978,Rhode Island,44,18114,1,reported
+bds_employer_firms,1979,Rhode Island,44,18711,1,reported
+bds_employer_firms,1980,Rhode Island,44,18766,1,reported
+bds_employer_firms,1981,Rhode Island,44,18750,1,reported
+bds_employer_firms,1982,Rhode Island,44,18480,1,reported
+bds_employer_firms,1983,Rhode Island,44,18597,1,reported
+bds_employer_firms,1984,Rhode Island,44,19329,1,reported
+bds_employer_firms,1985,Rhode Island,44,19715,1,reported
+bds_employer_firms,1986,Rhode Island,44,20439,1,reported
+bds_employer_firms,1987,Rhode Island,44,21227,1,reported
+bds_employer_firms,1988,Rhode Island,44,21961,1,reported
+bds_employer_firms,1989,Rhode Island,44,22392,1,reported
+bds_employer_firms,1990,Rhode Island,44,22153,1,reported
+bds_employer_firms,1991,Rhode Island,44,21255,1,reported
+bds_employer_firms,1992,Rhode Island,44,20790,1,reported
+bds_employer_firms,1993,Rhode Island,44,21167,1,reported
+bds_employer_firms,1994,Rhode Island,44,21486,1,reported
+bds_employer_firms,1995,Rhode Island,44,21690,1,reported
+bds_employer_firms,1996,Rhode Island,44,21772,1,reported
+bds_employer_firms,1997,Rhode Island,44,22005,1,reported
+bds_employer_firms,1998,Rhode Island,44,22357,1,reported
+bds_employer_firms,1999,Rhode Island,44,22255,1,reported
+bds_employer_firms,2000,Rhode Island,44,22353,1,reported
+bds_employer_firms,2001,Rhode Island,44,22309,1,reported
+bds_employer_firms,2002,Rhode Island,44,22220,1,reported
+bds_employer_firms,2003,Rhode Island,44,22490,1,reported
+bds_employer_firms,2004,Rhode Island,44,23092,1,reported
+bds_employer_firms,2005,Rhode Island,44,23216,1,reported
+bds_employer_firms,2006,Rhode Island,44,23528,1,reported
+bds_employer_firms,2007,Rhode Island,44,23299,1,reported
+bds_employer_firms,2008,Rhode Island,44,22799,1,reported
+bds_employer_firms,2009,Rhode Island,44,21812,1,reported
+bds_employer_firms,2010,Rhode Island,44,21412,1,reported
+bds_employer_firms,2011,Rhode Island,44,21182,1,reported
+bds_employer_firms,2012,Rhode Island,44,21218,1,reported
+bds_employer_firms,2013,Rhode Island,44,21068,1,reported
+bds_employer_firms,2014,Rhode Island,44,20980,1,reported
+bds_employer_firms,2015,Rhode Island,44,21182,1,reported
+bds_employer_firms,2016,Rhode Island,44,21516,1,reported
+bds_employer_firms,2017,Rhode Island,44,21552,1,reported
+bds_employer_firms,2018,Rhode Island,44,21512,1,reported
+bds_employer_firms,2019,Rhode Island,44,21647,1,reported
+bds_employer_firms,2020,Rhode Island,44,21607,1,reported
+bds_employer_firms,2021,Rhode Island,44,21364,1,reported
+bds_employer_firms,2022,Rhode Island,44,22141,1,reported
+bds_employer_firms,2023,Rhode Island,44,22225,1,reported
+bds_employer_firms,1978,South Carolina,45,44597,1,reported
+bds_employer_firms,1979,South Carolina,45,45816,1,reported
+bds_employer_firms,1980,South Carolina,45,46271,1,reported
+bds_employer_firms,1981,South Carolina,45,46565,1,reported
+bds_employer_firms,1982,South Carolina,45,45731,1,reported
+bds_employer_firms,1983,South Carolina,45,47055,1,reported
+bds_employer_firms,1984,South Carolina,45,50193,1,reported
+bds_employer_firms,1985,South Carolina,45,51749,1,reported
+bds_employer_firms,1986,South Carolina,45,53456,1,reported
+bds_employer_firms,1987,South Carolina,45,54938,1,reported
+bds_employer_firms,1988,South Carolina,45,56654,1,reported
+bds_employer_firms,1989,South Carolina,45,57990,1,reported
+bds_employer_firms,1990,South Carolina,45,59397,1,reported
+bds_employer_firms,1991,South Carolina,45,59463,1,reported
+bds_employer_firms,1992,South Carolina,45,59670,1,reported
+bds_employer_firms,1993,South Carolina,45,61037,1,reported
+bds_employer_firms,1994,South Carolina,45,62385,1,reported
+bds_employer_firms,1995,South Carolina,45,64169,1,reported
+bds_employer_firms,1996,South Carolina,45,65311,1,reported
+bds_employer_firms,1997,South Carolina,45,66710,1,reported
+bds_employer_firms,1998,South Carolina,45,68250,1,reported
+bds_employer_firms,1999,South Carolina,45,69461,1,reported
+bds_employer_firms,2000,South Carolina,45,69787,1,reported
+bds_employer_firms,2001,South Carolina,45,69644,1,reported
+bds_employer_firms,2002,South Carolina,45,70000,1,reported
+bds_employer_firms,2003,South Carolina,45,71019,1,reported
+bds_employer_firms,2004,South Carolina,45,72456,1,reported
+bds_employer_firms,2005,South Carolina,45,74021,1,reported
+bds_employer_firms,2006,South Carolina,45,75739,1,reported
+bds_employer_firms,2007,South Carolina,45,76696,1,reported
+bds_employer_firms,2008,South Carolina,45,75833,1,reported
+bds_employer_firms,2009,South Carolina,45,73040,1,reported
+bds_employer_firms,2010,South Carolina,45,71503,1,reported
+bds_employer_firms,2011,South Carolina,45,70386,1,reported
+bds_employer_firms,2012,South Carolina,45,70481,1,reported
+bds_employer_firms,2013,South Carolina,45,70682,1,reported
+bds_employer_firms,2014,South Carolina,45,70999,1,reported
+bds_employer_firms,2015,South Carolina,45,71951,1,reported
+bds_employer_firms,2016,South Carolina,45,73329,1,reported
+bds_employer_firms,2017,South Carolina,45,74383,1,reported
+bds_employer_firms,2018,South Carolina,45,75658,1,reported
+bds_employer_firms,2019,South Carolina,45,76776,1,reported
+bds_employer_firms,2020,South Carolina,45,77253,1,reported
+bds_employer_firms,2021,South Carolina,45,79716,1,reported
+bds_employer_firms,2022,South Carolina,45,82126,1,reported
+bds_employer_firms,2023,South Carolina,45,83764,1,reported
+bds_employer_firms,1978,South Dakota,46,14270,1,reported
+bds_employer_firms,1979,South Dakota,46,14852,1,reported
+bds_employer_firms,1980,South Dakota,46,14908,1,reported
+bds_employer_firms,1981,South Dakota,46,14685,1,reported
+bds_employer_firms,1982,South Dakota,46,14429,1,reported
+bds_employer_firms,1983,South Dakota,46,14536,1,reported
+bds_employer_firms,1984,South Dakota,46,15083,1,reported
+bds_employer_firms,1985,South Dakota,46,15050,1,reported
+bds_employer_firms,1986,South Dakota,46,15037,1,reported
+bds_employer_firms,1987,South Dakota,46,15140,1,reported
+bds_employer_firms,1988,South Dakota,46,15326,1,reported
+bds_employer_firms,1989,South Dakota,46,15538,1,reported
+bds_employer_firms,1990,South Dakota,46,15945,1,reported
+bds_employer_firms,1991,South Dakota,46,16103,1,reported
+bds_employer_firms,1992,South Dakota,46,16233,1,reported
+bds_employer_firms,1993,South Dakota,46,16600,1,reported
+bds_employer_firms,1994,South Dakota,46,17090,1,reported
+bds_employer_firms,1995,South Dakota,46,17433,1,reported
+bds_employer_firms,1996,South Dakota,46,17580,1,reported
+bds_employer_firms,1997,South Dakota,46,17665,1,reported
+bds_employer_firms,1998,South Dakota,46,17920,1,reported
+bds_employer_firms,1999,South Dakota,46,17972,1,reported
+bds_employer_firms,2000,South Dakota,46,18059,1,reported
+bds_employer_firms,2001,South Dakota,46,18073,1,reported
+bds_employer_firms,2002,South Dakota,46,18303,1,reported
+bds_employer_firms,2003,South Dakota,46,18455,1,reported
+bds_employer_firms,2004,South Dakota,46,18806,1,reported
+bds_employer_firms,2005,South Dakota,46,19105,1,reported
+bds_employer_firms,2006,South Dakota,46,19312,1,reported
+bds_employer_firms,2007,South Dakota,46,19441,1,reported
+bds_employer_firms,2008,South Dakota,46,19341,1,reported
+bds_employer_firms,2009,South Dakota,46,19220,1,reported
+bds_employer_firms,2010,South Dakota,46,19228,1,reported
+bds_employer_firms,2011,South Dakota,46,19118,1,reported
+bds_employer_firms,2012,South Dakota,46,19255,1,reported
+bds_employer_firms,2013,South Dakota,46,19315,1,reported
+bds_employer_firms,2014,South Dakota,46,19366,1,reported
+bds_employer_firms,2015,South Dakota,46,19596,1,reported
+bds_employer_firms,2016,South Dakota,46,19770,1,reported
+bds_employer_firms,2017,South Dakota,46,19803,1,reported
+bds_employer_firms,2018,South Dakota,46,19883,1,reported
+bds_employer_firms,2019,South Dakota,46,19949,1,reported
+bds_employer_firms,2020,South Dakota,46,20029,1,reported
+bds_employer_firms,2021,South Dakota,46,20411,1,reported
+bds_employer_firms,2022,South Dakota,46,20851,1,reported
+bds_employer_firms,2023,South Dakota,46,21106,1,reported
+bds_employer_firms,1978,Tennessee,47,67822,1,reported
+bds_employer_firms,1979,Tennessee,47,69909,1,reported
+bds_employer_firms,1980,Tennessee,47,70173,1,reported
+bds_employer_firms,1981,Tennessee,47,69769,1,reported
+bds_employer_firms,1982,Tennessee,47,68749,1,reported
+bds_employer_firms,1983,Tennessee,47,69488,1,reported
+bds_employer_firms,1984,Tennessee,47,74065,1,reported
+bds_employer_firms,1985,Tennessee,47,75126,1,reported
+bds_employer_firms,1986,Tennessee,47,76766,1,reported
+bds_employer_firms,1987,Tennessee,47,78612,1,reported
+bds_employer_firms,1988,Tennessee,47,80427,1,reported
+bds_employer_firms,1989,Tennessee,47,82200,1,reported
+bds_employer_firms,1990,Tennessee,47,83202,1,reported
+bds_employer_firms,1991,Tennessee,47,82628,1,reported
+bds_employer_firms,1992,Tennessee,47,83207,1,reported
+bds_employer_firms,1993,Tennessee,47,85593,1,reported
+bds_employer_firms,1994,Tennessee,47,87626,1,reported
+bds_employer_firms,1995,Tennessee,47,90019,1,reported
+bds_employer_firms,1996,Tennessee,47,91203,1,reported
+bds_employer_firms,1997,Tennessee,47,91932,1,reported
+bds_employer_firms,1998,Tennessee,47,92681,1,reported
+bds_employer_firms,1999,Tennessee,47,92334,1,reported
+bds_employer_firms,2000,Tennessee,47,91652,1,reported
+bds_employer_firms,2001,Tennessee,47,90581,1,reported
+bds_employer_firms,2002,Tennessee,47,90214,1,reported
+bds_employer_firms,2003,Tennessee,47,90549,1,reported
+bds_employer_firms,2004,Tennessee,47,92164,1,reported
+bds_employer_firms,2005,Tennessee,47,92944,1,reported
+bds_employer_firms,2006,Tennessee,47,94163,1,reported
+bds_employer_firms,2007,Tennessee,47,94974,1,reported
+bds_employer_firms,2008,Tennessee,47,94253,1,reported
+bds_employer_firms,2009,Tennessee,47,91606,1,reported
+bds_employer_firms,2010,Tennessee,47,89900,1,reported
+bds_employer_firms,2011,Tennessee,47,88889,1,reported
+bds_employer_firms,2012,Tennessee,47,88587,1,reported
+bds_employer_firms,2013,Tennessee,47,88671,1,reported
+bds_employer_firms,2014,Tennessee,47,88666,1,reported
+bds_employer_firms,2015,Tennessee,47,88986,1,reported
+bds_employer_firms,2016,Tennessee,47,89915,1,reported
+bds_employer_firms,2017,Tennessee,47,90668,1,reported
+bds_employer_firms,2018,Tennessee,47,91351,1,reported
+bds_employer_firms,2019,Tennessee,47,92103,1,reported
+bds_employer_firms,2020,Tennessee,47,92487,1,reported
+bds_employer_firms,2021,Tennessee,47,94549,1,reported
+bds_employer_firms,2022,Tennessee,47,96419,1,reported
+bds_employer_firms,2023,Tennessee,47,97956,1,reported
+bds_employer_firms,1978,Texas,48,226949,1,reported
+bds_employer_firms,1979,Texas,48,237623,1,reported
+bds_employer_firms,1980,Texas,48,244371,1,reported
+bds_employer_firms,1981,Texas,48,252337,1,reported
+bds_employer_firms,1982,Texas,48,258663,1,reported
+bds_employer_firms,1983,Texas,48,267910,1,reported
+bds_employer_firms,1984,Texas,48,280182,1,reported
+bds_employer_firms,1985,Texas,48,283452,1,reported
+bds_employer_firms,1986,Texas,48,285057,1,reported
+bds_employer_firms,1987,Texas,48,277905,1,reported
+bds_employer_firms,1988,Texas,48,275464,1,reported
+bds_employer_firms,1989,Texas,48,275345,1,reported
+bds_employer_firms,1990,Texas,48,279668,1,reported
+bds_employer_firms,1991,Texas,48,281329,1,reported
+bds_employer_firms,1992,Texas,48,285519,1,reported
+bds_employer_firms,1993,Texas,48,293907,1,reported
+bds_employer_firms,1994,Texas,48,301753,1,reported
+bds_employer_firms,1995,Texas,48,308918,1,reported
+bds_employer_firms,1996,Texas,48,313662,1,reported
+bds_employer_firms,1997,Texas,48,316834,1,reported
+bds_employer_firms,1998,Texas,48,322527,1,reported
+bds_employer_firms,1999,Texas,48,323199,1,reported
+bds_employer_firms,2000,Texas,48,323973,1,reported
+bds_employer_firms,2001,Texas,48,325723,1,reported
+bds_employer_firms,2002,Texas,48,328305,1,reported
+bds_employer_firms,2003,Texas,48,332231,1,reported
+bds_employer_firms,2004,Texas,48,337218,1,reported
+bds_employer_firms,2005,Texas,48,342036,1,reported
+bds_employer_firms,2006,Texas,48,348430,1,reported
+bds_employer_firms,2007,Texas,48,353737,1,reported
+bds_employer_firms,2008,Texas,48,356176,1,reported
+bds_employer_firms,2009,Texas,48,354579,1,reported
+bds_employer_firms,2010,Texas,48,354302,1,reported
+bds_employer_firms,2011,Texas,48,356235,1,reported
+bds_employer_firms,2012,Texas,48,363094,1,reported
+bds_employer_firms,2013,Texas,48,369218,1,reported
+bds_employer_firms,2014,Texas,48,376035,1,reported
+bds_employer_firms,2015,Texas,48,382583,1,reported
+bds_employer_firms,2016,Texas,48,388412,1,reported
+bds_employer_firms,2017,Texas,48,393552,1,reported
+bds_employer_firms,2018,Texas,48,399487,1,reported
+bds_employer_firms,2019,Texas,48,407546,1,reported
+bds_employer_firms,2020,Texas,48,411932,1,reported
+bds_employer_firms,2021,Texas,48,423884,1,reported
+bds_employer_firms,2022,Texas,48,438100,1,reported
+bds_employer_firms,2023,Texas,48,448396,1,reported
+bds_employer_firms,1978,Utah,49,23313,1,reported
+bds_employer_firms,1979,Utah,49,23934,1,reported
+bds_employer_firms,1980,Utah,49,23890,1,reported
+bds_employer_firms,1981,Utah,49,24171,1,reported
+bds_employer_firms,1982,Utah,49,23959,1,reported
+bds_employer_firms,1983,Utah,49,24495,1,reported
+bds_employer_firms,1984,Utah,49,25465,1,reported
+bds_employer_firms,1985,Utah,49,25703,1,reported
+bds_employer_firms,1986,Utah,49,25836,1,reported
+bds_employer_firms,1987,Utah,49,26208,1,reported
+bds_employer_firms,1988,Utah,49,26360,1,reported
+bds_employer_firms,1989,Utah,49,26562,1,reported
+bds_employer_firms,1990,Utah,49,27104,1,reported
+bds_employer_firms,1991,Utah,49,27725,1,reported
+bds_employer_firms,1992,Utah,49,28588,1,reported
+bds_employer_firms,1993,Utah,49,29893,1,reported
+bds_employer_firms,1994,Utah,49,31508,1,reported
+bds_employer_firms,1995,Utah,49,33128,1,reported
+bds_employer_firms,1996,Utah,49,34628,1,reported
+bds_employer_firms,1997,Utah,49,35981,1,reported
+bds_employer_firms,1998,Utah,49,37094,1,reported
+bds_employer_firms,1999,Utah,49,38096,1,reported
+bds_employer_firms,2000,Utah,49,38842,1,reported
+bds_employer_firms,2001,Utah,49,39826,1,reported
+bds_employer_firms,2002,Utah,49,40811,1,reported
+bds_employer_firms,2003,Utah,49,42286,1,reported
+bds_employer_firms,2004,Utah,49,44032,1,reported
+bds_employer_firms,2005,Utah,49,45949,1,reported
+bds_employer_firms,2006,Utah,49,48913,1,reported
+bds_employer_firms,2007,Utah,49,51516,1,reported
+bds_employer_firms,2008,Utah,49,51613,1,reported
+bds_employer_firms,2009,Utah,49,49447,1,reported
+bds_employer_firms,2010,Utah,49,48774,1,reported
+bds_employer_firms,2011,Utah,49,48823,1,reported
+bds_employer_firms,2012,Utah,49,49779,1,reported
+bds_employer_firms,2013,Utah,49,50854,1,reported
+bds_employer_firms,2014,Utah,49,52097,1,reported
+bds_employer_firms,2015,Utah,49,53294,1,reported
+bds_employer_firms,2016,Utah,49,54480,1,reported
+bds_employer_firms,2017,Utah,49,55759,1,reported
+bds_employer_firms,2018,Utah,49,57464,1,reported
+bds_employer_firms,2019,Utah,49,59035,1,reported
+bds_employer_firms,2020,Utah,49,60297,1,reported
+bds_employer_firms,2021,Utah,49,63978,1,reported
+bds_employer_firms,2022,Utah,49,66282,1,reported
+bds_employer_firms,2023,Utah,49,67722,1,reported
+bds_employer_firms,1978,Vermont,50,10924,1,reported
+bds_employer_firms,1979,Vermont,50,11393,1,reported
+bds_employer_firms,1980,Vermont,50,11570,1,reported
+bds_employer_firms,1981,Vermont,50,11620,1,reported
+bds_employer_firms,1982,Vermont,50,11725,1,reported
+bds_employer_firms,1983,Vermont,50,11868,1,reported
+bds_employer_firms,1984,Vermont,50,12771,1,reported
+bds_employer_firms,1985,Vermont,50,13253,1,reported
+bds_employer_firms,1986,Vermont,50,13718,1,reported
+bds_employer_firms,1987,Vermont,50,14485,1,reported
+bds_employer_firms,1988,Vermont,50,15167,1,reported
+bds_employer_firms,1989,Vermont,50,15739,1,reported
+bds_employer_firms,1990,Vermont,50,15757,1,reported
+bds_employer_firms,1991,Vermont,50,15394,1,reported
+bds_employer_firms,1992,Vermont,50,15261,1,reported
+bds_employer_firms,1993,Vermont,50,15561,1,reported
+bds_employer_firms,1994,Vermont,50,15772,1,reported
+bds_employer_firms,1995,Vermont,50,16062,1,reported
+bds_employer_firms,1996,Vermont,50,16113,1,reported
+bds_employer_firms,1997,Vermont,50,16313,1,reported
+bds_employer_firms,1998,Vermont,50,16478,1,reported
+bds_employer_firms,1999,Vermont,50,16702,1,reported
+bds_employer_firms,2000,Vermont,50,16764,1,reported
+bds_employer_firms,2001,Vermont,50,16646,1,reported
+bds_employer_firms,2002,Vermont,50,16553,1,reported
+bds_employer_firms,2003,Vermont,50,16645,1,reported
+bds_employer_firms,2004,Vermont,50,16911,1,reported
+bds_employer_firms,2005,Vermont,50,17012,1,reported
+bds_employer_firms,2006,Vermont,50,17106,1,reported
+bds_employer_firms,2007,Vermont,50,17154,1,reported
+bds_employer_firms,2008,Vermont,50,16880,1,reported
+bds_employer_firms,2009,Vermont,50,16381,1,reported
+bds_employer_firms,2010,Vermont,50,16215,1,reported
+bds_employer_firms,2011,Vermont,50,16043,1,reported
+bds_employer_firms,2012,Vermont,50,16063,1,reported
+bds_employer_firms,2013,Vermont,50,15934,1,reported
+bds_employer_firms,2014,Vermont,50,15921,1,reported
+bds_employer_firms,2015,Vermont,50,15982,1,reported
+bds_employer_firms,2016,Vermont,50,15989,1,reported
+bds_employer_firms,2017,Vermont,50,15926,1,reported
+bds_employer_firms,2018,Vermont,50,15850,1,reported
+bds_employer_firms,2019,Vermont,50,15739,1,reported
+bds_employer_firms,2020,Vermont,50,15561,1,reported
+bds_employer_firms,2021,Vermont,50,15323,1,reported
+bds_employer_firms,2022,Vermont,50,15760,1,reported
+bds_employer_firms,2023,Vermont,50,15868,1,reported
+bds_employer_firms,1978,Virginia,51,76561,1,reported
+bds_employer_firms,1979,Virginia,51,79696,1,reported
+bds_employer_firms,1980,Virginia,51,80524,1,reported
+bds_employer_firms,1981,Virginia,51,80976,1,reported
+bds_employer_firms,1982,Virginia,51,80427,1,reported
+bds_employer_firms,1983,Virginia,51,82826,1,reported
+bds_employer_firms,1984,Virginia,51,88167,1,reported
+bds_employer_firms,1985,Virginia,51,90940,1,reported
+bds_employer_firms,1986,Virginia,51,95002,1,reported
+bds_employer_firms,1987,Virginia,51,98309,1,reported
+bds_employer_firms,1988,Virginia,51,102468,1,reported
+bds_employer_firms,1989,Virginia,51,105559,1,reported
+bds_employer_firms,1990,Virginia,51,108042,1,reported
+bds_employer_firms,1991,Virginia,51,106469,1,reported
+bds_employer_firms,1992,Virginia,51,107037,1,reported
+bds_employer_firms,1993,Virginia,51,109713,1,reported
+bds_employer_firms,1994,Virginia,51,112413,1,reported
+bds_employer_firms,1995,Virginia,51,115850,1,reported
+bds_employer_firms,1996,Virginia,51,116868,1,reported
+bds_employer_firms,1997,Virginia,51,119024,1,reported
+bds_employer_firms,1998,Virginia,51,121297,1,reported
+bds_employer_firms,1999,Virginia,51,122020,1,reported
+bds_employer_firms,2000,Virginia,51,123010,1,reported
+bds_employer_firms,2001,Virginia,51,123941,1,reported
+bds_employer_firms,2002,Virginia,51,125311,1,reported
+bds_employer_firms,2003,Virginia,51,127425,1,reported
+bds_employer_firms,2004,Virginia,51,131598,1,reported
+bds_employer_firms,2005,Virginia,51,134688,1,reported
+bds_employer_firms,2006,Virginia,51,138283,1,reported
+bds_employer_firms,2007,Virginia,51,139557,1,reported
+bds_employer_firms,2008,Virginia,51,138256,1,reported
+bds_employer_firms,2009,Virginia,51,134756,1,reported
+bds_employer_firms,2010,Virginia,51,133048,1,reported
+bds_employer_firms,2011,Virginia,51,132171,1,reported
+bds_employer_firms,2012,Virginia,51,132786,1,reported
+bds_employer_firms,2013,Virginia,51,133192,1,reported
+bds_employer_firms,2014,Virginia,51,133602,1,reported
+bds_employer_firms,2015,Virginia,51,134648,1,reported
+bds_employer_firms,2016,Virginia,51,135895,1,reported
+bds_employer_firms,2017,Virginia,51,136793,1,reported
+bds_employer_firms,2018,Virginia,51,137321,1,reported
+bds_employer_firms,2019,Virginia,51,138709,1,reported
+bds_employer_firms,2020,Virginia,51,138570,1,reported
+bds_employer_firms,2021,Virginia,51,140614,1,reported
+bds_employer_firms,2022,Virginia,51,143142,1,reported
+bds_employer_firms,2023,Virginia,51,144508,1,reported
+bds_employer_firms,1978,Washington,53,71790,1,reported
+bds_employer_firms,1979,Washington,53,75702,1,reported
+bds_employer_firms,1980,Washington,53,76491,1,reported
+bds_employer_firms,1981,Washington,53,77173,1,reported
+bds_employer_firms,1982,Washington,53,76421,1,reported
+bds_employer_firms,1983,Washington,53,79041,1,reported
+bds_employer_firms,1984,Washington,53,83972,1,reported
+bds_employer_firms,1985,Washington,53,85154,1,reported
+bds_employer_firms,1986,Washington,53,87209,1,reported
+bds_employer_firms,1987,Washington,53,89070,1,reported
+bds_employer_firms,1988,Washington,53,91515,1,reported
+bds_employer_firms,1989,Washington,53,94030,1,reported
+bds_employer_firms,1990,Washington,53,98047,1,reported
+bds_employer_firms,1991,Washington,53,99835,1,reported
+bds_employer_firms,1992,Washington,53,102526,1,reported
+bds_employer_firms,1993,Washington,53,105889,1,reported
+bds_employer_firms,1994,Washington,53,109115,1,reported
+bds_employer_firms,1995,Washington,53,111380,1,reported
+bds_employer_firms,1996,Washington,53,112880,1,reported
+bds_employer_firms,1997,Washington,53,114684,1,reported
+bds_employer_firms,1998,Washington,53,117328,1,reported
+bds_employer_firms,1999,Washington,53,118059,1,reported
+bds_employer_firms,2000,Washington,53,118696,1,reported
+bds_employer_firms,2001,Washington,53,118927,1,reported
+bds_employer_firms,2002,Washington,53,118333,1,reported
+bds_employer_firms,2003,Washington,53,120187,1,reported
+bds_employer_firms,2004,Washington,53,122818,1,reported
+bds_employer_firms,2005,Washington,53,126278,1,reported
+bds_employer_firms,2006,Washington,53,130095,1,reported
+bds_employer_firms,2007,Washington,53,132838,1,reported
+bds_employer_firms,2008,Washington,53,132818,1,reported
+bds_employer_firms,2009,Washington,53,127595,1,reported
+bds_employer_firms,2010,Washington,53,125899,1,reported
+bds_employer_firms,2011,Washington,53,124228,1,reported
+bds_employer_firms,2012,Washington,53,124494,1,reported
+bds_employer_firms,2013,Washington,53,125777,1,reported
+bds_employer_firms,2014,Washington,53,127571,1,reported
+bds_employer_firms,2015,Washington,53,129906,1,reported
+bds_employer_firms,2016,Washington,53,132184,1,reported
+bds_employer_firms,2017,Washington,53,134096,1,reported
+bds_employer_firms,2018,Washington,53,136529,1,reported
+bds_employer_firms,2019,Washington,53,137952,1,reported
+bds_employer_firms,2020,Washington,53,137435,1,reported
+bds_employer_firms,2021,Washington,53,139124,1,reported
+bds_employer_firms,2022,Washington,53,142271,1,reported
+bds_employer_firms,2023,Washington,53,142661,1,reported
+bds_employer_firms,1978,West Virginia,54,26630,1,reported
+bds_employer_firms,1979,West Virginia,54,27676,1,reported
+bds_employer_firms,1980,West Virginia,54,27525,1,reported
+bds_employer_firms,1981,West Virginia,54,27227,1,reported
+bds_employer_firms,1982,West Virginia,54,26557,1,reported
+bds_employer_firms,1983,West Virginia,54,26399,1,reported
+bds_employer_firms,1984,West Virginia,54,27489,1,reported
+bds_employer_firms,1985,West Virginia,54,27114,1,reported
+bds_employer_firms,1986,West Virginia,54,27215,1,reported
+bds_employer_firms,1987,West Virginia,54,27342,1,reported
+bds_employer_firms,1988,West Virginia,54,28000,1,reported
+bds_employer_firms,1989,West Virginia,54,28339,1,reported
+bds_employer_firms,1990,West Virginia,54,28628,1,reported
+bds_employer_firms,1991,West Virginia,54,28507,1,reported
+bds_employer_firms,1992,West Virginia,54,28582,1,reported
+bds_employer_firms,1993,West Virginia,54,29180,1,reported
+bds_employer_firms,1994,West Virginia,54,29632,1,reported
+bds_employer_firms,1995,West Virginia,54,30323,1,reported
+bds_employer_firms,1996,West Virginia,54,30311,1,reported
+bds_employer_firms,1997,West Virginia,54,30462,1,reported
+bds_employer_firms,1998,West Virginia,54,30608,1,reported
+bds_employer_firms,1999,West Virginia,54,30527,1,reported
+bds_employer_firms,2000,West Virginia,54,30287,1,reported
+bds_employer_firms,2001,West Virginia,54,29670,1,reported
+bds_employer_firms,2002,West Virginia,54,29398,1,reported
+bds_employer_firms,2003,West Virginia,54,29237,1,reported
+bds_employer_firms,2004,West Virginia,54,29555,1,reported
+bds_employer_firms,2005,West Virginia,54,29544,1,reported
+bds_employer_firms,2006,West Virginia,54,29414,1,reported
+bds_employer_firms,2007,West Virginia,54,29180,1,reported
+bds_employer_firms,2008,West Virginia,54,28500,1,reported
+bds_employer_firms,2009,West Virginia,54,27879,1,reported
+bds_employer_firms,2010,West Virginia,54,27232,1,reported
+bds_employer_firms,2011,West Virginia,54,26750,1,reported
+bds_employer_firms,2012,West Virginia,54,26549,1,reported
+bds_employer_firms,2013,West Virginia,54,26027,1,reported
+bds_employer_firms,2014,West Virginia,54,25509,1,reported
+bds_employer_firms,2015,West Virginia,54,25256,1,reported
+bds_employer_firms,2016,West Virginia,54,24944,1,reported
+bds_employer_firms,2017,West Virginia,54,24537,1,reported
+bds_employer_firms,2018,West Virginia,54,24131,1,reported
+bds_employer_firms,2019,West Virginia,54,24055,1,reported
+bds_employer_firms,2020,West Virginia,54,23449,1,reported
+bds_employer_firms,2021,West Virginia,54,23145,1,reported
+bds_employer_firms,2022,West Virginia,54,23447,1,reported
+bds_employer_firms,2023,West Virginia,54,23492,1,reported
+bds_employer_firms,1978,Wisconsin,55,79045,1,reported
+bds_employer_firms,1979,Wisconsin,55,81741,1,reported
+bds_employer_firms,1980,Wisconsin,55,81920,1,reported
+bds_employer_firms,1981,Wisconsin,55,82168,1,reported
+bds_employer_firms,1982,Wisconsin,55,81244,1,reported
+bds_employer_firms,1983,Wisconsin,55,82717,1,reported
+bds_employer_firms,1984,Wisconsin,55,85521,1,reported
+bds_employer_firms,1985,Wisconsin,55,85673,1,reported
+bds_employer_firms,1986,Wisconsin,55,85858,1,reported
+bds_employer_firms,1987,Wisconsin,55,87955,1,reported
+bds_employer_firms,1988,Wisconsin,55,89468,1,reported
+bds_employer_firms,1989,Wisconsin,55,91006,1,reported
+bds_employer_firms,1990,Wisconsin,55,92829,1,reported
+bds_employer_firms,1991,Wisconsin,55,93014,1,reported
+bds_employer_firms,1992,Wisconsin,55,93599,1,reported
+bds_employer_firms,1993,Wisconsin,55,95770,1,reported
+bds_employer_firms,1994,Wisconsin,55,97358,1,reported
+bds_employer_firms,1995,Wisconsin,55,99122,1,reported
+bds_employer_firms,1996,Wisconsin,55,99767,1,reported
+bds_employer_firms,1997,Wisconsin,55,100719,1,reported
+bds_employer_firms,1998,Wisconsin,55,102118,1,reported
+bds_employer_firms,1999,Wisconsin,55,102462,1,reported
+bds_employer_firms,2000,Wisconsin,55,102647,1,reported
+bds_employer_firms,2001,Wisconsin,55,102370,1,reported
+bds_employer_firms,2002,Wisconsin,55,102092,1,reported
+bds_employer_firms,2003,Wisconsin,55,102120,1,reported
+bds_employer_firms,2004,Wisconsin,55,103208,1,reported
+bds_employer_firms,2005,Wisconsin,55,104208,1,reported
+bds_employer_firms,2006,Wisconsin,55,104402,1,reported
+bds_employer_firms,2007,Wisconsin,55,104148,1,reported
+bds_employer_firms,2008,Wisconsin,55,102441,1,reported
+bds_employer_firms,2009,Wisconsin,55,99911,1,reported
+bds_employer_firms,2010,Wisconsin,55,98315,1,reported
+bds_employer_firms,2011,Wisconsin,55,97019,1,reported
+bds_employer_firms,2012,Wisconsin,55,96784,1,reported
+bds_employer_firms,2013,Wisconsin,55,96130,1,reported
+bds_employer_firms,2014,Wisconsin,55,96169,1,reported
+bds_employer_firms,2015,Wisconsin,55,96669,1,reported
+bds_employer_firms,2016,Wisconsin,55,97694,1,reported
+bds_employer_firms,2017,Wisconsin,55,97441,1,reported
+bds_employer_firms,2018,Wisconsin,55,97541,1,reported
+bds_employer_firms,2019,Wisconsin,55,97506,1,reported
+bds_employer_firms,2020,Wisconsin,55,97028,1,reported
+bds_employer_firms,2021,Wisconsin,55,96988,1,reported
+bds_employer_firms,2022,Wisconsin,55,98004,1,reported
+bds_employer_firms,2023,Wisconsin,55,98413,1,reported
+bds_employer_firms,1978,Wyoming,56,10475,1,reported
+bds_employer_firms,1979,Wyoming,56,11018,1,reported
+bds_employer_firms,1980,Wyoming,56,11353,1,reported
+bds_employer_firms,1981,Wyoming,56,11668,1,reported
+bds_employer_firms,1982,Wyoming,56,11787,1,reported
+bds_employer_firms,1983,Wyoming,56,11771,1,reported
+bds_employer_firms,1984,Wyoming,56,11885,1,reported
+bds_employer_firms,1985,Wyoming,56,11834,1,reported
+bds_employer_firms,1986,Wyoming,56,11528,1,reported
+bds_employer_firms,1987,Wyoming,56,11079,1,reported
+bds_employer_firms,1988,Wyoming,56,11121,1,reported
+bds_employer_firms,1989,Wyoming,56,11162,1,reported
+bds_employer_firms,1990,Wyoming,56,11296,1,reported
+bds_employer_firms,1991,Wyoming,56,11484,1,reported
+bds_employer_firms,1992,Wyoming,56,11616,1,reported
+bds_employer_firms,1993,Wyoming,56,12017,1,reported
+bds_employer_firms,1994,Wyoming,56,12527,1,reported
+bds_employer_firms,1995,Wyoming,56,12902,1,reported
+bds_employer_firms,1996,Wyoming,56,13130,1,reported
+bds_employer_firms,1997,Wyoming,56,13247,1,reported
+bds_employer_firms,1998,Wyoming,56,13598,1,reported
+bds_employer_firms,1999,Wyoming,56,13564,1,reported
+bds_employer_firms,2000,Wyoming,56,13708,1,reported
+bds_employer_firms,2001,Wyoming,56,13848,1,reported
+bds_employer_firms,2002,Wyoming,56,14126,1,reported
+bds_employer_firms,2003,Wyoming,56,14339,1,reported
+bds_employer_firms,2004,Wyoming,56,14653,1,reported
+bds_employer_firms,2005,Wyoming,56,14991,1,reported
+bds_employer_firms,2006,Wyoming,56,15408,1,reported
+bds_employer_firms,2007,Wyoming,56,15751,1,reported
+bds_employer_firms,2008,Wyoming,56,15825,1,reported
+bds_employer_firms,2009,Wyoming,56,15701,1,reported
+bds_employer_firms,2010,Wyoming,56,15298,1,reported
+bds_employer_firms,2011,Wyoming,56,15395,1,reported
+bds_employer_firms,2012,Wyoming,56,15562,1,reported
+bds_employer_firms,2013,Wyoming,56,15494,1,reported
+bds_employer_firms,2014,Wyoming,56,15530,1,reported
+bds_employer_firms,2015,Wyoming,56,15785,1,reported
+bds_employer_firms,2016,Wyoming,56,15586,1,reported
+bds_employer_firms,2017,Wyoming,56,15553,1,reported
+bds_employer_firms,2018,Wyoming,56,15738,1,reported
+bds_employer_firms,2019,Wyoming,56,15867,1,reported
+bds_employer_firms,2020,Wyoming,56,16054,1,reported
+bds_employer_firms,2021,Wyoming,56,16517,1,reported
+bds_employer_firms,2022,Wyoming,56,16887,1,reported
+bds_employer_firms,2023,Wyoming,56,17326,1,reported
+bds_employer_firms,1978,United States,US,3560318,1,reported
+bds_employer_firms,1979,United States,US,3692635,1,reported
+bds_employer_firms,1980,United States,US,3739767,1,reported
+bds_employer_firms,1981,United States,US,3768498,1,reported
+bds_employer_firms,1982,United States,US,3741859,1,reported
+bds_employer_firms,1983,United States,US,3830757,1,reported
+bds_employer_firms,1984,United States,US,4001390,1,reported
+bds_employer_firms,1985,United States,US,4073155,1,reported
+bds_employer_firms,1986,United States,US,4158219,1,reported
+bds_employer_firms,1987,United States,US,4223952,1,reported
+bds_employer_firms,1988,United States,US,4308236,1,reported
+bds_employer_firms,1989,United States,US,4382013,1,reported
+bds_employer_firms,1990,United States,US,4445528,1,reported
+bds_employer_firms,1991,United States,US,4412581,1,reported
+bds_employer_firms,1992,United States,US,4413841,1,reported
+bds_employer_firms,1993,United States,US,4495611,1,reported
+bds_employer_firms,1994,United States,US,4575281,1,reported
+bds_employer_firms,1995,United States,US,4674006,1,reported
+bds_employer_firms,1996,United States,US,4721540,1,reported
+bds_employer_firms,1997,United States,US,4776424,1,reported
+bds_employer_firms,1998,United States,US,4853548,1,reported
+bds_employer_firms,1999,United States,US,4883018,1,reported
+bds_employer_firms,2000,United States,US,4902719,1,reported
+bds_employer_firms,2001,United States,US,4912908,1,reported
+bds_employer_firms,2002,United States,US,4929332,1,reported
+bds_employer_firms,2003,United States,US,4991927,1,reported
+bds_employer_firms,2004,United States,US,5084924,1,reported
+bds_employer_firms,2005,United States,US,5166062,1,reported
+bds_employer_firms,2006,United States,US,5254916,1,reported
+bds_employer_firms,2007,United States,US,5291526,1,reported
+bds_employer_firms,2008,United States,US,5230315,1,reported
+bds_employer_firms,2009,United States,US,5088072,1,reported
+bds_employer_firms,2010,United States,US,5016353,1,reported
+bds_employer_firms,2011,United States,US,4993099,1,reported
+bds_employer_firms,2012,United States,US,5039673,1,reported
+bds_employer_firms,2013,United States,US,5064208,1,reported
+bds_employer_firms,2014,United States,US,5100719,1,reported
+bds_employer_firms,2015,United States,US,5146908,1,reported
+bds_employer_firms,2016,United States,US,5212130,1,reported
+bds_employer_firms,2017,United States,US,5246978,1,reported
+bds_employer_firms,2018,United States,US,5281916,1,reported
+bds_employer_firms,2019,United States,US,5330349,1,reported
+bds_employer_firms,2020,United States,US,5335214,1,reported
+bds_employer_firms,2021,United States,US,5391471,1,reported
+bds_employer_firms,2022,United States,US,5541603,1,reported
+bds_employer_firms,2023,United States,US,5593727,1,reported
+obe_1954_state_headquarters,1944,Alabama,01,34800,100,estimated
+obe_1954_state_headquarters,1945,Alabama,01,36000,100,estimated
+obe_1954_state_headquarters,1946,Alabama,01,38600,100,estimated
+obe_1954_state_headquarters,1947,Alabama,01,45400,100,estimated
+obe_1954_state_headquarters,1948,Alabama,01,46800,100,estimated
+obe_1954_state_headquarters,1949,Alabama,01,48200,100,estimated
+obe_1954_state_headquarters,1950,Alabama,01,49600,100,estimated
+obe_1954_state_headquarters,1951,Alabama,01,50600,100,estimated
+obe_1954_state_headquarters,1952,Alabama,01,53300,100,estimated
+obe_1954_state_headquarters,1953,Alabama,01,55100,100,estimated
+obe_1954_state_headquarters,1954,Alabama,01,57000,100,estimated
+obe_1954_state_headquarters,1944,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1945,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1946,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1947,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1948,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1949,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1950,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1951,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1952,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1953,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1954,Alaska,02,,100,not_a_state
+obe_1954_state_headquarters,1944,Arizona,04,9700,100,estimated
+obe_1954_state_headquarters,1945,Arizona,04,11600,100,estimated
+obe_1954_state_headquarters,1946,Arizona,04,13500,100,estimated
+obe_1954_state_headquarters,1947,Arizona,04,16400,100,estimated
+obe_1954_state_headquarters,1948,Arizona,04,19300,100,estimated
+obe_1954_state_headquarters,1949,Arizona,04,19600,100,estimated
+obe_1954_state_headquarters,1950,Arizona,04,19800,100,estimated
+obe_1954_state_headquarters,1951,Arizona,04,19900,100,estimated
+obe_1954_state_headquarters,1952,Arizona,04,20100,100,estimated
+obe_1954_state_headquarters,1953,Arizona,04,20800,100,estimated
+obe_1954_state_headquarters,1954,Arizona,04,20000,100,estimated
+obe_1954_state_headquarters,1944,Arkansas,05,24200,100,estimated
+obe_1954_state_headquarters,1945,Arkansas,05,26000,100,estimated
+obe_1954_state_headquarters,1946,Arkansas,05,28200,100,estimated
+obe_1954_state_headquarters,1947,Arkansas,05,32800,100,estimated
+obe_1954_state_headquarters,1948,Arkansas,05,34600,100,estimated
+obe_1954_state_headquarters,1949,Arkansas,05,34800,100,estimated
+obe_1954_state_headquarters,1950,Arkansas,05,35500,100,estimated
+obe_1954_state_headquarters,1951,Arkansas,05,36000,100,estimated
+obe_1954_state_headquarters,1952,Arkansas,05,36700,100,estimated
+obe_1954_state_headquarters,1953,Arkansas,05,38900,100,estimated
+obe_1954_state_headquarters,1954,Arkansas,05,39900,100,estimated
+obe_1954_state_headquarters,1944,California,06,194300,100,estimated
+obe_1954_state_headquarters,1945,California,06,219300,100,estimated
+obe_1954_state_headquarters,1946,California,06,247200,100,estimated
+obe_1954_state_headquarters,1947,California,06,292500,100,estimated
+obe_1954_state_headquarters,1948,California,06,315900,100,estimated
+obe_1954_state_headquarters,1949,California,06,326300,100,estimated
+obe_1954_state_headquarters,1950,California,06,322600,100,estimated
+obe_1954_state_headquarters,1951,California,06,327300,100,estimated
+obe_1954_state_headquarters,1952,California,06,335000,100,estimated
+obe_1954_state_headquarters,1953,California,06,337300,100,estimated
+obe_1954_state_headquarters,1954,California,06,342900,100,estimated
+obe_1954_state_headquarters,1944,Colorado,08,23600,100,estimated
+obe_1954_state_headquarters,1945,Colorado,08,26400,100,estimated
+obe_1954_state_headquarters,1946,Colorado,08,29800,100,estimated
+obe_1954_state_headquarters,1947,Colorado,08,34000,100,estimated
+obe_1954_state_headquarters,1948,Colorado,08,36300,100,estimated
+obe_1954_state_headquarters,1949,Colorado,08,37200,100,estimated
+obe_1954_state_headquarters,1950,Colorado,08,38300,100,estimated
+obe_1954_state_headquarters,1951,Colorado,08,39300,100,estimated
+obe_1954_state_headquarters,1952,Colorado,08,39300,100,estimated
+obe_1954_state_headquarters,1953,Colorado,08,40100,100,estimated
+obe_1954_state_headquarters,1954,Colorado,08,39600,100,estimated
+obe_1954_state_headquarters,1944,Connecticut,09,41600,100,estimated
+obe_1954_state_headquarters,1945,Connecticut,09,44100,100,estimated
+obe_1954_state_headquarters,1946,Connecticut,09,49300,100,estimated
+obe_1954_state_headquarters,1947,Connecticut,09,55700,100,estimated
+obe_1954_state_headquarters,1948,Connecticut,09,59600,100,estimated
+obe_1954_state_headquarters,1949,Connecticut,09,60700,100,estimated
+obe_1954_state_headquarters,1950,Connecticut,09,60900,100,estimated
+obe_1954_state_headquarters,1951,Connecticut,09,61000,100,estimated
+obe_1954_state_headquarters,1952,Connecticut,09,61600,100,estimated
+obe_1954_state_headquarters,1953,Connecticut,09,62600,100,estimated
+obe_1954_state_headquarters,1954,Connecticut,09,63500,100,estimated
+obe_1954_state_headquarters,1944,Delaware,10,6800,100,estimated
+obe_1954_state_headquarters,1945,Delaware,10,7300,100,estimated
+obe_1954_state_headquarters,1946,Delaware,10,7600,100,estimated
+obe_1954_state_headquarters,1947,Delaware,10,8300,100,estimated
+obe_1954_state_headquarters,1948,Delaware,10,9000,100,estimated
+obe_1954_state_headquarters,1949,Delaware,10,9200,100,estimated
+obe_1954_state_headquarters,1950,Delaware,10,9300,100,estimated
+obe_1954_state_headquarters,1951,Delaware,10,9300,100,estimated
+obe_1954_state_headquarters,1952,Delaware,10,9400,100,estimated
+obe_1954_state_headquarters,1953,Delaware,10,9400,100,estimated
+obe_1954_state_headquarters,1954,Delaware,10,9600,100,estimated
+obe_1954_state_headquarters,1944,District of Columbia,11,18700,100,estimated
+obe_1954_state_headquarters,1945,District of Columbia,11,19200,100,estimated
+obe_1954_state_headquarters,1946,District of Columbia,11,19700,100,estimated
+obe_1954_state_headquarters,1947,District of Columbia,11,21400,100,estimated
+obe_1954_state_headquarters,1948,District of Columbia,11,21900,100,estimated
+obe_1954_state_headquarters,1949,District of Columbia,11,22500,100,estimated
+obe_1954_state_headquarters,1950,District of Columbia,11,22000,100,estimated
+obe_1954_state_headquarters,1951,District of Columbia,11,22200,100,estimated
+obe_1954_state_headquarters,1952,District of Columbia,11,22700,100,estimated
+obe_1954_state_headquarters,1953,District of Columbia,11,23200,100,estimated
+obe_1954_state_headquarters,1954,District of Columbia,11,23200,100,estimated
+obe_1954_state_headquarters,1944,Florida,12,46000,100,estimated
+obe_1954_state_headquarters,1945,Florida,12,50800,100,estimated
+obe_1954_state_headquarters,1946,Florida,12,58500,100,estimated
+obe_1954_state_headquarters,1947,Florida,12,69500,100,estimated
+obe_1954_state_headquarters,1948,Florida,12,76700,100,estimated
+obe_1954_state_headquarters,1949,Florida,12,81000,100,estimated
+obe_1954_state_headquarters,1950,Florida,12,84600,100,estimated
+obe_1954_state_headquarters,1951,Florida,12,88800,100,estimated
+obe_1954_state_headquarters,1952,Florida,12,91900,100,estimated
+obe_1954_state_headquarters,1953,Florida,12,99600,100,estimated
+obe_1954_state_headquarters,1954,Florida,12,104000,100,estimated
+obe_1954_state_headquarters,1944,Georgia,13,43700,100,estimated
+obe_1954_state_headquarters,1945,Georgia,13,45600,100,estimated
+obe_1954_state_headquarters,1946,Georgia,13,48800,100,estimated
+obe_1954_state_headquarters,1947,Georgia,13,57600,100,estimated
+obe_1954_state_headquarters,1948,Georgia,13,60600,100,estimated
+obe_1954_state_headquarters,1949,Georgia,13,61400,100,estimated
+obe_1954_state_headquarters,1950,Georgia,13,63500,100,estimated
+obe_1954_state_headquarters,1951,Georgia,13,65600,100,estimated
+obe_1954_state_headquarters,1952,Georgia,13,69400,100,estimated
+obe_1954_state_headquarters,1953,Georgia,13,72300,100,estimated
+obe_1954_state_headquarters,1954,Georgia,13,75100,100,estimated
+obe_1954_state_headquarters,1944,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1945,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1946,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1947,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1948,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1949,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1950,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1951,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1952,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1953,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1954,Hawaii,15,,100,not_a_state
+obe_1954_state_headquarters,1944,Idaho,16,9500,100,estimated
+obe_1954_state_headquarters,1945,Idaho,16,10500,100,estimated
+obe_1954_state_headquarters,1946,Idaho,16,12100,100,estimated
+obe_1954_state_headquarters,1947,Idaho,16,14300,100,estimated
+obe_1954_state_headquarters,1948,Idaho,16,15000,100,estimated
+obe_1954_state_headquarters,1949,Idaho,16,15200,100,estimated
+obe_1954_state_headquarters,1950,Idaho,16,15600,100,estimated
+obe_1954_state_headquarters,1951,Idaho,16,15700,100,estimated
+obe_1954_state_headquarters,1952,Idaho,16,15700,100,estimated
+obe_1954_state_headquarters,1953,Idaho,16,14600,100,estimated
+obe_1954_state_headquarters,1954,Idaho,16,13400,100,estimated
+obe_1954_state_headquarters,1944,Illinois,17,221600,100,estimated
+obe_1954_state_headquarters,1945,Illinois,17,228300,100,estimated
+obe_1954_state_headquarters,1946,Illinois,17,241800,100,estimated
+obe_1954_state_headquarters,1947,Illinois,17,256300,100,estimated
+obe_1954_state_headquarters,1948,Illinois,17,270500,100,estimated
+obe_1954_state_headquarters,1949,Illinois,17,273500,100,estimated
+obe_1954_state_headquarters,1950,Illinois,17,271300,100,estimated
+obe_1954_state_headquarters,1951,Illinois,17,270100,100,estimated
+obe_1954_state_headquarters,1952,Illinois,17,269500,100,estimated
+obe_1954_state_headquarters,1953,Illinois,17,271600,100,estimated
+obe_1954_state_headquarters,1954,Illinois,17,258900,100,estimated
+obe_1954_state_headquarters,1944,Indiana,18,73500,100,estimated
+obe_1954_state_headquarters,1945,Indiana,18,77700,100,estimated
+obe_1954_state_headquarters,1946,Indiana,18,83100,100,estimated
+obe_1954_state_headquarters,1947,Indiana,18,91600,100,estimated
+obe_1954_state_headquarters,1948,Indiana,18,96800,100,estimated
+obe_1954_state_headquarters,1949,Indiana,18,99900,100,estimated
+obe_1954_state_headquarters,1950,Indiana,18,99800,100,estimated
+obe_1954_state_headquarters,1951,Indiana,18,100700,100,estimated
+obe_1954_state_headquarters,1952,Indiana,18,102700,100,estimated
+obe_1954_state_headquarters,1953,Indiana,18,105300,100,estimated
+obe_1954_state_headquarters,1954,Indiana,18,106700,100,estimated
+obe_1954_state_headquarters,1944,Iowa,19,56000,100,estimated
+obe_1954_state_headquarters,1945,Iowa,19,59900,100,estimated
+obe_1954_state_headquarters,1946,Iowa,19,64200,100,estimated
+obe_1954_state_headquarters,1947,Iowa,19,71700,100,estimated
+obe_1954_state_headquarters,1948,Iowa,19,75700,100,estimated
+obe_1954_state_headquarters,1949,Iowa,19,77300,100,estimated
+obe_1954_state_headquarters,1950,Iowa,19,78400,100,estimated
+obe_1954_state_headquarters,1951,Iowa,19,79100,100,estimated
+obe_1954_state_headquarters,1952,Iowa,19,80700,100,estimated
+obe_1954_state_headquarters,1953,Iowa,19,82000,100,estimated
+obe_1954_state_headquarters,1954,Iowa,19,82900,100,estimated
+obe_1954_state_headquarters,1944,Kansas,20,39600,100,estimated
+obe_1954_state_headquarters,1945,Kansas,20,43000,100,estimated
+obe_1954_state_headquarters,1946,Kansas,20,47600,100,estimated
+obe_1954_state_headquarters,1947,Kansas,20,52700,100,estimated
+obe_1954_state_headquarters,1948,Kansas,20,55700,100,estimated
+obe_1954_state_headquarters,1949,Kansas,20,56300,100,estimated
+obe_1954_state_headquarters,1950,Kansas,20,57200,100,estimated
+obe_1954_state_headquarters,1951,Kansas,20,58600,100,estimated
+obe_1954_state_headquarters,1952,Kansas,20,60600,100,estimated
+obe_1954_state_headquarters,1953,Kansas,20,62700,100,estimated
+obe_1954_state_headquarters,1954,Kansas,20,63400,100,estimated
+obe_1954_state_headquarters,1944,Kentucky,21,35200,100,estimated
+obe_1954_state_headquarters,1945,Kentucky,21,37100,100,estimated
+obe_1954_state_headquarters,1946,Kentucky,21,40100,100,estimated
+obe_1954_state_headquarters,1947,Kentucky,21,45600,100,estimated
+obe_1954_state_headquarters,1948,Kentucky,21,50100,100,estimated
+obe_1954_state_headquarters,1949,Kentucky,21,52400,100,estimated
+obe_1954_state_headquarters,1950,Kentucky,21,52500,100,estimated
+obe_1954_state_headquarters,1951,Kentucky,21,54700,100,estimated
+obe_1954_state_headquarters,1952,Kentucky,21,55500,100,estimated
+obe_1954_state_headquarters,1953,Kentucky,21,56200,100,estimated
+obe_1954_state_headquarters,1954,Kentucky,21,55700,100,estimated
+obe_1954_state_headquarters,1944,Louisiana,22,33200,100,estimated
+obe_1954_state_headquarters,1945,Louisiana,22,34900,100,estimated
+obe_1954_state_headquarters,1946,Louisiana,22,38000,100,estimated
+obe_1954_state_headquarters,1947,Louisiana,22,43700,100,estimated
+obe_1954_state_headquarters,1948,Louisiana,22,49500,100,estimated
+obe_1954_state_headquarters,1949,Louisiana,22,52000,100,estimated
+obe_1954_state_headquarters,1950,Louisiana,22,52600,100,estimated
+obe_1954_state_headquarters,1951,Louisiana,22,54200,100,estimated
+obe_1954_state_headquarters,1952,Louisiana,22,56600,100,estimated
+obe_1954_state_headquarters,1953,Louisiana,22,60000,100,estimated
+obe_1954_state_headquarters,1954,Louisiana,22,62000,100,estimated
+obe_1954_state_headquarters,1944,Maine,23,21300,100,estimated
+obe_1954_state_headquarters,1945,Maine,23,21700,100,estimated
+obe_1954_state_headquarters,1946,Maine,23,23000,100,estimated
+obe_1954_state_headquarters,1947,Maine,23,25900,100,estimated
+obe_1954_state_headquarters,1948,Maine,23,26700,100,estimated
+obe_1954_state_headquarters,1949,Maine,23,27400,100,estimated
+obe_1954_state_headquarters,1950,Maine,23,27200,100,estimated
+obe_1954_state_headquarters,1951,Maine,23,27800,100,estimated
+obe_1954_state_headquarters,1952,Maine,23,28400,100,estimated
+obe_1954_state_headquarters,1953,Maine,23,28600,100,estimated
+obe_1954_state_headquarters,1954,Maine,23,27300,100,estimated
+obe_1954_state_headquarters,1944,Maryland,24,37200,100,estimated
+obe_1954_state_headquarters,1945,Maryland,24,38800,100,estimated
+obe_1954_state_headquarters,1946,Maryland,24,41600,100,estimated
+obe_1954_state_headquarters,1947,Maryland,24,46900,100,estimated
+obe_1954_state_headquarters,1948,Maryland,24,49600,100,estimated
+obe_1954_state_headquarters,1949,Maryland,24,51700,100,estimated
+obe_1954_state_headquarters,1950,Maryland,24,51600,100,estimated
+obe_1954_state_headquarters,1951,Maryland,24,52900,100,estimated
+obe_1954_state_headquarters,1952,Maryland,24,54600,100,estimated
+obe_1954_state_headquarters,1953,Maryland,24,57200,100,estimated
+obe_1954_state_headquarters,1954,Maryland,24,58400,100,estimated
+obe_1954_state_headquarters,1944,Massachusetts,25,104300,100,estimated
+obe_1954_state_headquarters,1945,Massachusetts,25,105800,100,estimated
+obe_1954_state_headquarters,1946,Massachusetts,25,109700,100,estimated
+obe_1954_state_headquarters,1947,Massachusetts,25,128500,100,estimated
+obe_1954_state_headquarters,1948,Massachusetts,25,130600,100,estimated
+obe_1954_state_headquarters,1949,Massachusetts,25,132900,100,estimated
+obe_1954_state_headquarters,1950,Massachusetts,25,131100,100,estimated
+obe_1954_state_headquarters,1951,Massachusetts,25,131500,100,estimated
+obe_1954_state_headquarters,1952,Massachusetts,25,128000,100,estimated
+obe_1954_state_headquarters,1953,Massachusetts,25,127700,100,estimated
+obe_1954_state_headquarters,1954,Massachusetts,25,127300,100,estimated
+obe_1954_state_headquarters,1944,Michigan,26,115000,100,estimated
+obe_1954_state_headquarters,1945,Michigan,26,118700,100,estimated
+obe_1954_state_headquarters,1946,Michigan,26,130500,100,estimated
+obe_1954_state_headquarters,1947,Michigan,26,147400,100,estimated
+obe_1954_state_headquarters,1948,Michigan,26,155700,100,estimated
+obe_1954_state_headquarters,1949,Michigan,26,160300,100,estimated
+obe_1954_state_headquarters,1950,Michigan,26,161800,100,estimated
+obe_1954_state_headquarters,1951,Michigan,26,164300,100,estimated
+obe_1954_state_headquarters,1952,Michigan,26,165400,100,estimated
+obe_1954_state_headquarters,1953,Michigan,26,164600,100,estimated
+obe_1954_state_headquarters,1954,Michigan,26,164200,100,estimated
+obe_1954_state_headquarters,1944,Minnesota,27,61400,100,estimated
+obe_1954_state_headquarters,1945,Minnesota,27,63400,100,estimated
+obe_1954_state_headquarters,1946,Minnesota,27,67200,100,estimated
+obe_1954_state_headquarters,1947,Minnesota,27,75200,100,estimated
+obe_1954_state_headquarters,1948,Minnesota,27,79600,100,estimated
+obe_1954_state_headquarters,1949,Minnesota,27,81000,100,estimated
+obe_1954_state_headquarters,1950,Minnesota,27,80900,100,estimated
+obe_1954_state_headquarters,1951,Minnesota,27,81900,100,estimated
+obe_1954_state_headquarters,1952,Minnesota,27,82600,100,estimated
+obe_1954_state_headquarters,1953,Minnesota,27,83000,100,estimated
+obe_1954_state_headquarters,1954,Minnesota,27,81800,100,estimated
+obe_1954_state_headquarters,1944,Mississippi,28,21500,100,estimated
+obe_1954_state_headquarters,1945,Mississippi,28,23400,100,estimated
+obe_1954_state_headquarters,1946,Mississippi,28,25500,100,estimated
+obe_1954_state_headquarters,1947,Mississippi,28,28600,100,estimated
+obe_1954_state_headquarters,1948,Mississippi,28,30900,100,estimated
+obe_1954_state_headquarters,1949,Mississippi,28,31400,100,estimated
+obe_1954_state_headquarters,1950,Mississippi,28,32600,100,estimated
+obe_1954_state_headquarters,1951,Mississippi,28,33300,100,estimated
+obe_1954_state_headquarters,1952,Mississippi,28,33400,100,estimated
+obe_1954_state_headquarters,1953,Mississippi,28,33500,100,estimated
+obe_1954_state_headquarters,1954,Mississippi,28,32900,100,estimated
+obe_1954_state_headquarters,1944,Missouri,29,90400,100,estimated
+obe_1954_state_headquarters,1945,Missouri,29,91700,100,estimated
+obe_1954_state_headquarters,1946,Missouri,29,95500,100,estimated
+obe_1954_state_headquarters,1947,Missouri,29,102900,100,estimated
+obe_1954_state_headquarters,1948,Missouri,29,107300,100,estimated
+obe_1954_state_headquarters,1949,Missouri,29,109600,100,estimated
+obe_1954_state_headquarters,1950,Missouri,29,109800,100,estimated
+obe_1954_state_headquarters,1951,Missouri,29,111500,100,estimated
+obe_1954_state_headquarters,1952,Missouri,29,114000,100,estimated
+obe_1954_state_headquarters,1953,Missouri,29,115500,100,estimated
+obe_1954_state_headquarters,1954,Missouri,29,117300,100,estimated
+obe_1954_state_headquarters,1944,Montana,30,13400,100,estimated
+obe_1954_state_headquarters,1945,Montana,30,13900,100,estimated
+obe_1954_state_headquarters,1946,Montana,30,15100,100,estimated
+obe_1954_state_headquarters,1947,Montana,30,16800,100,estimated
+obe_1954_state_headquarters,1948,Montana,30,18000,100,estimated
+obe_1954_state_headquarters,1949,Montana,30,18300,100,estimated
+obe_1954_state_headquarters,1950,Montana,30,18200,100,estimated
+obe_1954_state_headquarters,1951,Montana,30,18000,100,estimated
+obe_1954_state_headquarters,1952,Montana,30,17800,100,estimated
+obe_1954_state_headquarters,1953,Montana,30,17500,100,estimated
+obe_1954_state_headquarters,1954,Montana,30,16100,100,estimated
+obe_1954_state_headquarters,1944,Nebraska,31,28700,100,estimated
+obe_1954_state_headquarters,1945,Nebraska,31,29700,100,estimated
+obe_1954_state_headquarters,1946,Nebraska,31,32700,100,estimated
+obe_1954_state_headquarters,1947,Nebraska,31,36500,100,estimated
+obe_1954_state_headquarters,1948,Nebraska,31,38200,100,estimated
+obe_1954_state_headquarters,1949,Nebraska,31,38500,100,estimated
+obe_1954_state_headquarters,1950,Nebraska,31,39200,100,estimated
+obe_1954_state_headquarters,1951,Nebraska,31,39300,100,estimated
+obe_1954_state_headquarters,1952,Nebraska,31,39100,100,estimated
+obe_1954_state_headquarters,1953,Nebraska,31,38400,100,estimated
+obe_1954_state_headquarters,1954,Nebraska,31,37400,100,estimated
+obe_1954_state_headquarters,1944,Nevada,32,3600,100,estimated
+obe_1954_state_headquarters,1945,Nevada,32,3800,100,estimated
+obe_1954_state_headquarters,1946,Nevada,32,4500,100,estimated
+obe_1954_state_headquarters,1947,Nevada,32,5300,100,estimated
+obe_1954_state_headquarters,1948,Nevada,32,5600,100,estimated
+obe_1954_state_headquarters,1949,Nevada,32,5700,100,estimated
+obe_1954_state_headquarters,1950,Nevada,32,5900,100,estimated
+obe_1954_state_headquarters,1951,Nevada,32,5900,100,estimated
+obe_1954_state_headquarters,1952,Nevada,32,6300,100,estimated
+obe_1954_state_headquarters,1953,Nevada,32,6300,100,estimated
+obe_1954_state_headquarters,1954,Nevada,32,6900,100,estimated
+obe_1954_state_headquarters,1944,New Hampshire,33,12400,100,estimated
+obe_1954_state_headquarters,1945,New Hampshire,33,12700,100,estimated
+obe_1954_state_headquarters,1946,New Hampshire,33,14000,100,estimated
+obe_1954_state_headquarters,1947,New Hampshire,33,15900,100,estimated
+obe_1954_state_headquarters,1948,New Hampshire,33,16600,100,estimated
+obe_1954_state_headquarters,1949,New Hampshire,33,16900,100,estimated
+obe_1954_state_headquarters,1950,New Hampshire,33,17000,100,estimated
+obe_1954_state_headquarters,1951,New Hampshire,33,17400,100,estimated
+obe_1954_state_headquarters,1952,New Hampshire,33,17800,100,estimated
+obe_1954_state_headquarters,1953,New Hampshire,33,17800,100,estimated
+obe_1954_state_headquarters,1954,New Hampshire,33,16700,100,estimated
+obe_1954_state_headquarters,1944,New Jersey,34,109500,100,estimated
+obe_1954_state_headquarters,1945,New Jersey,34,111800,100,estimated
+obe_1954_state_headquarters,1946,New Jersey,34,120900,100,estimated
+obe_1954_state_headquarters,1947,New Jersey,34,136200,100,estimated
+obe_1954_state_headquarters,1948,New Jersey,34,144400,100,estimated
+obe_1954_state_headquarters,1949,New Jersey,34,148400,100,estimated
+obe_1954_state_headquarters,1950,New Jersey,34,149700,100,estimated
+obe_1954_state_headquarters,1951,New Jersey,34,151300,100,estimated
+obe_1954_state_headquarters,1952,New Jersey,34,152300,100,estimated
+obe_1954_state_headquarters,1953,New Jersey,34,154100,100,estimated
+obe_1954_state_headquarters,1954,New Jersey,34,154300,100,estimated
+obe_1954_state_headquarters,1944,New Mexico,35,9500,100,estimated
+obe_1954_state_headquarters,1945,New Mexico,35,10600,100,estimated
+obe_1954_state_headquarters,1946,New Mexico,35,11900,100,estimated
+obe_1954_state_headquarters,1947,New Mexico,35,14000,100,estimated
+obe_1954_state_headquarters,1948,New Mexico,35,15000,100,estimated
+obe_1954_state_headquarters,1949,New Mexico,35,15900,100,estimated
+obe_1954_state_headquarters,1950,New Mexico,35,16500,100,estimated
+obe_1954_state_headquarters,1951,New Mexico,35,17200,100,estimated
+obe_1954_state_headquarters,1952,New Mexico,35,18200,100,estimated
+obe_1954_state_headquarters,1953,New Mexico,35,19500,100,estimated
+obe_1954_state_headquarters,1954,New Mexico,35,20600,100,estimated
+obe_1954_state_headquarters,1944,New York,36,414100,100,estimated
+obe_1954_state_headquarters,1945,New York,36,424900,100,estimated
+obe_1954_state_headquarters,1946,New York,36,455800,100,estimated
+obe_1954_state_headquarters,1947,New York,36,505100,100,estimated
+obe_1954_state_headquarters,1948,New York,36,522300,100,estimated
+obe_1954_state_headquarters,1949,New York,36,537600,100,estimated
+obe_1954_state_headquarters,1950,New York,36,534400,100,estimated
+obe_1954_state_headquarters,1951,New York,36,537500,100,estimated
+obe_1954_state_headquarters,1952,New York,36,540500,100,estimated
+obe_1954_state_headquarters,1953,New York,36,546000,100,estimated
+obe_1954_state_headquarters,1954,New York,36,544300,100,estimated
+obe_1954_state_headquarters,1944,North Carolina,37,47000,100,estimated
+obe_1954_state_headquarters,1945,North Carolina,37,49900,100,estimated
+obe_1954_state_headquarters,1946,North Carolina,37,52200,100,estimated
+obe_1954_state_headquarters,1947,North Carolina,37,62100,100,estimated
+obe_1954_state_headquarters,1948,North Carolina,37,66900,100,estimated
+obe_1954_state_headquarters,1949,North Carolina,37,68700,100,estimated
+obe_1954_state_headquarters,1950,North Carolina,37,71800,100,estimated
+obe_1954_state_headquarters,1951,North Carolina,37,74200,100,estimated
+obe_1954_state_headquarters,1952,North Carolina,37,77500,100,estimated
+obe_1954_state_headquarters,1953,North Carolina,37,79900,100,estimated
+obe_1954_state_headquarters,1954,North Carolina,37,83000,100,estimated
+obe_1954_state_headquarters,1944,North Dakota,38,11600,100,estimated
+obe_1954_state_headquarters,1945,North Dakota,38,12000,100,estimated
+obe_1954_state_headquarters,1946,North Dakota,38,12500,100,estimated
+obe_1954_state_headquarters,1947,North Dakota,38,14100,100,estimated
+obe_1954_state_headquarters,1948,North Dakota,38,14800,100,estimated
+obe_1954_state_headquarters,1949,North Dakota,38,15200,100,estimated
+obe_1954_state_headquarters,1950,North Dakota,38,15100,100,estimated
+obe_1954_state_headquarters,1951,North Dakota,38,15400,100,estimated
+obe_1954_state_headquarters,1952,North Dakota,38,15200,100,estimated
+obe_1954_state_headquarters,1953,North Dakota,38,15100,100,estimated
+obe_1954_state_headquarters,1954,North Dakota,38,15000,100,estimated
+obe_1954_state_headquarters,1944,Ohio,39,143800,100,estimated
+obe_1954_state_headquarters,1945,Ohio,39,151700,100,estimated
+obe_1954_state_headquarters,1946,Ohio,39,163600,100,estimated
+obe_1954_state_headquarters,1947,Ohio,39,183300,100,estimated
+obe_1954_state_headquarters,1948,Ohio,39,193200,100,estimated
+obe_1954_state_headquarters,1949,Ohio,39,202000,100,estimated
+obe_1954_state_headquarters,1950,Ohio,39,202400,100,estimated
+obe_1954_state_headquarters,1951,Ohio,39,205400,100,estimated
+obe_1954_state_headquarters,1952,Ohio,39,204200,100,estimated
+obe_1954_state_headquarters,1953,Ohio,39,202300,100,estimated
+obe_1954_state_headquarters,1954,Ohio,39,199500,100,estimated
+obe_1954_state_headquarters,1944,Oklahoma,40,36200,100,estimated
+obe_1954_state_headquarters,1945,Oklahoma,40,40500,100,estimated
+obe_1954_state_headquarters,1946,Oklahoma,40,45100,100,estimated
+obe_1954_state_headquarters,1947,Oklahoma,40,49700,100,estimated
+obe_1954_state_headquarters,1948,Oklahoma,40,52400,100,estimated
+obe_1954_state_headquarters,1949,Oklahoma,40,53500,100,estimated
+obe_1954_state_headquarters,1950,Oklahoma,40,54500,100,estimated
+obe_1954_state_headquarters,1951,Oklahoma,40,56200,100,estimated
+obe_1954_state_headquarters,1952,Oklahoma,40,57700,100,estimated
+obe_1954_state_headquarters,1953,Oklahoma,40,59300,100,estimated
+obe_1954_state_headquarters,1954,Oklahoma,40,59900,100,estimated
+obe_1954_state_headquarters,1944,Oregon,41,28900,100,estimated
+obe_1954_state_headquarters,1945,Oregon,41,31400,100,estimated
+obe_1954_state_headquarters,1946,Oregon,41,35600,100,estimated
+obe_1954_state_headquarters,1947,Oregon,41,41900,100,estimated
+obe_1954_state_headquarters,1948,Oregon,41,46600,100,estimated
+obe_1954_state_headquarters,1949,Oregon,41,49200,100,estimated
+obe_1954_state_headquarters,1950,Oregon,41,48400,100,estimated
+obe_1954_state_headquarters,1951,Oregon,41,50200,100,estimated
+obe_1954_state_headquarters,1952,Oregon,41,50900,100,estimated
+obe_1954_state_headquarters,1953,Oregon,41,52300,100,estimated
+obe_1954_state_headquarters,1954,Oregon,41,51900,100,estimated
+obe_1954_state_headquarters,1944,Pennsylvania,42,180900,100,estimated
+obe_1954_state_headquarters,1945,Pennsylvania,42,187900,100,estimated
+obe_1954_state_headquarters,1946,Pennsylvania,42,200700,100,estimated
+obe_1954_state_headquarters,1947,Pennsylvania,42,225500,100,estimated
+obe_1954_state_headquarters,1948,Pennsylvania,42,244200,100,estimated
+obe_1954_state_headquarters,1949,Pennsylvania,42,252100,100,estimated
+obe_1954_state_headquarters,1950,Pennsylvania,42,251600,100,estimated
+obe_1954_state_headquarters,1951,Pennsylvania,42,253700,100,estimated
+obe_1954_state_headquarters,1952,Pennsylvania,42,252900,100,estimated
+obe_1954_state_headquarters,1953,Pennsylvania,42,254600,100,estimated
+obe_1954_state_headquarters,1954,Pennsylvania,42,254600,100,estimated
+obe_1954_state_headquarters,1944,Rhode Island,44,15900,100,estimated
+obe_1954_state_headquarters,1945,Rhode Island,44,17000,100,estimated
+obe_1954_state_headquarters,1946,Rhode Island,44,18900,100,estimated
+obe_1954_state_headquarters,1947,Rhode Island,44,20500,100,estimated
+obe_1954_state_headquarters,1948,Rhode Island,44,21800,100,estimated
+obe_1954_state_headquarters,1949,Rhode Island,44,22500,100,estimated
+obe_1954_state_headquarters,1950,Rhode Island,44,22600,100,estimated
+obe_1954_state_headquarters,1951,Rhode Island,44,22700,100,estimated
+obe_1954_state_headquarters,1952,Rhode Island,44,22900,100,estimated
+obe_1954_state_headquarters,1953,Rhode Island,44,23200,100,estimated
+obe_1954_state_headquarters,1954,Rhode Island,44,23600,100,estimated
+obe_1954_state_headquarters,1944,South Carolina,45,24500,100,estimated
+obe_1954_state_headquarters,1945,South Carolina,45,25400,100,estimated
+obe_1954_state_headquarters,1946,South Carolina,45,27100,100,estimated
+obe_1954_state_headquarters,1947,South Carolina,45,30700,100,estimated
+obe_1954_state_headquarters,1948,South Carolina,45,33400,100,estimated
+obe_1954_state_headquarters,1949,South Carolina,45,34500,100,estimated
+obe_1954_state_headquarters,1950,South Carolina,45,36000,100,estimated
+obe_1954_state_headquarters,1951,South Carolina,45,37400,100,estimated
+obe_1954_state_headquarters,1952,South Carolina,45,38900,100,estimated
+obe_1954_state_headquarters,1953,South Carolina,45,40200,100,estimated
+obe_1954_state_headquarters,1954,South Carolina,45,40800,100,estimated
+obe_1954_state_headquarters,1944,South Dakota,46,13300,100,estimated
+obe_1954_state_headquarters,1945,South Dakota,46,14000,100,estimated
+obe_1954_state_headquarters,1946,South Dakota,46,14500,100,estimated
+obe_1954_state_headquarters,1947,South Dakota,46,16100,100,estimated
+obe_1954_state_headquarters,1948,South Dakota,46,17500,100,estimated
+obe_1954_state_headquarters,1949,South Dakota,46,18000,100,estimated
+obe_1954_state_headquarters,1950,South Dakota,46,18600,100,estimated
+obe_1954_state_headquarters,1951,South Dakota,46,18800,100,estimated
+obe_1954_state_headquarters,1952,South Dakota,46,19000,100,estimated
+obe_1954_state_headquarters,1953,South Dakota,46,19400,100,estimated
+obe_1954_state_headquarters,1954,South Dakota,46,19400,100,estimated
+obe_1954_state_headquarters,1944,Tennessee,47,43100,100,estimated
+obe_1954_state_headquarters,1945,Tennessee,47,45100,100,estimated
+obe_1954_state_headquarters,1946,Tennessee,47,47800,100,estimated
+obe_1954_state_headquarters,1947,Tennessee,47,53500,100,estimated
+obe_1954_state_headquarters,1948,Tennessee,47,56800,100,estimated
+obe_1954_state_headquarters,1949,Tennessee,47,58700,100,estimated
+obe_1954_state_headquarters,1950,Tennessee,47,61000,100,estimated
+obe_1954_state_headquarters,1951,Tennessee,47,61700,100,estimated
+obe_1954_state_headquarters,1952,Tennessee,47,62800,100,estimated
+obe_1954_state_headquarters,1953,Tennessee,47,63300,100,estimated
+obe_1954_state_headquarters,1954,Tennessee,47,62600,100,estimated
+obe_1954_state_headquarters,1944,Texas,48,133300,100,estimated
+obe_1954_state_headquarters,1945,Texas,48,149200,100,estimated
+obe_1954_state_headquarters,1946,Texas,48,163700,100,estimated
+obe_1954_state_headquarters,1947,Texas,48,183900,100,estimated
+obe_1954_state_headquarters,1948,Texas,48,197400,100,estimated
+obe_1954_state_headquarters,1949,Texas,48,202200,100,estimated
+obe_1954_state_headquarters,1950,Texas,48,209900,100,estimated
+obe_1954_state_headquarters,1951,Texas,48,217200,100,estimated
+obe_1954_state_headquarters,1952,Texas,48,225200,100,estimated
+obe_1954_state_headquarters,1953,Texas,48,232000,100,estimated
+obe_1954_state_headquarters,1954,Texas,48,236400,100,estimated
+obe_1954_state_headquarters,1944,Utah,49,10200,100,estimated
+obe_1954_state_headquarters,1945,Utah,49,10400,100,estimated
+obe_1954_state_headquarters,1946,Utah,49,11800,100,estimated
+obe_1954_state_headquarters,1947,Utah,49,14000,100,estimated
+obe_1954_state_headquarters,1948,Utah,49,15000,100,estimated
+obe_1954_state_headquarters,1949,Utah,49,15000,100,estimated
+obe_1954_state_headquarters,1950,Utah,49,15500,100,estimated
+obe_1954_state_headquarters,1951,Utah,49,15800,100,estimated
+obe_1954_state_headquarters,1952,Utah,49,16300,100,estimated
+obe_1954_state_headquarters,1953,Utah,49,16400,100,estimated
+obe_1954_state_headquarters,1954,Utah,49,16400,100,estimated
+obe_1954_state_headquarters,1944,Vermont,50,8100,100,estimated
+obe_1954_state_headquarters,1945,Vermont,50,8300,100,estimated
+obe_1954_state_headquarters,1946,Vermont,50,9100,100,estimated
+obe_1954_state_headquarters,1947,Vermont,50,10000,100,estimated
+obe_1954_state_headquarters,1948,Vermont,50,10600,100,estimated
+obe_1954_state_headquarters,1949,Vermont,50,10700,100,estimated
+obe_1954_state_headquarters,1950,Vermont,50,11400,100,estimated
+obe_1954_state_headquarters,1951,Vermont,50,11700,100,estimated
+obe_1954_state_headquarters,1952,Vermont,50,12000,100,estimated
+obe_1954_state_headquarters,1953,Vermont,50,12000,100,estimated
+obe_1954_state_headquarters,1954,Vermont,50,11500,100,estimated
+obe_1954_state_headquarters,1944,Virginia,51,45300,100,estimated
+obe_1954_state_headquarters,1945,Virginia,51,47600,100,estimated
+obe_1954_state_headquarters,1946,Virginia,51,50500,100,estimated
+obe_1954_state_headquarters,1947,Virginia,51,56900,100,estimated
+obe_1954_state_headquarters,1948,Virginia,51,62000,100,estimated
+obe_1954_state_headquarters,1949,Virginia,51,67800,100,estimated
+obe_1954_state_headquarters,1950,Virginia,51,68300,100,estimated
+obe_1954_state_headquarters,1951,Virginia,51,71500,100,estimated
+obe_1954_state_headquarters,1952,Virginia,51,73100,100,estimated
+obe_1954_state_headquarters,1953,Virginia,51,73500,100,estimated
+obe_1954_state_headquarters,1954,Virginia,51,74100,100,estimated
+obe_1954_state_headquarters,1944,Washington,53,39900,100,estimated
+obe_1954_state_headquarters,1945,Washington,53,46000,100,estimated
+obe_1954_state_headquarters,1946,Washington,53,53100,100,estimated
+obe_1954_state_headquarters,1947,Washington,53,60800,100,estimated
+obe_1954_state_headquarters,1948,Washington,53,64100,100,estimated
+obe_1954_state_headquarters,1949,Washington,53,64600,100,estimated
+obe_1954_state_headquarters,1950,Washington,53,65200,100,estimated
+obe_1954_state_headquarters,1951,Washington,53,65500,100,estimated
+obe_1954_state_headquarters,1952,Washington,53,65700,100,estimated
+obe_1954_state_headquarters,1953,Washington,53,66600,100,estimated
+obe_1954_state_headquarters,1954,Washington,53,67600,100,estimated
+obe_1954_state_headquarters,1944,West Virginia,54,26500,100,estimated
+obe_1954_state_headquarters,1945,West Virginia,54,28000,100,estimated
+obe_1954_state_headquarters,1946,West Virginia,54,30000,100,estimated
+obe_1954_state_headquarters,1947,West Virginia,54,33700,100,estimated
+obe_1954_state_headquarters,1948,West Virginia,54,37600,100,estimated
+obe_1954_state_headquarters,1949,West Virginia,54,39000,100,estimated
+obe_1954_state_headquarters,1950,West Virginia,54,39400,100,estimated
+obe_1954_state_headquarters,1951,West Virginia,54,39100,100,estimated
+obe_1954_state_headquarters,1952,West Virginia,54,39300,100,estimated
+obe_1954_state_headquarters,1953,West Virginia,54,39100,100,estimated
+obe_1954_state_headquarters,1954,West Virginia,54,37900,100,estimated
+obe_1954_state_headquarters,1944,Wisconsin,55,70900,100,estimated
+obe_1954_state_headquarters,1945,Wisconsin,55,76400,100,estimated
+obe_1954_state_headquarters,1946,Wisconsin,55,83400,100,estimated
+obe_1954_state_headquarters,1947,Wisconsin,55,92400,100,estimated
+obe_1954_state_headquarters,1948,Wisconsin,55,96000,100,estimated
+obe_1954_state_headquarters,1949,Wisconsin,55,98800,100,estimated
+obe_1954_state_headquarters,1950,Wisconsin,55,98900,100,estimated
+obe_1954_state_headquarters,1951,Wisconsin,55,98900,100,estimated
+obe_1954_state_headquarters,1952,Wisconsin,55,99200,100,estimated
+obe_1954_state_headquarters,1953,Wisconsin,55,99400,100,estimated
+obe_1954_state_headquarters,1954,Wisconsin,55,99400,100,estimated
+obe_1954_state_headquarters,1944,Wyoming,56,5500,100,estimated
+obe_1954_state_headquarters,1945,Wyoming,56,6000,100,estimated
+obe_1954_state_headquarters,1946,Wyoming,56,6900,100,estimated
+obe_1954_state_headquarters,1947,Wyoming,56,7800,100,estimated
+obe_1954_state_headquarters,1948,Wyoming,56,8300,100,estimated
+obe_1954_state_headquarters,1949,Wyoming,56,8500,100,estimated
+obe_1954_state_headquarters,1950,Wyoming,56,8700,100,estimated
+obe_1954_state_headquarters,1951,Wyoming,56,9000,100,estimated
+obe_1954_state_headquarters,1952,Wyoming,56,9300,100,estimated
+obe_1954_state_headquarters,1953,Wyoming,56,9000,100,estimated
+obe_1954_state_headquarters,1954,Wyoming,56,8400,100,estimated
+obe_1954_state_headquarters,1944,Continental United States,US48,2839100,100,estimated
+obe_1954_state_headquarters,1945,Continental United States,US48,2995400,100,estimated
+obe_1954_state_headquarters,1946,Continental United States,US48,3242500,100,estimated
+obe_1954_state_headquarters,1947,Continental United States,US48,3651200,100,estimated
+obe_1954_state_headquarters,1948,Continental United States,US48,3872900,100,estimated
+obe_1954_state_headquarters,1949,Continental United States,US48,3984100,100,estimated
+obe_1954_state_headquarters,1950,Continental United States,US48,4008700,100,estimated
+obe_1954_state_headquarters,1951,Continental United States,US48,4067300,100,estimated
+obe_1954_state_headquarters,1952,Continental United States,US48,4121300,100,estimated
+obe_1954_state_headquarters,1953,Continental United States,US48,4178800,100,estimated
+obe_1954_state_headquarters,1954,Continental United States,US48,4185300,100,estimated
+obe_historical_national,1929,United States,US,3029000,1000,estimated
+obe_historical_national,1930,United States,US,2994000,1000,estimated
+obe_historical_national,1931,United States,US,2916000,1000,estimated
+obe_historical_national,1932,United States,US,2828000,1000,estimated
+obe_historical_national,1933,United States,US,2782000,1000,estimated
+obe_historical_national,1934,United States,US,2884000,1000,estimated
+obe_historical_national,1935,United States,US,2992000,1000,estimated
+obe_historical_national,1936,United States,US,3070000,1000,estimated
+obe_historical_national,1937,United States,US,3136000,1000,estimated
+obe_historical_national,1938,United States,US,3074000,1000,estimated
+obe_historical_national,1939,United States,US,3222000,1000,estimated
+obe_historical_national,1940,United States,US,3319000,1000,estimated
+obe_historical_national,1941,United States,US,3276000,1000,estimated
+obe_historical_national,1942,United States,US,3295000,1000,estimated
+obe_historical_national,1943,United States,US,3030000,1000,estimated
+obe_historical_national,1944,United States,US,2839000,1000,estimated
+obe_historical_national,1945,United States,US,2995000,1000,estimated
+obe_historical_national,1946,United States,US,3242000,1000,estimated
+obe_historical_national,1947,United States,US,3651000,1000,estimated
+obe_historical_national,1948,United States,US,3873000,1000,estimated
+obe_historical_national,1949,United States,US,3984000,1000,estimated
+obe_historical_national,1950,United States,US,4009000,1000,estimated
+obe_historical_national,1951,United States,US,4067000,1000,estimated
+obe_historical_national,1952,United States,US,4118000,1000,estimated
+obe_historical_national,1953,United States,US,4188000,1000,estimated
+obe_historical_national,1954,United States,US,4240000,1000,estimated
+obe_historical_national,1955,United States,US,4287000,1000,estimated
+obe_historical_national,1956,United States,US,4381000,1000,estimated
+obe_historical_national,1957,United States,US,4471000,1000,estimated
+obe_historical_national,1958,United States,US,4583000,1000,estimated
+obe_historical_national,1959,United States,US,4583000,1000,estimated
+obe_historical_national,1960,United States,US,4658000,1000,estimated
+obe_historical_national,1961,United States,US,4713000,1000,estimated
+obe_historical_national,1962,United States,US,4755000,1000,estimated
+obe_historical_national,1963,United States,US,4797000,1000,estimated

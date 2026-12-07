@@ -1,0 +1,235 @@
+{
+  "directory_counts_by_venue": {
+    "ARCX": {
+      "etf": 2770,
+      "exact_cik_links": 144,
+      "test": 3,
+      "unclassified_non_etf": 17
+    },
+    "BZX": {
+      "etf": 1690,
+      "exact_cik_links": 44,
+      "test": 2,
+      "unclassified_non_etf": 4
+    },
+    "IEXG": {
+      "test": 3
+    },
+    "TXSE": {
+      "etf": 13,
+      "exact_cik_links": 11,
+      "test": 4,
+      "unclassified_non_etf": 14
+    },
+    "XNAS": {
+      "etf": 1302,
+      "exact_cik_links": 4313,
+      "test": 8,
+      "unclassified_non_etf": 4293
+    },
+    "XNYS": {
+      "etf": 81,
+      "exact_cik_links": 2296,
+      "test": 12,
+      "unclassified_non_etf": 2778
+    },
+    "XNYS_AMERICAN": {
+      "exact_cik_links": 272,
+      "test": 5,
+      "unclassified_non_etf": 307
+    },
+    "XNYS_TEXAS": {
+      "test": 1
+    }
+  },
+  "directory_creation_time_local_et": {
+    "nasdaq": "2026-12-07T12:11:00",
+    "other": "2026-12-07T12:11:00"
+  },
+  "inputs": {
+    "2025Q3": {
+      "bytes": 3617071,
+      "http_date": "Mon, 07 Dec 2026 18:13:14 GMT",
+      "http_etag": "\"ce51a69a773fb13ed7e4588eff2b600e\"",
+      "http_last_modified": "Sat, 05 Dec 2026 08:40:14 GMT",
+      "http_status": 200,
+      "sha256": "8e61a1b8f3ecdba7ac259d2ed989777ca3dd94dafeaebce5b97628346a3b075c",
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2025/QTR3/master.gz"
+    },
+    "2025Q4": {
+      "bytes": 3411704,
+      "http_date": "Mon, 07 Dec 2026 18:13:19 GMT",
+      "http_etag": "\"4841663b773ab4e5d1bdbcfecd7bdb79\"",
+      "http_last_modified": "Sat, 05 Dec 2026 08:41:59 GMT",
+      "http_status": 200,
+      "sha256": "c9142c4836798f1541ddbb8bb978b6d9b054f04b7cf0612cc45dcf5a010aac95",
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2025/QTR4/master.gz"
+    },
+    "2026Q1": {
+      "bytes": 4460498,
+      "http_date": "Mon, 07 Dec 2026 18:13:24 GMT",
+      "http_etag": "\"20ae4a904b8c5b2337029b6373b123ff\"",
+      "http_last_modified": "Sat, 05 Dec 2026 08:44:47 GMT",
+      "http_status": 200,
+      "sha256": "9de63eb91c9693eb5ef06c5a8e75352a4fca4243e16a19394390582f32a2309b",
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR1/master.gz"
+    },
+    "2026Q2": {
+      "bytes": 4289934,
+      "http_date": "Mon, 07 Dec 2026 18:13:36 GMT",
+      "http_etag": "\"a043ab88782c849dc01d46dfa354e282\"",
+      "http_last_modified": "Sat, 05 Dec 2026 08:47:23 GMT",
+      "http_status": 200,
+      "sha256": "5c282108b037e8c71632546573f2be2275a5101aa1d39e122e62cde1d501425d",
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR2/master.gz"
+    },
+    "2026Q3": {
+      "bytes": 3683553,
+      "http_date": "Mon, 07 Dec 2026 18:13:41 GMT",
+      "http_etag": "\"b92f756d5692d846afd9e16811bc716b\"",
+      "http_last_modified": "Sat, 05 Dec 2026 08:49:24 GMT",
+      "http_status": 200,
+      "sha256": "bdc1d105ff5395dd5e6bf7d1d4076117e03dfec7e02f3813afb584bab22d6790",
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR3/master.gz"
+    },
+    "2026Q4": {
+      "bytes": 2688467,
+      "http_date": "Mon, 07 Dec 2026 18:13:55 GMT",
+      "http_etag": "\"6632658581e20074f1d2caca750cedce\"",
+      "http_last_modified": "Sat, 05 Dec 2026 08:50:39 GMT",
+      "http_status": 200,
+      "sha256": "23f3ce7c18d70d1076f97efd483409198a7629da41fb415f76e47c83ad33293a",
+      "source": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR4/master.gz"
+    },
+    "ltse": {
+      "http_date": "Mon, 07 Dec 2026 18:13:42 GMT",
+      "http_etag": "W/\"e7fe36438aef6dd2e3679b487ea68fb9\"",
+      "http_last_modified": "Mon, 07 Dec 2026 12:44:53 GMT",
+      "http_status": 404,
+      "source": "https://ltse.com/listing"
+    },
+    "naics": {
+      "bytes": 82460,
+      "http_date": "Mon, 07 Dec 2026 18:12:57 GMT",
+      "http_last_modified": "Mon, 13 Jul 2026 19:46:10 GMT",
+      "http_status": 200,
+      "sha256": "be12ba41002803359f49181c9bf33a03fbd08578f4f4a4c0bbad7aadaaea0316",
+      "source": "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx"
+    },
+    "nasdaq": {
+      "bytes": 347529,
+      "http_date": "Mon, 07 Dec 2026 18:12:51 GMT",
+      "http_etag": "\"ed6b54a6e86dd1:0\"",
+      "http_last_modified": "Mon, 07 Dec 2026 17:11:46 GMT",
+      "http_status": 200,
+      "sha256": "e6cfbc348f2b3197da013a9f46da08c8c397851dd3d1e77a17f20f0e53f4d213",
+      "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt"
+    },
+    "nasdaqtx": {
+      "http_date": "Mon, 07 Dec 2026 18:13:40 GMT",
+      "http_status": 503,
+      "source": "https://www.nasdaq.com/nasdaq-texas"
+    },
+    "nysetx": {
+      "bytes": 78646,
+      "http_date": "Mon, 07 Dec 2026 18:13:41 GMT",
+      "http_status": 200,
+      "sha256": "22cdca4a543d7cd4ddbf7252a2c5d291408b2519f891e5786dd5560ac629d4ac",
+      "source": "https://www.nyse.com/markets/nyse-texas/listings"
+    },
+    "other": {
+      "bytes": 544583,
+      "http_date": "Mon, 07 Dec 2026 18:12:51 GMT",
+      "http_etag": "\"7f806ca6e86dd1:0\"",
+      "http_last_modified": "Mon, 07 Dec 2026 17:11:47 GMT",
+      "http_status": 200,
+      "sha256": "ba6c8de006cb9b15d7fc80880e8c9794a39254f6b9db9c412d2df952a27341ac",
+      "source": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
+    },
+    "sec": {
+      "bytes": 518861,
+      "http_date": "Mon, 07 Dec 2026 18:12:49 GMT",
+      "http_last_modified": "Fri, 04 Dec 2026 21:03:27 GMT",
+      "http_status": 200,
+      "sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
+      "source": "https://www.sec.gov/files/company_tickers_exchange.json"
+    },
+    "sic": {
+      "bytes": 109407,
+      "http_date": "Mon, 07 Dec 2026 18:13:41 GMT",
+      "http_etag": "\"1796662401-gzip\"",
+      "http_last_modified": "Mon, 07 Dec 2026 16:53:21 GMT",
+      "http_status": 200,
+      "sha256": "b24adf1dd4d423b21ba9ded51937b7a1b9b3fc8bc4be18cca30c95884c91944d",
+      "source": "https://www.sec.gov/search-filings/standard-industrial-classification-sic-code-list"
+    },
+    "txse": {
+      "bytes": 54997,
+      "http_date": "Mon, 07 Dec 2026 18:13:40 GMT",
+      "http_status": 200,
+      "sha256": "2c03723d02b9b1b4026b5f5d6bf2c0a9f9a741bf22a33c04069167d2c0b04bf4",
+      "source": "https://www.txse.com/listings/all-listings"
+    },
+    "venues": {
+      "bytes": 70635,
+      "http_date": "Mon, 07 Dec 2026 18:12:49 GMT",
+      "http_etag": "\"1796662467-gzip\"",
+      "http_last_modified": "Mon, 07 Dec 2026 16:54:27 GMT",
+      "http_status": 200,
+      "sha256": "640c227a1792f536fd833a80482635f1b16992bfce270f0b34233f90495a57c3",
+      "source": "https://www.sec.gov/about/divisions-offices/division-trading-markets/national-securities-exchanges"
+    }
+  },
+  "intersection_ciks": 5582,
+  "linked_non_test_directory_securities": 7080,
+  "naics_sectors": 20,
+  "naics_structure_rows": 2125,
+  "non_test_directory_securities": 13269,
+  "periodic_start": "2025-07-01",
+  "qualifying_periodic_report_ciks": 8994,
+  "quarter_coverage": {
+    "2025Q3": {
+      "latest_observed_filing_date": "2025-09-30",
+      "qualifying_or_context_form_rows": 22065,
+      "sec_header_last_data_received": "September 30, 2025"
+    },
+    "2025Q4": {
+      "latest_observed_filing_date": "2025-12-31",
+      "qualifying_or_context_form_rows": 21710,
+      "sec_header_last_data_received": "December 31, 2025"
+    },
+    "2026Q1": {
+      "latest_observed_filing_date": "2026-03-31",
+      "qualifying_or_context_form_rows": 24346,
+      "sec_header_last_data_received": "March 31, 2026"
+    },
+    "2026Q2": {
+      "latest_observed_filing_date": "2026-06-30",
+      "qualifying_or_context_form_rows": 24173,
+      "sec_header_last_data_received": "June 30, 2026"
+    },
+    "2026Q3": {
+      "latest_observed_filing_date": "2026-09-30",
+      "qualifying_or_context_form_rows": 22749,
+      "sec_header_last_data_received": "September 30, 2026"
+    },
+    "2026Q4": {
+      "latest_observed_filing_date": "2026-12-04",
+      "qualifying_or_context_form_rows": 17400,
+      "sec_header_last_data_received": "December 5, 2026"
+    }
+  },
+  "recent_periodic_fund_or_bdc_flags": {
+    "bdc_election_observed": 26,
+    "bdc_withdrawal_observed": 13,
+    "fund_form_observed": 21,
+    "not_established": 8934
+  },
+  "registered_section_6a_venues": 29,
+  "sec_sic_rows": 444,
+  "snapshot": "2026-12-07",
+  "test_directory_securities": 38,
+  "union_ciks": 9413,
+  "unique_exact_link_ciks": 6001,
+  "unlinked_non_test_directory_securities": 6189
+}

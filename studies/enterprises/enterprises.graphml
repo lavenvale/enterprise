@@ -1,0 +1,2338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d12" for="edge" attr.name="notes" attr.type="string"/>
+<key id="d11" for="edge" attr.name="source_url" attr.type="string"/>
+<key id="d10" for="edge" attr.name="date" attr.type="string"/>
+<key id="d9" for="edge" attr.name="kind" attr.type="string"/>
+<key id="d8" for="node" attr.name="label_y" attr.type="double"/>
+<key id="d7" for="node" attr.name="label_x" attr.type="double"/>
+<key id="d6" for="node" attr.name="y" attr.type="double"/>
+<key id="d5" for="node" attr.name="x" attr.type="double"/>
+<key id="d4" for="node" attr.name="source_url" attr.type="string"/>
+<key id="d3" for="node" attr.name="state_basis" attr.type="string"/>
+<key id="d2" for="node" attr.name="state" attr.type="string"/>
+<key id="d1" for="node" attr.name="name" attr.type="string"/>
+<key id="d0" for="node" attr.name="dated_history" attr.type="string"/>
+<graph edgedefault="directed"><node id="activision-blizzard">
+  <data key="d0">[["2008-07-09", "combination-identity-start", "https://www.sec.gov/Archives/edgar/data/718877/000110465908069838/a08-28034_1ex99d1.htm"]]</data>
+  <data key="d1">Activision Blizzard</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/</data>
+  <data key="d5">4.249213198192316</data>
+  <data key="d6">3.7992350804218775</data>
+  <data key="d7">3.509213198192316</data>
+  <data key="d8">3.7992350804218775</data>
+</node>
+<node id="adams-bank-adams-1833">
+  <data key="d0">[["1833-10-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=189"]]</data>
+  <data key="d1">Adams Bank (Adams)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Adams as tabulated in bank report</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=189</data>
+  <data key="d5">10.611753940674157</data>
+  <data key="d6">1.3713782492756925</data>
+  <data key="d7">11.351753940674158</data>
+  <data key="d8">1.3713782492756925</data>
+</node>
+<node id="alphabet">
+  <data key="d0">[["2015-07-23", "issuer-formation", "https://www.sec.gov/Archives/edgar/data/1652044/000119312515336577/d82837dex31.htm"]]</data>
+  <data key="d1">Alphabet</data>
+  <data key="d2">CA</data>
+  <data key="d3">principal executive offices, 2022 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm</data>
+  <data key="d5">0.762704919616243</data>
+  <data key="d6">2.095514544352575</data>
+  <data key="d7">1.590925863944308</data>
+  <data key="d8">-0.9954480997724442</data>
+</node>
+<node id="amazon">
+  <data key="d0">[["1994-12-31", "issuer-formation-year-anchor", "https://www.sec.gov/Archives/edgar/data/1018724/000119312508024707/d10k.htm"]]</data>
+  <data key="d1">Amazon.com</data>
+  <data key="d2">WA</data>
+  <data key="d3">principal executive offices, 2023 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm</data>
+  <data key="d5">7.04171909509728e-17</data>
+  <data key="d6">1.15</data>
+  <data key="d7">1.6838893488276108e-16</data>
+  <data key="d8">-0.4500000000000002</data>
+</node>
+<node id="american-bank-boston-1833">
+  <data key="d0">[["1833-10-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=189"]]</data>
+  <data key="d1">American Bank (Boston)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Boston as tabulated in bank report</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=189</data>
+  <data key="d5">9.795541443237644</data>
+  <data key="d6">4.305504364626025</data>
+  <data key="d7">9.795541443237644</data>
+  <data key="d8">3.565504364626025</data>
+</node>
+<node id="ameritech-1984">
+  <data key="d0">[["1984-01-01", "divestiture-participant", "https://digital.library.unt.edu/ark:/67531/metacrs9238/"]]</data>
+  <data key="d1">American Information Technologies (Ameritech)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d5">-7.124790386434895</data>
+  <data key="d6">2.3425118888417433</data>
+  <data key="d7">-7.864790386434895</data>
+  <data key="d8">2.3425118888417433</data>
+</node>
+<node id="anadarko-petroleum">
+  <data key="d0">[["2006-08-10", "acquisition-date-presence", "https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm"]]</data>
+  <data key="d1">Anadarko Petroleum Corporation</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm</data>
+  <data key="d5">5.268721478615313</data>
+  <data key="d6">-0.9290177505180776</data>
+  <data key="d7">5.268721478615313</data>
+  <data key="d8">-1.6690177505180777</data>
+</node>
+<node id="andeavor">
+  <data key="d0">[["1968-12-31", "charter", "https://www.sec.gov/Archives/edgar/data/50104/000005010418000054/andv201710-k.htm"], ["2017-08-01", "rename-effective", "https://www.sec.gov/Archives/edgar/data/50104/000005010418000054/andv201710-k.htm"]]</data>
+  <data key="d1">Tesoro Corporation</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction in 2017 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/50104/000005010418000054/andv201710-k.htm</data>
+  <data key="d5">-10.294917571767035</data>
+  <data key="d6">-0.3235308185047184</data>
+  <data key="d7">-11.157587844814623</data>
+  <data key="d8">-1.1862010915523065</data>
+</node>
+<node id="anglo-american-oil">
+  <data key="d0">[["1912-01-20", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Anglo-American Oil Company, Ltd.</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-3.2416982470017097</data>
+  <data key="d6">6.045741681165847</data>
+  <data key="d7">-3.484988149398079</data>
+  <data key="d8">6.953711957877571</data>
+</node>
+<node id="atlantic-refining-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Atlantic Refining Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-1.5500800729607709</data>
+  <data key="d6">7.419814806813572</data>
+  <data key="d7">-1.5500800729607709</data>
+  <data key="d8">8.159814806813571</data>
+</node>
+<node id="atlas-insurance-boston-1835">
+  <data key="d0">[["1835-01-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=191"]]</data>
+  <data key="d1">Atlas Insurance Company (Boston)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Boston as tabulated for insurer</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=191</data>
+  <data key="d5">8.185752434398108</data>
+  <data key="d6">6.890824122174752</data>
+  <data key="d7">8.185752434398108</data>
+  <data key="d8">6.150824122174752</data>
+</node>
+<node id="att-corp-legacy">
+  <data key="d0">[["1885-03-03", "issuer-formation", "https://www.sec.gov/Archives/edgar/data/5907/000095012305014059/y15110exv3w1.htm"]]</data>
+  <data key="d1">American Telephone and Telegraph Company</data>
+  <data key="d2">NY</data>
+  <data key="d3">Original filed certificate of incorporation</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/5907/000095012305014059/y15110exv3w1.htm</data>
+  <data key="d5">-5.268721478615313</data>
+  <data key="d6">0.9290177505180769</data>
+  <data key="d7">-6.008721478615313</data>
+  <data key="d8">0.929017750518077</data>
+</node>
+<node id="baltimore-and-ohio-railroad">
+  <data key="d0">[["1827-02-28", "charter", "https://irma.nps.gov/DataStore/FileSource/Get/2185565?filename=C%26O_Canal_HSR_2007_Edition-Unrau.pdf#page=66"]]</data>
+  <data key="d1">Baltimore and Ohio Railroad Company</data>
+  <data key="d2">MD</data>
+  <data key="d3">Maryland charter as documented by NPS</data>
+  <data key="d4">https://irma.nps.gov/DataStore/FileSource/Get/2185565?filename=C%26O_Canal_HSR_2007_Edition-Unrau.pdf#page=66</data>
+  <data key="d5">5.9128024458678565</data>
+  <data key="d6">8.917890290653899</data>
+  <data key="d7">5.9128024458678565</data>
+  <data key="d8">8.177890290653899</data>
+</node>
+<node id="bank-of-manhattan-company">
+  <data key="d1">Bank of the Manhattan Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/77227/000095015204007903/l10407aexv4w2w56.htm</data>
+  <data key="d5">6.651075101064486</data>
+  <data key="d6">-3.8400000000000034</data>
+  <data key="d7">7.391075101064486</data>
+  <data key="d8">-3.8400000000000034</data>
+</node>
+<node id="bank-of-new-york-1784">
+  <data key="d0">[["1784-06-09", "opening", "https://www.bny.com/corporate/global/en/about-us/history.html"]]</data>
+  <data key="d1">Bank of New York</data>
+  <data key="d2">NY</data>
+  <data key="d3">New York opening location per BNY</data>
+  <data key="d4">https://www.bny.com/corporate/global/en/about-us/history.html</data>
+  <data key="d5">3.1608323679635406</data>
+  <data key="d6">10.222482024519973</data>
+  <data key="d7">3.1608323679635406</data>
+  <data key="d8">9.482482024519973</data>
+</node>
+<node id="bank-of-north-america-1781">
+  <data key="d0">[["1781-12-31", "charter", "https://fraser.stlouisfed.org/title/federal-banking-laws-reports-103/fulltext"]]</data>
+  <data key="d1">Bank of North America</data>
+  <data key="d2">PA</data>
+  <data key="d3">Philadelphia operating city per Treasury report</data>
+  <data key="d4">https://fraser.stlouisfed.org/title/federal-banking-laws-reports-103/fulltext</data>
+  <data key="d5">0.1527904498007231</data>
+  <data key="d6">10.698909060200936</data>
+  <data key="d7">0.15279044980072315</data>
+  <data key="d8">11.438909060200936</data>
+</node>
+<node id="bank-one">
+  <data key="d1">Bank One</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Complete-AR.pdf#page=40</data>
+  <data key="d5">-5.092229374252498</data>
+  <data key="d6">2.9400000000000017</data>
+  <data key="d7">-5.832229374252498</data>
+  <data key="d8">2.9400000000000017</data>
+</node>
+<node id="bear-stearns">
+  <data key="d1">Bear Stearns</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Complete-AR.pdf#page=40</data>
+  <data key="d5">-5.6266241108983355</data>
+  <data key="d6">2.2504890834344256</data>
+  <data key="d7">-5.6266241108983355</data>
+  <data key="d8">1.5104890834344256</data>
+</node>
+<node id="bedford-commercial-bank-1833">
+  <data key="d0">[["1833-10-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=190"]]</data>
+  <data key="d1">Bedford Commercial Bank</data>
+  <data key="d2">MA</data>
+  <data key="d3">New Bedford as tabulated in bank report</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=190</data>
+  <data key="d5">-2.867629641925153</data>
+  <data key="d6">10.308574112686594</data>
+  <data key="d7">-1.927629641925153</data>
+  <data key="d8">10.308574112686594</data>
+</node>
+<node id="bell-atlantic-1984">
+  <data key="d0">[["1984-01-01", "divestiture-participant", "https://digital.library.unt.edu/ark:/67531/metacrs9238/"]]</data>
+  <data key="d1">Bell Atlantic Corporation</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d5">-7.563323543133757</data>
+  <data key="d6">1.3336180044820245</data>
+  <data key="d7">-9.163323543133757</data>
+  <data key="d8">1.3336180044820247</data>
+</node>
+<node id="bellsouth-1984">
+  <data key="d0">[["1984-01-01", "divestiture-participant", "https://digital.library.unt.edu/ark:/67531/metacrs9238/"]]</data>
+  <data key="d1">BellSouth Corporation</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d5">-7.856121564474651</data>
+  <data key="d6">0.24688856635408796</data>
+  <data key="d7">-9.93612156447465</data>
+  <data key="d8">0.2468885663540882</data>
+</node>
+<node id="borne-scrymser">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Borne Scrymser Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-2.0188996390088327</data>
+  <data key="d6">7.492772801013654</data>
+  <data key="d7">-1.4088996390088326</data>
+  <data key="d8">8.54932379363067</data>
+</node>
+<node id="boylston-fire-marine-boston-1835">
+  <data key="d0">[["1835-01-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=191"]]</data>
+  <data key="d1">Boylston Fire and Marine Insurance</data>
+  <data key="d2">MA</data>
+  <data key="d3">Boston as tabulated for insurer</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=191</data>
+  <data key="d5">-5.655731434512409</data>
+  <data key="d6">9.083099798013242</data>
+  <data key="d7">-6.834160942585072</data>
+  <data key="d8">9.398859033038317</data>
+</node>
+<node id="buckeye-pipe-line">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Buckeye Pipe Line Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-2.50099296606312</data>
+  <data key="d6">7.535823391222939</data>
+  <data key="d7">-3.1656733403784743</data>
+  <data key="d8">8.200503765538294</data>
+</node>
+<node id="capital-cities-abc">
+  <data key="d1">Capital Cities/ABC</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1001039/000100103903000026/abc_financials.htm</data>
+  <data key="d5">6.003823365635805</data>
+  <data key="d6">1.973956684997307</data>
+  <data key="d7">6.743823365635805</data>
+  <data key="d8">1.973956684997307</data>
+</node>
+<node id="carnegie-steel">
+  <data key="d1">Carnegie Steel Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.library.hbs.edu/special-collections-and-archives/exhibits/us-steel/the-founding-of-us-steel-and-the-power-of-public-opinion</data>
+  <data key="d5">-7.666694913341625</data>
+  <data key="d6">-1.7324517614472437</data>
+  <data key="d7">-9.468027753213258</data>
+  <data key="d8">-2.7724517614472433</data>
+</node>
+<node id="charles-river-bank-cambridge-1833">
+  <data key="d0">[["1833-10-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=189"]]</data>
+  <data key="d1">Charles River Bank (Cambridge)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Cambridge as tabulated in bank report</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=189</data>
+  <data key="d5">-7.985639502205442</data>
+  <data key="d6">7.12176675697934</data>
+  <data key="d7">-8.725639502205441</data>
+  <data key="d8">7.12176675697934</data>
+</node>
+<node id="chase-manhattan-bank">
+  <data key="d1">Chase Manhattan Bank (legacy)</data>
+  <data key="d2">NY</data>
+  <data key="d3">FDIC BankFind for legacy cert 23686</data>
+  <data key="d4">https://banks.data.fdic.gov/bankfind-suite/bankfind/details/23686</data>
+  <data key="d5">4.633235910246745</data>
+  <data key="d6">-2.675000000000002</data>
+  <data key="d7">4.633235910246745</data>
+  <data key="d8">-3.415000000000002</data>
+</node>
+<node id="chase-manhattan-corp-1996">
+  <data key="d1">Chase Manhattan Corporation (1996–2000)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.fdic.gov/analysis/archived-research/outlook/doiny972.pdf#page=19</data>
+  <data key="d5">-4.479384291099789</data>
+  <data key="d6">3.52492785353806</data>
+  <data key="d7">-4.893494763263822</data>
+  <data key="d8">5.070409175600569</data>
+</node>
+<node id="chase-manhattan-corp-legacy">
+  <data key="d1">Chase Manhattan Corporation (pre-1996)</data>
+  <data key="d2">NY</data>
+  <data key="d3">FDIC Regional Outlook transaction table</data>
+  <data key="d4">https://www.fdic.gov/analysis/archived-research/outlook/doiny972.pdf#page=19</data>
+  <data key="d5">-6.7203571333672425</data>
+  <data key="d6">3.8800000000000026</data>
+  <data key="d7">-7.460357133367243</data>
+  <data key="d8">3.8800000000000026</data>
+</node>
+<node id="chase-national-bank">
+  <data key="d1">Chase National Bank</data>
+  <data key="d2">NY</data>
+  <data key="d3">named New York predecessor, SEC indenture</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/77227/000095015204007903/l10407aexv4w2w56.htm</data>
+  <data key="d5">7.297898599283979</data>
+  <data key="d6">-2.9189511874248497</data>
+  <data key="d7">7.821157617362024</data>
+  <data key="d8">-3.442210205502895</data>
+</node>
+<node id="chemical-banking">
+  <data key="d0">[["1968-10-28", "issuer-formation", "https://www.sec.gov/Archives/edgar/vprr/0203/02030632.pdf#page=2"]]</data>
+  <data key="d1">Chemical Banking</data>
+  <data key="d2">NY</data>
+  <data key="d3">FDIC Regional Outlook transaction table</data>
+  <data key="d4">https://www.fdic.gov/analysis/archived-research/outlook/doiny972.pdf#page=19</data>
+  <data key="d5">-7.3721774654344525</data>
+  <data key="d6">2.948660614268868</data>
+  <data key="d7">-6.848918447356407</data>
+  <data key="d8">3.4719196323469133</data>
+</node>
+<node id="chesebrough-manufacturing">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Chesebrough Manufacturing Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-2.9944413832169037</data>
+  <data key="d6">7.547696390454378</data>
+  <data key="d7">-3.9024116599286276</data>
+  <data key="d8">7.790986292850748</data>
+</node>
+<node id="chevron">
+  <data key="d0">[["1926-01-27", "issuer-formation", "https://www.sec.gov/Archives/edgar/data/93410/000009341025000024/a2025form8-kasmex31.htm"]]</data>
+  <data key="d1">Chevron</data>
+  <data key="d2">TX</data>
+  <data key="d3">principal executive offices, 2025 10-K (not historical HQ)</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm</data>
+  <data key="d5">2.901185102677869</data>
+  <data key="d6">1.675</data>
+  <data key="d7">2.487074630513836</data>
+  <data key="d8">0.1295186779374906</data>
+</node>
+<node id="cimarex-energy">
+  <data key="d0">[["2021-10-01", "merger-date-presence", "https://www.sec.gov/Archives/edgar/data/858470/000110465921122041/tm2129019d1_8k.htm"]]</data>
+  <data key="d1">Cimarex Energy Co.</data>
+  <data key="d2">DE</data>
+  <data key="d3">merger-party jurisdiction in 8-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/858470/000110465921122041/tm2129019d1_8k.htm</data>
+  <data key="d5">-8.263523859240133</data>
+  <data key="d6">-3.3051737363970877</data>
+  <data key="d7">-8.786782877318178</data>
+  <data key="d8">-3.828432754475133</data>
+</node>
+<node id="colonial-oil-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Colonial Oil Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-3.4972249681424126</data>
+  <data key="d6">7.527245015422396</data>
+  <data key="d7">-4.107224968142412</data>
+  <data key="d8">8.583796008039412</data>
+</node>
+<node id="conoco-inc">
+  <data key="d0">[["1999-08-06", "divestiture-date-presence", "https://www.sec.gov/Archives/edgar/data/30554/000089322002000287/w57038e10-k.htm"]]</data>
+  <data key="d1">Conoco Inc.</data>
+  <data key="d2">DE</data>
+  <data key="d3">corporate jurisdiction in merger disclosure</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/30554/000089322002000287/w57038e10-k.htm</data>
+  <data key="d5">-10.395826714185304</data>
+  <data key="d6">-1.3255892759943322</data>
+  <data key="d7">-12.197159554056936</data>
+  <data key="d8">-0.28558927599433237</data>
+</node>
+<node id="conocophillips">
+  <data key="d0">[["2001-11-16", "charter", "https://www.sec.gov/Archives/edgar/data/1163165/000095012903001563/h03367e10vk.txt"]]</data>
+  <data key="d1">ConocoPhillips</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.conocophillips.com/news-media/story/conocophillips-completes-acquisition-of-marathon-oil-corporation/</data>
+  <data key="d5">-9.007071237099481</data>
+  <data key="d6">-1.1485067391248602</data>
+  <data key="d7">-9.007071237099481</data>
+  <data key="d8">-2.36850673912486</data>
+</node>
+<node id="continental-oil-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Continental Oil Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-4.007230486089577</data>
+  <data key="d6">7.473453273511135</data>
+  <data key="d7">-5.138601335988053</data>
+  <data key="d8">6.342082423612658</data>
+</node>
+<node id="coterra-energy">
+  <data key="d0">[["2000-12-31", "filing-period-presence", "https://www.sec.gov/Archives/edgar/data/858470/000089924301000452/0001.txt"], ["2021-10-01", "rename-effective", "https://www.sec.gov/Archives/edgar/data/858470/000110465921122041/tm2129019d1_8k.htm"]]</data>
+  <data key="d1">Cabot Oil &amp; Gas Corporation</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction in FY2000 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/858470/000089924301000452/0001.txt</data>
+  <data key="d5">-6.963643701606852</data>
+  <data key="d6">-2.785258766626759</data>
+  <data key="d7">-6.440384683528807</data>
+  <data key="d8">-2.261999748548714</data>
+</node>
+<node id="crescent-pipe-line">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Crescent Pipe Line Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-1.8813636769444715</data>
+  <data key="d6">9.005579976607503</data>
+  <data key="d7">-1.8813636769444715</data>
+  <data key="d8">9.745579976607504</data>
+</node>
+<node id="crownrock">
+  <data key="d0">[["2024-08-01", "acquisition-date-presence", "https://www.sec.gov/Archives/edgar/data/797468/000162828025036189/exhibit991-8xk.htm"]]</data>
+  <data key="d1">CrownRock L.P.</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/797468/000162828025036189/exhibit991-8xk.htm</data>
+  <data key="d5">8.454751258569408</data>
+  <data key="d6">-2.7797807747588696</data>
+  <data key="d7">9.194751258569408</data>
+  <data key="d8">-2.7797807747588696</data>
+</node>
+<node id="cumberland-pipe-line">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Cumberland Pipe Line Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-2.4403709553998523</data>
+  <data key="d6">9.056985679575783</data>
+  <data key="d7">-1.5003709553998523</data>
+  <data key="d8">9.056985679575783</data>
+</node>
+<node id="devon-energy">
+  <data key="d0">[["1971-12-31", "reported-formation-year", "https://www.sec.gov/Archives/edgar/data/1090012/000156459022005321/dvn-10k_20211231.htm"]]</data>
+  <data key="d1">Devon Energy Corporation</data>
+  <data key="d2">DE</data>
+  <data key="d3">formation jurisdiction in 2021 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1090012/000156459022005321/dvn-10k_20211231.htm</data>
+  <data key="d5">-4.633235910246747</data>
+  <data key="d6">-2.6749999999999985</data>
+  <data key="d7">-4.633235910246747</data>
+  <data key="d8">-3.4149999999999983</data>
+</node>
+<node id="diamondback-energy">
+  <data key="d0">[["2011-12-30", "charter", "https://www.sec.gov/Archives/edgar/data/1539838/000119312513251756/d548155ds1.htm"]]</data>
+  <data key="d1">Diamondback Energy Inc.</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1539838/000119312513251756/d548155ds1.htm</data>
+  <data key="d5">3.438913711822985</data>
+  <data key="d6">-4.098337770686532</data>
+  <data key="d7">3.438913711822985</data>
+  <data key="d8">-4.8383377706865325</data>
+</node>
+<node id="diamondback-energy-llc">
+  <data key="d0">[["2011-12-30", "documented-presence", "https://www.sec.gov/Archives/edgar/data/1539838/000119312513251756/d548155ds1.htm"]]</data>
+  <data key="d1">Diamondback Energy LLC</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1539838/000119312513251756/d548155ds1.htm</data>
+  <data key="d5">3.952168466225081</data>
+  <data key="d6">-6.37419519740148</data>
+  <data key="d7">4.692168466225081</data>
+  <data key="d8">-6.37419519740148</data>
+</node>
+<node id="disney">
+  <data key="d0">[["2018-06-14", "issuer-formation", "https://www.sec.gov/Archives/edgar/data/1308161/000119312518207641/d770960ddefm14a.htm"]]</data>
+  <data key="d1">The Walt Disney Co.</data>
+  <data key="d2">CA</data>
+  <data key="d3">principal executive offices, 2019 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1744489/000174448919000225/fy2019q410k.htm</data>
+  <data key="d5">4.16573679524164</data>
+  <data key="d6">0.7345317915311136</data>
+  <data key="d7">6.41573679524164</data>
+  <data key="d8">4.631646108561087</data>
+</node>
+<node id="disney-legacy">
+  <data key="d1">Legacy Disney (through 2019)</data>
+  <data key="d2">CA</data>
+  <data key="d3">principal executive offices, legacy 2015 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1001039/000100103915000255/fy2015_q4x10k.htm</data>
+  <data key="d5">5.69718739408467</data>
+  <data key="d6">0.17904132674532885</data>
+  <data key="d7">8.788150038209688</data>
+  <data key="d8">-0.6491796175827402</data>
+</node>
+<node id="dunlap-printing-office">
+  <data key="d0">[["1776-07-04", "imprint-presence", "https://www.loc.gov/item/2021667578/"]]</data>
+  <data key="d1">John Dunlap printing shop</data>
+  <data key="d2">PA</data>
+  <data key="d3">Philadelphia imprint</data>
+  <data key="d4">https://www.loc.gov/item/2021667578/</data>
+  <data key="d5">-9.668598549856577</data>
+  <data key="d6">4.583470528072723</data>
+  <data key="d7">-10.408598549856578</data>
+  <data key="d8">4.583470528072723</data>
+</node>
+<node id="dupont-historical">
+  <data key="d0">[["1915-12-31", "charter", "https://www.sec.gov/Archives/edgar/data/30554/000089322002000287/w57038e10-k.htm"]]</data>
+  <data key="d1">E.I. du Pont de Nemours and Company</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction in FY2001 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/30554/000089322002000287/w57038e10-k.htm</data>
+  <data key="d5">-11.69422675627906</data>
+  <data key="d6">-0.3675058812140975</data>
+  <data key="d7">-11.69422675627906</data>
+  <data key="d8">4.982494118785902</data>
+</node>
+<node id="edison-general-electric">
+  <data key="d0">[["1892-04-15", "merger-participant", "https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back"]]</data>
+  <data key="d1">Edison General Electric Company</data>
+  <data key="d2">NY</data>
+  <data key="d3">Schenectady operating location</data>
+  <data key="d4">https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back</data>
+  <data key="d5">-5.591069997621468</data>
+  <data key="d6">-4.998993526870892</data>
+  <data key="d7">-5.591069997621468</data>
+  <data key="d8">-4.258993526870892</data>
+</node>
+<node id="encino">
+  <data key="d0">[["2025-08-01", "acquisition-date-presence", "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm"]]</data>
+  <data key="d1">Encino acquisition business</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm</data>
+  <data key="d5">1.5337203888134234</data>
+  <data key="d6">-7.341505415712638</data>
+  <data key="d7">1.5337203888134234</data>
+  <data key="d8">-6.601505415712638</data>
+</node>
+<node id="endeavor-parent">
+  <data key="d0">[["2024-09-10", "acquisition-date-presence", "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm"]]</data>
+  <data key="d1">Endeavor Parent LLC</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm</data>
+  <data key="d5">4.936608842392621</data>
+  <data key="d6">-5.883221323153752</data>
+  <data key="d7">5.676608842392621</data>
+  <data key="d8">-5.883221323153752</data>
+</node>
+<node id="enron-corp">
+  <data key="d0">[["1999-08-16", "documented-presence", "https://www.sec.gov/Archives/edgar/data/1024401/000102440101500010/ene10-k.txt"]]</data>
+  <data key="d1">Enron Corp.</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1024401/000102440101500010/ene10-k.txt</data>
+  <data key="d5">2.6267147007411316</data>
+  <data key="d6">-7.216839327635777</data>
+  <data key="d7">2.6267147007411316</data>
+  <data key="d8">-7.956839327635778</data>
+</node>
+<node id="eog-resources">
+  <data key="d0">[["1985-12-31", "charter", "https://www.sec.gov/Archives/edgar/data/312070/000119312506246133/dfwp.htm"], ["1999-08-26", "rename-certificate", "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm"]]</data>
+  <data key="d1">Enron Oil &amp; Gas Company</data>
+  <data key="d2">DE</data>
+  <data key="d3">organization jurisdiction in SEC prospectus</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/312070/000119312506246133/dfwp.htm</data>
+  <data key="d5">1.8298077667923245</data>
+  <data key="d6">-5.02735552120461</data>
+  <data key="d7">1.8298077667923245</data>
+  <data key="d8">-5.76735552120461</data>
+</node>
+<node id="eureka-pipe-line">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Eureka Pipe Line Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-3.0112711279047137</data>
+  <data key="d6">9.073359146107217</data>
+  <data key="d7">-3.6521299267051983</data>
+  <data key="d8">9.443359146107216</data>
+</node>
+<node id="exxon-pre-merger">
+  <data key="d0">[["1882-12-31", "issuer-formation-year-anchor", "https://www.sec.gov/Archives/edgar/data/34088/000119312524003809/d558467d424b3.htm"], ["1911-05-15", "breakup-order", "https://www.govinfo.gov/app/details/USREPORTS-221/USREPORTS-221-1"]]</data>
+  <data key="d1">Exxon (pre-1999)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://corporate.exxonmobil.com/who-we-are/our-global-organization/our-history</data>
+  <data key="d5">-1.165627495498205</data>
+  <data key="d6">5.579544115941605</data>
+  <data key="d7">-1.165627495498205</data>
+  <data key="d8">6.319544115941605</data>
+</node>
+<node id="exxonmobil">
+  <data key="d0">[["1999-11-30", "combination-identity-start", "https://corporate.exxonmobil.com/who-we-are/our-global-organization/our-history"]]</data>
+  <data key="d1">Exxon Mobil Corporation</data>
+  <data key="d2">TX</data>
+  <data key="d3">principal executive offices, 2025 10-K (not historical HQ)</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm</data>
+  <data key="d5">-0.7490241138832144</data>
+  <data key="d6">2.0579268395211394</data>
+  <data key="d7">-0.7490241138832143</data>
+  <data key="d8">4.137926839521139</data>
+</node>
+<node id="exxonmobil-holdings">
+  <data key="d0">[["2026-04-08", "filing-presence", "https://www.sec.gov/Archives/edgar/data/34088/000119312526147614/d16317ddef14a.htm"]]</data>
+  <data key="d1">ExxonMobil Holdings</data>
+  <data key="d2">TX</data>
+  <data key="d3">principal executive offices, succession 8-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/2115436/000119312526291990/d71068d8k12b.htm</data>
+  <data key="d5">-1.5297847780118476</data>
+  <data key="d6">5.677513411077356</data>
+  <data key="d7">-1.5297847780118476</data>
+  <data key="d8">4.937513411077356</data>
+</node>
+<node id="federal-steel">
+  <data key="d1">Federal Steel Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.library.hbs.edu/special-collections-and-archives/exhibits/us-steel/the-founding-of-us-steel-and-the-power-of-public-opinion</data>
+  <data key="d5">-7.637775294258206</data>
+  <data key="d6">-2.5111727448383467</data>
+  <data key="d7">-8.107775294258206</data>
+  <data key="d8">-1.6971088652809745</data>
+</node>
+<node id="first-bank-of-us">
+  <data key="d0">[["1791-02-25", "charter", "https://www.govinfo.gov/app/details/STATUTE-1/STATUTE-1-Pg191-4"], ["1811-03-04", "expired-charter", "https://fraser.stlouisfed.org/files/docs/publications/comp/1870s/1875/compcurr_1875.pdf#page=5"]]</data>
+  <data key="d1">First Bank of the United States</data>
+  <data key="d2">PA</data>
+  <data key="d3">Philadelphia principal bank location, federal charter</data>
+  <data key="d4">https://www.govinfo.gov/app/details/STATUTE-1/STATUTE-1-Pg191-4</data>
+  <data key="d5">-10.568265244367971</data>
+  <data key="d6">1.6738487759304714</data>
+  <data key="d7">-11.283050355821882</data>
+  <data key="d8">1.865374869306337</data>
+</node>
+<node id="first-republic-bank">
+  <data key="d1">First Republic Bank</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.jpmorganchase.com/ir/news/2023/jpmc-acquires-substantial-majority-of-assets-and-assumes-certain-liabilities-of-first-republic-bank</data>
+  <data key="d5">6.994126349261074</data>
+  <data key="d6">-5.503834718682236</data>
+  <data key="d7">6.0541263492610735</data>
+  <data key="d8">-5.503834718682236</data>
+</node>
+<node id="fitbit">
+  <data key="d1">Fitbit</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://blog.google/products-and-platforms/devices/fitbit-acquisition/</data>
+  <data key="d5">2.1000036800196105</data>
+  <data key="d6">5.769712691625475</data>
+  <data key="d7">2.1000036800196105</data>
+  <data key="d8">6.5097126916254755</data>
+</node>
+<node id="fox-corporation">
+  <data key="d1">Fox Corporation</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://thewaltdisneycompany.com/news/disneys-acquisition-of-21st-century-fox-will-bring-an-unprecedented-collection-of-content-and-talent-to-consumers-around-the-world/</data>
+  <data key="d5">7.576259727572245</data>
+  <data key="d6">0.23809355381220926</data>
+  <data key="d7">8.21711852637273</data>
+  <data key="d8">0.6080935538122092</data>
+</node>
+<node id="galena-signal-oil">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Galena Signal Oil Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-3.591854565582837</data>
+  <data key="d6">9.05351759150562</data>
+  <data key="d7">-3.8351444679792066</data>
+  <data key="d8">9.961487868217345</data>
+</node>
+<node id="general-electric-1892">
+  <data key="d0">[["1892-04-15", "formation", "https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back"]]</data>
+  <data key="d1">General Electric Company (1892 combination)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back</data>
+  <data key="d5">-3.4389137118229858</data>
+  <data key="d6">-4.098337770686531</data>
+  <data key="d7">-2.6989137118229856</data>
+  <data key="d8">-4.098337770686531</data>
+</node>
+<node id="github">
+  <data key="d1">GitHub</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://news.microsoft.com/facts-about-microsoft/</data>
+  <data key="d5">3.7795911449568527</data>
+  <data key="d6">4.504341325539589</data>
+  <data key="d7">4.519591144956853</data>
+  <data key="d8">4.504341325539589</data>
+</node>
+<node id="google">
+  <data key="d0">[["1998-09-30", "issuer-formation-month-anchor", "https://www.sec.gov/Archives/edgar/data/1288776/000128877615000008/goog2014123110-k.htm"]]</data>
+  <data key="d1">Google</data>
+  <data key="d2">CA</data>
+  <data key="d3">principal executive offices, 2015 SEC filing</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1652044/000119312515336577/d82837d8k12b.htm</data>
+  <data key="d5">2.6935393597536117</data>
+  <data key="d6">5.023429676770454</data>
+  <data key="d7">4.0791800058087135</data>
+  <data key="d8">5.823429676770454</data>
+</node>
+<node id="grayson-mill-williston-assets">
+  <data key="d0">[["2024-09-27", "asset-transfer-presence", "https://www.sec.gov/Archives/edgar/data/1090012/000095017025103695/dvn-20250630.htm"]]</data>
+  <data key="d1">Grayson Mill Williston Basin business</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1090012/000095017025103695/dvn-20250630.htm</data>
+  <data key="d5">-6.176835180358661</data>
+  <data key="d6">-4.860689987510374</data>
+  <data key="d7">-6.916835180358661</data>
+  <data key="d8">-4.860689987510374</data>
+</node>
+<node id="hess">
+  <data key="d1">Hess</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.chevron.com/newsroom/2025/q3/chevron-completes-acquisition-of-hess-corporation</data>
+  <data key="d5">5.292369213221208</data>
+  <data key="d6">2.116796662636339</data>
+  <data key="d7">4.5523692132212075</data>
+  <data key="d8">2.116796662636339</data>
+</node>
+<node id="homestake-mining-1877">
+  <data key="d0">[["1877-11-05", "charter", "https://tile.loc.gov/storage-services/master/pnp/habshaer/sd/sd0000/sd0067/data/sd0067data.pdf#page=3"]]</data>
+  <data key="d1">Homestake Mining Company</data>
+  <data key="d2">SD</data>
+  <data key="d3">Black Hills operating area, modern state postal code; Dakota Territory at event</data>
+  <data key="d4">https://tile.loc.gov/storage-services/master/pnp/habshaer/sd/sd0000/sd0067/data/sd0067data.pdf#page=3</data>
+  <data key="d5">-10.611753940674157</data>
+  <data key="d6">-1.3713782492756896</data>
+  <data key="d7">-11.297624410195837</data>
+  <data key="d8">-3.9310816889417204</data>
+</node>
+<node id="indiana-pipe-line">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Indiana Pipe Line Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-4.179815865538884</data>
+  <data key="d6">8.996418138914478</data>
+  <data key="d7">-4.179815865538884</data>
+  <data key="d8">11.076418138914478</data>
+</node>
+<node id="jp-morgan-legacy">
+  <data key="d1">J.P. Morgan &amp; Co. (legacy)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/19617/000095012301002886/y45106def14a.txt</data>
+  <data key="d5">-5.752472458043941</data>
+  <data key="d6">4.526749454017299</data>
+  <data key="d7">-6.492472458043941</data>
+  <data key="d8">4.526749454017299</data>
+</node>
+<node id="jpmorgan-chase">
+  <data key="d0">[["2000-12-31", "combination-identity-start", "https://www.sec.gov/Archives/edgar/data/19617/000095012301002886/y45106def14a.txt"]]</data>
+  <data key="d1">JPMorgan Chase &amp; Co.</data>
+  <data key="d2">NY</data>
+  <data key="d3">principal executive offices, 2024 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm</data>
+  <data key="d5">-3.282236280343022</data>
+  <data key="d6">1.8950000000000014</data>
+  <data key="d7">-3.282236280343022</data>
+  <data key="d8">-1.3049999999999988</data>
+</node>
+<node id="jpmorgan-chase-bank">
+  <data key="d1">JPMorgan Chase Bank, N.A.</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://banks.data.fdic.gov/bankfind-suite/bankfind/details/23686</data>
+  <data key="d5">5.893926698815512</data>
+  <data key="d6">-4.638062965181659</data>
+  <data key="d7">6.417185716893557</data>
+  <data key="d8">-5.161321983259704</data>
+</node>
+<node id="kerr-mcgee-2006">
+  <data key="d0">[["2006-08-10", "acquisition-date-presence", "https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm"]]</data>
+  <data key="d1">Kerr-McGee Corporation</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm</data>
+  <data key="d5">7.563323543133757</data>
+  <data key="d6">-1.3336180044820254</data>
+  <data key="d7">6.700653270086169</data>
+  <data key="d8">-2.1962882775296135</data>
+</node>
+<node id="lenovo">
+  <data key="d1">Lenovo</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1288776/000128877615000023/goog10-qq12015.htm</data>
+  <data key="d5">-1.8298077667923267</data>
+  <data key="d6">-5.02735552120461</data>
+  <data key="d7">-1.8298077667923267</data>
+  <data key="d8">-5.76735552120461</data>
+</node>
+<node id="linkedin">
+  <data key="d0">[["2003-03-31", "issuer-formation-month-anchor", "https://www.sec.gov/Archives/edgar/data/1271024/000119312512094556/d260171d10k.htm"]]</data>
+  <data key="d1">LinkedIn</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://news.microsoft.com/facts-about-microsoft/</data>
+  <data key="d5">3.1933521207098683</data>
+  <data key="d6">5.150349719500395</data>
+  <data key="d7">3.908137232163779</data>
+  <data key="d8">4.958823626124529</data>
+</node>
+<node id="lowell-bank-lowell-1833">
+  <data key="d0">[["1833-10-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=190"]]</data>
+  <data key="d1">Lowell Bank (Lowell)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Lowell as tabulated in bank report</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=190</data>
+  <data key="d5">-9.795541443237644</data>
+  <data key="d6">-4.305504364626025</data>
+  <data key="d7">-10.973970951310307</data>
+  <data key="d8">-4.621263599651101</data>
+</node>
+<node id="lucasfilm">
+  <data key="d1">Lucasfilm</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1001039/000100103913000123/R10.htm</data>
+  <data key="d5">7.6421081633747345</data>
+  <data key="d6">1.3475098586953762</data>
+  <data key="d7">8.356893274828645</data>
+  <data key="d8">1.5390359520712416</data>
+</node>
+<node id="mandiant">
+  <data key="d1">Mandiant</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm</data>
+  <data key="d5">1.29241504764012</data>
+  <data key="d6">6.186441896973848</data>
+  <data key="d7">1.29241504764012</data>
+  <data key="d8">7.406441896973848</data>
+</node>
+<node id="marathon-oil">
+  <data key="d1">Marathon Oil Corporation</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1185540/000104746904008753/a2131586z424b5.htm</data>
+  <data key="d5">-7.496299202742987</data>
+  <data key="d6">-0.23558069308595994</data>
+  <data key="d7">-8.019558220821033</data>
+  <data key="d8">-0.7588397111640052</data>
+</node>
+<node id="marathon-petroleum">
+  <data key="d0">[["2009-11-09", "charter", "https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/mpc-20241231.htm"]]</data>
+  <data key="d1">Marathon Petroleum Corporation</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/mpc-20241231.htm</data>
+  <data key="d5">-9.032263981875756</data>
+  <data key="d6">-2.0410309555981523</data>
+  <data key="d7">-11.327231301904519</data>
+  <data key="d8">-0.7160309555981526</data>
+</node>
+<node id="marvel-entertainment">
+  <data key="d1">Marvel Entertainment</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://thewaltdisneycompany.com/press-releases/disney-completes-marvel-acquisition/</data>
+  <data key="d5">7.5427780891057425</data>
+  <data key="d6">2.479939252987123</data>
+  <data key="d7">8.282778089105742</data>
+  <data key="d8">2.479939252987123</data>
+</node>
+<node id="massachusetts-bank-boston">
+  <data key="d0">[["1790-12-13", "government-report-presence", "https://fraser.stlouisfed.org/title/annual-report-secretary-treasury-state-finances-194/report-public-credit-january-1790-report-a-national-bank-december-1790-5629/fulltext"]]</data>
+  <data key="d1">Massachusetts Bank (Boston)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Boston operating city per Treasury report</data>
+  <data key="d4">https://fraser.stlouisfed.org/title/annual-report-secretary-treasury-state-finances-194/report-public-credit-january-1790-report-a-national-bank-december-1790-5629/fulltext</data>
+  <data key="d5">-8.18575243439811</data>
+  <data key="d6">-6.890824122174751</data>
+  <data key="d7">-8.18575243439811</data>
+  <data key="d8">-7.630824122174751</data>
+</node>
+<node id="meta">
+  <data key="d0">[["2004-07-29", "issuer-formation", "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000071/a20211028-exhibit31.htm"]]</data>
+  <data key="d1">Facebook / Meta Platforms</data>
+  <data key="d2">CA</data>
+  <data key="d3">principal executive offices, 2014 SEC filing</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm</data>
+  <data key="d5">-1.973357961737676</data>
+  <data key="d6">2.351756440375263</data>
+  <data key="d7">-3.2983579617376773</data>
+  <data key="d8">0.05678912034650141</data>
+</node>
+<node id="mgm-holdings">
+  <data key="d1">MGM Holdings</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm</data>
+  <data key="d5">0.8129849221214167</data>
+  <data key="d6">5.641724516174397</data>
+  <data key="d7">0.8129849221214167</data>
+  <data key="d8">4.901724516174397</data>
+</node>
+<node id="microsoft">
+  <data key="d0">[["1981-06-25", "issuer-formation", "https://www.microsoft.com/en-us/Investor/faq"]]</data>
+  <data key="d1">Microsoft</data>
+  <data key="d2">WA</data>
+  <data key="d3">principal executive offices, Microsoft Company Facts</data>
+  <data key="d4">https://news.microsoft.com/facts-about-microsoft/</data>
+  <data key="d5">1.8962234485752918</data>
+  <data key="d6">2.2598311072009847</data>
+  <data key="d7">1.896223448575292</data>
+  <data key="d8">-2.2401688927990153</data>
+</node>
+<node id="mobil">
+  <data key="d1">Mobil</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://corporate.exxonmobil.com/who-we-are/our-global-organization/our-history</data>
+  <data key="d5">-1.908818309111147</data>
+  <data key="d6">5.751522638641186</data>
+  <data key="d7">-2.2788183091111467</data>
+  <data key="d8">6.392381437441671</data>
+</node>
+<node id="motorola-mobile-business">
+  <data key="d1">Motorola Mobile Business</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1288776/000128877615000023/goog10-qq12015.htm</data>
+  <data key="d5">-3.5441307365179036</data>
+  <data key="d6">-6.609775890487443</data>
+  <data key="d7">-3.5441307365179036</data>
+  <data key="d8">-7.349775890487443</data>
+</node>
+<node id="motorola-mobility">
+  <data key="d1">Motorola Mobility</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://blog.google/company-news/inside-google/company-announcements/weve-acquired-motorola-mobility/</data>
+  <data key="d5">3.5819347977074343</data>
+  <data key="d6">6.680280166652638</data>
+  <data key="d7">4.321934797707434</data>
+  <data key="d8">6.680280166652638</data>
+</node>
+<node id="national-steel-1901">
+  <data key="d1">National Steel Company (1901)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.library.hbs.edu/special-collections-and-archives/exhibits/us-steel/the-founding-of-us-steel-and-the-power-of-public-opinion</data>
+  <data key="d5">-8.895608387255011</data>
+  <data key="d6">-0.27955575579533914</data>
+  <data key="d7">-10.769441357399362</data>
+  <data key="d8">-2.15338872593969</data>
+</node>
+<node id="national-transit-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">National Transit Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-4.772762725177445</data>
+  <data key="d6">8.901164865856423</data>
+  <data key="d7">-6.8527627251774454</data>
+  <data key="d8">8.901164865856423</data>
+</node>
+<node id="naumkeag-bank-salem-1833">
+  <data key="d0">[["1833-10-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=190"]]</data>
+  <data key="d1">Naumkeag Bank (Salem)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Salem as tabulated in bank report</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=190</data>
+  <data key="d5">-5.9128024458678565</data>
+  <data key="d6">-8.917890290653899</data>
+  <data key="d7">-5.9128024458678565</data>
+  <data key="d8">-9.6578902906539</data>
+</node>
+<node id="new-england-chronicle">
+  <data key="d0">[["1776-07-25", "imprint-presence", "https://www.loc.gov/item/sn83020482/1776-07-25/ed-1/"]]</data>
+  <data key="d1">New-England Chronicle</data>
+  <data key="d2">MA</data>
+  <data key="d3">Boston imprint</data>
+  <data key="d4">https://www.loc.gov/item/sn83020482/1776-07-25/ed-1/</data>
+  <data key="d5">-3.1608323679635415</data>
+  <data key="d6">-10.222482024519973</data>
+  <data key="d7">-3.1608323679635415</data>
+  <data key="d8">-10.962482024519973</data>
+</node>
+<node id="new-york-packet">
+  <data key="d0">[["1776-01-25", "imprint-presence", "https://www.loc.gov/item/sn83030135/1776-01-25/ed-1/"]]</data>
+  <data key="d1">New York Packet and American Advertiser</data>
+  <data key="d2">NY</data>
+  <data key="d3">New York imprint</data>
+  <data key="d4">https://www.loc.gov/item/sn83030135/1776-01-25/ed-1/</data>
+  <data key="d5">-0.15279044980072679</data>
+  <data key="d6">-10.698909060200936</data>
+  <data key="d7">-0.15279044980072673</data>
+  <data key="d8">-11.438909060200936</data>
+</node>
+<node id="new-york-transit-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">New York Transit Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-2.2126472809281714</data>
+  <data key="d6">10.591345146401432</data>
+  <data key="d7">-2.455937183324541</data>
+  <data key="d8">11.499315423113156</data>
+</node>
+<node id="nippon-steel-north-america">
+  <data key="d1">Nippon Steel North America</data>
+  <data key="d2">NY</data>
+  <data key="d3">state of incorporation, 2025 completion filing</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1163302/000110465925060674/tm2517314d1_8k.htm</data>
+  <data key="d5">-8.967736166392722</data>
+  <data key="d6">-2.9484416307554726</data>
+  <data key="d7">-10.513217488455231</data>
+  <data key="d8">-3.362552102919506</data>
+</node>
+<node id="noble-energy">
+  <data key="d1">Noble Energy</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.chevron.com/newsroom/2020/Q4/chevron-completes-acquisition-of-noble-energy</data>
+  <data key="d5">5.092229374252499</data>
+  <data key="d6">2.94</data>
+  <data key="d7">4.352229374252499</data>
+  <data key="d8">2.94</data>
+</node>
+<node id="northern-pipe-line">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Northern Pipe Line Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-2.8618422717908714</data>
+  <data key="d6">10.621198558137912</data>
+  <data key="d7">-1.316360949728362</data>
+  <data key="d8">11.035309030301946</data>
+</node>
+<node id="nuance">
+  <data key="d1">Nuance</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai</data>
+  <data key="d5">5.456884317678552</data>
+  <data key="d6">4.87901768222599</data>
+  <data key="d7">5.980143335756598</data>
+  <data key="d8">5.402276700304035</data>
+</node>
+<node id="nynex-1984">
+  <data key="d0">[["1984-01-01", "divestiture-participant", "https://digital.library.unt.edu/ark:/67531/metacrs9238/"]]</data>
+  <data key="d1">NYNEX Corporation</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d5">-8.454751258569408</data>
+  <data key="d6">2.7797807747588688</data>
+  <data key="d7">-9.194751258569408</data>
+  <data key="d8">2.7797807747588688</data>
+</node>
+<node id="occidental-petroleum">
+  <data key="d0">[["1986-12-31", "charter", "https://www.sec.gov/Archives/edgar/data/797468/000079746825000029/oxy-20241231.htm"]]</data>
+  <data key="d1">Occidental Petroleum Corporation</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/797468/000079746825000029/oxy-20241231.htm</data>
+  <data key="d5">7.124790386434894</data>
+  <data key="d6">-2.342511888841744</data>
+  <data key="d7">7.864790386434894</data>
+  <data key="d8">-2.342511888841744</data>
+</node>
+<node id="ohio-oil-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Ohio Oil Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-3.521549289746307</data>
+  <data key="d6">10.610894900991493</data>
+  <data key="d7">-3.521549289746307</data>
+  <data key="d8">12.690894900991493</data>
+</node>
+<node id="one-medical">
+  <data key="d1">1Life Healthcare / One Medical</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm</data>
+  <data key="d5">3.6004615894932183e-16</data>
+  <data key="d6">5.88</data>
+  <data key="d7">4.1760455850924743e-16</data>
+  <data key="d8">6.82</data>
+</node>
+<node id="pacific-bank-nantucket-1833">
+  <data key="d0">[["1833-10-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=190"]]</data>
+  <data key="d1">Pacific Bank (Nantucket)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Nantucket as tabulated in bank report</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=190</data>
+  <data key="d5">2.8676296419251495</data>
+  <data key="d6">-10.308574112686596</data>
+  <data key="d7">2.8676296419251495</data>
+  <data key="d8">-11.048574112686596</data>
+</node>
+<node id="pacific-telesis-1984">
+  <data key="d0">[["1984-01-01", "divestiture-participant", "https://digital.library.unt.edu/ark:/67531/metacrs9238/"]]</data>
+  <data key="d1">Pacific Telesis Group</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d5">-8.94205439735085</data>
+  <data key="d6">1.5767254532157269</data>
+  <data key="d7">-8.301195598550365</data>
+  <data key="d8">1.9467254532157268</data>
+</node>
+<node id="pdc-energy">
+  <data key="d1">PDC Energy</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.chevron.com/newsroom/2023/q3/chevron-completes-acquisition-of-pdc-energy</data>
+  <data key="d5">4.762292772642936</data>
+  <data key="d6">3.7475548758667783</data>
+  <data key="d7">5.40315157144342</data>
+  <data key="d8">3.377554875866778</data>
+</node>
+<node id="pennsylvania-evening-post">
+  <data key="d0">[["1776-07-06", "imprint-presence", "https://www.loc.gov/item/sn83025894/1776-07-06/ed-1/"]]</data>
+  <data key="d1">Pennsylvania Evening Post</data>
+  <data key="d2">PA</data>
+  <data key="d3">Philadelphia imprint</data>
+  <data key="d4">https://www.loc.gov/item/sn83025894/1776-07-06/ed-1/</data>
+  <data key="d5">5.655731434512412</data>
+  <data key="d6">-9.08309979801324</data>
+  <data key="d7">5.655731434512412</data>
+  <data key="d8">-9.82309979801324</data>
+</node>
+<node id="phillips-66">
+  <data key="d0">[["2011-11-10", "charter", "https://www.sec.gov/Archives/edgar/data/1534701/000153470113000006/psx_20121231-10k.htm"]]</data>
+  <data key="d1">Phillips 66</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1534701/000153470113000006/psx_20121231-10k.htm</data>
+  <data key="d5">-10.397833050409888</data>
+  <data key="d6">-2.349610149749061</data>
+  <data key="d7">-9.787833050409889</data>
+  <data key="d8">-3.4061611423660763</data>
+</node>
+<node id="phillips-petroleum">
+  <data key="d0">[["1917-06-13", "charter", "https://www.sec.gov/Archives/edgar/data/78214/000007821401500008/ppco200010k.txt"]]</data>
+  <data key="d1">Phillips Petroleum Company</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction in 2000 10-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/78214/000007821401500008/ppco200010k.txt</data>
+  <data key="d5">-10.297697038527234</data>
+  <data key="d6">-3.385710516672597</data>
+  <data key="d7">-12.306822757208497</data>
+  <data key="d8">-2.8473669028593536</data>
+</node>
+<node id="pioneer-natural-resources">
+  <data key="d1">Pioneer Natural Resources</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://corporate.exxonmobil.com/news/news-releases/2024/0503_exxonmobil-completes-acquisition-of-pioneer-natural-resources</data>
+  <data key="d5">-2.3011470728169305</data>
+  <data key="d6">5.800200181827009</data>
+  <data key="d7">-3.5211470728169303</data>
+  <data key="d8">5.800200181827009</data>
+</node>
+<node id="pixar">
+  <data key="d0">[["1986-02-03", "company-establishment", "https://www.pixar.com/company-faqs"]]</data>
+  <data key="d1">Pixar</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://thewaltdisneycompany.com/press-releases/disney-completes-pixar-acquisition/</data>
+  <data key="d5">9.195460355364732</data>
+  <data key="d6">0.28897898351877643</data>
+  <data key="d7">8.480675243910822</data>
+  <data key="d8">0.09745289014291106</data>
+</node>
+<node id="prairie-oil-and-gas">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Prairie Oil and Gas Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-4.189267747948771</data>
+  <data key="d6">10.559338792556863</data>
+  <data key="d7">-5.789267747948772</data>
+  <data key="d8">10.559338792556863</data>
+</node>
+<node id="premcor">
+  <data key="d0">[["2005-09-01", "merger-date-presence", "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm"]]</data>
+  <data key="d1">Premcor Inc.</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm</data>
+  <data key="d5">-9.82779056315751e-16</data>
+  <data key="d6">-5.35</data>
+  <data key="d7">-9.374671247472988e-16</data>
+  <data key="d8">-4.609999999999999</data>
+</node>
+<node id="purdie-virginia-gazette">
+  <data key="d0">[["1776-07-26", "imprint-presence", "https://www.loc.gov/item/sn84024742/1776-07-26/ed-1/"]]</data>
+  <data key="d1">Alexander Purdie's Virginia Gazette</data>
+  <data key="d2">VA</data>
+  <data key="d3">Williamsburg imprint</data>
+  <data key="d4">https://www.loc.gov/item/sn84024742/1776-07-26/ed-1/</data>
+  <data key="d5">7.985639502205438</data>
+  <data key="d6">-7.121766756979344</data>
+  <data key="d7">7.985639502205438</data>
+  <data key="d8">-7.861766756979344</data>
+</node>
+<node id="salem-marine-insurance-1835">
+  <data key="d0">[["1835-01-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=191"]]</data>
+  <data key="d1">Salem Marine Insurance</data>
+  <data key="d2">MA</data>
+  <data key="d3">Salem as tabulated for insurer</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=191</data>
+  <data key="d5">9.668598549856581</data>
+  <data key="d6">-4.58347052807272</data>
+  <data key="d7">10.408598549856581</data>
+  <data key="d8">-4.58347052807272</data>
+</node>
+<node id="second-bank-of-us">
+  <data key="d0">[["1816-04-10", "charter", "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg266.pdf#page=1"], ["1836-03-03", "expired-charter", "https://www.archives.gov/research/guide-fed-records/groups/053.html"]]</data>
+  <data key="d1">Second Bank of the United States</data>
+  <data key="d2">PA</data>
+  <data key="d3">Philadelphia principal bank location, federal charter</data>
+  <data key="d4">https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg266.pdf#page=1</data>
+  <data key="d5">10.568265244367971</data>
+  <data key="d6">-1.6738487759304728</data>
+  <data key="d7">10.982375716532005</data>
+  <data key="d8">-3.2193300979929824</data>
+</node>
+<node id="solar-refining">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Solar Refining Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-4.862406762935355</data>
+  <data key="d6">10.46559126240656</data>
+  <data key="d7">-5.91895775555237</data>
+  <data key="d8">11.07559126240656</data>
+</node>
+<node id="south-penn-oil">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">South Penn Oil Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-5.5382949642653125</data>
+  <data key="d6">10.32887645820171</data>
+  <data key="d7">-6.669665814163789</data>
+  <data key="d8">11.460247308100186</data>
+</node>
+<node id="southern-pipe-line">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Southern Pipe Line Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-2.543930884911872</data>
+  <data key="d6">12.17711031619536</data>
+  <data key="d7">-1.8039308849118718</data>
+  <data key="d8">12.17711031619536</data>
+</node>
+<node id="southwest-pa-pipe-lines">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">South West Pennsylvania Pipe Lines</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-3.2833135881818905</data>
+  <data key="d6">12.18541143670004</data>
+  <data key="d7">-3.2833135881818905</data>
+  <data key="d8">13.12541143670004</data>
+</node>
+<node id="southwestern-bell-corp-1983">
+  <data key="d0">[["1983-10-05", "issuer-formation", "https://www.sec.gov/Archives/edgar/data/732717/000119312526232817/d227921dex31.htm"]]</data>
+  <data key="d1">Southwestern Bell Corporation</data>
+  <data key="d2">DE</data>
+  <data key="d3">Original Delaware certificate of incorporation</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/732717/000119312526232817/d227921dex31.htm</data>
+  <data key="d5">-9.255430748986674</data>
+  <data key="d6">0.29086362906346747</data>
+  <data key="d7">-11.264556467667937</data>
+  <data key="d8">0.8292072428767112</data>
+</node>
+<node id="standard-oil-california-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Standard Oil Company (California, 1911)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-4.031827451587901</data>
+  <data key="d6">12.148430655875769</data>
+  <data key="d7">-4.845891331145274</data>
+  <data key="d8">12.61843065587577</data>
+</node>
+<node id="standard-oil-indiana-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Standard Oil Company (Indiana)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-4.786680930314705</data>
+  <data key="d6">12.065159993608104</data>
+  <data key="d7">-4.786680930314705</data>
+  <data key="d8">14.145159993608104</data>
+</node>
+<node id="standard-oil-kansas-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Standard Oil Company (Kansas)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-5.544997660331825</data>
+  <data key="d6">11.934764385898642</data>
+  <data key="d7">-6.259782771785735</data>
+  <data key="d8">12.126290479274507</data>
+</node>
+<node id="standard-oil-kentucky-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Standard Oil Company (Kentucky)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-6.30382720335318</data>
+  <data key="d6">11.756588050546997</data>
+  <data key="d7">-7.774609308221199</data>
+  <data key="d8">13.227370155415016</data>
+</node>
+<node id="standard-oil-nebraska-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Standard Oil Company (Nebraska)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-2.875214488895572</data>
+  <data key="d6">13.76287548598929</data>
+  <data key="d7">-2.1352144888955724</data>
+  <data key="d8">13.76287548598929</data>
+</node>
+<node id="standard-oil-new-york-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Standard Oil Company of New York</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-3.70478490457291</data>
+  <data key="d6">13.749624315262169</data>
+  <data key="d7">-3.70478490457291</data>
+  <data key="d8">14.689624315262169</data>
+</node>
+<node id="standard-oil-ohio-1870">
+  <data key="d0">[["1870-01-10", "charter", "https://guides.loc.gov/this-month-in-business-history/january/standard-oil-established"]]</data>
+  <data key="d1">Standard Oil Company of Ohio</data>
+  <data key="d2">OH</data>
+  <data key="d3">Ohio incorporation described by LOC</data>
+  <data key="d4">https://guides.loc.gov/this-month-in-business-history/january/standard-oil-established</data>
+  <data key="d5">-4.542105613429495</data>
+  <data key="d6">13.685966410760049</data>
+  <data key="d7">-4.956216085593528</data>
+  <data key="d8">15.231447732822557</data>
+</node>
+<node id="suffolk-bank-boston-1833">
+  <data key="d0">[["1833-10-01", "almanac-presence", "https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=189"]]</data>
+  <data key="d1">Suffolk Bank (Boston)</data>
+  <data key="d2">MA</data>
+  <data key="d3">Boston as tabulated in bank report</data>
+  <data key="d4">https://upload.wikimedia.org/wikipedia/commons/a/af/The_American_almanac_and_repository_of_useful_knowledge_for_the_year_.._%28IA_americanalmanacr1835adam%29.pdf#page=189</data>
+  <data key="d5">1.9710742595069095</data>
+  <data key="d6">12.444873091498735</data>
+  <data key="d7">1.9710742595069095</data>
+  <data key="d8">13.184873091498735</data>
+</node>
+<node id="swan-and-finch">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Swan &amp; Finch Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-5.384094112680638</data>
+  <data key="d6">13.570981194659348</data>
+  <data key="d7">-6.098879224134548</data>
+  <data key="d8">13.762507288035213</data>
+</node>
+<node id="texaco">
+  <data key="d1">Texaco</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/93410/000095013405012724/f09366b3e424b3.htm</data>
+  <data key="d5">6.796516252768288</data>
+  <data key="d6">2.7184125562277197</data>
+  <data key="d7">6.056516252768287</data>
+  <data key="d8">2.7184125562277197</data>
+</node>
+<node id="thomson-houston-electric">
+  <data key="d0">[["1892-04-15", "merger-participant", "https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back"]]</data>
+  <data key="d1">Thomson-Houston Electric Company</data>
+  <data key="d2">MA</data>
+  <data key="d3">Lynn operating location</data>
+  <data key="d4">https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back</data>
+  <data key="d5">-4.936608842392623</data>
+  <data key="d6">-5.88322132315375</data>
+  <data key="d7">-5.676608842392623</data>
+  <data key="d8">-5.88322132315375</data>
+</node>
+<node id="twenty-first-century-fox">
+  <data key="d1">Twenty-First Century Fox</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://thewaltdisneycompany.com/news/disneys-acquisition-of-21st-century-fox-will-bring-an-unprecedented-collection-of-content-and-talent-to-consumers-around-the-world/</data>
+  <data key="d5">5.7906695877117835</data>
+  <data key="d6">1.0210512846815478</data>
+  <data key="d7">6.730669587711784</data>
+  <data key="d8">1.0210512846815478</data>
+</node>
+<node id="union-pacific-railroad-1862">
+  <data key="d0">[["1862-07-01", "charter", "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg489.pdf"]]</data>
+  <data key="d1">Union Pacific Railroad Company (1862 charter)</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg489.pdf</data>
+  <data key="d5">-1.971074259506911</data>
+  <data key="d6">-12.444873091498733</data>
+  <data key="d7">-1.971074259506911</data>
+  <data key="d8">-13.184873091498734</data>
+</node>
+<node id="union-tank-line">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Union Tank Line Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-6.227588557728296</data>
+  <data key="d6">13.403937509390724</data>
+  <data key="d7">-6.697588557728296</data>
+  <data key="d8">14.218001388948096</data>
+</node>
+<node id="united-states-steel">
+  <data key="d1">United States Steel</data>
+  <data key="d2">PA</data>
+  <data key="d3">principal executive offices, SEC 8-K</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1163302/000110465925060674/tm2517314d1_8k.htm</data>
+  <data key="d5">-7.618315760013657</data>
+  <data key="d6">-0.9714242022553883</data>
+  <data key="d7">-7.426789666637792</data>
+  <data key="d8">-1.6862093137092988</data>
+</node>
+<node id="unocal">
+  <data key="d1">Unocal</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579e8vk.htm</data>
+  <data key="d5">6.495190528383289</data>
+  <data key="d6">3.75</data>
+  <data key="d7">7.235190528383289</data>
+  <data key="d8">3.75</data>
+</node>
+<node id="us-west-1984">
+  <data key="d0">[["1984-01-01", "divestiture-participant", "https://digital.library.unt.edu/ark:/67531/metacrs9238/"]]</data>
+  <data key="d1">U.S. West, Inc.</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d5">-9.784712130703923</data>
+  <data key="d6">3.217049660675994</data>
+  <data key="d7">-10.524712130703923</data>
+  <data key="d8">3.217049660675994</data>
+</node>
+<node id="usx-legacy">
+  <data key="d1">Original U.S. Steel / USX</data>
+  <data key="d2">NJ</data>
+  <data key="d3">original incorporation, February 1901</data>
+  <data key="d4">https://fraser.stlouisfed.org/files/docs/publications/bls/bls_1814_1974.pdf#page=8</data>
+  <data key="d5">-5.268721478615313</data>
+  <data key="d6">-0.9290177505180756</data>
+  <data key="d7">-5.909580277415798</data>
+  <data key="d8">-1.2990177505180753</data>
+</node>
+<node id="vacuum-oil-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Vacuum Oil Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-7.069359442441048</data>
+  <data key="d6">13.184299642892285</data>
+  <data key="d7">-7.069359442441048</data>
+  <data key="d8">14.784299642892284</data>
+</node>
+<node id="valero-energy">
+  <data key="d0">[["1981-12-31", "charter", "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm"], ["1997-12-31", "rename-effective", "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm"]]</data>
+  <data key="d1">Valero Refining and Marketing Company</data>
+  <data key="d2">DE</data>
+  <data key="d3">incorporation jurisdiction</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm</data>
+  <data key="d5">-1.0697170027913385</data>
+  <data key="d6">-7.423321731808416</data>
+  <data key="d7">-1.0697170027913385</data>
+  <data key="d8">-8.163321731808416</data>
+</node>
+<node id="washington-mutual-bank">
+  <data key="d1">Washington Mutual Bank</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Complete-AR.pdf#page=40</data>
+  <data key="d5">7.863510666362701</data>
+  <data key="d6">-4.5400000000000045</data>
+  <data key="d7">7.222651867562216</data>
+  <data key="d8">-4.170000000000004</data>
+</node>
+<node id="washington-oil-1911">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Washington Oil Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-3.206498092879273</data>
+  <data key="d6">15.348640655783223</data>
+  <data key="d7">-3.206498092879273</data>
+  <data key="d8">16.088640655783223</data>
+</node>
+<node id="waters-pierce-oil">
+  <data key="d0">[["1911-12-01", "divestiture-participant", "https://openjurist.org/181/ad/544/united-states-trust-co-v-heye"]]</data>
+  <data key="d1">Waters-Pierce Oil Company</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d5">-4.1262562209639295</data>
+  <data key="d6">15.313837193824298</data>
+  <data key="d7">-3.485397422163445</data>
+  <data key="d8">15.683837193824298</data>
+</node>
+<node id="western-gas-resources">
+  <data key="d0">[["2006-08-23", "acquisition-date-presence", "https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm"]]</data>
+  <data key="d1">Western Gas Resources Inc.</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm</data>
+  <data key="d5">7.856121564474651</data>
+  <data key="d6">-0.24688856635408893</data>
+  <data key="d7">6.054788724603018</data>
+  <data key="d8">-1.2868885663540883</data>
+</node>
+<node id="western-refining">
+  <data key="d0">[["2017-06-01", "acquisition-date-presence", "https://www.sec.gov/Archives/edgar/data/50104/000005010418000054/andv201710-k.htm"]]</data>
+  <data key="d1">Western Refining Inc.</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/50104/000005010418000054/andv201710-k.htm</data>
+  <data key="d5">-11.784582191271125</data>
+  <data key="d6">-1.5026718128638037</data>
+  <data key="d7">-12.499367302725036</data>
+  <data key="d8">-1.694197906239669</data>
+</node>
+<node id="whatsapp">
+  <data key="d1">WhatsApp</data>
+  <data key="d2">DE</data>
+  <data key="d3">state of incorporation, 2014 completion filing</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm</data>
+  <data key="d5">-3.0036480343310625</data>
+  <data key="d6">4.844388350025124</data>
+  <data key="d7">-3.5269070524091077</data>
+  <data key="d8">4.321129331947079</data>
+</node>
+<node id="whole-foods-market">
+  <data key="d0">[["1978-12-31", "issuer-formation-year-anchor", "https://www.sec.gov/Archives/edgar/data/865436/000086543616000366/wfm10k2016.htm"]]</data>
+  <data key="d1">Whole Foods Market</data>
+  <data key="d2">TX</data>
+  <data key="d3">state of incorporation, 2017 completion filing</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1018724/000119312517269093/d448689d8k.htm</data>
+  <data key="d5">-0.8643313382554002</data>
+  <data key="d6">5.998043959301202</data>
+  <data key="d7">-1.5290117125707547</data>
+  <data key="d8">5.333363584985848</data>
+</node>
+<node id="williams-companies">
+  <data key="d0">[["1987-12-31", "reincorporation-year", "https://www.sec.gov/Archives/edgar/data/107263/000119312526443895/d121509d424b2.htm"]]</data>
+  <data key="d1">The Williams Companies Inc.</data>
+  <data key="d2">DE</data>
+  <data key="d3">reincorporation jurisdiction</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/107263/000119312526443895/d121509d424b2.htm</data>
+  <data key="d5">-7.863510666362704</data>
+  <data key="d6">-4.539999999999997</data>
+  <data key="d7">-7.863510666362704</data>
+  <data key="d8">-5.279999999999998</data>
+</node>
+<node id="wpx-energy">
+  <data key="d0">[["2011-12-31", "spin-date-presence", "https://www.sec.gov/Archives/edgar/data/1518832/000119312513084857/d448908d10k.htm"]]</data>
+  <data key="d1">WPX Energy Inc.</data>
+  <data key="d2">DE</data>
+  <data key="d3">legal jurisdiction in 2011 year-end filing</data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1518832/000119312513084857/d448908d10k.htm</data>
+  <data key="d5">-6.65107510106449</data>
+  <data key="d6">-3.8399999999999976</data>
+  <data key="d7">-5.9110751010644895</data>
+  <data key="d8">-3.8399999999999976</data>
+</node>
+<node id="xto-energy">
+  <data key="d1">XTO Energy</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://investor.exxonmobil.com/sec-filings/all-sec-filings/content/0000950103-10-001865/dp18258_8k.htm</data>
+  <data key="d5">-2.705082445237866</data>
+  <data key="d6">5.822278674579732</data>
+  <data key="d7">-3.3697628195532205</data>
+  <data key="d8">6.486959048895087</data>
+</node>
+<node id="youtube">
+  <data key="d1">YouTube</data>
+  <data key="d2"></data>
+  <data key="d3"></data>
+  <data key="d4">https://www.sec.gov/Archives/edgar/data/1288776/000119312506238320/d8k.htm</data>
+  <data key="d5">2.654076312207195</data>
+  <data key="d6">7.292014737298647</data>
+  <data key="d7">2.654076312207195</data>
+  <data key="d8">8.032014737298647</data>
+</node>
+<edge source="activision-blizzard" target="microsoft" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2023-10-13</data>
+  <data key="d11">https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/</data>
+  <data key="d12">Closing stated October 13; transaction was announced in 2022.</data>
+</edge>
+<edge source="anadarko-petroleum" target="occidental-petroleum" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2019-08-08</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/797468/000079746819000016/oxyform10q93019.htm</data>
+  <data key="d12">All outstanding shares; Anadarko survived merged with an Oxy subsidiary.</data>
+</edge>
+<edge source="andeavor" target="marathon-petroleum" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2018-10-01</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/mpc-20241231.htm</data>
+  <data key="d12">Acquisition consummated; distinct from Andeavor Logistics entity.</data>
+</edge>
+<edge source="att-corp-legacy" target="ameritech-1984" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1984-01-01</data>
+  <data key="d11">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d12">Principal Bell System divestiture effective January 1, 1984, not the consent decree date or each receiving holding company's incorporation date.</data>
+</edge>
+<edge source="att-corp-legacy" target="bell-atlantic-1984" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1984-01-01</data>
+  <data key="d11">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d12">Principal Bell System divestiture effective January 1, 1984, not the consent decree date or each receiving holding company's incorporation date.</data>
+</edge>
+<edge source="att-corp-legacy" target="bellsouth-1984" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1984-01-01</data>
+  <data key="d11">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d12">Principal Bell System divestiture effective January 1, 1984, not the consent decree date or each receiving holding company's incorporation date.</data>
+</edge>
+<edge source="att-corp-legacy" target="nynex-1984" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1984-01-01</data>
+  <data key="d11">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d12">Principal Bell System divestiture effective January 1, 1984, not the consent decree date or each receiving holding company's incorporation date.</data>
+</edge>
+<edge source="att-corp-legacy" target="pacific-telesis-1984" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1984-01-01</data>
+  <data key="d11">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d12">Principal Bell System divestiture effective January 1, 1984, not the consent decree date or each receiving holding company's incorporation date.</data>
+</edge>
+<edge source="att-corp-legacy" target="southwestern-bell-corp-1983" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1984-01-01</data>
+  <data key="d11">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d12">Principal Bell System divestiture effective January 1, 1984, not the consent decree date or each receiving holding company's incorporation date.</data>
+</edge>
+<edge source="att-corp-legacy" target="us-west-1984" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1984-01-01</data>
+  <data key="d11">https://digital.library.unt.edu/ark:/67531/metacrs9238/</data>
+  <data key="d12">Principal Bell System divestiture effective January 1, 1984, not the consent decree date or each receiving holding company's incorporation date.</data>
+</edge>
+<edge source="bank-of-manhattan-company" target="chase-manhattan-bank" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1955-03-31</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/77227/000095015204007903/l10407aexv4w2w56.htm</data>
+  <data key="d12">Surviving bank under new Chase Manhattan name.</data>
+</edge>
+<edge source="bank-one" target="jpmorgan-chase" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2004-07-01</data>
+  <data key="d11">https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Complete-AR.pdf#page=40</data>
+  <data key="d12">Holding-company merger.</data>
+</edge>
+<edge source="bear-stearns" target="jpmorgan-chase" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2008-05-30</data>
+  <data key="d11">https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Complete-AR.pdf#page=40</data>
+  <data key="d12">Consummation, not the March agreement announcement.</data>
+</edge>
+<edge source="capital-cities-abc" target="disney-legacy" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">1996-02-09</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1001039/000100103903000026/abc_financials.htm</data>
+  <data key="d12">Legacy Disney acquired Capital Cities/ABC, later ABC, Inc.</data>
+</edge>
+<edge source="carnegie-steel" target="usx-legacy" id="0">
+  <data key="d9">formation</data>
+  <data key="d10">1901-04-01</data>
+  <data key="d11">https://tile.loc.gov/storage-services/service/ndnp/mnhi/batch_mnhi_bena_ver02/data/sn83045366/00206537358/1903041301/0243.pdf#page=1</data>
+  <data key="d12">Opening operating date for the original steel combination, not a verified individual closing date. Contemporary report and Harvard Baker Library document the historical combination.</data>
+</edge>
+<edge source="chase-manhattan-bank" target="jpmorgan-chase-bank" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1996-12-01</data>
+  <data key="d11">https://banks.data.fdic.gov/bankfind-suite/bankfind/details/23686</data>
+  <data key="d12">Legacy insured bank, FDIC Cert 23686, merged into survivor Cert 628, currently JPMorgan Chase Bank N.A.</data>
+</edge>
+<edge source="chase-manhattan-corp-1996" target="jpmorgan-chase" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2000-12-31</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/19617/000095012301002886/y45106def14a.txt</data>
+  <data key="d12">Chase Manhattan was the surviving holding company and adopted the J.P. Morgan Chase name.</data>
+</edge>
+<edge source="chase-manhattan-corp-legacy" target="chase-manhattan-corp-1996" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1996-03-31</data>
+  <data key="d11">https://www.fdic.gov/analysis/archived-research/outlook/doiny972.pdf#page=19</data>
+  <data key="d12">Holding company, not the similarly named insured bank.</data>
+</edge>
+<edge source="chase-national-bank" target="chase-manhattan-bank" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1955-03-31</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/77227/000095015204007903/l10407aexv4w2w56.htm</data>
+  <data key="d12">Chartered bank-level merger; not a holding-company event.</data>
+</edge>
+<edge source="chemical-banking" target="chase-manhattan-corp-1996" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1996-03-31</data>
+  <data key="d11">https://www.fdic.gov/analysis/archived-research/outlook/doiny972.pdf#page=19</data>
+  <data key="d12">Holding-company combination; Chemical was the surviving entity and took the Chase name.</data>
+</edge>
+<edge source="cimarex-energy" target="coterra-energy" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2021-10-01</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/858470/000110465921122041/tm2129019d1_8k.htm</data>
+  <data key="d12">Subsidiary merger into Cimarex; Cabot separately renamed Coterra under same ID.</data>
+</edge>
+<edge source="conoco-inc" target="conocophillips" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2002-08-30</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1163165/000095012903001563/h03367e10vk.txt</data>
+  <data key="d12">Conoco and Phillips both became subsidiaries of the 2001 ConocoPhillips shell.</data>
+</edge>
+<edge source="conocophillips" target="phillips-66" id="0">
+  <data key="d9">divestiture</data>
+  <data key="d10">2012-04-30</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1534701/000153470113000006/psx_20121231-10k.htm</data>
+  <data key="d12">Distribution after market close; parent continued separate operations.</data>
+</edge>
+<edge source="coterra-energy" target="devon-energy" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2026-05-07</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1090012/000119312526235632/d55276d8k.htm</data>
+  <data key="d12">All-stock merger of equals; Coterra survived as wholly owned subsidiary.</data>
+</edge>
+<edge source="crownrock" target="occidental-petroleum" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2024-08-01</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/797468/000162828025036189/exhibit991-8xk.htm</data>
+  <data key="d12">Legal target CrownRock L.P.</data>
+</edge>
+<edge source="diamondback-energy-llc" target="diamondback-energy" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2012-10-11</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1539838/000119312513251756/d548155ds1.htm</data>
+  <data key="d12">Diamondback Inc. legally survived merger with parent; start of material operations.</data>
+</edge>
+<edge source="disney-legacy" target="disney" id="0">
+  <data key="d9">reorganization</data>
+  <data key="d10">2019-03-20</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1744489/000174448919000225/fy2019q410k.htm</data>
+  <data key="d12">New Disney holding-company and registrant transition; not a second purchase of legacy Disney revenue.</data>
+</edge>
+<edge source="dupont-historical" target="conoco-inc" id="0">
+  <data key="d9">divestiture</data>
+  <data key="d10">1999-08-06</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/30554/000089322002000287/w57038e10-k.htm</data>
+  <data key="d12">Completed tax-free split-off via exchange of Conoco shares for DuPont shares; separate from earlier minority IPO.</data>
+</edge>
+<edge source="edison-general-electric" target="general-electric-1892" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1892-04-15</data>
+  <data key="d11">https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back</data>
+  <data key="d12">One predecessor edge of the same completed combination; no implied modern succession.</data>
+</edge>
+<edge source="encino" target="eog-resources" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2025-08-01</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm</data>
+  <data key="d12">All outstanding equity, not the historical parent Enron.</data>
+</edge>
+<edge source="endeavor-parent" target="diamondback-energy" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2024-09-10</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm</data>
+  <data key="d12">10-K names Endeavor Parent LLC, not merely a brand relationship.</data>
+</edge>
+<edge source="enron-corp" target="eog-resources" id="0">
+  <data key="d9">divestiture</data>
+  <data key="d10">1999-08-16</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1024401/000102440101500010/ene10-k.txt</data>
+  <data key="d12">Share exchange ending parent control; no claim that equity was distributed pro rata or ownership immediately went to zero.</data>
+</edge>
+<edge source="exxon-pre-merger" target="atlantic-refining-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="borne-scrymser" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="buckeye-pipe-line" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="chesebrough-manufacturing" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="colonial-oil-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="continental-oil-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="crescent-pipe-line" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="cumberland-pipe-line" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Distributed via National Transit under the implementing resolution; graph links represent the overall breakup, not a direct parent holding. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="eureka-pipe-line" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="galena-signal-oil" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="indiana-pipe-line" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="national-transit-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="new-york-transit-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="northern-pipe-line" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="ohio-oil-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="prairie-oil-and-gas" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Distributed via National Transit under the implementing resolution; graph links represent the overall breakup, not a direct parent holding. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="solar-refining" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="south-penn-oil" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="southern-pipe-line" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="southwest-pa-pipe-lines" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="standard-oil-california-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="standard-oil-indiana-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="standard-oil-kansas-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="standard-oil-kentucky-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="standard-oil-nebraska-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="standard-oil-new-york-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="standard-oil-ohio-1870" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="swan-and-finch" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="union-tank-line" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="vacuum-oil-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="washington-oil-1911" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="waters-pierce-oil" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1911-12-01</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Share distribution to holders of the Standard Oil New Jersey parent under the dissolution remedy. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="anglo-american-oil" id="0">
+  <data key="d9">trust-divestiture</data>
+  <data key="d10">1912-01-20</data>
+  <data key="d11">https://openjurist.org/181/ad/544/united-states-trust-co-v-heye</data>
+  <data key="d12">Later distribution documented as January 20, 1912. Legal company already existed; event is not its formation date.</data>
+</edge>
+<edge source="exxon-pre-merger" target="exxonmobil" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1999-11-30</data>
+  <data key="d11">https://corporate.exxonmobil.com/who-we-are/our-global-organization/our-history</data>
+  <data key="d12">Corporate merger closing date; the exchange-stock split history uses Dec 1 for the successor table.</data>
+</edge>
+<edge source="exxonmobil" target="exxonmobil-holdings" id="0">
+  <data key="d9">reorganization</data>
+  <data key="d10">2026-07-01</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/2115436/000119312526291990/d71068d8k12b.htm</data>
+  <data key="d12">Texas redomiciliation and new successor issuer; not additive operating earnings.</data>
+</edge>
+<edge source="federal-steel" target="usx-legacy" id="0">
+  <data key="d9">formation</data>
+  <data key="d10">1901-04-01</data>
+  <data key="d11">https://tile.loc.gov/storage-services/service/ndnp/mnhi/batch_mnhi_bena_ver02/data/sn83045366/00206537358/1903041301/0243.pdf#page=1</data>
+  <data key="d12">Opening operating date for the original steel combination, not a verified individual closing date. Contemporary report and Harvard Baker Library document the historical combination.</data>
+</edge>
+<edge source="first-republic-bank" target="jpmorgan-chase-bank" id="0">
+  <data key="d9">assets</data>
+  <data key="d10">2023-05-01</data>
+  <data key="d11">https://www.fdic.gov/system/files/2024-07/first-republic-p-and-a.pdf#page=5</data>
+  <data key="d12">FDIC receivership transaction for deposits and substantial assets; not holding company purchase.</data>
+</edge>
+<edge source="fitbit" target="google" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2021-01-14</data>
+  <data key="d11">https://blog.google/products-and-platforms/devices/fitbit-acquisition/</data>
+  <data key="d12">Legal buyer Google; ultimate parent Alphabet via prior relationship.</data>
+</edge>
+<edge source="github" target="microsoft" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2018-10-26</data>
+  <data key="d11">https://news.microsoft.com/facts-about-microsoft/</data>
+  <data key="d12">Completed acquisition; not the June agreement announcement.</data>
+</edge>
+<edge source="google" target="alphabet" id="0">
+  <data key="d9">reorganization</data>
+  <data key="d10">2015-10-02</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1652044/000119312515336577/d82837d8k12b.htm</data>
+  <data key="d12">Alphabet became successor issuer; Google survived as wholly owned operating subsidiary.</data>
+</edge>
+<edge source="grayson-mill-williston-assets" target="devon-energy" id="0">
+  <data key="d9">asset-acquisition</data>
+  <data key="d10">2024-09-27</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1090012/000095017025103695/dvn-20250630.htm</data>
+  <data key="d12">Acquired Williston Basin business only; no claim of whole-company acquisition or dissolution.</data>
+</edge>
+<edge source="hess" target="chevron" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2025-07-18</data>
+  <data key="d11">https://www.chevron.com/newsroom/2025/q3/chevron-completes-acquisition-of-hess-corporation</data>
+  <data key="d12">Closing after arbitration and regulatory conditions satisfied.</data>
+</edge>
+<edge source="jp-morgan-legacy" target="jpmorgan-chase" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2000-12-31</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/19617/000095012301002886/y45106def14a.txt</data>
+  <data key="d12">Legacy J.P. Morgan &amp; Co. merged into Chase Manhattan Corporation.</data>
+</edge>
+<edge source="kerr-mcgee-2006" target="anadarko-petroleum" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2006-08-10</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm</data>
+  <data key="d12">Anadarko's first of two August 2006 acquisitions.</data>
+</edge>
+<edge source="linkedin" target="microsoft" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2016-12-08</data>
+  <data key="d11">https://news.microsoft.com/facts-about-microsoft/</data>
+  <data key="d12">Closed after initial June 2016 agreement.</data>
+</edge>
+<edge source="lucasfilm" target="disney-legacy" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2012-12-21</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1001039/000100103913000123/R10.htm</data>
+  <data key="d12">Closing date from legacy Disney acquisition note.</data>
+</edge>
+<edge source="mandiant" target="google" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2022-09-12</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm</data>
+  <data key="d12">Alphabet reported the completed acquisition under Google Cloud.</data>
+</edge>
+<edge source="marathon-oil" target="marathon-petroleum" id="0">
+  <data key="d9">divestiture</data>
+  <data key="d10">2011-06-30</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/mpc-20241231.htm</data>
+  <data key="d12">MPC downstream spin-off by distribution, not among the shares acquired by ConocoPhillips in 2024.</data>
+</edge>
+<edge source="marathon-oil" target="conocophillips" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2024-11-22</data>
+  <data key="d11">https://www.conocophillips.com/news-media/story/conocophillips-completes-acquisition-of-marathon-oil-corporation/</data>
+  <data key="d12">Completed acquisition of Marathon Oil, not the separate Marathon Petroleum company.</data>
+</edge>
+<edge source="marvel-entertainment" target="disney-legacy" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2009-12-31</data>
+  <data key="d11">https://thewaltdisneycompany.com/press-releases/disney-completes-marvel-acquisition/</data>
+  <data key="d12">Closed following shareholder approval.</data>
+</edge>
+<edge source="mgm-holdings" target="amazon" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2022-03-17</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm</data>
+  <data key="d12">MGM Holdings, not MGM Resorts.</data>
+</edge>
+<edge source="mobil" target="exxonmobil" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1999-11-30</data>
+  <data key="d11">https://corporate.exxonmobil.com/who-we-are/our-global-organization/our-history</data>
+  <data key="d12">Corporate merger closing date.</data>
+</edge>
+<edge source="motorola-mobile-business" target="lenovo" id="0">
+  <data key="d9">assets</data>
+  <data key="d10">2014-10-29</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1288776/000128877615000023/goog10-qq12015.htm</data>
+  <data key="d12">Google filing's sale date; assets sold were the mobile business, not the entire historic parent. Sender was Google.</data>
+</edge>
+<edge source="motorola-mobility" target="google" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2012-05-22</data>
+  <data key="d11">https://blog.google/company-news/inside-google/company-announcements/weve-acquired-motorola-mobility/</data>
+  <data key="d12">Motorola Mobility acquisition; later specified mobile business sold to Lenovo.</data>
+</edge>
+<edge source="national-steel-1901" target="usx-legacy" id="0">
+  <data key="d9">formation</data>
+  <data key="d10">1901-04-01</data>
+  <data key="d11">https://tile.loc.gov/storage-services/service/ndnp/mnhi/batch_mnhi_bena_ver02/data/sn83045366/00206537358/1903041301/0243.pdf#page=1</data>
+  <data key="d12">Opening operating date for the original steel combination, not a verified individual closing date. Contemporary report and Harvard Baker Library document the historical combination.</data>
+</edge>
+<edge source="noble-energy" target="chevron" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2020-10-05</data>
+  <data key="d11">https://www.chevron.com/newsroom/2020/Q4/chevron-completes-acquisition-of-noble-energy</data>
+  <data key="d12">October 5 official disclosure of completion.</data>
+</edge>
+<edge source="nuance" target="microsoft" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2022-03-04</data>
+  <data key="d11">https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai</data>
+  <data key="d12">Completion stated March 4.</data>
+</edge>
+<edge source="one-medical" target="amazon" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2023-02-22</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm</data>
+  <data key="d12">Public filer 1Life Healthcare, Inc. operating as One Medical.</data>
+</edge>
+<edge source="pdc-energy" target="chevron" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2023-08-07</data>
+  <data key="d11">https://www.chevron.com/newsroom/2023/q3/chevron-completes-acquisition-of-pdc-energy</data>
+  <data key="d12">Closing per company announcement.</data>
+</edge>
+<edge source="phillips-petroleum" target="conocophillips" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2002-08-30</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1163165/000095012903001563/h03367e10vk.txt</data>
+  <data key="d12">Independent constituent of same combination; contemporaneous report identifies Phillips as accounting acquirer.</data>
+</edge>
+<edge source="pioneer-natural-resources" target="exxonmobil" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2024-05-03</data>
+  <data key="d11">https://corporate.exxonmobil.com/news/news-releases/2024/0503_exxonmobil-completes-acquisition-of-pioneer-natural-resources</data>
+  <data key="d12">Closing stated May 3.</data>
+</edge>
+<edge source="pixar" target="disney-legacy" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2006-05-05</data>
+  <data key="d11">https://thewaltdisneycompany.com/press-releases/disney-completes-pixar-acquisition/</data>
+  <data key="d12">All-stock acquisition under legacy Disney.</data>
+</edge>
+<edge source="premcor" target="valero-energy" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2005-09-01</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm</data>
+  <data key="d12">Premcor merged into Valero per certificate; precise effective date.</data>
+</edge>
+<edge source="texaco" target="chevron" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">2001-10-09</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/93410/000095013405012724/f09366b3e424b3.htm</data>
+  <data key="d12">Chevron became ChevronTexaco in 2001 and reverted to Chevron in 2005; same plotted filer.</data>
+</edge>
+<edge source="thomson-houston-electric" target="general-electric-1892" id="0">
+  <data key="d9">merger</data>
+  <data key="d10">1892-04-15</data>
+  <data key="d11">https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back</data>
+  <data key="d12">One predecessor edge of the same completed combination; no implied modern succession.</data>
+</edge>
+<edge source="twenty-first-century-fox" target="fox-corporation" id="0">
+  <data key="d9">spin-off</data>
+  <data key="d10">2019-03-19</data>
+  <data key="d11">https://thewaltdisneycompany.com/news/disneys-acquisition-of-21st-century-fox-will-bring-an-unprecedented-collection-of-content-and-talent-to-consumers-around-the-world/</data>
+  <data key="d12">Specified news, sports and broadcast businesses spun off; not part of the following Disney acquisition.</data>
+</edge>
+<edge source="twenty-first-century-fox" target="disney" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2019-03-20</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1744489/000174448919000167/fy2019q310qdoc.htm</data>
+  <data key="d12">Only post-spin 21CF is acquired, not Fox Corporation.</data>
+</edge>
+<edge source="united-states-steel" target="nippon-steel-north-america" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2025-06-18</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1163302/000110465925060674/tm2517314d1_8k.htm</data>
+  <data key="d12">U.S. Steel survived under U.S. acquisition parent; ultimate guarantor Nippon Steel Corporation is Japanese.</data>
+</edge>
+<edge source="unocal" target="chevron" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2005-08-10</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579e8vk.htm</data>
+  <data key="d12">Closed via acquisition subsidiary.</data>
+</edge>
+<edge source="usx-legacy" target="marathon-oil" id="0">
+  <data key="d9">reorganization</data>
+  <data key="d10">2001-12-31</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1185540/000104746904008753/a2131586z424b5.htm</data>
+  <data key="d12">Marathon business continued through new USX HoldCo as part of the separation; do not include disposed steel operations.</data>
+</edge>
+<edge source="usx-legacy" target="united-states-steel" id="0">
+  <data key="d9">spin-off</data>
+  <data key="d10">2001-12-31</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1185540/000104746904008753/a2131586z424b5.htm</data>
+  <data key="d12">USX separation; Steel LLC converted to a separate publicly traded corporation. Not a whole-company merger.</data>
+</edge>
+<edge source="washington-mutual-bank" target="jpmorgan-chase-bank" id="0">
+  <data key="d9">assets</data>
+  <data key="d10">2008-09-25</data>
+  <data key="d11">https://www.fdic.gov/foia/files/amendments-purchase-assumption-agreement.pdf#page=3</data>
+  <data key="d12">Transfer of banking operations from Washington Mutual Bank; not purchase of the failed parent holding company.</data>
+</edge>
+<edge source="western-gas-resources" target="anadarko-petroleum" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2006-08-23</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/773910/000119312508042186/d10k.htm</data>
+  <data key="d12">Distinct second August 2006 acquisition.</data>
+</edge>
+<edge source="western-refining" target="andeavor" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2017-06-01</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/50104/000005010418000054/andv201710-k.htm</data>
+  <data key="d12">Acquirer was then Tesoro; same entity later renamed Andeavor.</data>
+</edge>
+<edge source="whatsapp" target="meta" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2014-10-06</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm</data>
+  <data key="d12">Acquirer then named Facebook, Inc.; Meta display identity keeps CIK continuity.</data>
+</edge>
+<edge source="whole-foods-market" target="amazon" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2017-08-28</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1018724/000119312517269093/d448689d8k.htm</data>
+  <data key="d12">Whole Foods survived as wholly owned subsidiary.</data>
+</edge>
+<edge source="williams-companies" target="wpx-energy" id="0">
+  <data key="d9">divestiture</data>
+  <data key="d10">2011-12-31</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1518832/000119312513084857/d448908d10k.htm</data>
+  <data key="d12">Distribution, not Dec 30 agreement date.</data>
+</edge>
+<edge source="wpx-energy" target="devon-energy" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2021-01-07</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1090012/000119312521046154/d133169d8ka.htm</data>
+  <data key="d12">All-stock combination; WPX survived as subsidiary.</data>
+</edge>
+<edge source="xto-energy" target="exxonmobil" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2010-06-25</data>
+  <data key="d11">https://investor.exxonmobil.com/sec-filings/all-sec-filings/content/0000950103-10-001865/dp18258_8k.htm</data>
+  <data key="d12">Closed via merger subsidiary; XTO survived as subsidiary.</data>
+</edge>
+<edge source="youtube" target="google" id="0">
+  <data key="d9">acquisition</data>
+  <data key="d10">2006-11-13</data>
+  <data key="d11">https://www.sec.gov/Archives/edgar/data/1288776/000119312506238320/d8k.htm</data>
+  <data key="d12">Google acquired YouTube before the Alphabet reorganization.</data>
+</edge>
+</graph></graphml>

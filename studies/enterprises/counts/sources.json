@@ -1,0 +1,33 @@
+{
+  "bds_employer_firms": {
+    "release": "Census Business Dynamics Statistics 2023",
+    "documentation": "https://www.census.gov/programs-surveys/bds/data.Datasets.html",
+    "faq": "https://www.census.gov/programs-surveys/bds/about/faq.html",
+    "column": "firms",
+    "files": {
+      "bds2023.csv": {
+        "url": "https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023.csv",
+        "sha256": "1278adb3a89d6d16950f8bdd0097de2dd9545934bd3f969bb86fa6057b430978"
+      },
+      "bds2023_st.csv": {
+        "url": "https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_st.csv",
+        "sha256": "9e0c86610ee685c2f7c8c4dec60bd213177cd8644fe539e5f66457efc8ef603c"
+      }
+    }
+  },
+  "obe_1954_state_headquarters": {
+    "publisher": "U.S. Department of Commerce, Office of Business Economics",
+    "document": "Survey of Current Business, November 1954, table 1, printed p. 16",
+    "url": "https://apps.bea.gov/scb/issues/1954/scb-1954-november.pdf#page=18",
+    "sha256": "d9b9bb720374b4b7c7e41322aa901e3d6b15ac6fc92cf4e1fa308e6409e0c6cb",
+    "transcription": "historical-transcription.json:scb_state_thousands"
+  },
+  "obe_historical_national": {
+    "publisher": "U.S. Census Bureau, Historical Statistics of the United States, Colonial Times to 1970, Part 2",
+    "document": "Series V13, firms in operation, all in-scope industries, printed p. 911",
+    "url": "https://fraser.stlouisfed.org/files/docs/publications/histstatus/hstat1970_cen_1975_v2.pdf#page=319",
+    "source_notes_url": "https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p2-chV.pdf#page=2",
+    "source_notes_pdf_sha256": "b8e103813e64f647ecb83276f1ebee9eca288626c21ae4512969eeca86f18b49",
+    "transcription": "historical-transcription.json:series_v13_thousands"
+  }
+}

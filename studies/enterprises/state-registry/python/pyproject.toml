@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gvmt-registry"
+version = "0.1.0"
+description = "Provenance-first registry ingestion for the Lavenvale civic atlas"
+requires-python = ">=3.12"
+dependencies = ["attrs>=25.1,<27", "cattrs>=25.1,<27"]
+
+[project.scripts]
+gvmt-registry = "gvmt_registry.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gvmt_registry = ["catalog.json", "py.typed"]
+
+[project.optional-dependencies]
+postgres = ["psycopg[binary]>=3.2,<4"]
+public-report = ["openpyxl>=3.1,<4", "xlrd>=2,<3", "playwright>=1.51,<2"]

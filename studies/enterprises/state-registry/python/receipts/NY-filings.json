@@ -1,0 +1,36 @@
+{
+  "source": "NY-filings",
+  "dataset": "https://data.ny.gov/d/63wc-4exh",
+  "label": "Corporations and Other Entities: All Filings",
+  "coverage": "Electronic filing index; does not contain filing images",
+  "version": "Tue, 01 Dec 2026 20:33:39 GMT",
+  "expected_rows": 21199832,
+  "fields": [
+    "corpid_num",
+    "film_num",
+    "date_filed",
+    "eff_date",
+    "dis_eff_date",
+    "for_inc_date",
+    "entitytype",
+    "documenttype",
+    "corp_name",
+    "juris"
+  ],
+  "parts": [
+    {
+      "url": "https://data.ny.gov/resource/63wc-4exh.csv?%24select=corpid_num%2Cfilm_num%2Cdate_filed%2Ceff_date%2Cdis_eff_date%2Cfor_inc_date%2Centitytype%2Cdocumenttype%2Ccorp_name%2Cjuris&%24order=film_num%2Ccorpid_num%2C%3Aid&%24limit=25000&%24offset=0",
+      "rows": 25000,
+      "file": "offset-000000000.csv.gz",
+      "csv_sha256": "ab6073e0731d4c416268fd03169de534d02b0dac318ebd0dbec2ba2808a6afc4"
+    },
+    {
+      "url": "https://data.ny.gov/resource/63wc-4exh.csv?%24select=corpid_num%2Cfilm_num%2Cdate_filed%2Ceff_date%2Cdis_eff_date%2Cfor_inc_date%2Centitytype%2Cdocumenttype%2Ccorp_name%2Cjuris&%24order=film_num%2Ccorpid_num%2C%3Aid&%24limit=25000&%24offset=25000",
+      "rows": 25000,
+      "file": "offset-000025000.csv.gz",
+      "csv_sha256": "af8dad914c2b244565a05e5b8b32e708ee865f6a9c9a1c215d91ea78d9f75815"
+    }
+  ],
+  "imported_rows": 50000,
+  "complete": false
+}

@@ -1,0 +1,25 @@
+{
+  "source": "https://corp.sos.ms.gov/corpreporting/Corp/BusinessSearch3",
+  "source_help": "https://corp.sos.ms.gov/corpreporting/Corp/ViewHelpDocument",
+  "reviewed_on_utc": "2026-12-07",
+  "access": "Public rendered report; approved fields manually reconciled; not an agency Excel or API export.",
+  "filter": "Formation Date is equal to 2026-12-03",
+  "sort": "Business Id ascending",
+  "rendered_pages": 4,
+  "rendered_page_size": 20,
+  "official_report_match_count": 80,
+  "unique_source_identifiers": 80,
+  "foreign_domicile_rows": 4,
+  "scope": "Complete for the reviewed date/filter only; partial statewide coverage. No basis for ownership or jurisdiction of formation.",
+  "projected_csv_sha256": "fb3222a1a55c768a765314011989439304a69a61b841c19fa99eb69e3e04ac15",
+  "import_receipt": {
+    "mapping": "376adac5c5a8343ca35f234335f8dac5e5b3bc8a85f3b743ac8d0b70242053ba",
+    "revision": "fb3222a1a55c768a765314011989439304a69a61b841c19fa99eb69e3e04ac15",
+    "mode": "csv",
+    "cursor": null,
+    "source_rows": 80,
+    "accepted": 80,
+    "rejected": 0,
+    "done": true
+  }
+}

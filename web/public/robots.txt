@@ -1,0 +1,4 @@
+# Public site. This requests no crawling; robots.txt is not access control.
+User-agent: *
+Disallow: /
+Content-Signal: search=no, ai-train=no, ai-input=no

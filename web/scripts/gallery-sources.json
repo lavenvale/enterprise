@@ -1,0 +1,68 @@
+{
+  "figures": [
+    {
+      "id": "enterprises-annual",
+      "group": "Enterprises",
+      "title": "Year and event frames",
+      "source": "studies/enterprises/enterprises.gif",
+      "caption": "Named, dated lineages and distinct observed populations. Annual and dated event steps retain their original timing."
+    },
+    {
+      "id": "enterprises-monthly",
+      "group": "Enterprises",
+      "title": "Month by month",
+      "source": "studies/enterprises/enterprises-monthly.gif",
+      "caption": "January 1776 to the archive cutoff. Each frame uses the same enterprise plot; unknown observations stay blank."
+    },
+    {
+      "id": "enterprise-firms",
+      "group": "Enterprises",
+      "title": "Observed firm counts",
+      "source": "studies/enterprises/counts/firm-counts.png",
+      "caption": "Samples from differing formations of the national and state firm-count sources; these are not issuer IDs."
+    },
+    {
+      "id": "enterprise-cluster",
+      "group": "Enterprises",
+      "title": "Issuer clusters",
+      "source": "studies/enterprises/clusters/kmeans-sec-issuers.png",
+      "caption": "A cross-section of source-eligible issuers; cluster positions are not chronological."
+    }
+  ],
+  "plots": {
+    "enterprises-annual": {
+      "kind": "network",
+      "path": "frame-coverage.csv",
+      "column": "plotted_cutoff",
+      "cadence": "year + event"
+    },
+    "enterprises-monthly": {
+      "kind": "network",
+      "path": "monthly-coverage.csv",
+      "column": "frame_date",
+      "cadence": "month"
+    },
+    "enterprise-firms": {
+      "kind": "series",
+      "path": "counts/firm-counts.csv",
+      "x": "year",
+      "y": {
+        "Firms": "firms"
+      },
+      "select": "geography",
+      "group": "series",
+      "yTitle": "Firms"
+    },
+    "enterprise-cluster": {
+      "kind": "scatter",
+      "path": "clusters/issuer-clusters.csv",
+      "x": "revenue_usd",
+      "y": "net_margin",
+      "label": "name",
+      "group": "cluster",
+      "xType": "log",
+      "xTitle": "Revenue (USD, log axis)",
+      "yTitle": "Net margin"
+    }
+  }
+}

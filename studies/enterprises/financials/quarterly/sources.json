@@ -1,0 +1,43 @@
+{
+  "cutoff": "2026-12-07",
+  "facts": {
+    "alphabet": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6"
+    },
+    "amazon": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd"
+    },
+    "chevron": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json",
+      "sha256": "43eaec6a9fa044700a81b6c2283acf92d0e29e710c1c33150429ef5e68e70336"
+    },
+    "disney": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "sha256": "e1ec77cdb22f421ebc1d9c03c4a46526ad642a668682e50a9e8cdf262c81b210"
+    },
+    "exxonmobil": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000034088.json",
+      "sha256": "9b95535419e5662e3deed01de803e83deead477a4c81316e1c45186368fdd8b8"
+    },
+    "exxonmobil-holdings": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "sha256": "a645889498c0edf616388372a882fc895a0ed1e6f0e5e3892b99388302552d21"
+    },
+    "jpmorgan-chase": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "sha256": "e7be391e437a0721488c98c7521c4596d0f71d98cca215e56a8fed4b56318e30"
+    },
+    "meta": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+      "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7"
+    },
+    "microsoft": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea"
+    }
+  },
+  "manual_direct_releases_sha256": "d2f0801723f596f9f31d87336523acce01b34f9bce0e044d42e4a1f162cdc662",
+  "same_day_timing_evidence_sha256": "9809444791af2f8df9079d229f74adf15d65dc5777cfb106a2d7bbf48aa9a6f0"
+}

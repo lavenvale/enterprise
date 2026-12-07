@@ -1,0 +1,5 @@
+"""New Mexico registry adapter."""
+
+from ..api import configured
+
+ADAPTER = configured("NM")

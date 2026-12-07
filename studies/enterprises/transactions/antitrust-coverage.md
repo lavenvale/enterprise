@@ -1,0 +1,38 @@
+# Antitrust outcome coverage
+
+The enterprise animation spans 1776 to the present. The federal Sherman Act dates to [July 2, 1890](https://www.archives.gov/milestone-documents/sherman-anti-trust-act). The timeline is not a claim that all antitrust or earlier state proceedings have been digitized or reviewed. Unmarked means no linked verified outcome in this ledger, not no case.
+
+## Inclusion and review
+
+- Follow federal, state, and private antitrust cases across industries and all available years. A plotted marker requires a primary-source adjudicated win, binding court-approved settlement, or entered injunction or divestiture. An agency-only order, proposed decree, complaint, immunity ruling, or plaintiff loss is not a court win.
+- Preserve case docket or reporter citation, decision date, direct evidence, actual relief, procedural posture, and the exact party receiving the adverse outcome. No propagation through names, CIKs, parentage, acquisitions, or successor edges. Keep unresolved parties in this separate coverage queue.
+- The event date is the qualifying decision, not filing, closing, appeal, expiration, or press-release date. Verify supersession, reversals, stays and vacatur separately; do not infer a decree is currently in force from a historical marker.
+- Report separate counts for cases, matched defendants, and reviewed but unlinked evidence; document source coverage by jurisdiction, year and review progress. No single archive guarantees complete coverage.
+
+| Source lane | Review status / next pass |
+| --- | --- |
+| [DOJ Antitrust Case Filings](https://www.justice.gov/atr/antitrust-case-filings-alpha) | Selected judgments linked; enumerate pages and record dispositions. Distinguish final and proposed judgments, criminal matters, and amicus filings. |
+| [FTC Cases and Proceedings](https://www.ftc.gov/legal-library/browse/cases-proceedings) | Enumerate antitrust matters; distinguish court outcomes from final administrative orders; never imply a liability ruling from either a settlement or an allegation. |
+| [U.S. Reports](https://www.govinfo.gov/app/collection/USREPORTS) and [DOJ historical records, RG 60.6](https://www.archives.gov/research/guide-fed-records/groups/060.html) | Selected historical decisions sourced. Enumerate reporter and archival holdings for pre-web coverage, including name variants. |
+| [U.S. Courts Opinions](https://www.govinfo.gov/app/collection/USCOURTS) and [RECAP archive](https://www.courtlistener.com/recap/) | Selected private litigation sourced; district and appellate coverage varies. Verify docket entries and deduplicate across levels. |
+| State court and attorney-general archives | Not comprehensively indexed. Review state-by-state; verify court order and follow-ups rather than relying on a press release alone. |
+
+## Sourced outcomes awaiting graph work
+
+| Outcome | Primary record | Why no marker yet |
+| --- | --- | --- |
+| Northern Securities, 1904 | [193 U.S. 197](https://www.govinfo.gov/app/details/USREPORTS-193/USREPORTS-193-197) | Requires the exact holding-company node; not its railroads or investors. |
+| Swift and Company, 1905 meatpacking injunction | [196 U.S. 375](https://www.govinfo.gov/app/details/USREPORTS-196/USREPORTS-196-375) | Requires dated nodes for the original enjoined entities; modern names do not establish identity. |
+| American Tobacco, 1911 | [221 U.S. 106](https://www.govinfo.gov/app/details/USREPORTS-221/USREPORTS-221-106) | Requires the original trust and named respondent IDs, not their independent successors. |
+| Union Pacific, 1912 | [226 U.S. 61](https://www.govinfo.gov/content/pkg/USREPORTS-226/pdf/USREPORTS-226-61.pdf) | Verify the post-reorganization legal entity before linking to the graph's 1862 charter node. |
+| Paramount Pictures and other studios, 1948 | [334 U.S. 131](https://www.govinfo.gov/app/details/USREPORTS-334/USREPORTS-334-131) | Resolve each defendant and disposition. Do not tag present-day studio brands. |
+| Brown Shoe, 1962 | [370 U.S. 294](https://www.govinfo.gov/app/details/USREPORTS-370/USREPORTS-370-294) | Resolve the historical named entities. |
+| Philadelphia National Bank, 1963 | [374 U.S. 321](https://www.govinfo.gov/app/details/USREPORTS-374/USREPORTS-374-321) | Resolve the named banks rather than applying a successor-bank marker. |
+| Grinnell and co-defendants, 1966 | [384 U.S. 563](https://www.govinfo.gov/app/details/USREPORTS-384/USREPORTS-384-563) | Resolve the historical respondents and the outcome against each. |
+| Visa and Mastercard, 2011 | [Entered final judgment](https://www.justice.gov/atr/case-document/final-judgment-defendants-mastercard-international-incorporated-and-visa-inc) | Add exact respondent nodes; Mastercard International Incorporated is not a blanket marker for all Mastercard entities. |
+| Ticketmaster and Live Nation, 2010 | [Entered final judgment and subsequent docket](https://www.justice.gov/atr/case/us-et-al-v-ticketmaster-entertainment-inc-et-al) | Add exact respondent nodes and track decree amendments separately. |
+| Apple e-books, 2013 | [DOJ case docket](https://www.justice.gov/atr/case/us-v-apple-inc-et-al) | Add Apple and the publishers as exact entities; the litigated Apple judgment and publisher settlements are distinct. |
+| Adobe recruiting agreements, 2011 | [Entered final judgment](https://www.justice.gov/atr/case/us-v-adobe-systems-inc-et-al) | Google and Pixar are linked; Adobe, Apple, Intel, and Intuit need reviewed respondent nodes. |
+| Google ad tech, 2026 | [DOJ remedies announcement](https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google) | Retrieve the entered EDVA order and confirm entry date and appellate posture before marking this separate case. |
+
+The plotted records live in [antitrust-outcomes.csv](antitrust-outcomes.csv). Public docket holdings and the graph identity backlog are incomplete; these are working leads, not coverage endpoints.

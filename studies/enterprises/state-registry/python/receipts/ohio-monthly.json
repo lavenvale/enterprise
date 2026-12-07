@@ -1,0 +1,314 @@
+{
+  "state": "OH",
+  "official_directory": "https://www.ohiosos.gov/business/business-reports",
+  "coverage": "Rotating monthly reports, not statewide registry history.",
+  "reports": [
+    {
+      "source": "foreign-for-profit",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0010R.TXT",
+      "raw_sha256": "ab2a98c4a55763bb246843d36b786a484601f1114d5b182a9e56f39de6963354",
+      "raw_rows": 299,
+      "normalized_rows": 299,
+      "reported_effective_first": "2026-09-30",
+      "reported_effective_last": "2026-10-30",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "be14316271598c1fb440f18f124a4c4c71d1d6c6164f3587e0a27b17412fb078",
+        "revision": "6263fcf400640686466b0db06dee6f63edf2b10b163e95dc7709059d3944bd95",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 299,
+        "accepted": 299,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "foreign-nonprofit",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0030R.TXT",
+      "raw_sha256": "f17438ad877ea4623978a8f9e4098b78156ee2ba616514d1c409efa74be014c4",
+      "raw_rows": 35,
+      "normalized_rows": 35,
+      "reported_effective_first": "2026-09-30",
+      "reported_effective_last": "2026-10-30",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "30f13b64ce52778a50b50fad028bc9445138e3f9111a3a47d8578e3382ff2e43",
+        "revision": "0578c69a7ad8214a99756f610c85936bc3480067646976ab1283896a00d5a067",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 35,
+        "accepted": 35,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "foreign-professional",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0040R.TXT",
+      "raw_sha256": "b3b0e380c627d54a405ffec8a4d4e420ae3273980463909faa8d1df7586c34ff",
+      "raw_rows": 0,
+      "normalized_rows": 0,
+      "reported_effective_first": null,
+      "reported_effective_last": null,
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "6bc91774d1eba814683bf4e9b497265433b9c89d927edba91b29698f9782c23e",
+        "revision": "0ee45882ec365e80ad3d19b20d43e87437ef8f39249c313b96788f1a37bf26ce",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "domestic-for-profit",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0050R.TXT",
+      "raw_sha256": "70f5e6e6340ff05c8e029daf67f04b7fcd5727d880c69b55c28446bdc8229c8e",
+      "raw_rows": 417,
+      "normalized_rows": 417,
+      "reported_effective_first": "2026-09-08",
+      "reported_effective_last": "2027-01-04",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "303af312eed3b7cd3250626692e546dedebaa8e68cfeb193b0905cb191a9d167",
+        "revision": "b6b4fb6f8855a9ebe7efbcf949f705b1eb46bc36e526576cfa47106f247dcf00",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 417,
+        "accepted": 417,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "domestic-nonprofit",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0070R.TXT",
+      "raw_sha256": "e9c2c424be6cc5ee533df23dad03aed894d94cc32c86910b6b5db965160a5588",
+      "raw_rows": 636,
+      "normalized_rows": 636,
+      "reported_effective_first": "2025-01-01",
+      "reported_effective_last": "2027-01-01",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "5f3cf76f6fdb2f8dad190c5672797fce068a414ac0981ae4fd1db3e322c0f36b",
+        "revision": "245fdc696e541b7b3efcc52b9c9ac6353d2dbbc04eaf5524b67f2e1b144bf162",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 636,
+        "accepted": 636,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "domestic-professional",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0080R.TXT",
+      "raw_sha256": "6a490c83e0090c026aba2c9862e119f2be9015b81ebf43dce02f01afbe8174f5",
+      "raw_rows": 22,
+      "normalized_rows": 22,
+      "reported_effective_first": "2026-10-02",
+      "reported_effective_last": "2026-10-30",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "c4e18075f551b94efcab028f48267efc3dbad078d68dbd665f23b5c3c55c7bb3",
+        "revision": "8a97c4415af65e96effe0dee9d1d924c969953e0e932c7e0daee37c14ebdde65",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 22,
+        "accepted": 22,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "foreign-llc",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0090R.TXT",
+      "raw_sha256": "aadbefc2c53c82e043a5593bd4b48113bd54a4760510ddd1475a0256f88c40c3",
+      "raw_rows": 0,
+      "normalized_rows": 0,
+      "reported_effective_first": null,
+      "reported_effective_last": null,
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "e64f5013009a583b4bc581bc30d0e9569a5640c069cda0d0ac15a1c1763ac210",
+        "revision": "0ee45882ec365e80ad3d19b20d43e87437ef8f39249c313b96788f1a37bf26ce",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "domestic-llc",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0100R.TXT",
+      "raw_sha256": "5d023fa28a6a7be61d8ddbb65e622b4a97cfebbfc74398d6c317591c312d5a8c",
+      "raw_rows": 12367,
+      "normalized_rows": 12367,
+      "reported_effective_first": "2026-08-30",
+      "reported_effective_last": "2027-01-26",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "8b6a1c2bc42aa5d37cb460c38645ee7ccc1310739cf8152323d715b55f1614c5",
+        "revision": "e6940f91b9a1be1323f6c45ad9288830abb58abc2ffdbadfe28868cf0cd99a06",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 12367,
+        "accepted": 12367,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "foreign-lp",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0110R.TXT",
+      "raw_sha256": "b3f51cd82b862d7ce2df8e6401e07f1f8bd6760cea6de6722e9cc7d836028216",
+      "raw_rows": 4,
+      "normalized_rows": 4,
+      "reported_effective_first": "2026-10-14",
+      "reported_effective_last": "2026-10-29",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "6abfa2fe1e2f1092b18a0c5d6343ab8f29459bc1401465e6ed03483344689e1d",
+        "revision": "3925cb66cac0688b235ab914d44a9b9f5de9084fe14e7efd5fc1d7b333d420b8",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 4,
+        "accepted": 4,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "domestic-lp",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0120R.TXT",
+      "raw_sha256": "4a1dbad86fc77becfc8e8158c33cc9bb547e3f4723ae82a78f99e1fda59c7bdb",
+      "raw_rows": 24,
+      "normalized_rows": 24,
+      "reported_effective_first": "2026-10-02",
+      "reported_effective_last": "2026-10-29",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "e08f7363fb449652490c5355310b075cac6fdc260a7d318edbbe95f30c740e91",
+        "revision": "01513e17ed018b0b871abfa6e4505915ac571d9ddba810a97535e6f03c07c7db",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 24,
+        "accepted": 24,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "mergers-consolidations",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0210R.TXT",
+      "raw_sha256": "3984aa0ec073f7246318fdb499e1f9956328948c91c291f0a154257cccbfad03",
+      "raw_rows": 47,
+      "normalized_rows": 47,
+      "reported_effective_first": "2026-10-01",
+      "reported_effective_last": "2026-11-01",
+      "reports_other_charter": 47,
+      "import_result": {
+        "mapping": "ddf01ddeb2f88b48d399700432fdaf246d87697c55530da8bdfbac8f783c4cd1",
+        "revision": "7b7073a30ca110fc7b66372c9d3f7beac4a5806140265e2af225faa4cfe6b945",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 47,
+        "accepted": 47,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "dissolutions-withdrawals",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0220R.TXT",
+      "raw_sha256": "faec6397a0bbb03da67cf0cb6024339db6fd4236379b0aaf4f26e6da0fec1e4f",
+      "raw_rows": 1514,
+      "normalized_rows": 1514,
+      "reported_effective_first": "2026-09-01",
+      "reported_effective_last": "2026-12-31",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "ba9b497ded0b7fe9a9fdfb4077fbc072968cadec3760042f5430b9ad24401585",
+        "revision": "6105b4ab2a761adbac7198e95fcca1d1d95970ec27cb8cba23ca38a9e8ad2898",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 1514,
+        "accepted": 1514,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "cancellations",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0230R.TXT",
+      "raw_sha256": "7efab4a9f7ae324f8eeb8924d90d2296f6e08a0a849c602a1cd4d6b2e1296a0c",
+      "raw_rows": 29,
+      "normalized_rows": 29,
+      "reported_effective_first": "2026-10-06",
+      "reported_effective_last": "2026-10-30",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "f9de302fd304154b3ea4ff934394f4e1f81b2d09d0706e0435e50841c472fe41",
+        "revision": "0eee1d7722dd890fe3eafc8cfcc842685d54de25f22f6c666a7bd4cfe8d541a4",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 29,
+        "accepted": 29,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "reinstatements",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0240R.TXT",
+      "raw_sha256": "72ec51260972ed14b22b9c0d603de909bcae09d99368152b802cc96353c1616f",
+      "raw_rows": 354,
+      "normalized_rows": 354,
+      "reported_effective_first": "2026-09-30",
+      "reported_effective_last": "2026-10-30",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "447d53157e32be288b19828e72658d5bc72c3b5c147837eccca331e8c93e328d",
+        "revision": "5df0b63815a105dfa1499c830158daf67e6fec30c4c698e4043d654cca16d13d",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 354,
+        "accepted": 354,
+        "rejected": 0,
+        "done": true
+      }
+    },
+    {
+      "source": "amendments-corrections",
+      "official_file": "https://publicfiles.ohiosos.gov/free/OnlineBusinessReports/WI0250R.TXT",
+      "raw_sha256": "03bf9fed01f723488c5e194c0fe0429c4b76cf60cec05f6f4bb3dc90d678f1b2",
+      "raw_rows": 1003,
+      "normalized_rows": 1003,
+      "reported_effective_first": "2026-09-30",
+      "reported_effective_last": "2027-01-01",
+      "reports_other_charter": 0,
+      "import_result": {
+        "mapping": "e0ec5277a8d92754834c8e0be73bc8cdca766ea44af7cd29dabee23120f50991",
+        "revision": "83820c0c0c393272d866d8137fc0c0da952635616b3c8e73f05ab3912d53f6c1",
+        "mode": "csv",
+        "cursor": null,
+        "source_rows": 1003,
+        "accepted": 1003,
+        "rejected": 0,
+        "done": true
+      }
+    }
+  ],
+  "counts": {
+    "registry_record": 16751,
+    "receipt": 16,
+    "checkpoint": 15,
+    "corporate_event": 0,
+    "ownership": 0
+  }
+}

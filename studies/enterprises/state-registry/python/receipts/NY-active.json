@@ -1,0 +1,31 @@
+{
+  "source": "NY-active",
+  "dataset": "https://data.ny.gov/d/n9v6-gdp6",
+  "label": "Active Corporations:  Beginning 1800",
+  "coverage": "Registry legal entity snapshot, active only",
+  "version": "Mon, 07 Dec 2026 12:26:04 GMT",
+  "expected_rows": 4292770,
+  "fields": [
+    "dos_id",
+    "current_entity_name",
+    "entity_type",
+    "jurisdiction",
+    "initial_dos_filing_date"
+  ],
+  "parts": [
+    {
+      "url": "https://data.ny.gov/resource/n9v6-gdp6.csv?%24select=dos_id%2Ccurrent_entity_name%2Centity_type%2Cjurisdiction%2Cinitial_dos_filing_date&%24order=dos_id%2C%3Aid&%24limit=25000&%24offset=0",
+      "rows": 25000,
+      "file": "offset-000000000.csv.gz",
+      "csv_sha256": "d873364d8c7aeae9bc0ea8c6984d7126465b94983332cc07d61b36c78f6fbb76"
+    },
+    {
+      "url": "https://data.ny.gov/resource/n9v6-gdp6.csv?%24select=dos_id%2Ccurrent_entity_name%2Centity_type%2Cjurisdiction%2Cinitial_dos_filing_date&%24order=dos_id%2C%3Aid&%24limit=25000&%24offset=25000",
+      "rows": 25000,
+      "file": "offset-000025000.csv.gz",
+      "csv_sha256": "5d3b392c4a9da54477865ca9e3a13979cc6d343fb5272bc7cda5ee417de55471"
+    }
+  ],
+  "imported_rows": 50000,
+  "complete": false
+}

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="360pt" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 720 360 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 207.18 103.41588 
+Q 207.18 120.818316 207.18 137.102719 
+" clip-path="url(#p75b3e06938)" style="fill: none; stroke: #355775; stroke-linecap: round"/>
+    <path d="M 209.78 131.902719 
+L 207.18 137.102719 
+L 204.58 131.902719 
+z
+" clip-path="url(#p75b3e06938)" style="fill: #355775; stroke: #355775; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 369 239.241511 
+Q 369 255.259574 369 270.159603 
+" clip-path="url(#p75b3e06938)" style="fill: none; stroke: #355775; stroke-linecap: round"/>
+    <path d="M 371.6 264.959603 
+L 369 270.159603 
+L 366.4 264.959603 
+z
+" clip-path="url(#p75b3e06938)" style="fill: #355775; stroke: #355775; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 209.083736 163.015614 
+Q 288.091438 188.730468 366.035999 214.099299 
+" clip-path="url(#p75b3e06938)" style="fill: none; stroke: #355775; stroke-linecap: round"/>
+    <path d="M 361.895991 210.017592 
+L 366.035999 214.099299 
+L 360.286629 214.962282 
+z
+" clip-path="url(#p75b3e06938)" style="fill: #355775; stroke: #355775; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 528.916264 163.015614 
+Q 449.908562 188.730468 371.964001 214.099299 
+" clip-path="url(#p75b3e06938)" style="fill: none; stroke: #355775; stroke-linecap: round"/>
+    <path d="M 377.713371 214.962282 
+L 371.964001 214.099299 
+L 376.104009 210.017592 
+z
+" clip-path="url(#p75b3e06938)" style="fill: #355775; stroke: #355775; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 530.82 103.41588 
+Q 530.82 120.818316 530.82 137.102719 
+" clip-path="url(#p75b3e06938)" style="fill: none; stroke: #355775; stroke-linecap: round"/>
+    <path d="M 533.42 131.902719 
+L 530.82 137.102719 
+L 528.22 131.902719 
+z
+" clip-path="url(#p75b3e06938)" style="fill: #355775; stroke: #355775; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_7">
+     <path d="M 211.713125 126.68725 
+L 325.406875 126.68725 
+L 325.406875 114.94475 
+L 211.713125 114.94475 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="268.56" y="123.0235" transform="rotate(-0 268.56 123.0235)">100% indirect · 2024-12-31</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_8">
+     <path d="M 389.884375 261.12925 
+L 470.875625 261.12925 
+L 470.875625 249.38675 
+L 389.884375 249.38675 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="430.38" y="257.4655" transform="rotate(-0 430.38 257.4655)">100% · 2024-12-31</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_9">
+     <path d="M 230.665 194.60125 
+L 328.775 194.60125 
+L 328.775 182.85875 
+L 230.665 182.85875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="279.72" y="190.9375" transform="rotate(-0 279.72 190.9375)">50% units · 2025-01-01</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_10">
+     <path d="M 409.225 194.60125 
+L 507.335 194.60125 
+L 507.335 182.85875 
+L 409.225 182.85875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="458.28" y="190.9375" transform="rotate(-0 458.28 190.9375)">50% units · 2025-01-01</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_11">
+     <path d="M 551.704375 126.68725 
+L 632.695625 126.68725 
+L 632.695625 114.94475 
+L 551.704375 114.94475 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="592.2" y="123.0235" transform="rotate(-0 592.2 123.0235)">100% · 2023-06-15</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_12">
+     <path d="M 134.815469 101.146969 
+L 279.544531 101.146969 
+Q 285.044531 101.146969 285.044531 95.646969 
+L 285.044531 85.001031 
+Q 285.044531 79.501031 279.544531 79.501031 
+L 134.815469 79.501031 
+Q 129.315469 79.501031 129.315469 85.001031 
+L 129.315469 95.646969 
+Q 129.315469 101.146969 134.815469 101.146969 
+z
+" style="fill: #f2f5f8; stroke: #355775; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="207.18" y="93.359312" transform="rotate(-0 207.18 93.359312)">Valero Energy Corporation</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_13">
+     <path d="M 466.512109 101.146969 
+L 595.127891 101.146969 
+Q 600.627891 101.146969 600.627891 95.646969 
+L 600.627891 85.001031 
+Q 600.627891 79.501031 595.127891 79.501031 
+L 466.512109 79.501031 
+Q 461.012109 79.501031 461.012109 85.001031 
+L 461.012109 95.646969 
+Q 461.012109 101.146969 466.512109 101.146969 
+z
+" style="fill: #f2f5f8; stroke: #355775; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="530.82" y="93.359312" transform="rotate(-0 530.82 93.359312)">Darling Ingredients Inc.</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_14">
+     <path d="M 115.953047 162.130969 
+L 298.406953 162.130969 
+Q 303.906953 162.130969 303.906953 156.630969 
+L 303.906953 145.985031 
+Q 303.906953 140.485031 298.406953 140.485031 
+L 115.953047 140.485031 
+Q 110.453047 140.485031 110.453047 145.985031 
+L 110.453047 156.630969 
+Q 110.453047 162.130969 115.953047 162.130969 
+z
+" style="fill: #f2f5f8; stroke: #355775; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="207.18" y="154.343312" transform="rotate(-0 207.18 154.343312)">Diamond Alternative Energy, LLC</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_15">
+     <path d="M 459.796953 162.130969 
+L 601.843047 162.130969 
+Q 607.343047 162.130969 607.343047 156.630969 
+L 607.343047 145.985031 
+Q 607.343047 140.485031 601.843047 140.485031 
+L 459.796953 140.485031 
+Q 454.296953 140.485031 454.296953 145.985031 
+L 454.296953 156.630969 
+Q 454.296953 162.130969 459.796953 162.130969 
+z
+" style="fill: #f2f5f8; stroke: #355775; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="530.82" y="154.343312" transform="rotate(-0 530.82 154.343312)">Darling Green Energy LLC</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_16">
+     <path d="M 269.736172 236.974969 
+L 468.263828 236.974969 
+Q 473.763828 236.974969 473.763828 231.474969 
+L 473.763828 220.829031 
+Q 473.763828 215.329031 468.263828 215.329031 
+L 269.736172 215.329031 
+Q 264.236172 215.329031 264.236172 220.829031 
+L 264.236172 231.474969 
+Q 264.236172 236.974969 269.736172 236.974969 
+z
+" style="fill: #f2f5f8; stroke: #355775; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="369" y="229.187312" transform="rotate(-0 369 229.187312)">Diamond Green Diesel Holdings LLC</text>
+   </g>
+   <g id="text_11">
+    <g id="patch_17">
+     <path d="M 295.375625 295.186969 
+L 442.624375 295.186969 
+Q 448.124375 295.186969 448.124375 289.686969 
+L 448.124375 279.041031 
+Q 448.124375 273.541031 442.624375 273.541031 
+L 295.375625 273.541031 
+Q 289.875625 273.541031 289.875625 279.041031 
+L 289.875625 289.686969 
+Q 289.875625 295.186969 295.375625 295.186969 
+z
+" style="fill: #f2f5f8; stroke: #355775; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="369" y="287.399313" transform="rotate(-0 369 287.399313)">Diamond Green Diesel LLC</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="360" y="21.6" transform="rotate(-0 360 21.6)">Diamond Green Diesel: disclosed corporate relationships</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #273241" x="360" y="345.6" transform="rotate(-0 360 345.6)">Dates are separate filing observations, not proof of continuous ownership.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p75b3e06938">
+   <rect x="90" y="43.2" width="558" height="277.2"/>
+  </clipPath>
+ </defs>
+</svg>

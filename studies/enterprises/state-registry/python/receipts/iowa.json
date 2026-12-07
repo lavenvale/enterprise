@@ -1,0 +1,45 @@
+{
+  "state": "IA",
+  "source": "https://data.iowa.gov/catalog/dataset/554",
+  "retrieval_url": "https://idh-be.iowa.gov/api/v1/datasets/554/rows.csv",
+  "license": "CC BY 4.0",
+  "complete_for_export": true,
+  "rows": 351617,
+  "distinct_ids": 351617,
+  "projection_jsonl_sha256": "df318e93cd11fb795c991f939acfb5a91199bd99856eaa3c6e1a791f12caea07",
+  "zip_date": [
+    2026,
+    12,
+    7,
+    12,
+    14,
+    24
+  ],
+  "zip_sha256": "a76792e9fa5c4217a65a195e1f6ab0c3e1b372197057d2e3af49de134114a899",
+  "columns": [
+    "corp_number",
+    "legal_name",
+    "corporation_type",
+    "effective_date"
+  ],
+  "sample": [
+    {
+      "corp_number": "662502",
+      "legal_name": "!MPACT LTD CO",
+      "corporation_type": "34 - DOMESTIC LIMITED LIABILITY COMPANY",
+      "effective_date": "2021-03-26"
+    },
+    {
+      "corp_number": "463356",
+      "legal_name": "\" THE WOOD DOCTOR, L. C. \"",
+      "corporation_type": "34 - DOMESTIC LIMITED LIABILITY COMPANY",
+      "effective_date": "2013-08-31"
+    },
+    {
+      "corp_number": "446681",
+      "legal_name": "\"A LITTLE HELP HOME CARE\" LLC",
+      "corporation_type": "34 - DOMESTIC LIMITED LIABILITY COMPANY",
+      "effective_date": "2012-11-28"
+    }
+  ]
+}

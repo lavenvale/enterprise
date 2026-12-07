@@ -1,0 +1,7 @@
+{
+  "csv": "https://www.sec.gov/files/dera/data/number-edgar-filings-form-type/filings_type_year_0926.csv",
+  "documentation": "https://www.sec.gov/data-research/sec-markets-data/number-edgar-filings-form-type",
+  "last_period": "2026-Q3",
+  "raw_sha256": "8902202c6bd674ad90f5034e3336a037da3e36c216d184dcc0f70e886246debc",
+  "identical_totals_not_assumed": true
+}

@@ -1,0 +1,18 @@
+.plot-icon{display:inline-grid;place-items:center;width:2.75rem;min-width:2.75rem;height:2.75rem;padding:0}
+.main-layout .figure-body{grid-template-columns:minmax(0,1fr)}
+.main-layout .plot-shell .plot,.plot-screen .plot{min-height:clamp(24rem,62vh,48rem)}
+.main-layout .figure-body>.population{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.15rem .65rem;border-left:0;border-top:1px solid var(--line)}
+.main-layout .figure-body>.population>.eyebrow,.main-layout .figure-body>.population>h3,.main-layout .figure-body>.population>.hint{grid-column:1/-1}
+.plot-screen .native-plot:not(.native-plot-square){min-height:clamp(26rem,65vh,50rem)}
+.gallery-grid .plot-screen .native-plot:not(.native-plot-square),.gallery-grid .plot-screen .plot{min-height:clamp(23rem,48vh,36rem)}
+.plot-screen .native-plot.native-plot-square{max-width:62rem}
+.share-status{font-size:.9rem;color:var(--muted)}
+
+.concentration-controls{margin:.5rem .55rem 0;color:var(--muted);font-size:.82rem}
+.concentration-controls summary{width:fit-content;cursor:pointer;margin-bottom:.4rem}
+.concentration-controls label{display:inline-flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.concentration-controls .hint{margin:.35rem 0}
+.concentration-controls input[type="range"]{width:7rem}
+
+.playback-speed{display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
+.playback-speed select{min-height:2.75rem}

@@ -1,0 +1,48 @@
+{
+  "state": "OR",
+  "source": "https://data.oregon.gov/business/Active-Businesses-ALL/tckn-sxa6/data",
+  "api_request": "https://data.oregon.gov/resource/tckn-sxa6.json?%24select=registry_number%2Cbusiness_name%2Centity_type%2Cjurisdiction%2Cregistry_date&%24order=registry_number&%24limit=4&%24group=registry_number%2Cbusiness_name%2Centity_type%2Cjurisdiction%2Cregistry_date",
+  "fetched_at": "2026-12-07T19:55:52.624329+00:00",
+  "response_sha256": "694ecce98647971a20d25100c2128893fee6e362050af01bae31c3d72465e3ca",
+  "coverage": "Active snapshot; multiple role rows per registration; roles discarded.",
+  "source_rows": 4,
+  "records": [
+    {
+      "record_kind": "active_registry_snapshot",
+      "state": "OR",
+      "entity_id": "US-OR:100000199",
+      "legal_name": "KOFFI DESSOU CONSULTING",
+      "entity_type": "ASSUMED BUSINESS NAME",
+      "declared_jurisdiction": null,
+      "registry_filed_on": "2014-02-28"
+    },
+    {
+      "record_kind": "active_registry_snapshot",
+      "state": "OR",
+      "entity_id": "US-OR:100001494",
+      "legal_name": "PROUD AMERICAN WOODWORKS LLC",
+      "entity_type": "DOMESTIC LIMITED LIABILITY COMPANY",
+      "declared_jurisdiction": "OR",
+      "registry_filed_on": "2014-03-05"
+    },
+    {
+      "record_kind": "active_registry_snapshot",
+      "state": "OR",
+      "entity_id": "US-OR:100002096",
+      "legal_name": "SEVENTY SEVEN SUPPLY LLC",
+      "entity_type": "DOMESTIC LIMITED LIABILITY COMPANY",
+      "declared_jurisdiction": "OR",
+      "registry_filed_on": "2014-03-03"
+    },
+    {
+      "record_kind": "active_registry_snapshot",
+      "state": "OR",
+      "entity_id": "US-OR:100002195",
+      "legal_name": "DDF INVESTIGATIONS, LLC",
+      "entity_type": "DOMESTIC LIMITED LIABILITY COMPANY",
+      "declared_jurisdiction": "OR",
+      "registry_filed_on": "2014-03-03"
+    }
+  ],
+  "ownership_edges": []
+}

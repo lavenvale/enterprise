@@ -1,0 +1,30 @@
+{
+  "source": "PA-active",
+  "dataset": "https://data.pa.gov/d/3urc-uaba",
+  "label": "Filtered View - Distinct Registered Businesses in PA Listing Current by County Department of State",
+  "coverage": "Distinct active registration listing; status can lag",
+  "version": "Thu, 03 Dec 2026 18:13:11 GMT",
+  "expected_rows": 2395094,
+  "fields": [
+    "filing_number",
+    "business_name",
+    "typeofbusinessregistration",
+    "shortcountyname"
+  ],
+  "parts": [
+    {
+      "url": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name%2Ctypeofbusinessregistration%2Cshortcountyname&%24order=filing_number%2C%3Aid&%24limit=25000&%24offset=0",
+      "rows": 25000,
+      "file": "offset-000000000.csv.gz",
+      "csv_sha256": "f26c2d5e2d076d256e0e8bb432dc9f078feaa60fe237ebbd6c4497892a103b0c"
+    },
+    {
+      "url": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name%2Ctypeofbusinessregistration%2Cshortcountyname&%24order=filing_number%2C%3Aid&%24limit=25000&%24offset=25000",
+      "rows": 25000,
+      "file": "offset-000025000.csv.gz",
+      "csv_sha256": "25fb97943a4257b35694e756fbdbc2ca534b813127a7225a348eb9b4926544ed"
+    }
+  ],
+  "imported_rows": 50000,
+  "complete": false
+}
