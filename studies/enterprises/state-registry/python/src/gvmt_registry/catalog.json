@@ -19,21 +19,21 @@
     "AK": {
       "name": "Alaska",
       "directory_link": "https://www.commerce.alaska.gov/web/cbpl/Corporations.aspx",
-      "automation": "unreviewed",
+      "automation": "public_bulk_csv",
       "sources": [
         {
-          "key": "corporations",
+          "key": "corporations-download",
           "title": "Alaska Corporations Download",
           "access": "csv",
-          "citation": "https://www.commerce.alaska.gov/cbp/main/",
-          "url": "https://www.commerce.alaska.gov/cbp/DBDownloads/CorporationsDownload.CSV",
-          "coverage": "Official downloadable corporations extract; intermittent anti-bot response. Only import an approved downloaded CSV; coverage date not confirmed.",
+          "citation": "https://www.commerce.alaska.gov/cbp/main/DbDownload/CorporationsDownload",
+          "url": "https://www.commerce.alaska.gov/cbp/main/DbDownload/CorporationsDownload",
+          "coverage": "Publisher corporate download; observed Good Standing, Non-Compliant and Active Name only; not full historical registry or filing images.",
           "fields": {
             "registry_identifier": "ENTITYNUMBER",
             "legal_name": "LEGALNAME",
             "entity_type": "CORPTYPE",
             "status": "STATUS",
-            "registry_filed_on": "AKFORMEDDATE",
+            "registry_reported_formation_on": "AKFORMEDDATE",
             "jurisdiction": "HOMESTATE"
           },
           "kind": "registration",
