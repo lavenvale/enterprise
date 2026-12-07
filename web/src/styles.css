@@ -83,10 +83,10 @@ nav a{padding:.3rem .58rem;border-radius:.24rem;border:0}nav a[aria-current]{bac
 
 /* Shared control tokens. Keep layout compact without reducing touch targets. */
 :root {
-  --atlas-control-text: 1rem;
+  --atlas-control-text: 16px;
   --atlas-control-line: 1.2;
-  --atlas-control-target: 2rem;
-  --atlas-control-glyph: .875rem;
+  --atlas-control-target: 32px;
+  --atlas-control-glyph: 14px;
 }
 main :is(.controls, .gallery, .ring-guide, .directory-scope, .registry-evidence)
   :is(button, select),
@@ -112,5 +112,5 @@ button.plot-icon > svg {
   flex: none;
 }
 @media (pointer: coarse), (max-width: 680px) {
-  :root { --atlas-control-target: 2.75rem; }
+  :root { --atlas-control-target: 44px; }
 }
