@@ -186,3 +186,24 @@ Other HTTP errors return a stop decision, not an empty dataset. No loop
 automatically resubmits the export within the same run. Reuse the same receipt
 path on scheduled runs to prevent requests before the retry time (or after a
 recorded terminal denial).
+
+### Parallel collection and recovery
+
+Use a durable local workspace outside the repository and web output. Each verified
+API feed keeps its own SQLite page checkpoint and status; the collector never
+concurrently contacts the same agency host. Set a page budget per pass rather than
+a total-row cap. For example:
+
+```sh
+python -m gvmt_registry.supervise /path/to/durable/captures \
+  CO:filings CT:filings --workers 2 --pages 10
+```
+
+Re-run the same command to continue from the committed page. Overlapping passes
+in one workspace are rejected. Inspect `latest-pass.json` after a pass. Transient
+responses defer the affected feed (including `Retry-After`); schema and access
+failures stay blocked until reviewed. A changed adapter mapping uses a separate
+database; a changed publisher revision requires a new snapshot workspace. Keep
+both provenances separate. Exhaustion describes the configured public projection,
+not the whole state or a publisher count reconciliation. File-based, account-gated,
+and paid sources stay in their documented intake paths, not this API pass.

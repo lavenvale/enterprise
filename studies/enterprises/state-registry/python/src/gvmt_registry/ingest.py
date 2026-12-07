@@ -43,12 +43,14 @@ def save(store, adapter, source, rows, receipt, checkpoint):
     return result
 
 
-def ingest_api(store, adapter, source, page_size=10000, max_pages=None, delay=1.0):
+def ingest_api(store, adapter, source, page_size=10000, max_pages=None, delay=1.0, *, require_revision=False):
     if source.access is not Access.API:
         raise UnsupportedAccess(f"{source.title}: {source.access}; see {source.citation}")
     if delay < 1 or (max_pages is not None and max_pages < 1):
         raise ValueError("Use ≥1 second between requests and a positive page limit.")
     rev = api_revision(source)
+    if require_revision and not rev:
+        raise ValueError("A stable publisher revision is required by the scheduled collector.")
     checkpoint = verified_checkpoint(store, adapter, source, rev, "api")
     if checkpoint["done"]:
         if rev is None:
