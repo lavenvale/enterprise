@@ -96,9 +96,12 @@ test("studies draw from native records, never image or video assets",async({page
 test("the homepage is corporate, links civic material externally, and real files serve sharing links",async({page,request})=>{
   await page.goto("/");
   await expect(page.getByRole("heading",{level:1,name:"Enterprise lineages"})).toBeVisible();
-  const nav=page.getByRole("navigation");
+  const nav=page.getByRole("navigation",{name:"Main views"});
   await expect(nav.getByRole("link",{name:"Network"})).toHaveAttribute("aria-current","page");
   await expect(nav.getByRole("link",{name:"Government"})).toHaveAttribute("href","https://government.lavenvale.com/");
+  const footer=page.getByRole("contentinfo");
+  await expect(footer.getByRole("navigation",{name:"Lavenvale sites"}).getByRole("link",{name:"Enterprise"})).toHaveAttribute("aria-current","page");
+  await expect(footer.locator(".lavenvale-footer__brand img")).toHaveAttribute("src","/lavenvale-organization-mark.png");
   const archive=await request.get("/gallery/index.json");
   expect((await archive.json()).figures.map(record=>record.id)).toEqual(["enterprises-annual","enterprises-monthly","enterprise-firms","enterprise-cluster"]);
   const direct=await request.get("/studies/enterprises-monthly/index.html");

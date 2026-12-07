@@ -1,0 +1,73 @@
+/* The corporate footer is shared visually; every site serves the same pinned mark locally. */
+footer.lavenvale-footer {
+  display: block;
+  margin-top: clamp(1.8rem, 5vw, 3.5rem);
+  padding: 0 max(1rem, 4vw);
+  border-top: 1px solid #d9cbe5;
+  background: #f4edf8;
+  color: #33253d;
+  font-size: .92rem;
+}
+.lavenvale-footer__inner {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-block: clamp(1.2rem, 4vw, 2rem);
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(0, 1fr);
+  column-gap: 2rem;
+  row-gap: 1rem;
+}
+.lavenvale-footer__brand {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: .7rem;
+  font-size: 1.22rem;
+  font-weight: 650;
+  line-height: 1;
+}
+.lavenvale-footer__brand img { display: block; width: 44px; height: 44px; object-fit: contain; }
+.lavenvale-footer a { color: inherit; text-underline-offset: .2em; }
+.lavenvale-footer__brand:not(:hover) { text-decoration: none; }
+.lavenvale-footer a:focus-visible { outline: 2px solid #674384; outline-offset: 3px; }
+.lavenvale-footer__tagline { margin: .45rem 0 0; color: #564962; }
+.lavenvale-footer__properties {
+  display: grid;
+  justify-items: end;
+  align-content: start;
+  gap: .3rem;
+}
+.lavenvale-footer__properties [role="list"] {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .25rem 1rem;
+}
+.lavenvale-footer__properties a, .lavenvale-footer__meta a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.lavenvale-footer__properties a[aria-current="page"] { font-weight: 700; }
+.lavenvale-footer__meta {
+  border-top: 1px solid #d9cbe5;
+  grid-column: 1 / -1;
+  padding-top: .35rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  color: #564962;
+  font-size: .86rem;
+}
+.lavenvale-footer__meta :is(.github-mark, .github-link, .github-footer) {
+  margin-inline-start: auto;
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: center;
+}
+@media (max-width: 640px) {
+  .lavenvale-footer__inner { grid-template-columns: 1fr; }
+  .lavenvale-footer__properties { justify-items: start; }
+  .lavenvale-footer__properties [role="list"] { justify-content: flex-start; }
+}
