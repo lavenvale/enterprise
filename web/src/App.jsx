@@ -1,3 +1,4 @@
+import {relationKey} from "./network-inspection.mjs";
 import "./lavenvale-footer.css";
 import {ANTITRUST_LABELS,antitrustAt} from "./antitrust.mjs";
 import {RegistryEvidence} from "./RegistryEvidence.jsx";
@@ -44,7 +45,7 @@ function Populations({population,day,coverage}){
   return <section className="population" aria-label="Observed populations">
     <p className="eyebrow">Source counts</p><h3>Beyond the named graph</h3>
     <p className="hint">One dot per distinct source ID observed since Jan. 1. These sets overlap and cannot be added.</p>
-    {sources.map(source=>{
+    {sources.filter(source=>source.id!=="sec").map(source=>{
       const value=populationAt(population,day,source.id);
       return <div className="lane" key={source.id}>
         <div className="lane-title"><span>{source.name}</span><strong data-testid={"count-"+source.id}>{value>0?numLabel(value):value===0?"No observations yet":"Outside coverage"}</strong></div>
@@ -55,13 +56,14 @@ function Populations({population,day,coverage}){
     })}
   </section>;
 }
-function Details({entity,archive,day,setEntity,tab,setTab}){
+function Details({entity,archive,day,setEntity,tab,setTab,relation,setRelation,detailsRef}){
   const byId=useMemo(()=>new Map(archive.nodes.map(n=>[n.id,n])),[archive]);
   if(!entity)return <section className="details placeholder"><p className="eyebrow">Evidence</p><h2>Select an enterprise</h2><p>Select a node or a directory entry to read its sources, timeline, and documented connections.</p></section>;
   const annual=financial(entity,day),pe=valuation(entity,day),antitrust=antitrustAt(entity,day);
   const relations=archive.edges.filter(e=>e.date<=day&&(e.source===entity.id||e.target===entity.id)).slice().reverse();
+  const selectedRelation=relations.find(edge=>relationKey(edge)===relation);
   const history=entity.history.filter(h=>h.date<=day).slice().reverse();
-  return <section className="details" aria-label="Enterprise evidence">
+  return <section className="details" aria-label="Enterprise evidence" tabIndex={-1} ref={detailsRef}>
     <p className="eyebrow">Enterprise evidence</p><h2>{entity.name}</h2>{entity.state_basis&&<p className="hint">{entity.state_basis}</p>}
     {!!antitrust.length&&<section className="antitrust-evidence" aria-label="Documented antitrust outcomes">
       <h3>Documented antitrust outcomes</h3><ul>{antitrust.map(event=><li key={event.case_id}>
@@ -78,10 +80,17 @@ function Details({entity,archive,day,setEntity,tab,setTab}){
         <strong>{h.event.replaceAll("-"," ")}</strong>{h.notes&&<p>{h.notes}</p>}<Link url={h.source_url}>Original source</Link></li>)}</ol>
       {!history.length&&<p>No separate lifecycle record is available by this date.</p>}
     </>}
-    {tab==="connections"&&<><ol className="events">{relations.map((h,i)=>{
+    {tab==="connections"&&<>{selectedRelation&&<section className="selected-relation" aria-label="Relationship evidence">
+      <p className="eyebrow">Relationship evidence</p>
+      <h3>{byId.get(selectedRelation.source)?.name} → {byId.get(selectedRelation.target)?.name}</h3>
+      <p><strong>{selectedRelation.kind.replaceAll("-"," ")}</strong> · <time dateTime={selectedRelation.date}>{formatDay(selectedRelation.date)}</time></p>
+      {selectedRelation.notes&&<p>{selectedRelation.notes}</p>}
+      <Link url={selectedRelation.source_url}>Original relationship source</Link>
+    </section>}<ol className="events">{relations.map((h,i)=>{
       const other=byId.get(h.source===entity.id?h.target:h.source);
       return <li key={h.date+"-"+i}><time dateTime={h.date}>{formatDay(h.date)}</time>
-        <strong>{h.kind.replaceAll("-"," ")}</strong><button className="text-button" onClick={()=>setEntity(other.id)}>{other.name}</button>
+        <button type="button" className="text-button" aria-pressed={relation===relationKey(h)} onClick={()=>setRelation(h)}>{h.kind.replaceAll("-"," ")} details</button>
+        <button className="text-button" onClick={()=>setEntity(other.id)}>{other.name}</button>
         {h.notes&&<p>{h.notes}</p>}<Link url={h.source_url}>Original source</Link></li>;
     })}</ol>{!relations.length&&<p>No dated links to show.</p>}</>}
     {tab==="financials"&&<dl className="finance">
@@ -182,7 +191,23 @@ export default function App(){
     ||archive.edges.some(e=>e.date<=state.day&&(e.source===candidate.id||e.target===candidate.id))
     ||financial(candidate,state.day)||valuation(candidate,state.day))?candidate:null;
   const jump=(day)=>{setPlaying(false);set({day:clampDay(day,archive)});};
-  const select=(id)=>set({selected:id});
+  const detailsRef=useRef(null), focusDetails=useRef(false);
+  useEffect(()=>{
+    if(focusDetails.current&&detailsRef.current){
+      focusDetails.current=false;
+      const destination=detailsRef.current;
+      requestAnimationFrame(()=>{
+        if(destination.isConnected){
+          destination.focus({preventScroll:true});
+          destination.scrollIntoView({block:"nearest"});
+        }
+      });
+    }
+  });
+  const select=(id)=>set({selected:id,relation:""});
+  const inspectNode=id=>{focusDetails.current=true;setPlaying(false);set({selected:id,relation:"",detail:"timeline"});};
+  const inspectRelation=edge=>{focusDetails.current=true;setPlaying(false);set({selected:edge.source,relation:relationKey(edge),detail:"connections"});};
+  const selectRelation=edge=>set({relation:relationKey(edge),detail:"connections"});
   const share=async()=>{
     const url=new URL(viewPath(state),location.origin).href;
     setShareStatus("");
@@ -257,12 +282,12 @@ export default function App(){
         <section className="figure-panel" aria-labelledby="figure-heading">
           <div className="figure-heading"><div><p className="eyebrow">History graph</p><h2 id="figure-heading">Recorded relationships</h2></div>
             <label><input type="checkbox" checked={showNames} onChange={e=>set({names:e.target.checked?"":"off"})}/> Names</label></div>
-          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={view} day={state.day} selected={state.selected} onSelect={select} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
+          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={view} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
             <Populations population={population} day={state.day} coverage={archive.coverage}/></div>
           <RingGuide scale={archive.scale} pixelsPerUnit={ringPixelsPerUnit} mode={ringScale} setMode={rings=>set({rings})}/>
           <p className="hint figure-note">Named nodes and source populations answer different questions.</p>
         </section>
-        <Details entity={entity} archive={archive} day={state.day} setEntity={select} tab={["connections","financials"].includes(state.detail)?state.detail:"timeline"} setTab={detail=>set({detail})}/>
+        <Details detailsRef={detailsRef} relation={state.relation} setRelation={selectRelation} entity={entity} archive={archive} day={state.day} setEntity={select} tab={["connections","financials"].includes(state.detail)?state.detail:"timeline"} setTab={detail=>set({detail})}/>
       </div>
       <LineageDirectory state={state} setRoute={set}/>
     </div>}
