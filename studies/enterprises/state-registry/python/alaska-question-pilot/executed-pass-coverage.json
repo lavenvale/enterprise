@@ -1,0 +1,55 @@
+{
+  "snapshot_as_of": "2026-12-07",
+  "registry": {
+    "source": "https://www.commerce.alaska.gov/cbp/main/DbDownload/CorporationsDownload",
+    "publisher_sha256": "372ac6eadef85197e80e918e03c6bcdcafdb7de226787e56b693dc43e9909a6f",
+    "shards": [
+      {
+        "visited": 52025,
+        "registry_id": 52025,
+        "registry_reported_date": 52024,
+        "snapshot_status": 52025
+      },
+      {
+        "visited": 51957,
+        "registry_id": 51957,
+        "registry_reported_date": 51955,
+        "snapshot_status": 51957
+      }
+    ]
+  },
+  "edgar": {
+    "company_index": {
+      "source": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
+      "issuer_listing_rows": 10341,
+      "candidate_entities": 263,
+      "shards": [
+        144,
+        119
+      ]
+    },
+    "retrieval": {
+      "initial_captured": 258,
+      "initial_retryable_failures": 5,
+      "retried_successfully": 5,
+      "unique_ciks_captured": 263
+    },
+    "domestic_exact_name_leads": {
+      "reviewed": 7,
+      "source_joined": 1,
+      "withheld_due_to_inconsistent_jurisdiction_or_legal_form": 6
+    }
+  },
+  "blocking_audit": {
+    "candidate_count": 103982,
+    "canonical_companies": 3,
+    "identity_verified": 3,
+    "formation_verified": 2,
+    "company_gates": 18,
+    "dataset_gates": 2,
+    "issues": {},
+    "complete": false,
+    "exit_code": 1
+  }
+}
