@@ -19,7 +19,7 @@ export function fitConcentration(points){
   return {x,y,major:Math.sqrt(high),minor:Math.sqrt(low),angle:Math.atan2(2*xy,xx-yy)/2,count:usable.length};
 }
 
-export const CONCENTRATION_METRICS={revenue:"Revenue",profit:"Profit",marketCap:"Market cap"};
+export const CONCENTRATION_METRICS={revenue:"Revenue",profit:"Profit",marketCap:"Market cap",pe:"P/E"};
 
 export function concentrationAt(series,day){
   if(!day||!series?.length)return null;
@@ -32,23 +32,37 @@ export function concentrationAt(series,day){
   return series[first-1]??null;
 }
 
-export function gaussianShapes(fit,offsetDegrees=0){
+export const DEFAULT_SIGMA_LIMIT=3;
+export const MAX_SIGMA_LIMIT=4;
+export function displaySigmaLimit(value){
+  return /^[1-4]$/.test(String(value))?Number(value):DEFAULT_SIGMA_LIMIT;
+}
+
+export function gaussianShapes(fit,offsetDegrees=0,contours=false,sigmaLimit=DEFAULT_SIGMA_LIMIT){
   if(!fit)return [];
   const angle=fit.angle+offsetDegrees*Math.PI/180;
   const cos=Math.cos(angle),sin=Math.sin(angle),shapes=[];
-  // Contour fills approximate exp(-r²/2) opacity without a WebGL layer.
-  let previous=0;
-  for(let band=CONCENTRATION_STEPS;band>=1;band--){
-    const r=(band-.5)*3.5/CONCENTRATION_STEPS;
-    const opacity=.14*Math.exp(-r*r/2);
+  function ellipse(r){
     const path=[];
     for(let i=0;i<64;i++){
       const phase=2*Math.PI*i/64,u=r*fit.major*Math.cos(phase),v=r*fit.minor*Math.sin(phase);
       path.push((i?"L ":"M ")+(fit.x+u*cos-v*sin).toFixed(5)+","+(fit.y+u*sin+v*cos).toFixed(5));
     }
-    shapes.push({type:"path",name:"Company concentration",path:path.join(" ")+" Z",xref:"x",yref:"y",
+    return path.join(" ")+" Z";
+  }
+  // Contour fills approximate exp(-r²/2) opacity without a WebGL layer.
+  const limit=displaySigmaLimit(sigmaLimit);
+  let previous=0;
+  for(let band=CONCENTRATION_STEPS;band>=1;band--){
+    const r=band*limit/CONCENTRATION_STEPS;
+    const opacity=.14*Math.exp(-r*r/2);
+    shapes.push({type:"path",name:"Company concentration",path:ellipse(r),xref:"x",yref:"y",
       line:{width:0},layer:"below",fillcolor:"rgb(89,112,135)",opacity:(opacity-previous)/(1-previous)});
     previous=opacity;
+  }
+  if(contours)for(let sigma=1;sigma<=limit;sigma++){
+    shapes.push({type:"path",name:`${sigma}σ concentration contour`,path:ellipse(sigma),xref:"x",yref:"y",
+      line:{color:"rgba(70,89,110,.43)",width:1,dash:sigma===1?"solid":"dot"},layer:"below",fillcolor:"rgba(0,0,0,0)"});
   }
   return shapes;
 }

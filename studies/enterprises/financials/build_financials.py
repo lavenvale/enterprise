@@ -18,14 +18,23 @@ ISSUERS = {
     "alphabet": (1652044, "2015-10-02", None),
     "amazon": (1018724, None, None),
     "chevron": (93410, None, None),
+    "diamondback-energy": (1539838, "2013-01-01", None),
     "disney": (1744489, "2019-03-20", None),
     "disney-legacy": (1001039, None, "2019-03-20"),
     "exxonmobil": (34088, None, "2026-07-01"),
     "exxonmobil-holdings": (2115436, "2026-07-01", None),
     "google": (1288776, None, "2015-10-02"),
     "jpmorgan-chase": (19617, None, None),
+    "marathon-petroleum": (1510295, "2012-01-01", None),
     "meta": (1326801, None, None),
     "microsoft": (789019, None, None),
+    "phillips-66": (1534701, "2013-01-01", None),
+}
+# Start at the first full standalone operating year, not the partial spin-off year.
+FULL_PERIOD_START = {
+    "diamondback-energy": "2013-01-01",
+    "marathon-petroleum": "2012-01-01",
+    "phillips-66": "2013-01-01",
 }
 REVENUES = (
     "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -99,6 +108,8 @@ def normalize(cik, company, data, lower, upper):
     eps = annual_facts(gaap, ("EarningsPerShareDiluted",), "USD/shares", lower, upper)
     by_end = {}
     for start, end in sorted(set(revs) | set(incs)):
+        if start < FULL_PERIOD_START.get(company, ""):
+            continue
         f_rev = fact_at(revs.get((start, end), ()), CUTOFF)
         f_inc = fact_at(incs.get((start, end), ()), CUTOFF)
         when = max(c[2]["filed"] for c in (f_rev, f_inc) if c)

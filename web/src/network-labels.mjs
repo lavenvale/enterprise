@@ -36,7 +36,12 @@ export function positionNetworkLabels(plot){
     top:bounds.top+yaxis._offset,bottom:bounds.top+yaxis._offset+yaxis._length};
   const x=v=>area.left+xaxis.d2p(v),y=v=>area.top+yaxis.d2p(v);
   const xScale=Math.abs(x(1)-x(0)),yScale=Math.abs(y(1)-y(0));
-  const rings=[...plot.querySelectorAll(".shapelayer path")].map(path=>path.getBoundingClientRect()).filter(r=>r.width&&r.height);
+  // Screening labels against the Gaussian's filled bounding box can hide
+  // every label in a dense center. Only financial circles are obstacles.
+  const rings=[...plot.querySelectorAll(".shapelayer path")].filter(path=>{
+    const index=path.getAttribute("data-index")??path.closest(".shape-group")?.getAttribute("data-index");
+    return index!=null&&layout.shapes?.[Number(index)]?.type==="circle";
+  }).map(path=>path.getBoundingClientRect()).filter(r=>r.width&&r.height);
   const occupied=trace.meta.ids.map((_,i)=>{
     const cx=x(trace.x[i]),cy=y(trace.y[i]),r=trace.meta.markerRadii[i];
     return {left:cx-r,right:cx+r,top:cy-r,bottom:cy+r};

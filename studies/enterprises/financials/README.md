@@ -23,3 +23,56 @@ SEC_USER_AGENT='Your Research Project your-contact@example.com' python build_fin
 ```
 
 EDGAR facts cover only issuers, periods, concepts and forms available in this pilot, not the history of private U.S. companies or a historical equity price universe. The earliest covered financial period does not imply that the issuer did not exist earlier.
+
+## SEC Companyfacts expansion
+
+The financial evidence includes three CIKs already attached to named graph entities:
+
+| Graph entity | Identity evidence | Earliest allowed standalone fiscal start |
+| --- | --- | --- |
+| Diamondback Energy (1539838) | [SEC registration statement](https://www.sec.gov/Archives/edgar/data/1539838/000119312513251756/d548155ds1.htm) | 2013-01-01 |
+| Marathon Petroleum (1510295) | [SEC annual filing](https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/mpc-20241231.htm) | 2012-01-01 |
+| Phillips 66 (1534701) | [SEC annual filing](https://www.sec.gov/Archives/edgar/data/1534701/000153470113000006/psx_20121231-10k.htm) | 2013-01-01 |
+
+The expansion adds 40 annual observation rows through FY2025: 34 revenue values and
+40 signed USD net-income values. The six missing eligible revenue observations
+stay blank; segment sales, pro-forma revenue and predecessor comparatives are not
+substituted. These are filing-based annual observations only, not new as-of monthly
+disclosures, market capitalization observations or price/earnings ratios. The
+source manifest lists the three Companyfacts URLs and frozen payload digests.
+
+## Precomputed Gaussian fit and coverage questions
+
+The maximum-standard-deviation slider defaults to 3σ and ranges from 1σ to 4σ.
+It only changes the drawn shading and contour extent, not the fit, weights, or
+count. The Pages build regenerates the dated fits from the exported evidence on
+each build. When new evidence lands, rerun the archive export and fit build before
+comparing changed monthly or yearly fits; missing evidence remains missing.
+
+Every build emits documented/as-of and reconstructed month-end and year-end
+records, including the partial final period. Each metric/frame stores the
+eligible and named-graph counts, explicitly null results and reasons when
+unsupported, and fitted center, two principal standard deviations, and angle
+when supported. The precomputed `companyCoverage` index tracks eligible,
+documented, and interpolated periods for each graph company and metric; it
+does not imply that every registry row is a named issuer with financials.
+
+Before a value can enter a fit, the evidence must answer:
+
+1. Which reviewed legal entity and, for prices, security/share class does it describe?
+2. What fiscal period or market date does it measure, and when was it made public?
+3. Are the accounting basis, currency, units, and period length comparable?
+4. For market cap and P/E, is the dated market observation compatible with the
+   reported shares or four-quarter earnings? Market cap cannot use non-affiliate
+   float as a substitute, and P/E is not defined for nonpositive earnings.
+5. Is there enough comparable evidence across both graph dimensions to fit this date?
+6. If a gap is reconstructed, do valid same-company anchors surround it within
+   18 months for revenue/profit or six months for market metrics? No value is
+   extrapolated, and no P/E estimate crosses a known earnings change. Estimates
+   may use later evidence and are never labeled as known on the earlier date.
+
+Figures are layout statistics, not geography or a census of economic wealth.
+Only positive profits are fit weights; losses stay in the financial evidence.
+The as-of series may use the last annual filing inside its allowed freshness
+window; a monthly frame is not a monthly financial statement. The reconstruction
+is a separately selectable layer, not a substitute when no anchors exist.

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {test} from "node:test";
 import {buildConcentration} from "../scripts/export_concentration.mjs";
-import {CONCENTRATION_STEPS,fitConcentration,gaussianShapes,concentrationAt} from "../src/concentration.mjs";
+import {CONCENTRATION_STEPS,fitConcentration,gaussianShapes,concentrationAt,displaySigmaLimit} from "../src/concentration.mjs";
 
 test("recovers the axes and angle of a rotated weighted cloud",()=>{
   const angle=Math.PI/6,translate=([u,v])=>({x:7+u*Math.cos(angle)-v*Math.sin(angle),y:-3+u*Math.sin(angle)+v*Math.cos(angle),weight:7});
@@ -15,6 +15,20 @@ test("recovers the axes and angle of a rotated weighted cloud",()=>{
   assert.notEqual(base[0].path,rotated[0].path);
   assert.ok(base.every(s=>s.layer==="below"&&s.opacity>0));
   assert.ok(1-base.reduce((remain,s)=>remain*(1-s.opacity),1)<.14);
+});
+
+test("the display limit changes extent and contour count without changing the fit",()=>{
+  const fit=Object.freeze({x:2,y:1,major:2,minor:1,angle:0,count:3});
+  assert.equal(displaySigmaLimit(undefined),3);
+  for(const invalid of ["","0","5","2.5","04","4x"])assert.equal(displaySigmaLimit(invalid),3);
+  for(const limit of [1,2,3,4]){
+    const shapes=gaussianShapes(fit,0,true,limit);
+    assert.equal(shapes.length,CONCENTRATION_STEPS+limit);
+    assert.match(shapes[0].path,new RegExp(`^M ${(2+2*limit).toFixed(5)},1.00000 `));
+    assert.equal(shapes.at(-1).name,`${limit}σ concentration contour`);
+    assert.equal(shapes.at(-1).path,shapes[0].path);
+  }
+  assert.deepEqual(gaussianShapes(fit),gaussianShapes(fit,0,false,3));
 });
 
 test("larger revenue pulls the center; missing and foreign-currency reports do not count",()=>{
@@ -41,4 +55,67 @@ test("does not draw a spurious ellipse for two observations or a singular cloud"
   assert.equal(fitConcentration(collinear),null);
   assert.equal(fitConcentration(collinear.slice(0,2)),null);
   assert.deepEqual(gaussianShapes(null),[]);
+});
+
+test("precomputes all monthly and yearly frames, with no market lookahead or silent gap filling",()=>{
+  const nodes=[[0,0],[6,0],[0,4]].map(([x,y],i)=>({
+    id:String(i),x,y,history:[{event:"formation",date:"2024-11-15"}],earnings:i?[]:["2025-02-20"],
+    annual:[{as_of:"2025-01-15",period_end:"2024-12-31",revenue:12,profit:3,currency:"USD"}],
+    pe:[{date:"2024-12-30",pe_ratio:12},{date:"2025-02-15",pe_ratio:10}],
+    market_caps:[{market_date:"2025-01-30",as_of:"2025-02-01",market_cap:500,currency:"USD"}],
+  }));
+  const archive={nodes,edges:[],start:"2024-11-15",cutoff:"2025-03-10",revision:"test-snapshot"};
+  const output=buildConcentration(archive),{calendar,metrics}=output;
+  assert.deepEqual(output,buildConcentration(archive));
+  assert.equal(output.schema,2);
+  assert.equal(output.revision,"test-snapshot");
+  const dates=["2024-11-30","2024-12-31","2025-01-31","2025-02-28","2025-03-10"];
+  for(const key of ["revenue","profit","marketCap","pe"]){
+    assert.deepEqual(calendar.month[key].map(r=>r.day),dates);
+    assert.deepEqual(calendar.year[key].map(r=>r.day),["2024-12-31","2025-03-10"]);
+    assert.deepEqual(calendar.month[key].map(({partial})=>partial),[true,false,false,false,true]);
+    assert.ok(calendar.month[key].every(r=>r.total===3));
+  }
+  assert.equal(calendar.month.pe[1].fit.count,3);
+  assert.equal(calendar.month.pe[1].reason,null);
+  assert.equal(calendar.month.pe[2].fit,null);
+  assert.equal(calendar.month.pe[3].count,2);
+  assert.equal(calendar.month.pe[3].reason,"insufficient_observations");
+  assert.equal(calendar.month.marketCap[2].count,0);
+  assert.equal(calendar.month.marketCap[3].count,0);
+  assert.equal(concentrationAt(metrics.pe,"2025-02-16").fit.count,3);
+  assert.equal(concentrationAt(metrics.pe,"2025-02-20").fit,null);
+  assert.equal(calendar.month.revenue[2].fit.count,3);
+});
+
+test("reconstruction is bounded, separate and keeps fresh values before interpolating",()=>{
+  const nodes=[[0,0],[6,0],[0,4]].map(([x,y],i)=>({
+    id:String(i),x,y,history:[{event:"formation",date:"2023-01-01"}],earnings:[],
+    annual:[
+      {as_of:"2024-01-15",period_end:"2023-12-31",revenue:3,profit:3,currency:"USD"},
+      {as_of:"2025-01-15",period_end:"2024-12-31",revenue:i===0?300:3,profit:3,currency:i===2?"EUR":"USD"},
+    ],
+    market_caps:[{market_date:"2024-01-20",as_of:"2024-01-20",market_cap:500,currency:"USD"},
+      {market_date:"2024-08-21",as_of:"2024-08-21",market_cap:600,currency:"USD"}],
+    pe:[{date:"2023-12-20",pe_ratio:8},{date:"2024-02-20",pe_ratio:10},
+      {date:"2024-03-10",pe_ratio:-1},{date:"2024-05-20",pe_ratio:13},{date:"2024-07-20",pe_ratio:12}],
+  }));
+  const {calendar,estimatedCalendar}=buildConcentration({nodes,edges:[],
+    start:"2023-10-01",cutoff:"2025-03-01",revision:"reconstruction"});
+  const at=(lanes,key,day)=>lanes.month[key].find(r=>r.day===day);
+  assert.equal(at(calendar,"pe","2024-01-31").count,0);
+  assert.equal(at(estimatedCalendar,"pe","2024-01-31").estimatedCount,3);
+  assert.equal(at(estimatedCalendar,"pe","2024-02-29").observedCount,3);
+  assert.equal(at(estimatedCalendar,"pe","2024-04-30").fit,null);
+  assert.equal(at(estimatedCalendar,"pe","2024-06-30").estimatedCount,3);
+  assert.equal(at(estimatedCalendar,"pe","2024-08-31").count,0);
+  assert.equal(at(estimatedCalendar,"marketCap","2024-03-31").estimatedCount,0);
+  assert.equal(at(estimatedCalendar,"revenue","2024-01-31").observedCount,3);
+  const observed=at(calendar,"revenue","2024-07-31");
+  const reconstructed=at(estimatedCalendar,"revenue","2024-07-31");
+  assert.ok(reconstructed.fit.x<observed.fit.x);
+  assert.equal(reconstructed.estimatedCount,2);
+  assert.equal(reconstructed.observedCount,1);
+  assert.equal(at(estimatedCalendar,"revenue","2025-03-01").estimatedCount,0);
+  assert.ok(estimatedCalendar.year.revenue.some(r=>r.estimatedCount===2));
 });

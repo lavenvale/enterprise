@@ -54,6 +54,8 @@ test("hover keeps names and positions stable and allows entering the evidence pr
   const preview=page.getByRole("group",{name:"Graph preview"});
   for(const id of [other.id,entity]){
     await page.mouse.move(1,1);
+    // A prior interactive preview may cover the next marker until its grace period ends.
+    await expect(preview).toHaveCount(0);
     const point=await marker(plot,id);
     await page.mouse.move(point.x,point.y);
     await expect(preview).toBeVisible();
