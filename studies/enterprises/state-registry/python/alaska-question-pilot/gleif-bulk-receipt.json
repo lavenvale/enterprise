@@ -1,0 +1,43 @@
+{
+  "source": "https://goldencopy.gleif.org/storage/golden-copy-files/2026/12/08/1310510/20261208-0000-gleif-goldencopy-lei2-golden-copy.csv.zip",
+  "publisher_revision_utc": "2026-12-08T00:00:00+00:00",
+  "as_of_eastern": "2026-12-07T19:00:00-05:00",
+  "compressed_bytes": 514067995,
+  "sha256": "7764dd29cc7854d32d3aa9710895d90038cebfaa87be998f6e9c40f7ea4a1a44",
+  "member": "20261208-0000-gleif-goldencopy-lei2-golden-copy.csv",
+  "record_count": 3520171,
+  "registry_records": 103982,
+  "registry_publisher_sha256": "372ac6eadef85197e80e918e03c6bcdcafdb7de226787e56b693dc43e9909a6f",
+  "registry_shard_sha256": [
+    "a19ab73faeb02b272d05a08e0dc81f9f88b29f7542f43e8cf85320de469e8919",
+    "906d2ce8814342caaf7001f5ad1d4f076beafc4000fa9ee82ba2e0804f9d5ecc"
+  ],
+  "base_joins_sha256": "87779b9bd1dabf6c9f323c39e61c40e166e0377f67eefc42da84d0f546eba146",
+  "base_reviews_sha256": "c1018d5e487fbdf77493ae5304460adca15bc28340b93a289e054c01f6f0ae2a",
+  "screen": {
+    "alaska_authority_rows": 258,
+    "matching_registration_ids": 215,
+    "ambiguous_registration_ids": 0,
+    "normalized_name_and_jurisdiction_agreement": 211,
+    "name_conflicts": 3,
+    "jurisdiction_conflicts": 1
+  },
+  "dispositions": {
+    "prior_identities_preserved": 2,
+    "manual_review_required": 5,
+    "new_identity_reviews": 208,
+    "new_formation_reviews": 85,
+    "new_lapsed_lei_only": 178,
+    "new_issued_lei": 30
+  },
+  "blocking_audit": {
+    "as_of": "2026-12-07",
+    "candidate_count": 103982,
+    "canonical_companies": 211,
+    "identity_resolved": 211,
+    "formation_resolved": 87,
+    "input_issues": {},
+    "complete": false,
+    "exit_code": 1
+  }
+}
