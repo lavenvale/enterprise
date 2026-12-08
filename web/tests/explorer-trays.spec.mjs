@@ -7,13 +7,37 @@ test("enterprise tray dividers open, close, and resize without reloading the plo
   const directory=page.getByRole("complementary",{name:"Enterprise directory"});
   const evidence=page.getByRole("region",{name:"Enterprise evidence"});
   const plot=page.getByTestId("network-plot");
+  await expect(page.locator('[aria-controls="enterprise-directory"]')).toHaveCount(1);
+  await expect(page.locator('[aria-controls="enterprise-evidence"]')).toHaveCount(1);
+  await expect(page.getByRole("button",{name:/^(open|hide|toggle|collapse) (directory|evidence)$/i})).toHaveCount(0);
   await expect.poll(()=>plot.evaluate(el=>Boolean(el._fullLayout?.xaxis))).toBe(true);
   const url=page.url();
   if(info.project.name==="mobile"){
-    await expect(left).toBeHidden();
-    await expect(right).toBeHidden();
+    await expect(left).toHaveAttribute("aria-orientation","horizontal");
+    await expect(right).toHaveAttribute("aria-orientation","horizontal");
+    for(const [divider,pane] of [[left,directory],[right,evidence]]){
+      await expect(divider).toBeVisible();
+      expect((await divider.boundingBox()).height).toBeGreaterThanOrEqual(44);
+      await divider.tap();
+      await expect(pane).toBeHidden();
+      await divider.tap();
+      await expect(pane).toBeVisible();
+      await divider.press("Home");
+      await expect(divider).toHaveAttribute("aria-valuenow","104");
+      await divider.press("ArrowDown");
+      await expect(divider).toHaveAttribute("aria-valuenow","112");
+      await expect(pane).toHaveCSS("max-height","112px");
+    }
+    await left.scrollIntoViewIfNeeded();
+    const handle=await left.boundingBox();
+    const x=handle.x+handle.width/2,y=handle.y+handle.height/2;
+    const touch=await page.context().newCDPSession(page);
+    await touch.send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[{x,y}]});
+    await touch.send("Input.dispatchTouchEvent",{type:"touchMove",touchPoints:[{x,y:y+40}]});
+    await touch.send("Input.dispatchTouchEvent",{type:"touchEnd",touchPoints:[]});
+    await expect(left).toHaveAttribute("aria-valuenow","152");
     await expect(directory).toBeVisible();
-    await expect(evidence).toBeVisible();
+    await expect(page).toHaveURL(url);
     return;
   }
   await expect(left).toBeVisible();
@@ -50,8 +74,7 @@ test("enterprise tray dividers open, close, and resize without reloading the plo
   await expect(page).toHaveURL(url);
 });
 
-test("opening a company restores the evidence tray after collapse",async({page},info)=>{
-  test.skip(info.project.name==="mobile","The evidence tray is inline on the mobile layout");
+test("opening a company restores the evidence tray after collapse",async({page})=>{
   await page.goto("/");
   const right=page.getByRole("separator",{name:"Evidence divider"});
   const evidence=page.getByRole("region",{name:"Enterprise evidence"});

@@ -28,7 +28,7 @@ const PREVIEW_GRACE_MS=900;
 const esc=(s)=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[c]);
 export default function Network({data,view,day,selected,onInspect,onRelation,onClear,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions,sectorMode=false,bearingSectors,bearingVersion,externalFit}){
   const host=useRef(null),ready=useRef(null),[error,setError]=useState(null);
-  const [preview,setPreview]=useState(null),pointer=useRef(null),release=useRef(null),clearCamera=useRef(null);
+  const [preview,setPreview]=useState(null),pointer=useRef(null),release=useRef(null),clearCamera=useRef(null),touchTap=useRef(null);
   const previewHost=useRef(null),hideTimer=useRef(null);
   const nodes=useMemo(()=>new Map(view.nodes.map(node=>[node.id,node])),[view.nodes]);
   const names=useMemo(()=>distinctNodeNames(view.nodes),[view.nodes]);
@@ -88,6 +88,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
     setPreview(current=>current?.node===target.node&&current?.edge===target.edge?current:target);
   }
   function down(event){
+    touchTap.current=null;
     if(!event.isPrimary||event.button!==0||event.target.closest?.(".modebar,.network-tooltip")){pointer.current=null;return;}
     pointer.current={id:event.pointerId,x:event.clientX,y:event.clientY};
     closePreview();
@@ -104,17 +105,36 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
     const start=pointer.current;
     pointer.current=null;
     if(!start||start.id!==event.pointerId||Math.hypot(start.x-event.clientX,start.y-event.clientY)>6)return;
-    const target=hit(event,event.pointerType==="touch");
+    const touch=event.pointerType==="touch",target=hit(event,touch);
+    if(touch){
+      // Wait for the native tap click before inspecting. Scrolling to a
+      // stacked evidence tray on pointerup can retarget Chrome's delayed
+      // compatibility click onto an unrelated button below the graph.
+      if(target)touchTap.current={target,x:event.clientX,y:event.clientY,at:performance.now()};
+      return;
+    }
+    activate(target);
+  }
+  function activate(target){
     if(target?.edge)onRelation?.(target.edge);
     else if(target?.node)onInspect?.(target.node);
     else if(target&&(selected||relation))clearSelection();
+  }
+  function activateTouch(event){
+    const tap=touchTap.current;
+    touchTap.current=null;
+    if(!tap||performance.now()-tap.at>700||
+      Math.hypot(event.clientX-tap.x,event.clientY-tap.y)>8)return;
+    event.preventDefault();
+    event.stopPropagation();
+    activate(tap.target);
   }
   release.current=up;
   useEffect(()=>{
     // Plotly's drag cover lives outside the graph, so a native capture listener
     // receives the release even when the plot retargets a mouse interaction.
     const onRelease=event=>release.current?.(event);
-    const onCancel=()=>{pointer.current=null;};
+    const onCancel=()=>{pointer.current=null;touchTap.current=null;};
     const onMovement=event=>{
       const start=pointer.current;
       if(start?.id===event.pointerId&&Math.hypot(start.x-event.clientX,start.y-event.clientY)>6)onCancel();
@@ -261,7 +281,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
           event.stopPropagation();
           clearSelection();
         }
-      }} onPointerMoveCapture={move} onPointerDownCapture={down}
+      }} onPointerMoveCapture={move} onPointerDownCapture={down} onClickCapture={activateTouch}
       onPointerLeave={delayPreviewClose} onPointerCancel={()=>{pointer.current=null;closePreview();}}>
       <div ref={host} className="plot" data-testid="network-plot" aria-label="Interactive enterprise relationship graph. The directory and Connections list provide keyboard access to evidence. Press Escape to close the preview or clear the selection."/>
       {previewHref&&<div ref={previewHost} className="network-tooltip" role="group" aria-label="Graph preview"
