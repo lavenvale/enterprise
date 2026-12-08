@@ -51,3 +51,9 @@ The plotted records live in [antitrust-outcomes.csv](antitrust-outcomes.csv). Pu
 | 2019-06-12 | General Order 19-0021 terminated the final judgment. Page 1 identifies this docket; page 15 contains the termination order. | [Named docket](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=1), [entered order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) |
 
 The 2019 entry is a remedy termination, not a new enforcement win and not an erasure of the original historical outcome. This case remains in the evidence queue: the original defendants have not yet cleared legal-identity matching. Do not attribute the outcome to a present-day Swift brand or owner.
+
+### Swift legal-entity match
+
+- The [1902 petition, p. 1](https://appliedantitrust.com/02_early_foundations/4_early_pf_cases/06_swift1905/swift_ccndill_petition5_10_1902printed.pdf#page=1) identifies the defendant Swift and Company as an Illinois corporation. A [federal Railroad Retirement Board memorandum, p. 1](https://www.govinfo.gov/content/pkg/GOVPUB-RR-5cf8b3b7c221de59098c07d71d00832b/pdf/GOVPUB-RR-5cf8b3b7c221de59098c07d71d00832b.pdf#page=1) dates the Illinois meatpacker's incorporation to April 1, 1885. Use the name, jurisdiction and date together when reviewing the historical graph node.
+- The [Swift & Company Form S-4, Prospectus Summary and The Transaction](https://www.sec.gov/Archives/edgar/data/1199125/000095013403014217/d08717sv4.htm) identifies a different legal entity: a Delaware corporation formed in May 2002 to acquire ConAgra meat businesses. Brand continuity is not evidence that it was a defendant in Equity No. 26291.
+- The [entered 1903 decree](https://www.justice.gov/atr/page/file/1148746/dl?inline=) was entered after default and made the injunction permanent. Do not classify it as a trial verdict. Keep the marker pending until a canonical graph ID for the historical entity is verified; review each co-defendant independently.
