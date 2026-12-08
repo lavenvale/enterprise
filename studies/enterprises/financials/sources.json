@@ -1,6 +1,6 @@
 {
   "cutoff": "2026-12-07",
-  "observations": 216,
+  "observations": 247,
   "inputs": [
     {
       "company_id": "alphabet",
@@ -73,6 +73,13 @@
       "observations": 19
     },
     {
+      "company_id": "marathon-oil",
+      "cik": 101778,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101778.json",
+      "sha256": "aa2883a114b457a609ac167540ba427b3d641e03fab26e7b72f508adc2a1ff68",
+      "observations": 12
+    },
+    {
       "company_id": "marathon-petroleum",
       "cik": 1510295,
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001510295.json",
@@ -99,6 +106,13 @@
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001534701.json",
       "sha256": "02eb06ab4e8ee39f1e46400ead103eeee7f158ca19a0ae956e749430498c97a8",
       "observations": 13
+    },
+    {
+      "company_id": "united-states-steel",
+      "cik": 1163302,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001163302.json",
+      "sha256": "fed4c2e5bcdf08ec09531fc3f5324f2717a5d80cf6dbfecf2332524f427ae042",
+      "observations": 19
     }
   ]
 }
