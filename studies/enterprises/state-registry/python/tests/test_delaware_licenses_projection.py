@@ -1,10 +1,15 @@
+import importlib.util
 import json
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from tools import projected_socrata
+project_root = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("projected_socrata", project_root / "tools" / "projected_socrata.py")
+assert spec is not None and spec.loader is not None
+projected_socrata = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(projected_socrata)
 
 
 class DelawareLicensesProjectionTests(unittest.TestCase):
