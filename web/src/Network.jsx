@@ -1,5 +1,5 @@
 import {antitrustAt} from "./antitrust.mjs";
-import React,{useEffect,useMemo,useRef,useState} from "react";
+import React,{useEffect,useId,useMemo,useRef,useState} from "react";
 import {financial,formatDay,valuation} from "./model.mjs";
 import {RING_METRICS,ringMaximum,ringRadius} from "./rings.mjs";
 
@@ -142,6 +142,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
   const periodFit=concentrationAt(calendar,day);
   const snapshot=reconstructed?periodFit:periodFit?.day===day?periodFit:eventFit;
   const concentration=snapshot?.fit;
+  const fitAvailability=useId();
   const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation,contours,sigmaLimit,view.nodes):[],
     [concentrationVisible,concentration,rotation,contours,sigmaLimit,view.nodes]);
   const fitBounds=useMemo(()=>concentrationVisible?gaussianBounds(concentration,rotation,sigmaLimit):null,
@@ -247,11 +248,24 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
   return <div className="plot-shell">
     <div className="plot-tools"><PlotIcon name="fit" label="Fit graph" onClick={fit}/><span>Hover for a preview · Click or tap for evidence · Drag to pan</span></div>
     <p className="antitrust-key"><span aria-hidden="true">◆</span> Documented antitrust ruling or court-ordered remedy</p>
-    <details className="concentration-controls">
-      <summary>Gaussian fit · {CONCENTRATION_METRICS[concentrationMetric]} concentration{snapshot?` · ${snapshot.count} of ${snapshot.total} named companies`:""}</summary>
-      <label>Fit metric <select value={concentrationMetric} onChange={e=>setConcentrationMetric(e.target.value)}>
-        {Object.entries(CONCENTRATION_METRICS).map(([key,name])=><option key={key} value={key}>{name}</option>)}
-      </select></label>
+    <section className="concentration-settings" aria-label="Gaussian fit configuration">
+      <div className="concentration-primary">
+        <label>Fit metric <select value={concentrationMetric} onChange={e=>setConcentrationMetric(e.target.value)}>
+          {Object.entries(CONCENTRATION_METRICS).map(([key,name])=><option key={key} value={key}>{name}</option>)}
+        </select></label>
+        <label>Max. standard deviations <input type="range" min="1" max={MAX_SIGMA_LIMIT} step="1"
+          aria-label="Maximum displayed standard deviations" aria-valuetext={`${sigmaLimit} standard deviations`}
+          aria-describedby={!concentration||!concentrationVisible?fitAvailability:undefined}
+          value={sigmaLimit} disabled={!concentration||!concentrationVisible}
+          onChange={e=>onViewOptions?.({sigmaLimit:Number(e.target.value)===DEFAULT_SIGMA_LIMIT?"":e.target.value})}/>
+          <span aria-hidden="true">{sigmaLimit}σ</span>
+        </label>
+      </div>
+      {(!concentration||!concentrationVisible)&&<p id={fitAvailability} className="hint">
+        {!concentration?"No fit is available for this metric and date. Try another metric or date.":"Turn on shading in Gaussian fit options to adjust the cutoff."}
+      </p>}
+      <details className="concentration-controls">
+      <summary>Gaussian fit options · {CONCENTRATION_METRICS[concentrationMetric]} concentration{snapshot?` · ${snapshot.count} of ${snapshot.total} named companies`:""}</summary>
       <label>Fit evidence <select value={reconstructed?"reconstructed":"observed"}
         onChange={e=>onViewOptions?.({fitEvidence:e.target.value==="reconstructed"?"reconstructed":""})}>
         <option value="observed">Documented as of this date</option>
@@ -274,16 +288,12 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
       {" · "}
       <label><input type="checkbox" checked={contours} onChange={e=>onViewOptions?.({sigma:e.target.checked?"":"off"})}/> Show inner standard-deviation contours</label>
       {" · "}
-      <label>Maximum displayed standard deviations <input type="range" min="1" max={MAX_SIGMA_LIMIT} step="1"
-        value={sigmaLimit} aria-valuetext={`${sigmaLimit} standard deviations`}
-        disabled={!concentration||!concentrationVisible}
-        onChange={e=>onViewOptions?.({sigmaLimit:Number(e.target.value)===DEFAULT_SIGMA_LIMIT?"":e.target.value})}/> <span>{sigmaLimit}σ</span></label>
-      {" · "}
       <label>Display rotation <input type="range" min="-90" max="90" step="1" value={rotation}
         disabled={!concentration||!concentrationVisible} onChange={e=>setRotation(Number(e.target.value))}/> {rotation}°</label>
       {" "}<button type="button" className="text-button" disabled={!rotation} onClick={()=>setRotation(0)}>Reset to fitted angle</button>
       {rotation!==0&&<p className="hint">Rotated for display. Reset to see the fitted orientation.</p>}
-    </details>
+      </details>
+    </section>
     {error&&<p role="status">The plot could not load. Use the enterprise directory to read the same records.</p>}
     <div className="network-hit-area" tabIndex={0} onKeyDown={event=>{
         if(event.key!=="Escape")return;

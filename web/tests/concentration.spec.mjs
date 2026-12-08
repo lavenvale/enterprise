@@ -10,14 +10,19 @@ test("the enterprise graph draws, rotates, and switches its precomputed backdrop
   await expect.poll(async()=> (await layers(plot)).length).toBe(16);
   await expect.poll(async()=>plot.locator(".shapelayer path").count()).toBeGreaterThanOrEqual(16);
   const baseline=(await layers(plot))[0];
+  const fitOptions=page.getByRole("region",{name:"Gaussian fit configuration"});
+  const maxSigma=fitOptions.getByRole("slider",{name:/Maximum displayed standard deviations/});
+  await expect(controls).not.toHaveAttribute("open","");
+  await expect(maxSigma).toBeVisible();
+  await expect(fitOptions.getByLabel("Fit metric")).toBeVisible();
   await controls.locator("summary").click();
   await expect(controls.getByLabel("Fitted standard deviations")).toContainText("Major σ");
   const sigma=controls.getByLabel("Show inner standard-deviation contours");
   await expect(sigma).toBeChecked();
   await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith("concentration contour")).length)).toBe(5);
-  const maxSigma=controls.getByRole("slider",{name:/Maximum displayed standard deviations/});
   const fitted=await controls.getByLabel("Fitted standard deviations").textContent();
   await expect(maxSigma).toHaveValue("3");
+  await expect(maxSigma).toHaveAttribute("min","1");
   await expect(maxSigma).toHaveAttribute("max","4");
   await maxSigma.focus();
   await maxSigma.press("ArrowRight");
@@ -62,7 +67,7 @@ test("the enterprise graph draws, rotates, and switches its precomputed backdrop
   await controls.getByRole("button",{name:"Reset to fitted angle"}).click();
   await expect.poll(async()=> (await layers(plot))[0]).toBe(baseline);
 
-  const metric=controls.getByLabel("Fit metric");
+  const metric=fitOptions.getByLabel("Fit metric");
   await metric.selectOption("profit");
   await expect(controls.locator("summary")).toContainText("Profit concentration");
   await expect.poll(async()=> (await layers(plot))[0]).not.toBe(baseline);
@@ -71,6 +76,7 @@ test("the enterprise graph draws, rotates, and switches its precomputed backdrop
   await expect.poll(async()=> (await layers(plot)).length).toBe(0);
   await expect(rotation).toBeDisabled();
   await expect(maxSigma).toBeDisabled();
+  await expect(maxSigma).toHaveAccessibleDescription(/No fit is available for this metric and date/);
 
   await metric.selectOption("pe");
   await expect(controls).toContainText("Not enough eligible P/E observations");
