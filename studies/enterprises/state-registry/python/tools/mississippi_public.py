@@ -6,6 +6,7 @@ import fcntl
 import json
 import os
 import re
+import shutil
 import tempfile
 from datetime import UTC, date, datetime, timedelta
 from email.utils import parsedate_to_datetime
@@ -117,8 +118,16 @@ def project(workbook, output, expected_day=None, end=None):
                     columns = resolve_headers(line)
                     continue
                 clean = {key: scalar(line[index]) if index < len(line) else "" for key, index in columns.items()}
+                if not any(clean.values()):
+                    continue  # Formatting-only rows have no projected business values.
+                if all(normalize(clean[key]) in aliases | {normalize(key)} for key, aliases in FIELDS.items()):
+                    continue  # Exact repeated header; publisher row-count reconciliation still applies.
                 if not re.fullmatch(r"[0-9]{1,12}", clean["business_id"]) or not clean["legal_name"]:
-                    raise ValueError(f"Missing or invalid business ID or name at worksheet row {i}.")
+                    id_type = type(line[columns["business_id"]]).__name__ if columns["business_id"] < len(line) else "missing"
+                    reason = "blank ID" if not clean["business_id"] else f"invalid ID ({id_type})"
+                    if re.fullmatch(r"[0-9]{1,12}", clean["business_id"]):
+                        reason = "blank name"
+                    raise ValueError(f"Missing or invalid business ID or name at worksheet row {i}: {reason}.")
                 if any(value.startswith("=") for value in clean.values()):
                     raise ValueError(f"Formula in a projected field at worksheet row {i}.")
                 clean["reported_formation_on"] = parse_report_date(clean["reported_formation_on"])
@@ -185,6 +194,8 @@ def report_count(text):
 
 
 def require_exportable(total):
+    if type(total) is not int:
+        raise ValueError("The report result count is not a verified integer.")
     if total == 0:
         raise ValueError("The report displayed zero matches; no workbook was requested.")
     if not 1 <= total <= PUBLIC_REPORT_LIMIT:
@@ -257,9 +268,7 @@ def apply_formation_date(page, day, end=None):
     dates.first.fill(day.strftime("%m/%d/%Y"))
     with page.expect_response(
         lambda response: (
-            official(response.url)
-            and urlsplit(response.url).path.endswith("/Dataset/PublicSearch")
-            and response.request.method == "POST"
+            official(response.url) and urlsplit(response.url).path.endswith("/Dataset/PublicSearch") and response.request.method == "POST"
         ),
         timeout=20_000,
     ) as pending:
@@ -322,7 +331,72 @@ def download(workbook, timeout, executable, proxy, day=None, *, end=None, check_
     return statuses, count
 
 
-def capture(output, *, existing=None, timeout=150, executable=None, proxy=None, day=None, end=None, before_export=None):
+def cohort(day, end):
+    """Describe the exact public form filter for checkpoint validation."""
+    return [value.isoformat() if value else None for value in (day, end)]
+
+
+def retain_download(root, workbook, statuses, publisher_total, day, end):
+    """Save a completed official download before parsing, outside the site build."""
+    require_exportable(publisher_total)
+    if not 0 < workbook.stat().st_size <= MAX_BYTES:
+        raise ValueError("Downloaded workbook is empty or exceeds the size limit.")
+    root.mkdir(mode=0o700, parents=True, exist_ok=False)
+    target = root / "source.xls"
+    fd = os.open(target, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    with os.fdopen(fd, "wb") as copy, workbook.open("rb") as source:
+        shutil.copyfileobj(source, copy, 1024 * 1024)
+        copy.flush()
+        os.fsync(copy.fileno())
+    write_gate(
+        root / "capture.json",
+        {
+            "source": REPORT,
+            "formation_filter": cohort(day, end),
+            "publisher_filtered_count": publisher_total,
+            "export_http_statuses": statuses,
+            "observed_at_utc": datetime.now(UTC).isoformat(),
+            "bytes": target.stat().st_size,
+            "workbook_sha256": file_sha256(target),
+        },
+    )
+
+
+def retained_download(root, day, end):
+    """Validate a retained workbook and its source receipt without network access."""
+    if root.is_symlink() or not root.is_dir() or root.stat().st_mode & 0o077:
+        raise ValueError("Use a private, non-symlink workbook checkpoint directory.")
+    receipt, workbook = root / "capture.json", root / "source.xls"
+    if not receipt.is_file() or not workbook.is_file() or receipt.is_symlink() or workbook.is_symlink():
+        raise ValueError("Workbook checkpoint is incomplete; inspect it before requesting another export.")
+    metadata = json.loads(receipt.read_text(encoding="utf-8"))
+    if metadata.get("source") != REPORT or metadata.get("formation_filter") != cohort(day, end):
+        raise ValueError("Workbook checkpoint source or formation filter differs from this run.")
+    require_exportable(metadata.get("publisher_filtered_count"))
+    statuses = metadata.get("export_http_statuses")
+    if not isinstance(statuses, list) or len(statuses) != 1 or type(statuses[0]) is not int or not 200 <= statuses[0] < 300:
+        raise ValueError("Workbook checkpoint has no successful export response.")
+    if (
+        not 0 < workbook.stat().st_size <= MAX_BYTES
+        or workbook.stat().st_size != metadata.get("bytes")
+        or file_sha256(workbook) != metadata.get("workbook_sha256")
+    ):
+        raise ValueError("Workbook checkpoint size or checksum does not match.")
+    return workbook, metadata
+
+
+def capture(
+    output,
+    *,
+    existing=None,
+    timeout=150,
+    executable=None,
+    proxy=None,
+    day=None,
+    end=None,
+    before_export=None,
+    checkpoint=None,
+):
     """Write a sanitized SQLite ledger and receipt only after output reconciliation."""
     if output.exists():
         raise ValueError("Choose a new snapshot directory.")
@@ -330,12 +404,24 @@ def capture(output, *, existing=None, timeout=150, executable=None, proxy=None, 
     with tempfile.TemporaryDirectory(dir=output.parent) as temporary:
         tmp = Path(temporary)
         workbook = existing or tmp / "source.xls"
+        observed = datetime.now(UTC).isoformat()
         options = {"day": day}
         if end is not None:
             options["end"] = end
         if before_export is not None:
             options["before_export"] = before_export
-        statuses, publisher_total = download(workbook, timeout, executable, proxy, **options) if existing is None else ([], None)
+        if checkpoint is not None and checkpoint.exists():
+            workbook, metadata = retained_download(checkpoint, day, end)
+            statuses, publisher_total = metadata["export_http_statuses"], metadata["publisher_filtered_count"]
+            observed = metadata["observed_at_utc"]
+        elif existing is not None:
+            statuses, publisher_total = [], None
+        else:
+            statuses, publisher_total = download(workbook, timeout, executable, proxy, **options)
+            if checkpoint is not None:
+                retain_download(checkpoint, workbook, statuses, publisher_total, day, end)
+                workbook, metadata = retained_download(checkpoint, day, end)
+                observed = metadata["observed_at_utc"]
         raw_sha = file_sha256(workbook)
         projected = tmp / "projected.csv"
         rows = project(workbook, projected, day, end)
@@ -366,7 +452,7 @@ def capture(output, *, existing=None, timeout=150, executable=None, proxy=None, 
             "source": "public-capped",
             "publisher": REPORT,
             "acquisition": "operator-supplied-workbook" if existing else "official-public-export",
-            "observed_at_utc": datetime.now(UTC).isoformat(),
+            "observed_at_utc": observed,
             "normalized_rows": count,
             "formation_date_filter": day.isoformat() if day and end is None else None,
             "formation_start_filter": day.isoformat() if day and end is not None else None,
@@ -419,29 +505,51 @@ class GateActive(ValueError):
         super().__init__("The stored publisher stop or submission window is still active.")
 
 
-def public_pass(output, gate, *, check_only=False, timeout=150, executable=None, proxy=None, day=None, end=None):
+def public_pass(output, gate, *, check_only=False, timeout=150, executable=None, proxy=None, day=None, end=None, checkpoint=None):
     """Share one private stop receipt across invocations and serialize UI access."""
     gate.parent.mkdir(parents=True, exist_ok=True)
     with gate.with_suffix(gate.suffix + ".lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if not check_only and checkpoint is not None and checkpoint.exists():
+            return capture(output, day=day, end=end, checkpoint=checkpoint)
         if state := pending_stop(gate):
             raise GateActive(state)
 
         def reserve_export():
             # The click may be sent before the browser sees any response. A
             # lost connection or process must not release this reservation.
-            write_gate(gate, {
-                "source": REPORT, "status": "retry", "http_status": None, "stage": "export",
-                "reason": "workbook submission reserved",
-                "retry_not_before_utc": (datetime.now(UTC) + timedelta(days=1)).isoformat(),
-            })
+            write_gate(
+                gate,
+                {
+                    "source": REPORT,
+                    "status": "retry",
+                    "http_status": None,
+                    "stage": "export",
+                    "reason": "workbook submission reserved",
+                    "retry_not_before_utc": (datetime.now(UTC) + timedelta(days=1)).isoformat(),
+                },
+            )
 
         try:
             if check_only:
                 _, count = download(None, timeout, executable, proxy, day, end=end, check_only=True)
-                return {"publisher": REPORT, "publisher_filtered_count": count, "maximum_public_rows": PUBLIC_REPORT_LIMIT,
-                        "workbook_requested": False, "eligible_count": 1 <= count <= PUBLIC_REPORT_LIMIT}
-            return capture(output, timeout=timeout, executable=executable, proxy=proxy, day=day, end=end, before_export=reserve_export)
+                return {
+                    "publisher": REPORT,
+                    "publisher_filtered_count": count,
+                    "maximum_public_rows": PUBLIC_REPORT_LIMIT,
+                    "workbook_requested": False,
+                    "eligible_count": 1 <= count <= PUBLIC_REPORT_LIMIT,
+                }
+            return capture(
+                output,
+                timeout=timeout,
+                executable=executable,
+                proxy=proxy,
+                day=day,
+                end=end,
+                before_export=reserve_export,
+                checkpoint=checkpoint,
+            )
         except PublisherStop as exc:
             write_gate(gate, exc.evidence())
             raise
@@ -451,6 +559,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("--workbook", type=Path, help="Validate a previously acquired official report without network access")
+    parser.add_argument("--checkpoint-dir", type=Path, help="Private workbook receipt directory; defaults to OUTPUT.download")
     parser.add_argument("--formation-date", type=date.fromisoformat, help="One official date filter for a bounded diagnostic")
     parser.add_argument("--formation-start", type=date.fromisoformat, help="Inclusive start of one official date cohort")
     parser.add_argument("--formation-end", type=date.fromisoformat, help="Inclusive end of one official date cohort")
@@ -467,6 +576,19 @@ def main():
         parser.error("Supply one formation date, or both ascending inclusive range bounds.")
     if args.workbook is not None and args.check_only:
         parser.error("Check-only is for the public report UI, not a workbook.")
+    if args.checkpoint_dir is not None and (args.workbook is not None or args.check_only):
+        parser.error("--checkpoint-dir applies only to the normal public collection command.")
+    checkpoint = args.checkpoint_dir or args.output.with_name(args.output.name + ".download")
+    if (
+        not args.check_only
+        and args.workbook is None
+        and (
+            checkpoint.is_symlink()
+            or checkpoint.resolve().is_relative_to(args.output.resolve())
+            or args.output.resolve().is_relative_to(checkpoint.resolve())
+        )
+    ):
+        parser.error("Private checkpoint and normalized SQLite output must be separate directories.")
     day = args.formation_date or args.formation_start
     try:
         if args.workbook is not None:
@@ -474,8 +596,15 @@ def main():
         else:
             gate = args.failure_receipt or args.output.parent / "ms-public-stop.json"
             receipt = public_pass(
-                args.output, gate, check_only=args.check_only, timeout=args.timeout, executable=args.chromium,
-                day=day, end=args.formation_end, proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy"),
+                args.output,
+                gate,
+                check_only=args.check_only,
+                timeout=args.timeout,
+                executable=args.chromium,
+                day=day,
+                end=args.formation_end,
+                proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy"),
+                checkpoint=None if args.check_only else checkpoint,
             )
     except GateActive as exc:
         parser.exit(75 if exc.evidence["status"] == "retry" else 2, json.dumps(exc.evidence, indent=2) + "\n")

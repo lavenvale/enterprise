@@ -112,9 +112,10 @@ class MississippiPublicTests(unittest.TestCase):
         self.workbook([ROW])
         with self.assertRaisesRegex(ValueError, "outside the diagnostic date"):
             public.capture(self.target, existing=self.original, day=date(2024, 1, 1), end=date(2024, 1, 11))
-        self.assertEqual(public.capture(
-            self.target, existing=self.original, day=date(2024, 1, 12), end=date(2024, 1, 15)
-        )["formation_end_filter"], "2024-01-15")
+        self.assertEqual(
+            public.capture(self.target, existing=self.original, day=date(2024, 1, 12), end=date(2024, 1, 15))["formation_end_filter"],
+            "2024-01-15",
+        )
 
     def test_visible_report_count_enforces_one_workbook_ceiling(self):
         self.assertEqual(public.report_count("1 - 20 of 1,044,847 items"), 1_044_847)
@@ -235,4 +236,53 @@ class MississippiPublicTests(unittest.TestCase):
         self.workbook([(101, "=1+1", *ROW[2:])])
         with self.assertRaisesRegex(ValueError, "Formula"):
             public.capture(self.target, existing=self.original)
+        self.assertFalse(self.target.exists())
+
+    def test_retained_export_survives_validation_and_reprocesses_without_network(self):
+        self.workbook([ROW])
+        original = self.original.read_bytes()
+        checkpoint, gate = self.root / "capture.download", self.root / "stop.json"
+
+        def fake_download(workbook, _timeout, _executable, _proxy, **options):
+            options["before_export"]()
+            workbook.write_bytes(original)
+            return [200], 1
+
+        with (
+            patch.object(public, "download", side_effect=fake_download),
+            patch.object(public, "project", side_effect=ValueError("local parse failed")),
+            self.assertRaisesRegex(ValueError, "local parse failed"),
+        ):
+            public.public_pass(self.target, gate, checkpoint=checkpoint)
+        self.assertFalse(self.target.exists())
+        self.assertEqual((checkpoint / "source.xls").read_bytes(), original)
+        self.assertEqual(checkpoint.stat().st_mode & 0o777, 0o700)
+        self.assertEqual((checkpoint / "source.xls").stat().st_mode & 0o777, 0o600)
+        self.assertIsNotNone(public.pending_stop(gate))
+        with patch.object(public, "download", side_effect=AssertionError("no second HTTP request")):
+            receipt = public.public_pass(self.target, gate, checkpoint=checkpoint)
+        self.assertEqual(receipt["publisher_filtered_count"], 1)
+        self.assertEqual(receipt["export_http_statuses"], [200])
+
+    def test_retained_checkpoint_rejects_filter_or_hash_changes(self):
+        self.workbook([ROW])
+        checkpoint, gate = self.root / "checkpoint", self.root / "stop.json"
+        public.retain_download(checkpoint, self.original, [200], 1, None, None)
+        with patch.object(public, "download", side_effect=AssertionError("no HTTP request")):
+            with self.assertRaisesRegex(ValueError, "formation filter differs"):
+                public.public_pass(self.target, gate, checkpoint=checkpoint, day=date(2024, 1, 12))
+            (checkpoint / "source.xls").write_bytes(b"corrupt")
+            with self.assertRaisesRegex(ValueError, "size or checksum"):
+                public.public_pass(self.target, gate, checkpoint=checkpoint)
+
+    def test_exact_repeated_header_and_non_record_formatting_do_not_add_rows(self):
+        self.workbook([(None,) * 6 + ("Formatting only", None), HEADER, ROW])
+        receipt = public.capture(self.target, existing=self.original)
+        self.assertEqual(receipt["normalized_rows"], 1)
+
+    def test_missing_business_row_keeps_only_non_sensitive_diagnostic(self):
+        self.workbook([(None, "Do not leak this name", *ROW[2:])])
+        with self.assertRaisesRegex(ValueError, "worksheet row 2: blank ID") as error:
+            public.capture(self.target, existing=self.original)
+        self.assertNotIn("Do not leak", str(error.exception))
         self.assertFalse(self.target.exists())
