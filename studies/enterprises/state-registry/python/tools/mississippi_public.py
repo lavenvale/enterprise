@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import fcntl
 import json
 import os
 import re
@@ -9,6 +10,7 @@ import tempfile
 from datetime import UTC, date, datetime, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from time import sleep
 from urllib.parse import urlsplit
 from zipfile import ZipFile, is_zipfile
 
@@ -101,7 +103,7 @@ def parse_report_date(value):
         return datetime.strptime(value, "%m/%d/%Y %I:%M:%S %p").date().isoformat()
 
 
-def project(workbook, output, expected_day=None):
+def project(workbook, output, expected_day=None, end=None):
     count = 0
     with output.open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, FIELDS, lineterminator="\n")
@@ -120,7 +122,7 @@ def project(workbook, output, expected_day=None):
                 if any(value.startswith("=") for value in clean.values()):
                     raise ValueError(f"Formula in a projected field at worksheet row {i}.")
                 clean["reported_formation_on"] = parse_report_date(clean["reported_formation_on"])
-                if expected_day and clean["reported_formation_on"] != expected_day.isoformat():
+                if expected_day and not expected_day.isoformat() <= clean["reported_formation_on"] <= (end or expected_day).isoformat():
                     raise ValueError(f"Record falls outside the diagnostic date at worksheet row {i}.")
                 count += 1
                 if count > PUBLIC_REPORT_LIMIT:
@@ -134,8 +136,9 @@ def project(workbook, output, expected_day=None):
 class PublisherStop(ValueError):
     """A response from the official URL stopped the current collection."""
 
-    def __init__(self, status, retry_after=None, *, now=None):
+    def __init__(self, status, retry_after=None, *, now=None, stage="export"):
         self.status = status
+        self.stage = stage
         self.retryable = status == 429 or 500 <= status <= 599
         current = now or datetime.now(UTC)
         self.not_before = None
@@ -162,29 +165,99 @@ class PublisherStop(ValueError):
             "source": REPORT,
             "status": "retry" if self.retryable else "stopped",
             "http_status": self.status,
+            "stage": self.stage,
             "retry_not_before_utc": self.not_before,
         }
 
 
-def apply_formation_date(page, day):
-    """Select the site's single-day filter and verify its displayed total."""
+def official(url):
+    parsed = urlsplit(url)
+    return parsed.scheme == "https" and parsed.hostname == HOST and not parsed.username and not parsed.password
+
+
+def report_count(text):
+    match = re.fullmatch(r"\s*[\d,]+\s*-\s*[\d,]+\s+of\s+([\d,]+)\s+items\s*", text, re.I)
+    if match:
+        return int(match[1].replace(",", ""))
+    if re.fullmatch(r"\s*(no items(?: to display)?|0 items)\s*", text, re.I):
+        return 0
+    raise ValueError("The publisher did not expose a readable result count.")
+
+
+def require_exportable(total):
+    if total == 0:
+        raise ValueError("The report displayed zero matches; no workbook was requested.")
+    if not 1 <= total <= PUBLIC_REPORT_LIMIT:
+        raise ValueError(
+            f"The report displayed {total:,} rows, above the {PUBLIC_REPORT_LIMIT:,}-row ceiling; "
+            "no workbook was requested. Select one supported cohort."
+        )
+
+
+def publisher_stop(response, stage):
+    return PublisherStop(response.status, response.headers.get("retry-after"), stage=stage)
+
+
+def load_report(page, timeout_error, *, pause=sleep):
+    """Retry only an ordinary GET, never the filter POST or workbook request."""
+    for attempt in range(3):
+        delay = 2 * (attempt + 1)
+        try:
+            response = page.goto(REPORT, wait_until="domcontentloaded", timeout=30_000)
+        except timeout_error:
+            if attempt == 2:
+                raise
+            pause(delay)
+            continue
+        if not response or not official(page.url):
+            raise ValueError("The official public report did not load; no workbook was requested.")
+        if response.ok:
+            return
+        stop = publisher_stop(response, "page")
+        if response.status not in {500, 502, 503, 504} or response.headers.get("retry-after") or attempt == 2:
+            raise stop
+        pause(delay)
+
+
+def verified_count(page):
     page.wait_for_function(
-        r"""() => /of [\d,]+ items/.test(document.querySelector('#PublicSearch .k-pager-info')?.textContent ?? '')""",
+        r"""() => /of [\d,]+ items|no items|0 items/i.test(document.querySelector('#PublicSearch .k-pager-info')?.textContent ?? '')""",
         timeout=25_000,
     )
     page.locator(".k-loading-mask:visible").first.wait_for(state="hidden", timeout=15_000)
-    pager = page.locator("#PublicSearch .k-pager-info")
-    prior = pager.inner_text(timeout=8_000)
+    return report_count(page.locator("#PublicSearch .k-pager-info").inner_text(timeout=8_000))
+
+
+def choose_operator(page, control, text):
+    # The list opens outside the filter form in an ARIA-associated Kendo popup.
+    control.press("Alt+ArrowDown", timeout=8_000)
+    page.get_by_role("option", name=text, exact=True).filter(visible=True).click(timeout=8_000)
+    if control.locator(".k-input").inner_text(timeout=8_000).strip() != text:
+        raise ValueError("The report did not accept the requested date operator.")
+
+
+def apply_formation_date(page, day, end=None):
+    """Apply one cohort using only the published grid's visible date controls."""
+    prior = verified_count(page)
     header = page.get_by_role("columnheader").filter(has_text="Formation Date")
     header.locator("a.k-grid-filter").click(timeout=12_000)
     panel = page.locator(".k-filter-menu:visible")
-    if not panel.get_by_role("listbox").first.inner_text(timeout=8_000).strip().startswith("Is equal to"):
+    selectors = panel.get_by_role("listbox")
+    dates = panel.get_by_role("combobox")
+    if end and end != day:
+        if selectors.count() != 3 or dates.count() != 2:
+            raise ValueError("The report does not expose both date-range bounds; no filter submitted.")
+        if selectors.nth(1).locator(".k-input").inner_text(timeout=8_000).strip().casefold() != "and":
+            raise ValueError("The report did not expose intersecting date bounds; no filter submitted.")
+        choose_operator(page, selectors.first, "Is after or equal to")
+        choose_operator(page, selectors.last, "Is before or equal to")
+        dates.nth(1).fill(end.strftime("%m/%d/%Y"))
+    elif selectors.first.locator(".k-input").inner_text(timeout=8_000).strip() != "Is equal to":
         raise ValueError("The formation-date filter does not default to equality.")
-    field = panel.get_by_role("combobox").first
-    field.fill(day.strftime("%m/%d/%Y"))
+    dates.first.fill(day.strftime("%m/%d/%Y"))
     with page.expect_response(
         lambda response: (
-            urlsplit(response.url).hostname == HOST
+            official(response.url)
             and urlsplit(response.url).path.endswith("/Dataset/PublicSearch")
             and response.request.method == "POST"
         ),
@@ -194,69 +267,51 @@ def apply_formation_date(page, day):
         button.wait_for(state="visible", timeout=10_000)
         button.press("Enter", timeout=10_000)
     if not pending.value.ok:
-        raise PublisherStop(pending.value.status, pending.value.headers.get("retry-after"))
-    try:
-        page.wait_for_function(
-            r"""prior => {
-                const text = document.querySelector('#PublicSearch .k-pager-info')?.textContent?.trim();
-                return text && text !== prior.trim() && (/of [\d,]+ items/.test(text) || /no items/i.test(text));
-            }""",
-            arg=prior,
-            timeout=12_000,
-        )
-    except Exception as exc:
-        raise ValueError("The report did not confirm an updated result total after the date filter.") from exc
-    label = pager.inner_text(timeout=8_000)
-    if "no items" in label.casefold():
-        raise ValueError("Mississippi reported no matches; no export was requested.")
-    match = re.search(r"of ([\d,]+) items", label)
-    if not match or not 1 <= (count := int(match[1].replace(",", ""))):
-        raise ValueError("The single-day export requires a verified positive total.")
-    print(f"Formation date {day.isoformat()}: {count} matches. Requesting one filtered workbook.", flush=True)
-    return count
+        raise publisher_stop(pending.value, "filter")
+    page.wait_for_function(
+        r"""previous => {
+            const text = document.querySelector('#PublicSearch .k-pager-info')?.textContent?.trim() ?? '';
+            const matched = text.match(/of ([\d,]+) items/i);
+            return /^(no items(?: to display)?|0 items)$/i.test(text)
+                || (matched && Number(matched[1].replaceAll(',', '')) !== previous);
+        }""",
+        arg=prior,
+        timeout=12_000,
+    )
+    return verified_count(page)
 
 
-def download(workbook, timeout, executable, proxy, day=None):
-    """Use the published UI once; no login or cap splitting."""
-    from playwright.sync_api import Error, sync_playwright
-
-    def safe(url):
-        parsed = urlsplit(url)
-        return parsed.scheme == "https" and parsed.hostname == HOST and not parsed.username and not parsed.password
+def download(workbook, timeout, executable, proxy, day=None, *, end=None, check_only=False, before_export=None):
+    """Use the visible report form once and never retry the Excel submission."""
+    from playwright.sync_api import Error, TimeoutError, sync_playwright
 
     statuses = []
-    publisher_total = None
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(executable_path=executable, proxy={"server": proxy} if proxy else None)
         try:
             page = browser.new_page(accept_downloads=True, viewport={"width": 1920, "height": 1080})
-
-            def record(response):
-                if safe(response.url) and urlsplit(response.url).path.endswith("/ExportPublicSearch"):
-                    statuses.append(response.status)
-
-            page.on("response", record)
-            response = page.goto(REPORT, wait_until="domcontentloaded", timeout=30_000)
-            if not response or not safe(page.url):
-                raise ValueError("The official public report did not load.")
-            if not response.ok:
-                raise PublisherStop(response.status, response.headers.get("retry-after"))
+            load_report(page, TimeoutError)
             page.get_by_role("heading", name="Mississippi Business Reports", exact=True).wait_for(timeout=12_000)
-            if day is not None:
-                publisher_total = apply_formation_date(page, day)
+            count = apply_formation_date(page, day, end) if day else verified_count(page)
+            if check_only:
+                return statuses, count
+            require_exportable(count)
+            if before_export is not None:
+                before_export()
             with page.expect_download(timeout=timeout * 1_000) as pending:
                 with page.expect_response(
-                    lambda response: safe(response.url) and urlsplit(response.url).path.endswith("/ExportPublicSearch"),
+                    lambda response: official(response.url) and urlsplit(response.url).path.endswith("/ExportPublicSearch"),
                     timeout=timeout * 1_000,
                 ) as generation:
                     page.get_by_role("link", name="Export To Excel", exact=True).click(timeout=12_000)
                 generated = generation.value
+                statuses.append(generated.status)
                 if not generated.ok:
                     # Raising here cancels the waiter; an HTTP error cannot generate a workbook.
-                    raise PublisherStop(generated.status, generated.headers.get("retry-after"))
+                    raise publisher_stop(generated, "export")
             result = pending.value
             target = urlsplit(result.url)
-            if not safe(result.url) and not (target.scheme == "blob" and safe(target.path)):
+            if not official(result.url) and not (target.scheme == "blob" and official(target.path)):
                 raise ValueError("The workbook download did not come from Mississippi Business Reports.")
             result.save_as(workbook)
         except Error as exc:
@@ -264,10 +319,10 @@ def download(workbook, timeout, executable, proxy, day=None):
             raise ValueError(f"No completed official workbook{detail}: {str(exc).splitlines()[0]}") from exc
         finally:
             browser.close()
-    return statuses, publisher_total
+    return statuses, count
 
 
-def capture(output, *, existing=None, timeout=150, executable=None, proxy=None, day=None):
+def capture(output, *, existing=None, timeout=150, executable=None, proxy=None, day=None, end=None, before_export=None):
     """Write a sanitized SQLite ledger and receipt only after output reconciliation."""
     if output.exists():
         raise ValueError("Choose a new snapshot directory.")
@@ -275,11 +330,16 @@ def capture(output, *, existing=None, timeout=150, executable=None, proxy=None, 
     with tempfile.TemporaryDirectory(dir=output.parent) as temporary:
         tmp = Path(temporary)
         workbook = existing or tmp / "source.xls"
-        statuses, publisher_total = download(workbook, timeout, executable, proxy, day=day) if existing is None else ([], None)
+        options = {"day": day}
+        if end is not None:
+            options["end"] = end
+        if before_export is not None:
+            options["before_export"] = before_export
+        statuses, publisher_total = download(workbook, timeout, executable, proxy, **options) if existing is None else ([], None)
         raw_sha = file_sha256(workbook)
         projected = tmp / "projected.csv"
-        rows = project(workbook, projected, day)
-        if day and publisher_total is not None and rows != min(publisher_total, PUBLIC_REPORT_LIMIT):
+        rows = project(workbook, projected, day, end)
+        if publisher_total is not None and rows != publisher_total:
             raise ValueError(f"Diagnostic workbook does not reconcile: {rows} rows, {publisher_total} reported.")
         if file_sha256(workbook) != raw_sha:
             raise ValueError("Workbook changed while being read.")
@@ -308,7 +368,9 @@ def capture(output, *, existing=None, timeout=150, executable=None, proxy=None, 
             "acquisition": "operator-supplied-workbook" if existing else "official-public-export",
             "observed_at_utc": datetime.now(UTC).isoformat(),
             "normalized_rows": count,
-            "formation_date_filter": day.isoformat() if day else None,
+            "formation_date_filter": day.isoformat() if day and end is None else None,
+            "formation_start_filter": day.isoformat() if day and end is not None else None,
+            "formation_end_filter": end.isoformat() if end else None,
             "publisher_filtered_count": publisher_total,
             "maximum_public_rows": PUBLIC_REPORT_LIMIT,
             "cap_reached": count == PUBLIC_REPORT_LIMIT,
@@ -341,37 +403,84 @@ def pending_stop(path, *, now=None):
     return state if (now or datetime.now(UTC)) < retry_at else None
 
 
+def write_gate(path, state):
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as tmp:
+        json.dump(state, tmp, indent=2)
+        tmp.write("\n")
+        tmp.flush()
+        os.fsync(tmp.fileno())
+        name = tmp.name
+    Path(name).replace(path)
+
+
+class GateActive(ValueError):
+    def __init__(self, evidence):
+        self.evidence = evidence
+        super().__init__("The stored publisher stop or submission window is still active.")
+
+
+def public_pass(output, gate, *, check_only=False, timeout=150, executable=None, proxy=None, day=None, end=None):
+    """Share one private stop receipt across invocations and serialize UI access."""
+    gate.parent.mkdir(parents=True, exist_ok=True)
+    with gate.with_suffix(gate.suffix + ".lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if state := pending_stop(gate):
+            raise GateActive(state)
+
+        def reserve_export():
+            # The click may be sent before the browser sees any response. A
+            # lost connection or process must not release this reservation.
+            write_gate(gate, {
+                "source": REPORT, "status": "retry", "http_status": None, "stage": "export",
+                "reason": "workbook submission reserved",
+                "retry_not_before_utc": (datetime.now(UTC) + timedelta(days=1)).isoformat(),
+            })
+
+        try:
+            if check_only:
+                _, count = download(None, timeout, executable, proxy, day, end=end, check_only=True)
+                return {"publisher": REPORT, "publisher_filtered_count": count, "maximum_public_rows": PUBLIC_REPORT_LIMIT,
+                        "workbook_requested": False, "eligible_count": 1 <= count <= PUBLIC_REPORT_LIMIT}
+            return capture(output, timeout=timeout, executable=executable, proxy=proxy, day=day, end=end, before_export=reserve_export)
+        except PublisherStop as exc:
+            write_gate(gate, exc.evidence())
+            raise
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("--workbook", type=Path, help="Validate a previously acquired official report without network access")
     parser.add_argument("--formation-date", type=date.fromisoformat, help="One official date filter for a bounded diagnostic")
+    parser.add_argument("--formation-start", type=date.fromisoformat, help="Inclusive start of one official date cohort")
+    parser.add_argument("--formation-end", type=date.fromisoformat, help="Inclusive end of one official date cohort")
+    parser.add_argument("--check-only", action="store_true", help="Read the displayed total without requesting a workbook")
     parser.add_argument("--timeout", type=int, default=150)
     parser.add_argument("--chromium", help="Optional installed Chromium executable")
-    parser.add_argument("--failure-receipt", type=Path, help="Write a machine-readable publisher stop or retry decision")
+    parser.add_argument("--failure-receipt", type=Path, help="Shared private stop/submission receipt (default: alongside output)")
     args = parser.parse_args()
     if not 30 <= args.timeout <= 300:
         parser.error("timeout must be between 30 and 300 seconds")
+    if bool(args.formation_start) != bool(args.formation_end) or (
+        args.formation_start and (args.formation_date or args.formation_end < args.formation_start)
+    ):
+        parser.error("Supply one formation date, or both ascending inclusive range bounds.")
+    if args.workbook is not None and args.check_only:
+        parser.error("Check-only is for the public report UI, not a workbook.")
+    day = args.formation_date or args.formation_start
     try:
-        stop = pending_stop(args.failure_receipt) if args.workbook is None else None
-        if stop:
-            parser.exit(75 if stop["status"] == "retry" else 2, json.dumps(stop, indent=2) + "\n")
-        receipt = capture(
-            args.output,
-            existing=args.workbook,
-            timeout=args.timeout,
-            executable=args.chromium,
-            day=args.formation_date,
-            proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy"),
-        )
+        if args.workbook is not None:
+            receipt = capture(args.output, existing=args.workbook, day=day, end=args.formation_end)
+        else:
+            gate = args.failure_receipt or args.output.parent / "ms-public-stop.json"
+            receipt = public_pass(
+                args.output, gate, check_only=args.check_only, timeout=args.timeout, executable=args.chromium,
+                day=day, end=args.formation_end, proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy"),
+            )
+    except GateActive as exc:
+        parser.exit(75 if exc.evidence["status"] == "retry" else 2, json.dumps(exc.evidence, indent=2) + "\n")
     except PublisherStop as exc:
-        record = json.dumps(exc.evidence(), indent=2) + "\n"
-        if args.failure_receipt:
-            args.failure_receipt.parent.mkdir(parents=True, exist_ok=True)
-            tmp = args.failure_receipt.with_name(args.failure_receipt.name + ".tmp")
-            tmp.write_text(record, encoding="utf-8")
-            tmp.replace(args.failure_receipt)
-        parser.exit(75 if exc.retryable else 2, record)
+        parser.exit(75 if exc.retryable else 2, json.dumps(exc.evidence(), indent=2) + "\n")
     except (ValueError, OSError) as exc:
         parser.exit(2, f"Mississippi public export: {exc}\n")
     print(json.dumps(receipt, indent=2))
