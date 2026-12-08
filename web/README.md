@@ -36,3 +36,23 @@ and a canonical `/sitemap.xml`. Aliases and parameter variations resolve to the
 same canonical landing page. Ordinary search crawling is allowed for landing
 pages; `robots.txt` excludes data paths and requests no AI training or input.
 These voluntary rules are not access controls for a public Pages site.
+
+### Read-only data contract
+
+[OpenAPI 3.1.0](https://enterprise.lavenvale.com/openapi.json) describes the
+published plot pages and JSON snapshots. The Pages build materializes it after
+exporting the evidence and validates each public JSON artifact against the
+response schema. The release revision and date limits come from the same
+archive as the site.
+
+- Read `/gallery/index.json` and resolve each `figures[].data` value against
+  `/gallery/`. Network studies reference dates; the underlying nodes and edges
+  are in `/data/archive.json`. Plot series and scatter rows are in their own files.
+- Find a state and report in `/data/registry/index.json`, then follow one of the
+  exact filenames in `pages["STATE:report"]` against `/data/registry/`.
+- Find an issuer in `/data/lineage/directory.json`, fetch its advertised
+  `/data/lineage/{shard}.json`, then select the record keyed by issuer ID.
+
+Parameters such as `day`, `cadence`, `metric` and `page` save browser state in
+HTML URLs. They do not filter responses on the server, change a published
+snapshot or provide a way to enumerate raw or nonpublic records.

@@ -4,9 +4,9 @@ export const DEFAULT_FIGURE = "enterprises-annual";
 export const DEFAULT_NETWORK_CADENCE = "year";
 const figureIds=new Set([DEFAULT_FIGURE,"enterprises-monthly","enterprise-firms","enterprise-cluster","group-enterprises"]);
 const slug=/^[a-z0-9][a-z0-9-]{0,110}$/;
-const plotKeys=["frame","option","hidden","fit","speed","entity","relation","metric","rotation","shading"];
-const registryKeys=["state","report","page","ownership"];
-const enterpriseKeys=["rings","fit","speed","names","detail","relation","metric","rotation","shading","fitEvidence","sigma","sigmaLimit","layout","mixGlyph","issuer","issuerQuery","reviewed"];
+export const PLOT_VIEW_KEYS=Object.freeze(["frame","option","hidden","fit","speed","entity","relation","metric","rotation","shading"]);
+export const REGISTRY_VIEW_KEYS=Object.freeze(["state","report","page","ownership"]);
+export const ENTERPRISE_VIEW_KEYS=Object.freeze(["rings","fit","speed","names","detail","relation","metric","rotation","shading","fitEvidence","sigma","sigmaLimit","layout","mixGlyph","issuer","issuerQuery","reviewed"]);
 const clean=(value)=>typeof value==="string"?value.slice(0,200):"";
 export function groupPath(group){
   return "group-"+group.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
@@ -39,16 +39,16 @@ export function routeState({pathname,search,hash},bounds){
     if(state.figure.startsWith("group-")){
       for(const [key,value] of query){
         const parts=/^p\.([a-z0-9][a-z0-9-]{0,110})\.([a-z]+)$/.exec(key);
-        if(parts&&plotKeys.includes(parts[2]))(state.plots[parts[1]]??={})[parts[2]]=clean(value);
+        if(parts&&PLOT_VIEW_KEYS.includes(parts[2]))(state.plots[parts[1]]??={})[parts[2]]=clean(value);
       }
     }else{
-      state.plots[state.figure]=Object.fromEntries(plotKeys.filter(key=>query.has(key)).map(key=>[key,clean(query.get(key))]));
+      state.plots[state.figure]=Object.fromEntries(PLOT_VIEW_KEYS.filter(key=>query.has(key)).map(key=>[key,clean(query.get(key))]));
     }
   }
   if(state.tab==="enterprises"){
     state.workspace=workspace;
     if(workspace!=="registries")state.cadence=query.get("cadence")==="month"?"month":DEFAULT_NETWORK_CADENCE;
-    for(const key of workspace==="registries"?registryKeys:enterpriseKeys)if(query.has(key))state[key]=clean(query.get(key));
+    for(const key of workspace==="registries"?REGISTRY_VIEW_KEYS:ENTERPRISE_VIEW_KEYS)if(query.has(key))state[key]=clean(query.get(key));
   }
   return state;
 }
@@ -62,20 +62,20 @@ export function viewPath(state){
     if(id.startsWith("group-")){
       for(const plot of Object.keys(state.plots??{}).sort()){
         if(!slug.test(plot))continue;
-        for(const key of plotKeys)set("p."+plot+"."+key,state.plots[plot]?.[key]);
+        for(const key of PLOT_VIEW_KEYS)set("p."+plot+"."+key,state.plots[plot]?.[key]);
       }
-    }else for(const key of plotKeys)set(key,state.plots?.[id]?.[key]);
+    }else for(const key of PLOT_VIEW_KEYS)set(key,state.plots?.[id]?.[key]);
     return "/studies/"+id+"/"+(q.size?"?"+q.toString():"");
   }
   if(state.tab==="enterprises"&&state.workspace==="registries"){
-    for(const key of registryKeys)set(key,state[key]);
+    for(const key of REGISTRY_VIEW_KEYS)set(key,state[key]);
     return "/enterprises/registries/"+(q.size?"?"+q.toString():"");
   }
   if(state.tab==="enterprises"){
     set("day",state.day);if(state.cadence==="month")set("cadence","month");
     set("entity",state.selected);set("q",state.query);
     if(state.scope==="connected")set("scope","connected");
-    for(const key of enterpriseKeys)set(key,state[key]);
+    for(const key of ENTERPRISE_VIEW_KEYS)set(key,state[key]);
     return "/enterprises/"+(state.workspace==="issuers"?"issuers":"network")+"/"+(q.size?"?"+q.toString():"");
   }
   return state.tab==="sources"?"/sources/":"/";
