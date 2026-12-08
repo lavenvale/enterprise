@@ -1,0 +1,23 @@
+{
+  "source": "https://data.ct.gov/d/d6nh-4hia",
+  "source_kind": "supplemental archive index",
+  "title": "Articles of Incorporation, Secretary of the State, 1837\u20131945",
+  "publisher_revision_rows_updated_at": 1783601016,
+  "ingested_at": "2026-12-08T02:46:22.127949+00:00",
+  "publisher_row_count": 65507,
+  "retained_rows": 65507,
+  "new_rows": 65507,
+  "rows_without_name": 0,
+  "duplicate_ids": 0,
+  "integrity": "ok",
+  "ordered_projected_rows_sha256": "dadde2a562671337ab17c8a05c3c33a8a99b84727a68bcf78aa317ca5db9f02f",
+  "fields": [
+    "source_id",
+    "name",
+    "source",
+    "box",
+    "volume",
+    "page"
+  ],
+  "limits": "Index entries, not original instruments or unique companies; no per-entry dates or verified identity join. Not counted as a new state or part of the modern entity master."
+}
