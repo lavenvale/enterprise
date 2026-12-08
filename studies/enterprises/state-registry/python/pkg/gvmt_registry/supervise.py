@@ -6,8 +6,7 @@ import json
 import os
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, ThreadPoolExecutor, wait
 from contextlib import closing, contextmanager
-from datetime import UTC, datetime, timedelta
-from email.utils import parsedate_to_datetime
+from datetime import UTC, datetime
 from hashlib import sha256
 from multiprocessing import get_context
 from pathlib import Path
@@ -19,21 +18,8 @@ from .api import get_adapter
 from .collection.concurrency import ThroughputController
 from .ingest import ingest_api, signature
 from .models import Access
+from .retry import retry_at as retry_at
 from .store import Store
-
-
-def retry_at(error, now, attempts):
-    delay = timedelta(minutes=min(360, 15 * 2 ** min(5, attempts - 1)))
-    header = (getattr(error, "headers", None) or {}).get("Retry-After")
-    if header:
-        try:
-            provider_time = now + timedelta(seconds=int(header)) if header.isdigit() else parsedate_to_datetime(header)
-            if provider_time.tzinfo is None:
-                provider_time = provider_time.replace(tzinfo=UTC)
-            return max(now + delay, provider_time)
-        except (ValueError, OverflowError, TypeError):
-            pass
-    return now + delay
 
 
 def write_json(path, value):
@@ -43,6 +29,20 @@ def write_json(path, value):
 
 
 def collect(root, adapter, source, pages, page_size, recheck):
+    host = urlsplit(source.url).hostname
+    try:
+        with publisher_lease(root, host):
+            until = read_host_hold(root, host)
+            if until and datetime.fromisoformat(until) > datetime.now(UTC):
+                return {"state": adapter.profile.code, "source": source.key, "status": "retry",
+                        "deferred": True, "retry_after": until, "reason": "publisher cooldown"}
+            return _collect(root, adapter, source, pages, page_size, recheck)
+    except PublisherBusy:
+        return {"state": adapter.profile.code, "source": source.key, "status": "retry",
+                "deferred": True, "reason": "publisher already in use"}
+
+
+def _collect(root, adapter, source, pages, page_size, recheck):
     code = adapter.profile.code
     # State and source key come from the verified, version-controlled API catalog, never from a URL.
     work = root / code / source.key
@@ -86,6 +86,7 @@ def collect(root, adapter, source, pages, page_size, recheck):
                 )
                 if temporary:
                     result["retry_after"] = retry_at(error, datetime.now(UTC), attempts).isoformat()
+                    save_host_hold(root, urlsplit(source.url).hostname, result["retry_after"])
         if result["status"] == "exhausted":
             result["normalized_rows"] = store.counts()["registry_record"]
             result["integrity_ok"] = store.execute("PRAGMA quick_check").fetchone()[0] == "ok"
@@ -106,8 +107,38 @@ DEFAULT_THREADS_PER_WORKER = 8
 MAX_WORKERS = 64
 
 
+class PublisherBusy(RuntimeError):
+    """Another command is using this publisher in the workspace."""
+
+
 def publisher_receipt(root, host):
     return root / "publisher-cooldowns" / (sha256(host.encode()).hexdigest() + ".json")
+
+
+def read_host_hold(root, host):
+    legacy = root / "publisher-cooldowns.json"
+    old = json.loads(legacy.read_text()).get(host) if legacy.exists() else None
+    receipt = publisher_receipt(root, host)
+    new = json.loads(receipt.read_text())["retry_after"] if receipt.exists() else None
+    return max((value for value in (old, new) if value), key=datetime.fromisoformat, default=None)
+
+
+def save_host_hold(root, host, until):
+    existing = read_host_hold(root, host)
+    if not existing or datetime.fromisoformat(until) > datetime.fromisoformat(existing):
+        write_json(publisher_receipt(root, host), {"retry_after": until})
+
+
+@contextmanager
+def publisher_lease(root, host):
+    pending = publisher_receipt(root, host).with_suffix(".lock")
+    pending.parent.mkdir(exist_ok=True, parents=True)
+    with pending.open("a") as lease:
+        try:
+            fcntl.flock(lease, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError as exc:
+            raise PublisherBusy("Publisher already in use") from exc
+        yield
 
 
 @contextmanager
@@ -130,14 +161,10 @@ def dispatch(root, jobs, workers, pages, page_size, recheck, adaptive):
     controller = ThroughputController(cap) if adaptive else None
     results = {}
     samples = []
-    legacy = root / "publisher-cooldowns.json"
-    cooldowns = json.loads(legacy.read_text()) if legacy.exists() else {}
+    cooldowns = {}
     for host in set(hosts.values()):
-        receipt = publisher_receipt(root, host)
-        if receipt.exists():
-            until = json.loads(receipt.read_text())["retry_after"]
-            if host not in cooldowns or datetime.fromisoformat(until) > datetime.fromisoformat(cooldowns[host]):
-                cooldowns[host] = until
+        if (until := read_host_hold(root, host)):
+            cooldowns[host] = until
     with ThreadPoolExecutor(max_workers=cap) as pool:
         running = {}
         sample_start = monotonic()
@@ -177,7 +204,6 @@ def dispatch(root, jobs, workers, pages, page_size, recheck, adaptive):
                     until = result["retry_after"]
                     if host not in cooldowns or datetime.fromisoformat(until) > datetime.fromisoformat(cooldowns[host]):
                         cooldowns[host] = until
-                        write_json(publisher_receipt(root, host), {"retry_after": until})
                     congested |= not result.get("deferred")
             if controller and (congested or observed_rows > 0):
                 elapsed = max(monotonic() - sample_start, 0.001)

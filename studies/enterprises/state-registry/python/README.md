@@ -270,7 +270,17 @@ a host gets at most one active job; each feed's keyset pages still follow one du
 cursor, without speculative parallel page requests. With more independent hosts than
 cores, each process adjusts request-thread admission using its accepted rows-per-second
 and congestion feedback. This is an empirical control loop, not a global optimum guarantee.
-Provider cooldowns are saved separately per host and survive process restarts. Existing
+Provider holds are shared per host across supervisor workers and the projected
+Socrata downloader when they use the same persistent directory (give the
+downloader the supervisor workspace as `--output`). A host lease prevents
+overlapping requests from those commands; other publishers can proceed.
+The collectors honor the longest valid `Retry-After` in seconds or as an HTTP
+date, with a conservative fallback of at least 15 minutes. The supervisor
+doubles its fallback on repeated failures, to a six-hour fallback ceiling
+that never limits a longer publisher instruction. A valid but unrepresentable
+delay requires manual review rather than allowing an early retry. The projected
+downloader saves the hold and exits instead of retrying in place. Resume from
+the same workspace after expiry. Existing
 source checkpoints, rate limits, pagination and the exclusive workspace lock are preserved.
 The private `latest-workers.json` receipt includes the chosen process count and each
 process's thread feedback; it is not a registry coverage receipt.
