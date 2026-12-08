@@ -1,0 +1,85 @@
+{
+  "publisher": "Pennsylvania Department of State",
+  "source_publication_revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+  "landing": "https://data.pa.gov/d/3urc-uaba",
+  "included_fields": [
+    "filing_number",
+    "business_name"
+  ],
+  "not_in_scope": [
+    "business type not present in this capture",
+    "inactive corporate history",
+    "filing documents",
+    "ownership evidence",
+    "addresses",
+    "officers",
+    "agents"
+  ],
+  "restoration": "Keep the immutable initial capture separate when later snapshots have a new publication revision.",
+  "catalog_scope": {
+    "schema_version": 1,
+    "state": "PA",
+    "source": "active",
+    "revision": "http-last-modified=2026-12-03T18:13:11Z;projection=filing-number-and-name-v1;prefix=111000",
+    "kind": "registration",
+    "rows": 111000,
+    "shards": 3,
+    "exhausted": false
+  },
+  "captures": [
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24limit=1000&%24offset=0",
+      "rows": 1000,
+      "page_offset": 0,
+      "next_offset": 1000,
+      "last_modified": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "sha256": "09fc8264f561e10c8a73939c659e2457b72b140daae1eef7b44ed008c5165c47",
+      "checked_at": "2026-12-08T14:05:00.034380+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24limit=10000&%24offset=1000",
+      "rows": 10000,
+      "page_offset": 1000,
+      "next_offset": 11000,
+      "last_modified": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "sha256": "4651577bf649fbe6bb9d26f1a6ae1488f4f5a3254ef45b27d737fd6e49c8ac0c",
+      "checked_at": "2026-12-08T14:05:35.459868+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24limit=25000&%24offset=11000",
+      "rows": 25000,
+      "page_offset": 11000,
+      "next_offset": 36000,
+      "last_modified": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "sha256": "4ff771199c4350e19f4b08cf3a500397c855f143de626ff26960eeffe8172e6f",
+      "checked_at": "2026-12-08T14:05:50.296844+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24limit=25000&%24offset=36000",
+      "rows": 25000,
+      "page_offset": 36000,
+      "next_offset": 61000,
+      "last_modified": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "sha256": "1a4f7c6d46efd50f9e78419ccd3dc52f59cdc37eb3adcda64cb9edef945a396e",
+      "checked_at": "2026-12-08T14:06:09.677334+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24limit=25000&%24offset=61000",
+      "rows": 25000,
+      "page_offset": 61000,
+      "next_offset": 86000,
+      "last_modified": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "sha256": "bdc1603decbca1bc5bf9b998328de7dd2791ca1ef475edef3e0d3ba3e47ac041",
+      "checked_at": "2026-12-08T14:06:16.286905+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24limit=25000&%24offset=86000",
+      "rows": 25000,
+      "page_offset": 86000,
+      "next_offset": 111000,
+      "last_modified": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "sha256": "835f907ee95fa67ecb0ed6454664a932a3fa446161c9181ea170f2fa9b80c8ab",
+      "checked_at": "2026-12-08T14:06:22.340520+00:00"
+    }
+  ]
+}
