@@ -27,7 +27,7 @@ function addLeader(label,cx,cy,box,marker){
   return line;
 }
 
-export function positionNetworkLabels(plot,hoveredId){
+export function positionNetworkLabels(plot){
   const trace=plot.data?.find(t=>t.meta?.kind==="network-labels");
   const layout=plot._fullLayout;
   if(!trace||!layout?.xaxis||!layout?.yaxis)return;
@@ -76,21 +76,10 @@ export function positionNetworkLabels(plot,hoveredId){
       text.setAttribute("dx",tx-left);
       text.setAttribute("dy",ty-top);
       text.dataset.labelPlaced="true";
-      const visibility=id===hoveredId&&plot.querySelector(".hoverlayer .hovertext")?"hidden":"visible";
-      const leader=extra>0?addLeader(text,cx,cy,box,marker):null;
-      if(leader)leader.style.visibility=visibility;
-      text.style.visibility=visibility;
+      if(extra>0)addLeader(text,cx,cy,box,marker);
+      text.style.visibility="visible";
       kept.push(box);
       break;
     }
   });
-}
-
-export function suppressHoveredLabel(plot,hoveredId){
-  for(const label of plot.querySelectorAll('[data-label-placed="true"]')){
-    const visibility=label.dataset.entityId===hoveredId?"hidden":"visible";
-    label.style.visibility=visibility;
-    const leader=label.previousElementSibling;
-    if(leader?.classList.contains("network-label-leader"))leader.style.visibility=visibility;
-  }
 }

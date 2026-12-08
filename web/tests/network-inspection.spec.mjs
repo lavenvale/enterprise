@@ -36,7 +36,7 @@ test("companies and connections open dated evidence without a page reload",async
   let {edge,node}=await positions(page);
   if(!touch){
     await page.mouse.move(...node.pos);
-    await expect(plot.locator(".hoverlayer")).toContainText("visible relationship");
+    await expect(page.getByRole("group",{name:"Graph preview"})).toContainText("visible relationship");
   }
   await tap(...node.pos);
   const panel=page.getByRole("region",{name:"Enterprise evidence"});
@@ -47,7 +47,7 @@ test("companies and connections open dated evidence without a page reload",async
   ({edge}=await positions(page));
   if(!touch){
     await page.mouse.move(...edge);
-    await expect(page.getByRole("tooltip")).toContainText("→");
+    await expect(page.getByRole("group",{name:"Graph preview"})).toContainText("→");
   }
   await tap(...edge);
   const evidence=page.getByRole("region",{name:"Relationship evidence"});
