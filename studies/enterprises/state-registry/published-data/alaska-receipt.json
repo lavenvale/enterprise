@@ -1,0 +1,78 @@
+{
+  "state": "AK",
+  "source": "corporations-download",
+  "publisher": "https://www.commerce.alaska.gov/cbp/main/DbDownload/CorporationsDownload",
+  "observed_date": "2026-12-07",
+  "revision": "372ac6eadef85197e80e918e03c6bcdcafdb7de226787e56b693dc43e9909a6f",
+  "kind": "registration",
+  "records": 103982,
+  "shards": 11,
+  "status_counts": {
+    "Good Standing": 97313,
+    "Non-Compliant": 3382,
+    "Active Name": 3287
+  },
+  "coverage": "Source download exhausted; not a complete statewide historical registry",
+  "files": [
+    {
+      "path": "catalog.sqlite",
+      "bytes": 24576,
+      "sha256": "a3f5cb804f59ffa82dfa83ca07161bae551212cea6a47110bdd91d92d787fafe"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000000-41dceff9c35df56c9b8a1d4dbf172dc1702b6088c89682670507b9b3a801d4f4.sqlite",
+      "bytes": 1634304,
+      "sha256": "41dceff9c35df56c9b8a1d4dbf172dc1702b6088c89682670507b9b3a801d4f4"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000001-1b6432e368f262a6c7f6ad54b7ff2929694b85ca2b6a30c68de627298b127f20.sqlite",
+      "bytes": 1630208,
+      "sha256": "1b6432e368f262a6c7f6ad54b7ff2929694b85ca2b6a30c68de627298b127f20"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000002-9c02bc3c9b2839631a0ba75a15a5f4ddede793921be40fe2b6947eb67bd91793.sqlite",
+      "bytes": 1630208,
+      "sha256": "9c02bc3c9b2839631a0ba75a15a5f4ddede793921be40fe2b6947eb67bd91793"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000003-35f5a817b85f0c2b4f9f89d1e493d78de0bbf27e3f5ad61717de36a3fcc62e45.sqlite",
+      "bytes": 1622016,
+      "sha256": "35f5a817b85f0c2b4f9f89d1e493d78de0bbf27e3f5ad61717de36a3fcc62e45"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000004-cbb023af0616bf88d64b1cc9e2cb74fb7cae66b1efecd4fe74194101889df05b.sqlite",
+      "bytes": 1626112,
+      "sha256": "cbb023af0616bf88d64b1cc9e2cb74fb7cae66b1efecd4fe74194101889df05b"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000005-2a3e636c67529d14b1670a5c2f566a2ff6b5b688da1e20cd36cc7bfcefbc89dc.sqlite",
+      "bytes": 1622016,
+      "sha256": "2a3e636c67529d14b1670a5c2f566a2ff6b5b688da1e20cd36cc7bfcefbc89dc"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000006-297b04320efe2ae3e41b7bcbe89960e4683fd2cd9bde5d93b0074c1bfd332813.sqlite",
+      "bytes": 1622016,
+      "sha256": "297b04320efe2ae3e41b7bcbe89960e4683fd2cd9bde5d93b0074c1bfd332813"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000007-3568be797c1c98036a356da655710d9a335ae9769d3c647544b7fef0d7e5e863.sqlite",
+      "bytes": 1626112,
+      "sha256": "3568be797c1c98036a356da655710d9a335ae9769d3c647544b7fef0d7e5e863"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000008-6623f949d5929e83a835d9c1d93079089b08e937b62bb5e8c6abf562259908ae.sqlite",
+      "bytes": 1601536,
+      "sha256": "6623f949d5929e83a835d9c1d93079089b08e937b62bb5e8c6abf562259908ae"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000009-38fe460155ccaeadf495b02db2af60a194ecd4a14d38b0b0bbd815100d7792ba.sqlite",
+      "bytes": 1601536,
+      "sha256": "38fe460155ccaeadf495b02db2af60a194ecd4a14d38b0b0bbd815100d7792ba"
+    },
+    {
+      "path": "shards/AK/corporations-download/d306f3f206e16afa255f054481c85c558586dbb5d7cc58c75a4cbaaf12fcb4c6/000010-ae7f4eb1972087623c7418df287cb113ea596515ccb2ed2284214685a08ee7b7.sqlite",
+      "bytes": 643072,
+      "sha256": "ae7f4eb1972087623c7418df287cb113ea596515ccb2ed2284214685a08ee7b7"
+    }
+  ]
+}
