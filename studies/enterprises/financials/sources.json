@@ -1,6 +1,6 @@
 {
   "cutoff": "2026-12-07",
-  "observations": 176,
+  "observations": 216,
   "inputs": [
     {
       "company_id": "alphabet",
@@ -22,6 +22,13 @@
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json",
       "sha256": "43eaec6a9fa044700a81b6c2283acf92d0e29e710c1c33150429ef5e68e70336",
       "observations": 19
+    },
+    {
+      "company_id": "diamondback-energy",
+      "cik": 1539838,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001539838.json",
+      "sha256": "c879b269a1a2e3efc3e97bc4b34537ac9fa5bb7656839cd6f32989d3a3e16ab2",
+      "observations": 13
     },
     {
       "company_id": "disney",
@@ -66,6 +73,13 @@
       "observations": 19
     },
     {
+      "company_id": "marathon-petroleum",
+      "cik": 1510295,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001510295.json",
+      "sha256": "b70c0bdd5687638ae19151d8d52cf18ffac7f4c9af124e7e48e0ba1ae6779027",
+      "observations": 14
+    },
+    {
       "company_id": "meta",
       "cik": 1326801,
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
@@ -78,6 +92,13 @@
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
       "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
       "observations": 19
+    },
+    {
+      "company_id": "phillips-66",
+      "cik": 1534701,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001534701.json",
+      "sha256": "02eb06ab4e8ee39f1e46400ead103eeee7f158ca19a0ae956e749430498c97a8",
+      "observations": 13
     }
   ]
 }

@@ -1,6 +1,6 @@
 import {antitrustAt} from "./antitrust.mjs";
 import React,{useEffect,useMemo,useRef,useState} from "react";
-import {financial,valuation} from "./model.mjs";
+import {financial,formatDay,valuation} from "./model.mjs";
 import {RING_METRICS,ringMaximum,ringRadius} from "./rings.mjs";
 
 import PlotIcon from "./PlotIcon.jsx";
@@ -28,9 +28,17 @@ export default function Network({data,view,day,selected,onSelect,showNames,ringS
   const setConcentrationVisible=checked=>onViewOptions?.({shading:checked?"":"off"});
   const setRotation=value=>onViewOptions?.({rotation:value?String(value):""},true);
   const setConcentrationMetric=metric=>onViewOptions?.({metric});
-  const snapshot=concentrationAt(data.concentration?.[concentrationMetric],day), concentration=snapshot?.fit;
-  const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation):[],
-    [concentrationVisible,concentration,rotation]);
+  const reconstructed=viewOptions.fitEvidence==="reconstructed";
+  const contours=viewOptions.sigma==="show";
+  const cadence=viewOptions.cadence==="year"?"year":"month";
+  const archiveFit=data.concentration;
+  const calendar=archiveFit?.[reconstructed?"estimatedCalendar":"calendar"]?.[cadence]?.[concentrationMetric];
+  const eventFit=concentrationAt(archiveFit?.metrics?.[concentrationMetric],day);
+  const periodFit=concentrationAt(calendar,day);
+  const snapshot=reconstructed?periodFit:periodFit?.day===day?periodFit:eventFit;
+  const concentration=snapshot?.fit;
+  const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation,contours):[],
+    [concentrationVisible,concentration,rotation,contours]);
   select.current=onSelect;
   const reportScale=useRef(onPlotScale),hovered=useRef(null);
   reportScale.current=onPlotScale;
@@ -131,16 +139,31 @@ export default function Network({data,view,day,selected,onSelect,showNames,ringS
     <div className="plot-tools"><PlotIcon name="fit" label="Fit graph" onClick={fit}/><span>Drag to pan · Scroll or pinch to zoom</span></div>
     <p className="antitrust-key"><span aria-hidden="true">◆</span> Documented antitrust ruling or court-ordered remedy</p>
     <details className="concentration-controls">
-      <summary>{CONCENTRATION_METRICS[concentrationMetric]} concentration{snapshot?` · ${snapshot.count} of ${snapshot.total} companies`:""}</summary>
+      <summary>Gaussian fit · {CONCENTRATION_METRICS[concentrationMetric]} concentration{snapshot?` · ${snapshot.count} of ${snapshot.total} named companies`:""}</summary>
       <label>Fit metric <select value={concentrationMetric} onChange={e=>setConcentrationMetric(e.target.value)}>
         {Object.entries(CONCENTRATION_METRICS).map(([key,name])=><option key={key} value={key}>{name}</option>)}
       </select></label>
+      <label>Fit evidence <select value={reconstructed?"reconstructed":"observed"}
+        onChange={e=>onViewOptions?.({fitEvidence:e.target.value==="reconstructed"?"reconstructed":""})}>
+        <option value="observed">Documented as of this date</option>
+        <option value="reconstructed">Include interpolated estimates</option>
+      </select></label>
+      {reconstructed&&<p className="hint">Reconstructed at {cadence==="year"?"year":"month"} ends. Estimates use later evidence only between comparable dates for the same company. Nothing is extrapolated.</p>}
+      {snapshot&&reconstructed&&<p className="hint"><time dateTime={snapshot.day}>{formatDay(snapshot.day)}</time>{snapshot.partial?" (partial period)":""} · {snapshot.observedCount} documented, {snapshot.estimatedCount} estimated</p>}
+      {concentration&&<p className="hint" aria-label="Fitted standard deviations">
+        Major σ {concentration.major.toFixed(2)} · Minor σ {concentration.minor.toFixed(2)} · Fitted angle {(concentration.angle*180/Math.PI).toFixed(1)}° (graph units)
+      </p>}
       <p className="hint">{concentration
         ? "Fits the full graph for the selected date. Shading describes the layout, not geography or economy-wide concentration."
         : concentrationMetric==="marketCap"?"Not enough verified market-cap observations at this date. No other metric is substituted."
+        :concentrationMetric==="pe"?"Not enough eligible P/E observations at this date. No other metric is substituted."
+        :snapshot?.reason==="degenerate_geometry"?"The eligible companies do not span two dimensions at this date."
         :"Not enough comparable records at this date to fit an ellipse."}
-        {concentrationMetric==="profit"&&" Positive profits only; losses are not weights."}</p>
+        {concentrationMetric==="profit"&&" Positive profits only; losses are not weights."}
+        {concentrationMetric==="pe"&&" Positive trailing multiples only; this is not a measure of wealth."}</p>
       <label><input type="checkbox" checked={concentrationVisible} onChange={e=>setConcentrationVisible(e.target.checked)}/> Show shading</label>
+      {" · "}
+      <label><input type="checkbox" checked={contours} onChange={e=>onViewOptions?.({sigma:e.target.checked?"show":""})}/> Show 1σ, 2σ, 3σ contours</label>
       {" · "}
       <label>Display rotation <input type="range" min="-90" max="90" step="1" value={rotation}
         disabled={!concentration||!concentrationVisible} onChange={e=>setRotation(Number(e.target.value))}/> {rotation}°</label>

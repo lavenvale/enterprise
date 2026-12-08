@@ -152,7 +152,7 @@ export default function App(){
     let active=true;
     Promise.all([loadAtlasJSON("data/archive.json"),loadAtlasJSON("data/enterprise-population.json"),
       loadAtlasJSON("data/concentration.json").catch(()=>null)]).then(([archive,population,concentration])=>{
-      if(concentration?.revision===archive.revision&&concentration.schema===1)archive.concentration=concentration.metrics;
+      if(concentration?.revision===archive.revision&&[1,2].includes(concentration.schema))archive.concentration=concentration;
       if(archive.schema!==1||!Array.isArray(archive.nodes)||!Array.isArray(archive.edges)||!population.first_observations_per_day){
         throw new Error("Unexpected data schema");
       }
