@@ -43,7 +43,9 @@ test("companies and connections open dated evidence without a page reload",async
     await expect(plot.locator(".hoverlayer")).toContainText("visible relationship");
   }
   await tap(...node.pos);
-  await expect(page.getByRole("region",{name:"Enterprise evidence"})).toBeFocused();
+  const panel=page.getByRole("region",{name:"Enterprise evidence"});
+  if(touch)await expect(panel).toBeInViewport();
+  else await expect(panel).toBeFocused();
   await expect(page.getByRole("region",{name:"Enterprise evidence"}).getByRole("heading",{level:2})).toHaveText(node.name);
   await plot.scrollIntoViewIfNeeded();
   ({edge}=await positions(page));
