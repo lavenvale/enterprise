@@ -7,7 +7,9 @@ import {inspectAt,relationKey} from "./network-inspection.mjs";
 import PlotIcon from "./PlotIcon.jsx";
 import {followNetwork} from "./playback-camera.mjs";
 import {attachPlotPinch} from "./plot-pinch.mjs";
-import {distinctNodeNames,positionNetworkLabels,suppressHoveredLabel} from "./network-labels.mjs";
+import {distinctNodeNames,positionNetworkLabels} from "./network-labels.mjs";
+
+import {viewPath} from "./routes.mjs";
 
 import {CONCENTRATION_METRICS,concentrationAt,gaussianShapes} from "./concentration.mjs";
 
@@ -20,12 +22,48 @@ function chartColors(el){
     edge:token("--chart-relationships"),selected:token("--chart-selected"),antitrust:token("--chart-antitrust"),
     ring:Object.fromEntries(RING_METRICS.map(metric=>[metric.id,token("--chart-"+metric.id)]))};
 }
+const PREVIEW_GRACE_MS=900;
 const esc=(s)=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[c]);
 export default function Network({data,view,day,selected,onInspect,onRelation,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions}){
   const host=useRef(null),ready=useRef(null),[error,setError]=useState(null);
-  const [edgePreview,setEdgePreview]=useState(null),pointer=useRef(null),release=useRef(null);
-  const locations=useMemo(()=>new Map(view.nodes.map(node=>[node.id,node.name])),[view.nodes]);
-  const visibleEdge=edgePreview&&view.edges.includes(edgePreview.edge)?edgePreview.edge:null;
+  const [preview,setPreview]=useState(null),pointer=useRef(null),release=useRef(null);
+  const previewHost=useRef(null),hideTimer=useRef(null);
+  const nodes=useMemo(()=>new Map(view.nodes.map(node=>[node.id,node])),[view.nodes]);
+  const names=useMemo(()=>distinctNodeNames(view.nodes),[view.nodes]);
+  const relations=useMemo(()=>{
+    const counts=new Map();
+    for(const {source,target} of view.edges){
+      counts.set(source,(counts.get(source)??0)+1);
+      if(source!==target)counts.set(target,(counts.get(target)??0)+1);
+    }
+    return counts;
+  },[view.edges]);
+  const previewNode=preview?.node?nodes.get(preview.node):null;
+  const previewEdge=preview?.edge&&view.edges.includes(preview.edge)?preview.edge:null;
+  const previewHref=previewNode||previewEdge?viewPath({...viewOptions,tab:"enterprises",day,
+    selected:previewEdge?.source??previewNode?.id,relation:previewEdge?relationKey(previewEdge):"",
+    detail:previewEdge?"connections":"timeline"}):null;
+  function keepPreview(){
+    clearTimeout(hideTimer.current);
+    hideTimer.current=null;
+  }
+  function closePreview(){
+    keepPreview();
+    setPreview(null);
+  }
+  function delayPreviewClose(){
+    if(hideTimer.current!==null||previewHost.current?.contains(document.activeElement))return;
+    hideTimer.current=setTimeout(()=>{
+      hideTimer.current=null;
+      if(!previewHost.current?.contains(document.activeElement)&&!previewHost.current?.matches(":hover"))setPreview(null);
+    },PREVIEW_GRACE_MS);
+  }
+  useEffect(()=>{
+    const escape=event=>{if(event.key==="Escape"){closePreview();}};
+    window.addEventListener("keydown",escape);
+    return()=>{keepPreview();window.removeEventListener("keydown",escape);};
+  },[]);
+  useEffect(()=>{closePreview();},[view,day,selected,relation]);
   function hit(event,touch=false){
     const plot=host.current, axes=plot?._fullLayout;
     if(!axes?.xaxis?.l2p||!axes?.yaxis?.l2p||event.target.closest?.(".modebar"))return null;
@@ -37,22 +75,28 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
     return result?{...result,x,y,width:box.width,height:box.height}:null;
   }
   function move(event){
-    if(event.buttons||event.pointerType==="touch"){setEdgePreview(null);return;}
+    if(event.target.closest?.(".network-tooltip")||previewHost.current?.contains(document.activeElement)){
+      keepPreview();
+      return;
+    }
+    if(event.buttons||event.pointerType==="touch"){closePreview();return;}
     const target=hit(event);
-    setEdgePreview(target?.edge?target:null);
+    if(!target?.node&&!target?.edge){delayPreviewClose();return;}
+    keepPreview();
+    setPreview(current=>current?.node===target.node&&current?.edge===target.edge?current:target);
   }
   function down(event){
-    if(!event.isPrimary||event.button!==0||event.target.closest?.(".modebar")){pointer.current=null;return;}
+    if(!event.isPrimary||event.button!==0||event.target.closest?.(".modebar,.network-tooltip")){pointer.current=null;return;}
     pointer.current={id:event.pointerId,x:event.clientX,y:event.clientY};
-    setEdgePreview(null);
+    closePreview();
   }
   function up(event){
     const start=pointer.current;
     pointer.current=null;
     if(!start||start.id!==event.pointerId||Math.hypot(start.x-event.clientX,start.y-event.clientY)>6)return;
     const target=hit(event,event.pointerType==="touch");
-    if(target?.edge)onRelation(target.edge);
-    else if(target?.node)onInspect(target.node);
+    if(target?.edge)onRelation?.(target.edge);
+    else if(target?.node)onInspect?.(target.node);
   }
   release.current=up;
   useEffect(()=>{
@@ -76,7 +120,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
   const snapshot=concentrationAt(data.concentration?.[concentrationMetric],day), concentration=snapshot?.fit;
   const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation):[],
     [concentrationVisible,concentration,rotation]);
-  const reportScale=useRef(onPlotScale),hovered=useRef(null);
+  const reportScale=useRef(onPlotScale);
   reportScale.current=onPlotScale;
   useEffect(()=>{
     const el=host.current;
@@ -86,17 +130,9 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
     loadPlotly().then(P=>{if(!alive)return;el.addEventListener("gvmt-cleanup",()=>P.purge(el),{once:true});
       return P.newPlot(el,[],{},{responsive:true,displaylogo:false}).then(()=>{if(alive){
         ready.current=P;
-        el.on("plotly_hover",event=>{
-          hovered.current=event.points?.find(point=>point.customdata)?.customdata??null;
-          suppressHoveredLabel(el,hovered.current);
-        });
-        el.on("plotly_unhover",()=>{
-          hovered.current=null;
-          suppressHoveredLabel(el,null);
-        });
         el.on("plotly_afterplot",()=>requestAnimationFrame(()=>{
           if(!alive)return;
-          positionNetworkLabels(el,hovered.current);
+          positionNetworkLabels(el);
           const axis=el._fullLayout?.xaxis;
           const pixelsPerUnit=axis?Math.abs(axis._length/(axis.range[1]-axis.range[0])):0;
           if(Number.isFinite(pixelsPerUnit)&&pixelsPerUnit>0)reportScale.current?.(pixelsPerUnit);
@@ -142,20 +178,9 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
             line:{color:color.ring[metric.id],width:1,dash:metric.id==="profit"&&+value<0?"dash":"solid"},layer:"below"});
         }
       }
-      const names=distinctNodeNames(view.nodes);
       const affected=new Set(view.nodes.filter(node=>antitrustAt(node,day).length).map(node=>node.id));
-      const relationCounts=new Map();
-      for(const {source,target} of view.edges){
-        relationCounts.set(source,(relationCounts.get(source)??0)+1);
-        if(source!==target)relationCounts.set(target,(relationCounts.get(target)??0)+1);
-      }
       traces.push({type:"scatter",mode:"markers",x:view.nodes.map(v=>v.x),y:view.nodes.map(v=>v.y),
-        text:view.nodes.map(v=>esc(names.get(v.id))),customdata:view.nodes.map(v=>v.id),
-        hovertemplate:view.nodes.map(v=>{
-          const count=relationCounts.get(v.id)??0;
-          return "%{text}"+(v.state?"<br>"+esc(v.state):"")+("<br>"+count+" visible relationship"+(count===1?"":"s"))
-            +(affected.has(v.id)?"<br>Documented antitrust outcome":"")+"<br>Click for evidence<extra></extra>";
-        }),
+        text:view.nodes.map(v=>esc(names.get(v.id))),customdata:view.nodes.map(v=>v.id),hoverinfo:"skip",
         marker:{
           size:view.nodes.map(v=>v.id===selected?11:affected.has(v.id)?8:6),
           symbol:view.nodes.map(v=>affected.has(v.id)?"diamond":"circle"),
@@ -179,7 +204,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
         paper_bgcolor:color.paper,plot_bgcolor:color.paper,margin:{l:4,r:4,t:28,b:0},
         xaxis:{visible:false,range:xr,...camera.xaxis},yaxis:{visible:false,range:yr,scaleanchor:"x",scaleratio:1,...camera.yaxis},shapes:[...concentrationLayer,...shape],
         annotations:view.nodes.length?[]:[{xref:"paper",yref:"paper",x:.5,y:.5,text:"No matching named records at this date",showarrow:false,font:{color:color.muted,size:16}}]},
-        {responsive:true,scrollZoom:true,displaylogo:false,modeBarButtonsToRemove:["select2d","lasso2d","zoomIn2d","zoomOut2d","toImage","autoScale2d"]}).then(()=>requestAnimationFrame(()=>{if(alive)positionNetworkLabels(el,hovered.current);}));
+        {responsive:true,scrollZoom:true,displaylogo:false,modeBarButtonsToRemove:["select2d","lasso2d","zoomIn2d","zoomOut2d","toImage","autoScale2d"]}).then(()=>requestAnimationFrame(()=>{if(alive)positionNetworkLabels(el);}));
     }).catch(e=>alive&&setError(e.message));
     return()=>{alive=false;};
   },[data,view,day,selected,showNames,ringScale,follow,concentrationLayer,relation]);
@@ -206,14 +231,27 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
     </details>
     {error&&<p role="status">The plot could not load. Use the enterprise directory to read the same records.</p>}
     <div className="network-hit-area" onPointerMoveCapture={move} onPointerDownCapture={down}
-      onPointerLeave={()=>setEdgePreview(null)} onPointerCancel={()=>{pointer.current=null;setEdgePreview(null);}}>
+      onPointerLeave={delayPreviewClose} onPointerCancel={()=>{pointer.current=null;closePreview();}}>
       <div ref={host} className="plot" data-testid="network-plot" aria-label="Interactive enterprise relationship graph. The directory and Connections list provide keyboard access to evidence."/>
-      {visibleEdge&&<div className="network-tooltip" role="tooltip"
-        style={{left:edgePreview.x,top:edgePreview.y,
-          transform:`translate(${edgePreview.x>edgePreview.width/2?"calc(-100% - 10px)":"10px"}, ${edgePreview.y>edgePreview.height/2?"calc(-100% - 10px)":"10px"})`}}>
-        <strong>{locations.get(visibleEdge.source)} → {locations.get(visibleEdge.target)}</strong>
-        <span>{visibleEdge.kind.replaceAll("-"," ")} · {formatDay(visibleEdge.date)}</span>
-        <small>Click for evidence</small>
+      {previewHref&&<div ref={previewHost} className="network-tooltip" role="group" aria-label="Graph preview"
+        onPointerEnter={keepPreview} onPointerLeave={delayPreviewClose}
+        onFocus={keepPreview} onBlur={()=>queueMicrotask(delayPreviewClose)}
+        style={{left:preview.x,top:preview.y,
+          transform:`translate(${preview.x>preview.width/2?"calc(-100% - 10px)":"10px"}, ${preview.y>preview.height/2?"calc(-100% - 10px)":"10px"})`}}>
+        {previewEdge?<><strong>{nodes.get(previewEdge.source)?.name} → {nodes.get(previewEdge.target)?.name}</strong>
+          <span>{previewEdge.kind.replaceAll("-"," ")} · {formatDay(previewEdge.date)}</span></>:
+          <><strong>{names.get(previewNode.id)}</strong>
+            {previewNode.state&&<span>{previewNode.state}</span>}
+            <span>{relations.get(previewNode.id)??0} visible relationship{relations.get(previewNode.id)===1?"":"s"}</span>
+            {antitrustAt(previewNode,day).length>0&&<span>Documented antitrust outcome</span>}</>}
+        <a href={previewHref} onClick={event=>{
+          if(event.button!==0||event.metaKey||event.ctrlKey||event.altKey||event.shiftKey)return;
+          const openEvidence=previewEdge?onRelation:onInspect;
+          if(!openEvidence)return;
+          event.preventDefault();
+          closePreview();
+          openEvidence(previewEdge??previewNode.id);
+        }}>Read more</a>
       </div>}
     </div>
   </div>;

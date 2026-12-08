@@ -118,7 +118,7 @@ button.plot-icon > svg {
 }
 
 .network-hit-area{position:relative;display:flex;flex:1;min-width:0}
-.network-tooltip{position:absolute;z-index:4;pointer-events:none;display:grid;gap:.15rem;max-width:min(16rem,43%);overflow-wrap:anywhere;background:var(--chart-paper);color:var(--ink);border:1px solid var(--line);border-radius:.45rem;padding:.45rem .55rem;font-size:.82rem;box-shadow:0 2px 12px #26193426}
-.network-tooltip small{color:var(--muted)}
+.network-tooltip{position:absolute;z-index:4;display:grid;gap:.15rem;max-width:min(16rem,43%);overflow-wrap:anywhere;background:var(--chart-paper);color:var(--ink);border:1px solid var(--line);border-radius:.45rem;padding:.45rem .55rem;font-size:.82rem;box-shadow:0 2px 12px #26193426}
+.network-tooltip a{justify-self:start;color:var(--lv-purple-800);font-weight:600;text-decoration:underline}
 .selected-relation{border:1px solid var(--line);border-radius:.5rem;padding:.7rem;margin-block:.9rem}
 .selected-relation p{margin:.35rem 0}
