@@ -1,6 +1,7 @@
 import {stateFromHash} from "./model.mjs";
 
 export const DEFAULT_FIGURE = "enterprises-annual";
+export const DEFAULT_NETWORK_CADENCE = "year";
 const figureIds=new Set([DEFAULT_FIGURE,"enterprises-monthly","enterprise-firms","enterprise-cluster","group-enterprises"]);
 const slug=/^[a-z0-9][a-z0-9-]{0,110}$/;
 const plotKeys=["frame","option","hidden","fit","speed","entity","relation","metric","rotation","shading"];
@@ -46,6 +47,7 @@ export function routeState({pathname,search,hash},bounds){
   }
   if(state.tab==="enterprises"){
     state.workspace=workspace;
+    if(workspace!=="registries")state.cadence=query.get("cadence")==="month"?"month":DEFAULT_NETWORK_CADENCE;
     for(const key of workspace==="registries"?registryKeys:enterpriseKeys)if(query.has(key))state[key]=clean(query.get(key));
   }
   return state;
@@ -70,7 +72,7 @@ export function viewPath(state){
     return "/enterprises/registries/"+(q.size?"?"+q.toString():"");
   }
   if(state.tab==="enterprises"){
-    set("day",state.day);if(state.cadence==="year")set("cadence","year");
+    set("day",state.day);if(state.cadence==="month")set("cadence","month");
     set("entity",state.selected);set("q",state.query);
     if(state.scope==="connected")set("scope","connected");
     for(const key of enterpriseKeys)set(key,state[key]);
