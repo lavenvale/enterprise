@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "source": "https://data.texas.gov/dataset/Active-Franchise-Taxpayers/9cir-efmm",
+  "as_of_checkpoint": "2026-12-08T02:50:17.261354+00:00",
+  "publisher_revision": "1796474191",
+  "mapping_sha256": "d46faa0dced9209bf28275c4eef5208ade270cf28ba51746521c19f03e8b0b4b",
+  "source_rows": 600000,
+  "accepted_rows": 549430,
+  "rejected_rows": 50570,
+  "status": "partial",
+  "scope": "Supplemental active franchise tax observations with SOS or COA file numbers; not the Secretary of State registry or entity legal status."
+}

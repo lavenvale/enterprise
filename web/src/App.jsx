@@ -282,7 +282,7 @@ export default function App(){
         <section className="figure-panel" aria-labelledby="figure-heading">
           <div className="figure-heading"><div><p className="eyebrow">History graph</p><h2 id="figure-heading">Recorded relationships</h2></div>
             <label><input type="checkbox" checked={showNames} onChange={e=>set({names:e.target.checked?"":"off"})}/> Names</label></div>
-          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={view} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
+          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={view} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} onClear={()=>set({selected:"",relation:"",detail:""})} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
             <Populations population={population} day={state.day} coverage={archive.coverage}/></div>
           <RingGuide scale={archive.scale} pixelsPerUnit={ringPixelsPerUnit} mode={ringScale} setMode={rings=>set({rings})}/>
           <p className="hint figure-note">Named nodes and source populations answer different questions.</p>

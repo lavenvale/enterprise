@@ -1,0 +1,105 @@
+name: Collect a state registry sample
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Registered public API source (STATE:SOURCE, e.g. NY:active)
+        required: true
+        type: string
+      pages:
+        description: Maximum pages to collect (1–10, at most 10,000 rows per page)
+        required: true
+        default: 10
+        type: number
+
+permissions:
+  contents: read
+
+concurrency:
+  group: enterprise-registry-collection
+  cancel-in-progress: false
+
+env:
+  REGISTRY_PROJECT: studies/enterprises/state-registry/python
+
+jobs:
+  collect:
+    if: github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Validate dispatch input
+        env:
+          SOURCE: ${{ inputs.source }}
+          PAGES: ${{ inputs.pages }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE" =~ ^[A-Z]{2}:[a-z0-9][a-z0-9-]{0,63}$ ]]
+          [[ "$PAGES" =~ ^([1-9]|10)$ ]]
+      - name: Check out the exact revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --no-checkout --depth=1 "https://github.com/${GITHUB_REPOSITORY}.git" .
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install the locked registry package
+        run: |
+          python -m pip install 'poetry==2.3.4'
+          poetry --project "$REGISTRY_PROJECT" check --lock
+          poetry --project "$REGISTRY_PROJECT" sync --only main
+      - name: Collect from one allowlisted public HTTPS endpoint
+        env:
+          SOURCE: ${{ inputs.source }}
+          PAGES: ${{ inputs.pages }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Supervisor validates the source against the checked-in catalog before any API fetch.
+          capture="$RUNNER_TEMP/enterprise-registry-capture"
+          poetry --project "$REGISTRY_PROJECT" run python -m gvmt_registry.supervise \
+            "$capture" "$SOURCE" --pages "$PAGES" --page-size 10000 >/dev/null
+      - name: Write a public-safe collection receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          capture = temp / "enterprise-registry-capture"
+          report = temp / "enterprise-registry-receipt"
+          report.mkdir()
+          results = json.loads((capture / "latest-pass.json").read_text())
+          keys = ("state", "source", "citation", "coverage", "status", "checked_at",
+                  "attempts", "new_rows", "retry_after", "integrity_ok")
+          checkpoint_keys = ("accepted", "rejected", "source_rows", "done", "revision", "mapping")
+          receipts = []
+          for result in results:
+              receipt = {key: result[key] for key in keys if key in result}
+              checkpoint = result.get("checkpoint") or {}
+              receipt["checkpoint"] = {key: checkpoint[key] for key in checkpoint_keys if key in checkpoint}
+              receipts.append(receipt)
+          (report / "receipt.json").write_text(json.dumps({
+              "revision": os.environ["GITHUB_SHA"],
+              "scope": "ephemeral first-batch sample; not a durable import",
+              "receipts": receipts,
+          }, indent=2) + "\n")
+          if len(results) != 1 or results[0]["status"] not in {"progress", "exhausted"}:
+              raise SystemExit("Collector did not complete a successful pass. See the sanitized receipt.")
+          PY
+      - name: Upload only the sanitized receipt
+        if: success() || failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: enterprise-registry-receipt
+          path: ${{ runner.temp }}/enterprise-registry-receipt/receipt.json
+          if-no-files-found: ignore
+          retention-days: 7

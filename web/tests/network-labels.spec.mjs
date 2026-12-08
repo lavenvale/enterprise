@@ -39,17 +39,46 @@ test("all visible labels stay next to their unique company marker",async({page})
   expect((await metrics()).count).toBeGreaterThan(4);
 });
 
-test("hovering Whole Foods swaps the persistent name for one tooltip",async({page,isMobile})=>{
+test("hover keeps names and positions stable and allows entering the evidence preview",async({page,isMobile})=>{
   test.skip(isMobile,"Mouse hover on desktop; touch layout covered separately");
   await page.goto("/#tab=enterprises&entity=whole-foods-market");
   const plot=page.getByTestId("network-plot");
-  await expect(plot.locator(label)).toHaveCount(1);
   await expect(plot.locator(label)).toHaveAttribute("data-label-placed","true");
   await plot.scrollIntoViewIfNeeded();
-  const {x,y}=await marker(plot,entity);
-  await page.mouse.move(x,y);
-  await expect(plot.locator(".hoverlayer .hovertext").getByText("Whole Foods Market")).toBeVisible();
-  await expect(plot.locator(label)).toHaveCSS("visibility","hidden");
-  await page.mouse.move(5,5);
-  await expect(plot.locator(label)).toHaveCSS("visibility","visible");
+  const snapshot=()=>plot.evaluate(el=>[...el.querySelectorAll('[data-label-placed="true"]')].map(node=>({
+    id:node.dataset.entityId,dx:node.getAttribute("dx"),dy:node.getAttribute("dy"),
+    visible:getComputedStyle(node).visibility,
+  })));
+  const before=await snapshot();
+  const other=before.find(({id})=>id!==entity);
+  const preview=page.getByRole("group",{name:"Graph preview"});
+  for(const id of [other.id,entity]){
+    await page.mouse.move(1,1);
+    // A prior interactive preview may cover the next marker until its grace period ends.
+    await expect(preview).toHaveCount(0);
+    const point=await marker(plot,id);
+    await page.mouse.move(point.x,point.y);
+    await expect(preview).toBeVisible();
+    await expect.poll(snapshot).toEqual(before);
+  }
+  await expect(preview).toContainText("Whole Foods Market");
+  const link=preview.getByRole("link",{name:"Read more"});
+  await expect(link).toHaveCSS("text-decoration-line","underline");
+  expect(await link.evaluate(el=>getComputedStyle(el).color)).not.toBe(await preview.locator("strong").evaluate(el=>getComputedStyle(el).color));
+  const anchor=await marker(plot,entity);
+  const box=await preview.boundingBox();
+  await page.mouse.move(anchor.x+Math.sign(box.x+box.width/2-anchor.x)*5,
+    anchor.y+Math.sign(box.y+box.height/2-anchor.y)*5);
+  await page.waitForTimeout(350);
+  await link.hover();
+  await expect(link).toBeVisible();
+  await page.waitForTimeout(950);
+  await expect(link).toBeVisible();
+  await link.focus();
+  await page.mouse.move(1,1);
+  await page.waitForTimeout(950);
+  await expect(link).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("region",{name:"Enterprise evidence"})).toBeFocused();
+  await expect(preview).toHaveCount(0);
 });

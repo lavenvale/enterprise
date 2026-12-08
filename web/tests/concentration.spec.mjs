@@ -61,3 +61,14 @@ test("the enterprise graph draws, rotates, and switches its precomputed backdrop
   await controls.getByLabel("Show shading").uncheck();
   await expect.poll(async()=> (await layers(plot)).length).toBe(0);
 });
+
+test("documented market-cap fit appears only after the historical disclosure and expires",async({page})=>{
+  const plot=page.getByTestId("network-plot");
+  const controls=page.locator(".concentration-controls");
+  for(const [day,degrees] of [["2007-12-04",0],["2007-12-05",16],["2007-12-31",16],["2008-01-01",0]]){
+    await page.goto(`/#tab=enterprises&day=${day}&metric=marketCap`);
+    await expect(controls.locator("summary")).toContainText("Market cap concentration");
+    await expect.poll(()=>plot.evaluate(el=>Boolean(el._fullLayout?.xaxis))).toBe(true);
+    await expect.poll(async()=> (await layers(plot)).length).toBe(degrees);
+  }
+});

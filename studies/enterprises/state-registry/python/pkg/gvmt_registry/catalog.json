@@ -1113,6 +1113,23 @@
           "access": "order",
           "citation": "https://www.sos.state.tx.us/corp/forms/boc/SOSDirect-helpme-2017.pdf",
           "coverage": "SOSDirect paid bulk. Franchise taxpayer data is not the corporate registry."
+        },
+        {
+          "key": "franchise-active-sos",
+          "title": "Texas Comptroller active franchise taxpayers with a corporate file number",
+          "access": "api",
+          "citation": "https://data.texas.gov/dataset/Active-Franchise-Taxpayers/9cir-efmm",
+          "url": "https://data.texas.gov/resource/9cir-efmm.json",
+          "coverage": "Supplemental active franchise tax observations with SOS or COA file numbers; not the Secretary of State registry or entity legal status.",
+          "fields": {
+            "registry_identifier": "secretary_of_state_sos_or_coa_file_number",
+            "legal_name": "taxpayer_name",
+            "entity_type": "taxpayer_organizational_type",
+            "source_record_identifier": ":id"
+          },
+          "order": ":id",
+          "namespace": "comptroller-franchise",
+          "kind": "registration"
         }
       ]
     },

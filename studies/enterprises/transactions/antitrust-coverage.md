@@ -12,6 +12,8 @@ The enterprise animation spans 1776 to the present. The federal Sherman Act date
 | Source lane | Review status / next pass |
 | --- | --- |
 | [DOJ Antitrust Case Filings](https://www.justice.gov/atr/antitrust-case-filings-alpha) | Selected judgments linked; enumerate pages and record dispositions. Distinguish final and proposed judgments, criminal matters, and amicus filings. |
+| [DOJ Judgment Termination Initiative](https://www.justice.gov/atr/JudgmentTermination) | Selected legacy judgments by federal district; links separate original judgments, termination motions and entered termination orders. This is not a census of antitrust cases. Next cursor: Northern District of Illinois, docket 1490, then 2943 and remaining listed dockets. |
+| [FTC competition enforcement downloads](https://www.ftc.gov/policy-notices/open-government/data-sets) | Public merger and nonmerger CSVs and dictionaries cover FY1996–2026 and link to individual matters. Use as a discovery index; reconcile with court records before marking any node. [FTC decision volumes](https://www.ftc.gov/legal-library/browse/cases-proceedings/commission-decision-volumes) begin in 1915 and also include non-competition matters. |
 | [FTC Cases and Proceedings](https://www.ftc.gov/legal-library/browse/cases-proceedings) | Enumerate antitrust matters; distinguish court outcomes from final administrative orders; never imply a liability ruling from either a settlement or an allegation. |
 | [U.S. Reports](https://www.govinfo.gov/app/collection/USREPORTS) and [DOJ historical records, RG 60.6](https://www.archives.gov/research/guide-fed-records/groups/060.html) | Selected historical decisions sourced. Enumerate reporter and archival holdings for pre-web coverage, including name variants. |
 | [U.S. Courts Opinions](https://www.govinfo.gov/app/collection/USCOURTS) and [RECAP archive](https://www.courtlistener.com/recap/) | Selected private litigation sourced; district and appellate coverage varies. Verify docket entries and deduplicate across levels. |
@@ -36,3 +38,39 @@ The enterprise animation spans 1776 to the present. The federal Sherman Act date
 | Google ad tech, 2026 | [DOJ remedies announcement](https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google) | Retrieve the entered EDVA order and confirm entry date and appellate posture before marking this separate case. |
 
 The plotted records live in [antitrust-outcomes.csv](antitrust-outcomes.csv). Public docket holdings and the graph identity backlog are incomplete; these are working leads, not coverage endpoints.
+
+
+## Verified remedy history: Swift (N.D. Ill., Equity No. 26291)
+
+| Date | Event | Primary evidence |
+| --- | --- | --- |
+| 1902-05-10 | Case opened. Not a plot outcome. | [DOJ legacy docket](https://www.justice.gov/atr/legacy-antitrust-judgment-swift-and-company-et-al) |
+| 1903-05-26 | District court entered final judgment. | [DOJ legacy docket, Final Judgment](https://www.justice.gov/atr/legacy-antitrust-judgment-swift-and-company-et-al) |
+| 1905-01-30 | Supreme Court decision, 196 U.S. 375. | [U.S. Reports](https://www.govinfo.gov/app/details/USREPORTS-196/USREPORTS-196-375) |
+| 1905-04-10 | District court modified the judgment. This is distinct from the Supreme Court decision date. | [DOJ legacy docket, Modification](https://www.justice.gov/atr/legacy-antitrust-judgment-swift-and-company-et-al) |
+| 2019-06-12 | General Order 19-0021 terminated the final judgment. Page 1 identifies this docket; page 15 contains the termination order. | [Named docket](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=1), [entered order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) |
+
+The 2019 entry is a remedy termination, not a new enforcement win and not an erasure of the original historical outcome. This case remains in the evidence queue: the original defendants have not yet cleared legal-identity matching. Do not attribute the outcome to a present-day Swift brand or owner.
+
+### Swift legal-entity match
+
+- The [1902 petition, p. 1](https://appliedantitrust.com/02_early_foundations/4_early_pf_cases/06_swift1905/swift_ccndill_petition5_10_1902printed.pdf#page=1) identifies the defendant Swift and Company as an Illinois corporation. A [federal Railroad Retirement Board memorandum, p. 1](https://www.govinfo.gov/content/pkg/GOVPUB-RR-5cf8b3b7c221de59098c07d71d00832b/pdf/GOVPUB-RR-5cf8b3b7c221de59098c07d71d00832b.pdf#page=1) dates the Illinois meatpacker's incorporation to April 1, 1885. Use the name, jurisdiction and date together when reviewing the historical graph node.
+- The [Swift & Company Form S-4, Prospectus Summary and The Transaction](https://www.sec.gov/Archives/edgar/data/1199125/000095013403014217/d08717sv4.htm) identifies a different legal entity: a Delaware corporation formed in May 2002 to acquire ConAgra meat businesses. Brand continuity is not evidence that it was a defendant in Equity No. 26291.
+- The [entered 1903 decree](https://www.justice.gov/atr/page/file/1148746/dl?inline=) was entered after default and made the injunction permanent. Do not classify it as a trial verdict. Keep the marker pending until a canonical graph ID for the historical entity is verified; review each co-defendant independently.
+
+## Northern District of Illinois legacy dockets: first source tranche
+
+Reviewed the first nine docket links in the [DOJ district index](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district), comprising Swift above plus eight distinct docket records below. Each row links to the original entered decree; the consolidated order identifies the cases on [page 1](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=1) and [page 2](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=2) and separately terminates those judgments on [pages 15–16](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) on June 12, 2019. The order is not a second enforcement outcome.
+
+| Docket | Historic caption | Original entry | Disposition and scope |
+| --- | --- | --- | --- |
+| 28604 | American Seating Company, et al. (church pews) | [1907-08-05](https://www.justice.gov/atr/page/file/1147516/dl?inline=#page=1) | Permanent injunction after default; do not label it a trial verdict. |
+| 28605 | American Seating Company, et al. (school desks) | [1907-08-05](https://www.justice.gov/atr/page/file/1147521/dl?inline=#page=1) | Separate permanent injunction after default. Same named lead defendant and date are not duplicate docket evidence. |
+| 30042 | Chicago Butter and Egg Board, et al. | [1914-10-12](https://www.justice.gov/atr/page/file/1147211/dl?inline=#page=2) | Permanent injunction after review of a special examiner's report and exceptions. |
+| 30888 | Central-West Publishing Company, et al. | [1912-08-03](https://www.justice.gov/atr/page/file/1150251/dl?inline=#page=1) | Entered consent decree. The [1940 modification](https://www.justice.gov/atr/page/file/1150236/dl?inline=#page=2) narrows the surviving obligations to American Press Association (New York) and Western Newspaper Union (Delaware); do not backfill these identities to every original party. |
+| 30887 | Associated Billposters and Distributors of the United States and Canada, et al. | [1916-07-06](https://www.justice.gov/atr/page/file/1148751/dl?inline=#page=2) | Permanent injunction; the decree dismissed some defendants and stayed its operation to September 1, 1916. Entry and operative dates are distinct. |
+| 31051 | Elgin Board of Trade, et al. | [1914-04-27](https://www.justice.gov/atr/page/file/1148781/dl?inline=#page=2) | Entered injunction with defendants' consent on file. A [June 11 modification](https://www.justice.gov/atr/page/file/1148776/dl?inline=#page=1) struck a defendant's name. |
+| 14 | International Brotherhood of Electrical Workers, Local Unions Nos. 9 and 134, et al. | [1914-02-27](https://www.justice.gov/atr/page/file/1148756/dl?inline=#page=2) | Final decree entered by consent and made injunctive relief permanent. Local unions are not presumed to be corporate graph nodes. |
+| 5460 | Western Cantaloupe Exchange, et al. | [1918-11-09](https://www.justice.gov/atr/page/file/1148766/dl?inline=#page=1) | Entered consent decree enjoining trade restraints; the decree states that no testimony was taken. |
+
+**Receipt:** 8 additional original judgments inspected; 8 confirmed in the consolidated termination order; 0 proposed, open or duplicate dockets in this tranche; 0 matching graph identities admitted and 0 plot markers added. This does not classify every party within each case: a caption is not proof that each defendant was subject to the operative decree. Review the original remedy text and independently link exact legal entities before admitting any marker. Next unreviewed original in district index order: American Linseed Oil Company, Equity No. 1490. This tranche is not complete district coverage.
