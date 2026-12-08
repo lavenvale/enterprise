@@ -1,0 +1,59 @@
+import {test,expect} from "@playwright/test";
+
+async function positions(page){
+  return page.getByTestId("network-plot").evaluate(el=>{
+    const ax=el._fullLayout.xaxis,ay=el._fullLayout.yaxis,box=el.getBoundingClientRect();
+    const xy=(x,y)=>[box.left+ax._offset+ax.l2p(x),box.top+ay._offset+ay.l2p(y)];
+    const t=el.data.find(trace=>trace.customdata?.length);
+    const nodes=t.x.map((x,i)=>({pos:xy(x,t.y[i]),name:t.text[i],id:t.customdata[i]}));
+    const lines=el.data.find(trace=>trace.mode==="lines");
+    const points=[];
+    for(let i=0;i<lines.x.length;i+=3){
+      const a=xy(lines.x[i],lines.y[i]),b=xy(lines.x[i+1],lines.y[i+1]);
+      if(Math.hypot(a[0]-b[0],a[1]-b[1])<40)continue;
+      const [x,y]=a.map((value,j)=>.35*value+.65*b[j]);
+      if(nodes.every(n=>Math.hypot(x-n.pos[0],y-n.pos[1])>23))points.push([x,y]);
+    }
+    const within=([x,y])=>x>box.left+8&&x<box.right-8&&y>box.top+45&&y<box.bottom-8;
+    return {edge:points.find(within),node:nodes.find(n=>within(n.pos)&&
+      nodes.every(other=>other.id===n.id||Math.hypot(n.pos[0]-other.pos[0],n.pos[1]-other.pos[1])>15))};
+  });
+}
+test("companies and connections open dated evidence without a page reload",async({page},info)=>{
+  await page.route("**/data/archive.json",async route=>{
+    const response=await route.fetch(),archive=await response.json();
+    const edge=archive.edges.find(edge=>edge.source!==edge.target&&edge.source_url);
+    const nodes=archive.nodes.filter(node=>[edge.source,edge.target].includes(node.id))
+      .map((node,i)=>({...node,x:i?6:-6,y:0}));
+    await route.fulfill({json:{...archive,nodes,edges:[edge]}});
+  });
+  await page.goto("/");
+  const plot=page.getByTestId("network-plot");
+  await plot.scrollIntoViewIfNeeded();
+  await expect.poll(()=>plot.evaluate(el=>el.data?.some(t=>t.customdata?.length))).toBe(true);
+  const touch=info.project.name==="mobile";
+  const tap=(x,y)=>touch?page.touchscreen.tap(x,y):page.mouse.click(x,y);
+  let {edge,node}=await positions(page);
+  if(!touch){
+    await page.mouse.move(...node.pos);
+    await expect(plot.locator(".hoverlayer")).toContainText("visible relationship");
+  }
+  await tap(...node.pos);
+  const panel=page.getByRole("region",{name:"Enterprise evidence"});
+  if(touch)await expect(panel).toBeInViewport();
+  else await expect(panel).toBeFocused();
+  await expect(page.getByRole("region",{name:"Enterprise evidence"}).getByRole("heading",{level:2})).toHaveText(node.name);
+  await plot.scrollIntoViewIfNeeded();
+  ({edge}=await positions(page));
+  if(!touch){
+    await page.mouse.move(...edge);
+    await expect(page.getByRole("tooltip")).toContainText("→");
+  }
+  await tap(...edge);
+  const evidence=page.getByRole("region",{name:"Relationship evidence"});
+  await expect(evidence).toContainText("→");
+  await expect(evidence.getByRole("link",{name:"Original relationship source"})).toHaveAttribute("href",/^https:\/\//);
+  await expect(page).toHaveURL(/relation=/);
+  await page.reload();
+  await expect(evidence).toBeVisible();
+});

@@ -1,8 +1,9 @@
 import {antitrustAt} from "./antitrust.mjs";
 import React,{useEffect,useMemo,useRef,useState} from "react";
-import {financial,valuation} from "./model.mjs";
+import {financial,formatDay,valuation} from "./model.mjs";
 import {RING_METRICS,ringMaximum,ringRadius} from "./rings.mjs";
 
+import {inspectAt,relationKey} from "./network-inspection.mjs";
 import PlotIcon from "./PlotIcon.jsx";
 import {followNetwork} from "./playback-camera.mjs";
 import {attachPlotPinch} from "./plot-pinch.mjs";
@@ -20,8 +21,52 @@ function chartColors(el){
     ring:Object.fromEntries(RING_METRICS.map(metric=>[metric.id,token("--chart-"+metric.id)]))};
 }
 const esc=(s)=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[c]);
-export default function Network({data,view,day,selected,onSelect,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions}){
-  const host=useRef(null),select=useRef(onSelect),ready=useRef(null),[error,setError]=useState(null);
+export default function Network({data,view,day,selected,onInspect,onRelation,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions}){
+  const host=useRef(null),ready=useRef(null),[error,setError]=useState(null);
+  const [edgePreview,setEdgePreview]=useState(null),pointer=useRef(null),release=useRef(null);
+  const locations=useMemo(()=>new Map(view.nodes.map(node=>[node.id,node.name])),[view.nodes]);
+  const visibleEdge=edgePreview&&view.edges.includes(edgePreview.edge)?edgePreview.edge:null;
+  function hit(event,touch=false){
+    const plot=host.current, axes=plot?._fullLayout;
+    if(!axes?.xaxis?.l2p||!axes?.yaxis?.l2p||event.target.closest?.(".modebar"))return null;
+    const box=plot.getBoundingClientRect(),x=event.clientX-box.left,y=event.clientY-box.top;
+    const ax=axes.xaxis,ay=axes.yaxis;
+    if(x<ax._offset||x>ax._offset+ax._length||y<ay._offset||y>ay._offset+ay._length)return null;
+    const result=inspectAt(view,node=>({x:ax._offset+ax.l2p(node.x),y:ay._offset+ay.l2p(node.y)}),x,y,
+      touch?{edgeRadius:14,nodeRadius:16}:undefined);
+    return result?{...result,x,y,width:box.width,height:box.height}:null;
+  }
+  function move(event){
+    if(event.buttons||event.pointerType==="touch"){setEdgePreview(null);return;}
+    const target=hit(event);
+    setEdgePreview(target?.edge?target:null);
+  }
+  function down(event){
+    if(!event.isPrimary||event.button!==0||event.target.closest?.(".modebar")){pointer.current=null;return;}
+    pointer.current={id:event.pointerId,x:event.clientX,y:event.clientY};
+    setEdgePreview(null);
+  }
+  function up(event){
+    const start=pointer.current;
+    pointer.current=null;
+    if(!start||start.id!==event.pointerId||Math.hypot(start.x-event.clientX,start.y-event.clientY)>6)return;
+    const target=hit(event,event.pointerType==="touch");
+    if(target?.edge)onRelation(target.edge);
+    else if(target?.node)onInspect(target.node);
+  }
+  release.current=up;
+  useEffect(()=>{
+    // Plotly's drag cover lives outside the graph, so a native capture listener
+    // receives the release even when the plot retargets a mouse interaction.
+    const onRelease=event=>release.current?.(event);
+    const onCancel=()=>{pointer.current=null;};
+    window.addEventListener("pointerup",onRelease,true);
+    window.addEventListener("pointercancel",onCancel,true);
+    return()=>{
+      window.removeEventListener("pointerup",onRelease,true);
+      window.removeEventListener("pointercancel",onCancel,true);
+    };
+  },[]);
   const concentrationVisible=viewOptions.shading!=="off";
   const rotation=Math.max(-90,Math.min(90,Number(viewOptions.rotation)||0));
   const concentrationMetric=Object.hasOwn(CONCENTRATION_METRICS,viewOptions.metric)?viewOptions.metric:"revenue";
@@ -31,19 +76,16 @@ export default function Network({data,view,day,selected,onSelect,showNames,ringS
   const snapshot=concentrationAt(data.concentration?.[concentrationMetric],day), concentration=snapshot?.fit;
   const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation):[],
     [concentrationVisible,concentration,rotation]);
-  select.current=onSelect;
   const reportScale=useRef(onPlotScale),hovered=useRef(null);
   reportScale.current=onPlotScale;
   useEffect(()=>{
     const el=host.current;
     if(!el)return;
-    const click=e=>{const id=e.points?.find(point=>point.customdata)?.customdata;if(id)select.current(id);};
     let alive=true;
     const detach=attachPlotPinch(el,()=>ready.current);
     loadPlotly().then(P=>{if(!alive)return;el.addEventListener("gvmt-cleanup",()=>P.purge(el),{once:true});
       return P.newPlot(el,[],{},{responsive:true,displaylogo:false}).then(()=>{if(alive){
         ready.current=P;
-        el.on("plotly_click",click);
         el.on("plotly_hover",event=>{
           hovered.current=event.points?.find(point=>point.customdata)?.customdata??null;
           suppressHoveredLabel(el,hovered.current);
@@ -81,6 +123,12 @@ export default function Network({data,view,day,selected,onSelect,showNames,ringS
       traces.push({type:"scatter",mode:"lines",x,y,hoverinfo:"skip",line:{color:color.edge,width:1}});
       traces.push({type:"scatter",mode:"markers",x:arrX,y:arrY,hoverinfo:"skip",
         marker:{symbol:"triangle-up",size:5,angle:arrAngle,color:color.edge}});
+      const selectedEdge=relation&&view.edges.find(edge=>relationKey(edge)===relation);
+      if(selectedEdge){
+        const a=focus.get(selectedEdge.source),b=focus.get(selectedEdge.target);
+        traces.push({type:"scatter",mode:"lines",x:[a.x,b.x],y:[a.y,b.y],hoverinfo:"skip",
+          line:{color:color.selected,width:3}});
+      }
       const shape=[],extents=new Map();
       for(const n of view.nodes){
         const f=financial(n,day),p=valuation(n,day);
@@ -96,9 +144,18 @@ export default function Network({data,view,day,selected,onSelect,showNames,ringS
       }
       const names=distinctNodeNames(view.nodes);
       const affected=new Set(view.nodes.filter(node=>antitrustAt(node,day).length).map(node=>node.id));
+      const relationCounts=new Map();
+      for(const {source,target} of view.edges){
+        relationCounts.set(source,(relationCounts.get(source)??0)+1);
+        if(source!==target)relationCounts.set(target,(relationCounts.get(target)??0)+1);
+      }
       traces.push({type:"scatter",mode:"markers",x:view.nodes.map(v=>v.x),y:view.nodes.map(v=>v.y),
         text:view.nodes.map(v=>esc(names.get(v.id))),customdata:view.nodes.map(v=>v.id),
-        hovertemplate:view.nodes.map(v=>affected.has(v.id)?"%{text}<br>Documented antitrust outcome<extra></extra>":"%{text}<extra></extra>"),
+        hovertemplate:view.nodes.map(v=>{
+          const count=relationCounts.get(v.id)??0;
+          return "%{text}"+(v.state?"<br>"+esc(v.state):"")+("<br>"+count+" visible relationship"+(count===1?"":"s"))
+            +(affected.has(v.id)?"<br>Documented antitrust outcome":"")+"<br>Click for evidence<extra></extra>";
+        }),
         marker:{
           size:view.nodes.map(v=>v.id===selected?11:affected.has(v.id)?8:6),
           symbol:view.nodes.map(v=>affected.has(v.id)?"diamond":"circle"),
@@ -125,10 +182,10 @@ export default function Network({data,view,day,selected,onSelect,showNames,ringS
         {responsive:true,scrollZoom:true,displaylogo:false,modeBarButtonsToRemove:["select2d","lasso2d","zoomIn2d","zoomOut2d","toImage","autoScale2d"]}).then(()=>requestAnimationFrame(()=>{if(alive)positionNetworkLabels(el,hovered.current);}));
     }).catch(e=>alive&&setError(e.message));
     return()=>{alive=false;};
-  },[data,view,day,selected,showNames,ringScale,follow,concentrationLayer]);
+  },[data,view,day,selected,showNames,ringScale,follow,concentrationLayer,relation]);
   function fit(){loadPlotly().then(P=>host.current&&P.relayout(host.current,{"xaxis.autorange":true,"yaxis.autorange":true})).catch(e=>setError(e.message));}
   return <div className="plot-shell">
-    <div className="plot-tools"><PlotIcon name="fit" label="Fit graph" onClick={fit}/><span>Drag to pan · Scroll or pinch to zoom</span></div>
+    <div className="plot-tools"><PlotIcon name="fit" label="Fit graph" onClick={fit}/><span>Hover for a preview · Click or tap for evidence · Drag to pan</span></div>
     <p className="antitrust-key"><span aria-hidden="true">◆</span> Documented antitrust ruling or court-ordered remedy</p>
     <details className="concentration-controls">
       <summary>{CONCENTRATION_METRICS[concentrationMetric]} concentration{snapshot?` · ${snapshot.count} of ${snapshot.total} companies`:""}</summary>
@@ -148,6 +205,16 @@ export default function Network({data,view,day,selected,onSelect,showNames,ringS
       {rotation!==0&&<p className="hint">Rotated for display. Reset to see the fitted orientation.</p>}
     </details>
     {error&&<p role="status">The plot could not load. Use the enterprise directory to read the same records.</p>}
-    <div ref={host} className="plot" data-testid="network-plot" aria-label="Interactive enterprise relationship graph. The directory provides equivalent selection."/>
+    <div className="network-hit-area" onPointerMoveCapture={move} onPointerDownCapture={down}
+      onPointerLeave={()=>setEdgePreview(null)} onPointerCancel={()=>{pointer.current=null;setEdgePreview(null);}}>
+      <div ref={host} className="plot" data-testid="network-plot" aria-label="Interactive enterprise relationship graph. The directory and Connections list provide keyboard access to evidence."/>
+      {visibleEdge&&<div className="network-tooltip" role="tooltip"
+        style={{left:edgePreview.x,top:edgePreview.y,
+          transform:`translate(${edgePreview.x>edgePreview.width/2?"calc(-100% - 10px)":"10px"}, ${edgePreview.y>edgePreview.height/2?"calc(-100% - 10px)":"10px"})`}}>
+        <strong>{locations.get(visibleEdge.source)} → {locations.get(visibleEdge.target)}</strong>
+        <span>{visibleEdge.kind.replaceAll("-"," ")} · {formatDay(visibleEdge.date)}</span>
+        <small>Click for evidence</small>
+      </div>}
+    </div>
   </div>;
 }

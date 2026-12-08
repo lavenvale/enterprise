@@ -201,7 +201,7 @@ a total-row cap. For example:
 
 ```sh
 python -m gvmt_registry.supervise /path/to/durable/captures \
-  CO:filings CT:filings --workers 2 --pages 10
+  CO:filings CT:filings --pages 10
 ```
 
 Re-run the same command to continue from the committed page. Overlapping passes
@@ -235,3 +235,22 @@ circumvented. Receipts and raw archives must remain separate.
 The completeness audit and graph admission do different jobs. Use `gvmt-enterprise-graph PROPOSALS.ndjson --known REVIEWED.json [--existing EVENTS.json]` on private reviewed inputs before adding a node or edge. Seven new questions run for each proposal: identity, kind, direction, effective date, continuity, primary evidence, and conflict/frontier disposition. A new legal entity is not the same as an alias, brand or division. The typed role pairs distinguish acquisitions and ownership from statutory absorption, spin-offs and trust breakups. Historical nodes remain; accepted proposals never rewrite the published graph automatically. Holding company and subsidiary links are not inferred from a filing role. Unrecognized predecessor/successor IDs appear in the private research frontier. A date when an event was announced does not qualify as its legal effective date.
 
 A proposal batch contains explicit `action`, reviewed parties, legal or economic kind, endpoint roles, effective date basis and evidence locators. Date, source, and role checks are not title or legal advice. Run results remain private unless reduced to reviewed, source-backed assertions.
+
+
+### Worker admission
+
+By default there is one process slot per available CPU, honoring CPU affinity and the
+Linux cgroup v2 CPU quota when present. Idle process slots are not started. A lower
+process ceiling can be set with `--workers N`; `--workers 0` restores automatic sizing.
+Each process runs its own PID-controlled request-thread pool, with a configurable safety
+ceiling (`--threads-per-worker`, default 8). The process count itself is not PID-controlled.
+
+Every verified publisher host is assigned to exactly one process. Across all processes,
+a host gets at most one active job; each feed's keyset pages still follow one durable
+cursor, without speculative parallel page requests. With more independent hosts than
+cores, each process adjusts request-thread admission using its accepted rows-per-second
+and congestion feedback. This is an empirical control loop, not a global optimum guarantee.
+Provider cooldowns are saved separately per host and survive process restarts. Existing
+source checkpoints, rate limits, pagination and the exclusive workspace lock are preserved.
+The private `latest-workers.json` receipt includes the chosen process count and each
+process's thread feedback; it is not a registry coverage receipt.
