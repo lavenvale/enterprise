@@ -1,0 +1,19 @@
+{
+  "source": "https://dos.fl.gov/sunbiz/other-services/data-downloads/quarterly-data/",
+  "source_projection_sha256": "e02585336b92aa0d2585a6564526a28fe173dc1cba384f0d5cc7f0f1bc43728b",
+  "event_source_rows": 15083085,
+  "source_metrics": {
+    "rows": 196375,
+    "source_exact": 196369,
+    "reference_exact": 0,
+    "both_exact": 0,
+    "distinct_documents_with_both": 0,
+    "self_refs_with_both": 0,
+    "having_either_reported_date_with_both": 0
+  },
+  "exact_distinct_id_pairs_by_event_code": {},
+  "scope": "Exact document-number reference matches against the Florida quarterly master. Neither relationship type, direction, effective date nor legal transaction is independently adjudicated; do not admit as graph edges.",
+  "status": "verified-exact-identifier-audit-no-relationship-admissions",
+  "audited_on": "2026-12-08",
+  "master_contract": "Exact whole-field match against all ten, suffix-partitioned quarterly master shards. No casting to integers, prefix substitution, or leading-zero trimming."
+}
