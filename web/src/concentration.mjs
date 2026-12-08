@@ -105,3 +105,25 @@ export function gaussianShapes(fit,offsetDegrees=0,contours=true,sigmaLimit=DEFA
   }
   return shapes;
 }
+
+// Resolve the same precomputed fit for both the settings and the plot renderer.
+export function concentrationView({data,day,viewOptions={},sectorMode=false,bearingVersion}) {
+  const concentrationVisible=viewOptions.shading!=="off";
+  const rotation=Math.max(-90,Math.min(90,Number(viewOptions.rotation)||0));
+  const concentrationMetric=Object.hasOwn(CONCENTRATION_METRICS,viewOptions.metric)?viewOptions.metric:"revenue";
+  const reconstructed=viewOptions.fitEvidence==="reconstructed";
+  const contours=viewOptions.sigma!=="off";
+  const sigmaLimit=displaySigmaLimit(viewOptions.sigmaLimit);
+  const cadence=viewOptions.cadence==="year"?"year":"month";
+  const sectorFit=data.concentration?.sectorLayout;
+  const archiveFit=sectorMode
+    ? (bearingVersion&&sectorFit?.bearingVersion===bearingVersion?sectorFit:null)
+    : data.concentration;
+  const calendar=archiveFit?.[reconstructed?"estimatedCalendar":"calendar"]?.[cadence]?.[concentrationMetric];
+  const eventFit=concentrationAt(archiveFit?.metrics?.[concentrationMetric],day);
+  const periodFit=concentrationAt(calendar,day);
+  const snapshot=reconstructed?periodFit:periodFit?.day===day?periodFit:eventFit;
+  const concentration=snapshot?.fit;
+  return {concentrationVisible,rotation,concentrationMetric,reconstructed,contours,
+    sigmaLimit,cadence,snapshot,concentration};
+}

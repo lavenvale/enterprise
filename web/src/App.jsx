@@ -1,3 +1,5 @@
+import ConcentrationControls from "./ConcentrationControls.jsx";
+import {concentrationView} from "./concentration.mjs";
 import TrayDivider from "./TrayDivider.jsx";
 import "./explorer-trays.css";
 import {relationKey} from "./network-inspection.mjs";
@@ -200,6 +202,8 @@ export default function App(){
   },[archive,playing,state.day,frameDelay]);
   const view=useMemo(()=>archive&&net?observed(archive,state.day,state):null,[archive,net,state.day,state.query,state.scope,state.selected]);
   const sectorView=useMemo(()=>sectorMode&&view?sectorFrame(view,bearings,state.day):null,[sectorMode,view,bearings,state.day]);
+  const fitSettings=archive&&net?concentrationView({data:archive,day:state.day,viewOptions:state,
+    sectorMode,bearingVersion:bearings?.version}):null;
   const candidate=archive&&net&&archive.nodes.find(n=>n.id===state.selected);
   const entity=candidate&&(candidate.history.some(e=>e.date<=state.day)
     ||archive.edges.some(e=>e.date<=state.day&&(e.source===candidate.id||e.target===candidate.id))
@@ -301,6 +305,7 @@ export default function App(){
         <section className="figure-panel" aria-labelledby="figure-heading">
           <div className="figure-heading"><div><p className="eyebrow">History graph</p><h2 id="figure-heading">Recorded relationships</h2></div>
             <div className="graph-options" role="group" aria-label="Plot configuration">
+              <ConcentrationControls fit={fitSettings} sectorMode={sectorMode} onViewOptions={set}>
               <label><input type="checkbox" checked={showNames} onChange={e=>set({names:e.target.checked?"":"off"})}/> Names</label>
               <label className="ring-scale-select">Radius scale
                 <select value={ringScale} onChange={e=>set({rings:e.target.value})}>
@@ -314,6 +319,7 @@ export default function App(){
               </label>
               {sectorMode&&<label><input type="checkbox" checked={state.mixGlyph==="on"}
                 onChange={e=>set({mixGlyph:e.target.checked?"on":""})}/> Revenue mix</label>}
+              </ConcentrationControls>
             </div></div>
           {sectorMode&&<section className="sector-layout-summary" aria-label="Sector placement coverage">
             {bearings===undefined?<p role="status">Loading sector evidence…</p>:bearings===null?<p>Sector evidence could not load. The Relationships layout is still available.</p>:<>
@@ -323,7 +329,7 @@ export default function App(){
                 {state.mixGlyph==="on"&&" Spokes show disclosed revenue share, not market share."}</p>
             </>}
           </section>}
-          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={sectorView??view} sectorMode={sectorMode} bearingSectors={bearings?.sectors} bearingVersion={bearings?.version} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} onClear={()=>set({selected:"",relation:"",detail:""})} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
+          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={sectorView??view} sectorMode={sectorMode} bearingSectors={bearings?.sectors} bearingVersion={bearings?.version} externalFit={fitSettings} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} onClear={()=>set({selected:"",relation:"",detail:""})} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
             <Populations population={population} day={state.day} coverage={archive.coverage}/></div>
           <RingGuide scale={archive.scale} pixelsPerUnit={ringPixelsPerUnit} mode={ringScale}/>
           <p className="hint figure-note">Named nodes and source populations answer different questions.</p>
