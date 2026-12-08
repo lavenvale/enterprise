@@ -1,0 +1,182 @@
+{
+  "state": "MS",
+  "checked_on": "2026-12-08",
+  "scope": "supplemental historical charter documents",
+  "sources": [
+    {
+      "series": "0069",
+      "title": "Records of Organization of Corporations",
+      "date_range": "1906–1987",
+      "digital_catalog": "https://da.mdah.ms.gov/series/sos/s0069",
+      "finding_aid": "https://finding.mdah.ms.gov/government-records/series-69",
+      "digital_catalog_items": 13,
+      "finding_aid_listed_books": 14,
+      "note": "Book 11 (1966–1974) appears in the finding aid but not the digital listing."
+    },
+    {
+      "series": "1099",
+      "title": "Charters of Incorporation",
+      "digital_date_range": "1857–1991",
+      "finding_aid_date_range": "1857–2017",
+      "digital_catalog": "https://da.mdah.ms.gov/series/sos/s1099",
+      "finding_aid": "https://finding.mdah.ms.gov/government-records/109-4",
+      "digital_catalog_items": 197,
+      "note": "Catalog items are files, not organizations. The series can overlap."
+    }
+  ],
+  "complete_volume_captures": [
+    {
+      "id": "s1099/P_Book_184",
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf",
+      "bytes_downloaded": 49442417,
+      "sha256": "8ca38ecf2cb95212066e0410616a33e1cf07f0e9ff033df462838614e319b414",
+      "pdf_pages": 600,
+      "pdf_pages_reconciled_to_text_segments": 600,
+      "term_review_hit_pages": 323,
+      "possible_ocr_pages": 5,
+      "sha256_cache_rechecked": true
+    }
+  ],
+  "scope_limits": {
+    "modern_registry_rows_added": 0,
+    "graph_entities_or_edges_added": 0,
+    "notes": "Neither charter approvals nor amendments are deduplicated businesses, mergers, current status, or formation/filing dates."
+  },
+  "blocked_access": [
+    {
+      "id": "s0069/R_Book_01",
+      "status": 525,
+      "note": "Origin TLS error; no PDF and no volume count was assumed."
+    },
+    {
+      "id": "s1099/B_Book_11",
+      "status": 525,
+      "note": "Origin TLS error; indexed text is a provisional clue only."
+    }
+  ],
+  "image_verified_observations": [
+    {
+      "book": "P_Book_184",
+      "pdf_page": 35,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=35",
+      "organization_name": "Gulf Coast Symphony Orchestra, Inc.",
+      "event_type": "name-amendment-approved",
+      "document_approval_date": "1970-09-24",
+      "evidence": "embedded PDF text plus rendered primary-page readback",
+      "prior_name": "Gulf Coast Orchestra, Inc.",
+      "supporting_page": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=37"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 47,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=47",
+      "organization_name": "Point Clear Riviera Water Works, Inc.",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-09-24",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 70,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=70",
+      "organization_name": "Airport Utilities, Inc.",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-09-24",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 88,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=88",
+      "organization_name": "Grenada Fine Arts Playhouse, Inc.",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-09-24",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 102,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=102",
+      "organization_name": "Philipp Educational Foundation, Incorporated",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-09-24",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 117,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=117",
+      "organization_name": "Jefferson Rural Water Association Incorporated",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-09-29",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 138,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=138",
+      "organization_name": "Pearl River County Citizens Council, Inc.",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-10-01",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 142,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=142",
+      "organization_name": "Gallman Chapel Housing Committee, Inc.",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-10-01",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 147,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=147",
+      "organization_name": "Central University Center, Inc.",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-10-05",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 158,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=158",
+      "organization_name": "DeSoto-Arkabutla, Incorporated",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-10-05",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 162,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=162",
+      "organization_name": "Mississippi Institute for Early Childhood Education, Inc.",
+      "event_type": "charter-approved",
+      "document_approval_date": "1970-10-05",
+      "evidence": "embedded PDF text plus rendered primary-page readback"
+    },
+    {
+      "book": "P_Book_184",
+      "pdf_page": 173,
+      "source": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/P_Book_184.pdf#page=173",
+      "organization_name": "Peoples Bank",
+      "event_type": "charter-amendment-approved",
+      "document_approval_date": "1970-10-01",
+      "evidence": "embedded PDF text plus rendered primary-page readback",
+      "place": "Mendenhall, Mississippi",
+      "approving_body": "Mississippi Department of Bank Supervision"
+    }
+  ],
+  "separate_lead": {
+    "organization_name": "Natchez and Southern Railway Company",
+    "indexed_archival_page": "https://da.mdah.ms.gov/series-files/sos/s1099/pdf/B_Book_11.pdf#page=1",
+    "indexed_certificate_execution_date": "1902-12-13",
+    "image_verified": false,
+    "independent_source": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-1c8f3edda021068b6d6572f392d1fc52/pdf/GOVPUB-GP3-1c8f3edda021068b6d6572f392d1fc52.pdf#page=31",
+    "independent_source_pdf_sha256": "3e475acd827ea22519fdea6079861420e4d74a09f94d38821f34de7e1da6fe7a",
+    "independent_source_pdf_pages": 58,
+    "independent_source_pdf_bytes": 6356182,
+    "note": "Downloaded the official 1923 federal catalog PDF and extracted all pages. PDF page 31 documents ICC Finance Docket 677 (1923-05-10), corroborating the historical railway name, not its 1902 execution date."
+  }
+}
