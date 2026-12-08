@@ -1,0 +1,13 @@
+{
+  "source": "https://goldencopy.gleif.org/storage/golden-copy-files/2026/12/08/1310555/20261208-0000-gleif-goldencopy-rr-golden-copy.csv.zip",
+  "publisher_revision_utc": "2026-12-08T00:00:00+00:00",
+  "sha256": "2ab45832ce957a73cc4a356bbe49906e3ba284e0f8da675b656cfc5afb431117",
+  "member": "20261208-0000-gleif-goldencopy-rr-golden-copy.csv",
+  "known_leis": 210,
+  "subjects_with_consolidation": 15,
+  "source_relationships": 494820,
+  "accounting_consolidation_observations": 33,
+  "active_published": 17,
+  "active_lapsed": 16,
+  "scope": "source-reported screening leads only; no ownership gates or graph edges"
+}
