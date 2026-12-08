@@ -1,9 +1,10 @@
 import {expect,test} from "@playwright/test";
 import {readPublicSurface} from "../scripts/public-surface.mjs";
+import {describePublicPages,origin} from "../scripts/seo.mjs";
 import {routeState,viewPath} from "../src/routes.mjs";
 
 const {routes,endpoints,gallery,registry}=readPublicSurface();
-const origin="https://enterprise.lavenvale.com";
+const metadata=new Map(describePublicPages(gallery).map(entry=>[entry.path,entry]));
 
 test("project launches the named browser",async({page},info)=>{
   await page.goto("/robots.txt");
@@ -27,7 +28,10 @@ for(const path of routes){
     const response=await page.goto(path);
     expect(response?.status()).toBe(200);
     expect(response?.headers()["content-type"]).toContain("text/html");
-    expect(await response?.text()).toContain('rel="canonical" href="'+origin+path+'"');
+    const canonical=origin+metadata.get(path).canonical;
+    const html=await response?.text();
+    expect(html).toContain('rel="canonical" href="'+canonical+'"');
+    expect(html).toContain('property="og:url" content="'+canonical+'"');
     const state=routeState(new URL(path,origin));
     expect(routeState(new URL(viewPath(state),origin))).toEqual(state);
 
@@ -70,6 +74,27 @@ for(const path of routes){
     expect(errors).toEqual([]);
   });
 }
+
+test("the built sitemap and route metadata are useful without JavaScript",async({browser,request,baseURL})=>{
+  const sitemap=await request.get("/sitemap.xml");
+  expect(sitemap.ok()).toBe(true);
+  expect((await sitemap.text()).match(/<loc>([^<]+)<\/loc>/g)).toEqual(
+    [...metadata.values()].filter(row=>row.path===row.canonical).map(row=>"<loc>"+origin+row.path+"</loc>"),
+  );
+  const context=await browser.newContext({javaScriptEnabled:false,baseURL});
+  try{
+    const page=await context.newPage();
+    await page.goto("/studies/enterprises-monthly/?frame=1901-12-31");
+    await expect(page).toHaveTitle("Month by month | Lavenvale Enterprise");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href",origin+"/studies/enterprises-monthly/");
+    await expect(page.getByRole("heading",{level:1,name:"Month by month"})).toBeVisible();
+    await expect(page.getByRole("link",{name:"Year and event frames"})).toHaveAttribute("href","/studies/enterprises-annual/");
+    await page.getByRole("link",{name:"Enterprise sources and coverage"}).click();
+    await expect(page.getByRole("heading",{level:1,name:"Enterprise sources and coverage"})).toBeVisible();
+  }finally{
+    await context.close();
+  }
+});
 
 test("generated historical, study and registry links open selected records",async({page})=>{
   await page.goto(viewPath({tab:"enterprises",workspace:"network",day:"1901-12-31",query:"Carnegie",rings:"log"}));

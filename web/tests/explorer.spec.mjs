@@ -41,8 +41,10 @@ test("latest, early archive, dated selections, and sources use the deployed entr
   await expect(page.getByRole("link",{name:"Monthly animation"})).toHaveCount(0);
   const robot=await request.get("/robots.txt");
   expect(robot.ok()).toBeTruthy();
-  expect(await robot.text()).toContain("Disallow: /");
-  expect(await robot.text()).toContain("ai-input=no");
+  const policy=await robot.text();
+  expect(policy).toContain("Disallow: /data/");
+  expect(policy).toContain("User-agent: GPTBot");
+  expect(policy).toContain("Content-Signal: search=yes, ai-train=no, ai-input=no");
   const spans=await page.evaluate(()=>[document.documentElement.scrollWidth,window.innerWidth]);
   expect(spans[0]).toBeLessThanOrEqual(spans[1]);
   expect(errors).toEqual([]);

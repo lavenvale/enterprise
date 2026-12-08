@@ -1,4 +1,10 @@
 /*
-  X-Robots-Tag: noindex, nofollow, nosnippet, noai, noimageai
+  X-Robots-Tag: noai, noimageai
   Referrer-Policy: strict-origin-when-cross-origin
   X-Content-Type-Options: nosniff
+/data/*
+  X-Robots-Tag: noindex, nofollow
+/gallery/*
+  X-Robots-Tag: noindex, nofollow
+/raw/*
+  X-Robots-Tag: noindex, nofollow

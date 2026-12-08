@@ -1,17 +1,15 @@
 import {readFileSync,mkdirSync,writeFileSync} from "node:fs";
 import {join} from "node:path";
-import {publicPageRoutes} from "./public-surface.mjs";
+import {describePublicPages,publicSitemap,renderLanding} from "./seo.mjs";
 
-// GitHub Pages serves each shared view directly without an SPA/404 redirect.
+// GitHub Pages serves only declared landing pages directly, without an SPA/404 redirect.
 const dist="dist",html=readFileSync(join(dist,"index.html"),"utf8");
 const manifest=JSON.parse(readFileSync(join(dist,"gallery","index.json"),"utf8"));
-const paths=publicPageRoutes(manifest).filter(path=>path!=="/");
-for(const path of paths){
-  const directory=join(dist,path);
+const pages=describePublicPages(manifest);
+for(const page of pages){
+  const directory=join(dist,page.path);
   mkdirSync(directory,{recursive:true});
-  writeFileSync(join(directory,"index.html"),html.replace(
-    'rel="canonical" href="https://enterprise.lavenvale.com/"',
-    'rel="canonical" href="https://enterprise.lavenvale.com'+path+'"',
-  ));
+  writeFileSync(join(directory,"index.html"),renderLanding(html,page,pages));
 }
-console.log("Wrote "+paths.length+" direct view routes");
+writeFileSync(join(dist,"sitemap.xml"),publicSitemap(pages));
+console.log("Wrote "+pages.length+" direct view routes and a canonical sitemap");
