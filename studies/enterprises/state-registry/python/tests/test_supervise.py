@@ -1,3 +1,5 @@
+import json
+import os
 import tempfile
 import unittest
 from datetime import UTC, datetime, timedelta
@@ -6,10 +8,11 @@ from threading import Barrier
 from types import SimpleNamespace
 from unittest.mock import patch
 from urllib.error import HTTPError
+from urllib.parse import urlsplit
 
 from gvmt_registry import get_adapter
 from gvmt_registry.collection.concurrency import ThroughputController
-from gvmt_registry.supervise import retry_at, run
+from gvmt_registry.supervise import publisher_shards, retry_at, run, run_processes
 
 
 def jobs(*items):
@@ -118,3 +121,28 @@ class SupervisorTests(unittest.TestCase):
         self.assertEqual(control.observe(0), 5)
         one_host = ThroughputController(1)
         self.assertEqual(one_host.observe(1000), 1)
+
+
+    def test_shards_keep_shared_publisher_in_one_process(self):
+        inputs = jobs(("CO", "filings"), ("CT", "filings"), ("CO", "entities"), ("CT", "entities"))
+        self.assertEqual(publisher_shards(inputs, 8), [[0, 2], [1, 3]])
+        self.assertEqual(publisher_shards(inputs, 1), [[0, 2, 1, 3]])
+
+    def test_spawned_processes_own_adaptive_pools_and_resume_receipts(self):
+        inputs = jobs(("CO", "filings"), ("CT", "filings"), ("CO", "entities"))
+        until = (datetime.now(UTC) + timedelta(hours=2)).isoformat()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cooldowns = {urlsplit(source.url).hostname: until for _, source in inputs}
+            (root / "publisher-cooldowns.json").write_text(json.dumps(cooldowns))
+            with patch("gvmt_registry.supervise.cpu_workers", return_value=2):
+                outcomes = run_processes(root, inputs, threads=3)
+            self.assertEqual([(r["state"], r["source"]) for r in outcomes],
+                             [("CO", "filings"), ("CT", "filings"), ("CO", "entities")])
+            self.assertTrue(all(r["deferred"] and r["retry_after"] == until for r in outcomes))
+            receipt = json.loads((root / "latest-workers.json").read_text())
+            self.assertEqual(receipt["process_ceiling"], 2)
+            self.assertEqual(receipt["thread_ceiling"], 3)
+            workers = receipt["worker_processes"]
+            self.assertEqual(len({r["pid"] for r in workers}), 2)
+            self.assertTrue(all(r["pid"] != os.getpid() and r["adaptive"] for r in workers))

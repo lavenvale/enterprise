@@ -201,7 +201,7 @@ a total-row cap. For example:
 
 ```sh
 python -m gvmt_registry.supervise /path/to/durable/captures \
-  CO:filings CT:filings --adaptive --pages 10
+  CO:filings CT:filings --pages 10
 ```
 
 Re-run the same command to continue from the committed page. Overlapping passes
@@ -239,13 +239,18 @@ A proposal batch contains explicit `action`, reviewed parties, legal or economic
 
 ### Worker admission
 
-The fixed-mode default is **10 concurrent jobs**. Add `--adaptive` to start with two independent
-publishers, then adjust admissions using PID feedback from accepted records per second.
-Use `--workers N` to set a ceiling or `--workers 0` to use the CPU affinity count
-(capped at 64). One publisher host and one source checkpoint never have two simultaneous jobs.
-The adaptive controller tests throughput as capacity changes; it is not a guarantee of a global
-optimum, particularly when a capture has only a few sources or very different feeds.
-A transient provider failure reduces admissions; a publisher cooldown blocks sibling jobs in
-the same pass and later passes until its retry time. Existing pagination and delay rules stay
-in effect. The private `latest-workers.json` receipt records the ceiling and control samples;
-it is not a registry coverage receipt.
+By default there is one process slot per available CPU, honoring CPU affinity and the
+Linux cgroup v2 CPU quota when present. Idle process slots are not started. A lower
+process ceiling can be set with `--workers N`; `--workers 0` restores automatic sizing.
+Each process runs its own PID-controlled request-thread pool, with a configurable safety
+ceiling (`--threads-per-worker`, default 8). The process count itself is not PID-controlled.
+
+Every verified publisher host is assigned to exactly one process. Across all processes,
+a host gets at most one active job; each feed's keyset pages still follow one durable
+cursor, without speculative parallel page requests. With more independent hosts than
+cores, each process adjusts request-thread admission using its accepted rows-per-second
+and congestion feedback. This is an empirical control loop, not a global optimum guarantee.
+Provider cooldowns are saved separately per host and survive process restarts. Existing
+source checkpoints, rate limits, pagination and the exclusive workspace lock are preserved.
+The private `latest-workers.json` receipt includes the chosen process count and each
+process's thread feedback; it is not a registry coverage receipt.
