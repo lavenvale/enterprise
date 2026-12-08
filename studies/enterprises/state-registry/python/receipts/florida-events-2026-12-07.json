@@ -1,0 +1,30 @@
+{
+  "source": "https://dos.fl.gov/sunbiz/other-services/data-downloads/quarterly-data/",
+  "format": "https://dos.sunbiz.org/data-definitions/cor.html",
+  "scope": "Florida quarterly corporate event rows, not distinct companies",
+  "archive_sha256": "395c5240b2eddabf5300b09c658c93320a1e9a311a4897983526d8dc1152280d",
+  "archive_bytes": 195000143,
+  "member": "corevt.txt",
+  "member_crc32": "2a444caf",
+  "member_bytes": 10015702296,
+  "rows_read": 15083889,
+  "rows_projected": 15083085,
+  "rows_withheld": 804,
+  "issues": {
+    "missing_effective_date": 14483435,
+    "missing_filed_date": 350,
+    "missing_or_invalid_key": 804,
+    "invalid_filed_date": 69,
+    "invalid_effective_date": 12
+  },
+  "captured_as_of_eastern": "2026-12-07",
+  "portal_path": "doc/Quarterly/Cor/corevent.zip",
+  "portal_modified": "2026-10-05 12:50:10 (portal display)",
+  "distinct_source_event_codes": 115,
+  "selected_source_code_counts": {
+    "CORAMADMAR": 8068231,
+    "CORAPREIN": 1505264,
+    "CORAPCONV": 117710,
+    "CORAPMER": 75376
+  }
+}
