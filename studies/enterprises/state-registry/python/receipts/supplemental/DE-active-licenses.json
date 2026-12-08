@@ -1,0 +1,30 @@
+{
+  "observations": 74595,
+  "distinct_license_numbers": 74415,
+  "publisher_revision": 1796646830,
+  "sha256_projected_csv": "9f3b68a8cc1decde51394246b55b0e5ec8ac51cff71b22326389f173d9ed2a87",
+  "source": "https://data.delaware.gov/d/5zy2-grhr",
+  "scope": "Current Division of Revenue business license observations; license numbers are not corporate registration identifiers. Not a corporate registry or ownership record.",
+  "checks": [
+    "revision unchanged across capture",
+    "publisher row and distinct-license totals match",
+    "unique source-row key",
+    "SQLite quick_check OK"
+  ],
+  "source_key": "DE-active-licenses",
+  "dataset_id": "5zy2-grhr",
+  "kind": "business_license_observation",
+  "capture_date": "2026-12-08",
+  "count_toward_state_registry": false,
+  "admit_to_company_graph": false,
+  "projected_fields": [
+    "publisher_row_id",
+    "business_name",
+    "trade_name",
+    "category",
+    "current_license_valid_from",
+    "current_license_valid_to",
+    "license_number"
+  ],
+  "source_order": ":id"
+}
