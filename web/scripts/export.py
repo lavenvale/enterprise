@@ -86,6 +86,35 @@ def antitrust_outcomes(path, known, cutoff):
     return {company: sorted(records, key=lambda row: (row["date"], row["case_id"])) for company, records in grouped.items()}
 
 
+def disclosed_market_caps(path, known, cutoff, existing):
+    """Read review-mapped direct disclosures without moving their availability dates."""
+    seen = {(company, row["market_date"]) for company, series in existing.items() for row in series}
+    for row in read_csv(path):
+        company = row.pop("company_id")
+        key = (company, row["market_date"])
+        source = urlsplit(row["market_source"])
+        measured = date.fromisoformat(row["market_date"])
+        public = date.fromisoformat(row["as_of"])
+        if (
+            company not in known
+            or key in seen
+            or measured.isoformat() != row["market_date"]
+            or public.isoformat() != row["as_of"]
+            or not measured <= public <= date.fromisoformat(cutoff)
+            or not re.fullmatch(r"[0-9]{1,10}", row["cik"])
+            or not re.fullmatch(r"[A-Z][A-Z0-9.\\-]{0,9}", row["share_symbol"])
+            or not re.fullmatch(r"[1-9][0-9]*", row["market_cap"])
+            or row["market_basis"] not in {"reported-approximate", "reported-rounded-millions"}
+            or source.scheme != "https"
+            or source.netloc != "www.sec.gov"
+            or not source.path.startswith("/Archives/edgar/data/")
+            or source.query or source.fragment
+        ):
+            raise ValueError(f"Invalid disclosed market capitalization for {key}")
+        seen.add(key)
+        existing.setdefault(company, []).append(dict(row, currency="USD"))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--study", type=Path, required=True)
@@ -153,6 +182,7 @@ def main():
     }
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", cutoff):
         raise ValueError("Missing ISO cutoff in graph-audit.json")
+    disclosed_market_caps(root / "financials/market-cap-disclosures.csv", {node["id"] for node in nodes}, cutoff, market_caps)
     nodes.sort(key=lambda e: e["id"])
     edges.sort(key=lambda e: (e["date"], e["source"], e["target"], e["kind"]))
     outcomes = antitrust_outcomes(transactions / "antitrust-outcomes.csv", {node["id"] for node in nodes}, cutoff)

@@ -1,0 +1,7 @@
+company_id,cik,share_symbol,market_date,as_of,market_cap,market_basis,market_source
+diamondback-energy,1539838,FANG,2018-09-30,2018-10-05,13000000000,reported-approximate,https://www.sec.gov/Archives/edgar/data/1748773/000119312518294849/d596284ds1a.htm
+diamondback-energy,1539838,FANG,2019-01-15,2019-02-19,17000000000,reported-approximate,https://www.sec.gov/Archives/edgar/data/1748773/000119312519044486/d596284ds1a.htm
+diamondback-energy,1539838,FANG,2019-03-31,2019-04-04,17000000000,reported-approximate,https://www.sec.gov/Archives/edgar/data/1748773/000119312519097512/d596284ds1a.htm
+exxonmobil,34088,XOM,2007-11-28,2007-12-05,480362000000,reported-rounded-millions,https://www.sec.gov/Archives/edgar/data/65100/000119312507259319/d424b3.htm
+jpmorgan-chase,19617,JPM,2007-11-28,2007-12-05,147664000000,reported-rounded-millions,https://www.sec.gov/Archives/edgar/data/65100/000119312507259319/d424b3.htm
+microsoft,789019,MSFT,2007-11-28,2007-12-05,315278000000,reported-rounded-millions,https://www.sec.gov/Archives/edgar/data/65100/000119312507259319/d424b3.htm

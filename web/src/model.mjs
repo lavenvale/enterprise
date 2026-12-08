@@ -19,7 +19,13 @@ export function valuation(n, day){
       && !n.earnings.some(e=>e>p.date && e<=day)).at(-1);
 }
 export function marketCapitalization(n,day){
-  return n.market_caps?.filter(r=>r.as_of<=day&&r.market_date<=day&&r.market_date.slice(0,7)===day.slice(0,7)).at(-1);
+  return n.market_caps?.filter(r=>{
+    if(r.as_of>day||r.market_date>day)return false;
+    // A reported snapshot can enter the documented view in its disclosure month,
+    // never its earlier measurement month. Drop dated snapshots older than 60 days.
+    if(r.market_basis)return r.as_of.slice(0,7)===day.slice(0,7)&&(utc(day)-utc(r.market_date))/DAY<=60;
+    return r.market_date.slice(0,7)===day.slice(0,7);
+  }).at(-1);
 }
 export function observed(archive,day,{query="",selected="",scope="all"}={}){
   const edges=archive.edges.filter(e=>e.date<=day);
