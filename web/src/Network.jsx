@@ -81,7 +81,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
     }
     if(event.buttons||event.pointerType==="touch"){closePreview();return;}
     const target=hit(event);
-    if(!target){delayPreviewClose();return;}
+    if(!target?.node&&!target?.edge){delayPreviewClose();return;}
     keepPreview();
     setPreview(current=>current?.node===target.node&&current?.edge===target.edge?current:target);
   }
@@ -95,8 +95,8 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
     pointer.current=null;
     if(!start||start.id!==event.pointerId||Math.hypot(start.x-event.clientX,start.y-event.clientY)>6)return;
     const target=hit(event,event.pointerType==="touch");
-    if(target?.edge)onRelation(target.edge);
-    else if(target?.node)onInspect(target.node);
+    if(target?.edge)onRelation?.(target.edge);
+    else if(target?.node)onInspect?.(target.node);
   }
   release.current=up;
   useEffect(()=>{
@@ -246,10 +246,11 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
             {antitrustAt(previewNode,day).length>0&&<span>Documented antitrust outcome</span>}</>}
         <a href={previewHref} onClick={event=>{
           if(event.button!==0||event.metaKey||event.ctrlKey||event.altKey||event.shiftKey)return;
+          const openEvidence=previewEdge?onRelation:onInspect;
+          if(!openEvidence)return;
           event.preventDefault();
           closePreview();
-          if(previewEdge)onRelation(previewEdge);
-          else onInspect(previewNode.id);
+          openEvidence(previewEdge??previewNode.id);
         }}>Read more</a>
       </div>}
     </div>
