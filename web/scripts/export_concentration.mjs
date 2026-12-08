@@ -1,5 +1,6 @@
 import {readFileSync,writeFileSync} from "node:fs";
 import {fileURLToPath} from "node:url";
+import {sectorFrame} from "../src/sector-layout.mjs";
 import {fitConcentration} from "../src/concentration.mjs";
 import {financial,iso,marketCapitalization,observed,utc,valuation} from "../src/model.mjs";
 
@@ -100,9 +101,16 @@ function estimatedResult(key,records,day,anchors,recordCoverage){
   return {...fitResult(points,records.length),observedCount,estimatedCount};
 }
 
-export function buildConcentration(archive){
+export function buildConcentration(archive,bearings=null){
   const frames=calendarFrames(archive.start,archive.cutoff);
   const dates=new Set([archive.start,archive.cutoff,...frames.month.keys(),...frames.year.keys()]);
+  if(bearings){
+    dates.add(bearings.source.publication);
+    for(const values of Object.values(bearings.companies))for(const row of values){
+      dates.add(row.from);
+      if(row.until)dates.add(row.until);
+    }
+  }
   for(const edge of archive.edges)dates.add(edge.date);
   for(const node of archive.nodes){
     for(const item of [...node.history,...node.pe])dates.add(item.date);
@@ -127,7 +135,8 @@ export function buildConcentration(archive){
   ]))]));
   const signatures={};
   for(const day of [...dates].filter(day=>day>=archive.start&&day<=archive.cutoff).sort()){
-    const {nodes}=observed(archive,day),records=nodes.map(node=>({
+    const view=observed(archive,day);
+    const {nodes}=bearings?sectorFrame(view,bearings,day):view,records=nodes.map(node=>({
       node,annual:financial(node,day),cap:marketCapitalization(node,day),pe:valuation(node,day),
     }));
     for(const key of metricKeys){
@@ -135,7 +144,7 @@ export function buildConcentration(archive){
         const weight=metricWeight(key,data);
         return weight!==null&&Number.isFinite(node.x)&&Number.isFinite(node.y)?[{x:node.x,y:node.y,weight}]:[];
       });
-      const result=fitResult(points,nodes.length);
+      const result=fitResult(points,view.nodes.length);
       const signature=JSON.stringify(result);
       if(signature!==signatures[key]){
         metrics[key].push({...result,day});
@@ -160,11 +169,17 @@ export function buildConcentration(archive){
       }
     }
   }
-  return {schema:2,revision:archive.revision,metrics,calendar,estimatedCalendar,companyCoverage};
+  return {schema:2,revision:archive.revision,metrics,calendar,estimatedCalendar,companyCoverage,
+    ...(bearings?{bearingVersion:bearings.version}:{})};
 }
 
 if(process.argv[1]===fileURLToPath(import.meta.url)){
   const input=new URL("../public/data/archive.json",import.meta.url);
   const output=new URL("../public/data/concentration.json",import.meta.url);
-  writeFileSync(output,JSON.stringify(buildConcentration(JSON.parse(readFileSync(input,"utf8"))))+"\n");
+  const archive=JSON.parse(readFileSync(input,"utf8"));
+  const data=buildConcentration(archive);
+  // Read the exact snapshot the frontend uses, not an unpinned workbook/network response.
+  const bearings=JSON.parse(readFileSync(new URL("../public/data/sector-bearings.json",import.meta.url),"utf8"));
+  data.sectorLayout=buildConcentration(archive,bearings);
+  writeFileSync(output,JSON.stringify(data)+"\n");
 }

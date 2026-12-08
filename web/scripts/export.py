@@ -220,6 +220,12 @@ def main():
         },
     )
     put(args.out / "enterprise-population.json", population)
+    sector_file = root / "sectors/sector-bearings.json"
+    if sector_file.exists():
+        sector_data = json.loads(sector_file.read_text())
+        if sector_data.get("schema") != 1 or not set(sector_data["companies"]) <= members:
+            raise ValueError("Sector classification references unknown Enterprise nodes")
+        put(args.out / "sector-bearings.json", sector_data)
     export_lineage(root, args.out)
     fonts = args.out.parent / "fonts"
     fonts.mkdir(exist_ok=True)
