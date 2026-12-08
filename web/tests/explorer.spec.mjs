@@ -48,6 +48,33 @@ test("latest, early archive, dated selections, and sources use the deployed entr
   expect(errors).toEqual([]);
 });
 
+test("homepage playback advances yearly and preserves intentional monthly links",async({page})=>{
+  await page.goto("/");
+  const timeline=page.getByRole("region",{name:"Historical timeline"});
+  const yearly=timeline.getByRole("button",{name:"Yearly",exact:true});
+  const monthly=timeline.getByRole("button",{name:"Monthly",exact:true});
+  const date=timeline.locator("#date");
+  await expect(yearly).toHaveAttribute("aria-pressed","true");
+  await timeline.getByLabel("Playback speed").selectOption("0.5");
+  await date.fill("1776-01-01");
+  await timeline.getByRole("button",{name:"Play",exact:true}).click();
+  await expect(date).toHaveValue("1776-12-31");
+  await timeline.getByRole("button",{name:"Pause",exact:true}).click();
+
+  await monthly.click();
+  await expect(page).toHaveURL(/[?&]cadence=month(?:&|$)/);
+  await page.reload();
+  await expect(monthly).toHaveAttribute("aria-pressed","true");
+  await date.fill("1776-01-01");
+  await timeline.getByRole("button",{name:"Play",exact:true}).click();
+  await expect(date).toHaveValue("1776-01-31");
+  await timeline.getByRole("button",{name:"Pause",exact:true}).click();
+
+  await page.goto("/studies/enterprises-monthly/");
+  await page.getByRole("link",{name:"Network",exact:true}).click();
+  await expect(yearly).toHaveAttribute("aria-pressed","true");
+});
+
 test("monthly and yearly change the same date-driven graph; calendar gap stays visible",async({page})=>{
   await page.goto("/#tab=enterprises&day=1776-01-01&cadence=month");
   await expect(page.getByTestId("count-yale")).toHaveText("Outside coverage");

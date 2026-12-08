@@ -11,6 +11,21 @@ test("homepage and old enterprise links choose the corporate network",()=>{
   assert.equal(viewPath(view),"/enterprises/network/?day=1901-12-31&entity=carnegie-steel&rings=linear&speed=1.5");
 });
 
+test("network playback defaults yearly and explicitly shared monthly views survive canonicalization",()=>{
+  for(const path of ["/","/enterprises/","/enterprises/network/","/enterprises/issuers/","/#tab=enterprises"]){
+    assert.equal(parse(path,archive).cadence,"year");
+  }
+  for(const address of ["/?cadence=month","/enterprises/network/?cadence=month","/#tab=enterprises&cadence=month"]){
+    const state=parse(address,archive);
+    assert.equal(state.cadence,"month");
+    const canonical=viewPath(state);
+    assert.match(canonical,/[?&]cadence=month(?:&|$)/);
+    assert.equal(parse(canonical,archive).cadence,"month");
+  }
+  assert.equal(parse("/enterprises/network/?cadence=year",archive).cadence,"year");
+  assert.equal(parse("/enterprises/network/?cadence=weekly",archive).cadence,"year");
+});
+
 test("study paths select only the corporate library and preserve their state",()=>{
   assert.equal(parse("/studies/").figure,DEFAULT_FIGURE);
   assert.equal(parse("/#tab=studies&cadence=month").figure,"enterprises-monthly");

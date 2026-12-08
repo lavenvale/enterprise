@@ -16,7 +16,7 @@ import {playbackDelay} from "./playback-speed.mjs";
 import React,{useEffect,useMemo,useRef,useState,lazy,Suspense} from "react";
 import {clampDay,financial,formatDay,iso,moveDate,numLabel,observed,populationAt,usableLink,utc,valuation} from "./model.mjs";
 import {sources} from "./studies.mjs";
-import {DEFAULT_FIGURE,playbackRate,routeState,viewPath} from "./routes.mjs";
+import {DEFAULT_FIGURE,DEFAULT_NETWORK_CADENCE,playbackRate,routeState,viewPath} from "./routes.mjs";
 
 
 const Network=lazy(()=>import("./Network.jsx"));
@@ -246,13 +246,16 @@ export default function App(){
     try{await navigator.clipboard.writeText(url);setShareStatus("Link copied");}
     catch{setShareStatus("Could not copy the view link. You can copy it from the address bar.");}
   };
-  const navigate=(tab,figure=null,workspace="network")=>({
-    href:viewPath({tab,workspace,figure:figure??DEFAULT_FIGURE,day:tab===state.tab?state.day:null,cadence:state.cadence}),
-    onClick:event=>{
-      if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
-      event.preventDefault();setPlaying(false);setShareStatus("");set({tab,figure:figure??DEFAULT_FIGURE,workspace});
-    },
-  });
+  const navigate=(tab,figure=null,workspace="network")=>{
+    const cadence=tab==="enterprises"&&!net?DEFAULT_NETWORK_CADENCE:state.cadence;
+    return {
+      href:viewPath({tab,workspace,figure:figure??DEFAULT_FIGURE,day:tab===state.tab?state.day:null,cadence}),
+      onClick:event=>{
+        if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+        event.preventDefault();setPlaying(false);setShareStatus("");set({tab,figure:figure??DEFAULT_FIGURE,workspace,cadence});
+      },
+    };
+  };
   return <>
     <a className="skip" href="#main-content" onClick={event=>{
       event.preventDefault();document.getElementById("main-content").focus();
