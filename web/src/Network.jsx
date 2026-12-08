@@ -21,9 +21,9 @@ function chartColors(el){
     ring:Object.fromEntries(RING_METRICS.map(metric=>[metric.id,token("--chart-"+metric.id)]))};
 }
 const esc=(s)=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[c]);
-export default function Network({data,view,day,selected,onInspect,onRelation,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions}){
+export default function Network({data,view,day,selected,onInspect,onRelation,onClear,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions}){
   const host=useRef(null),ready=useRef(null),[error,setError]=useState(null);
-  const [edgePreview,setEdgePreview]=useState(null),pointer=useRef(null),release=useRef(null);
+  const [edgePreview,setEdgePreview]=useState(null),pointer=useRef(null),release=useRef(null),clearCamera=useRef(null);
   const locations=useMemo(()=>new Map(view.nodes.map(node=>[node.id,node.name])),[view.nodes]);
   const visibleEdge=edgePreview&&view.edges.includes(edgePreview.edge)?edgePreview.edge:null;
   function hit(event,touch=false){
@@ -34,7 +34,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
     if(x<ax._offset||x>ax._offset+ax._length||y<ay._offset||y>ay._offset+ay._length)return null;
     const result=inspectAt(view,node=>({x:ax._offset+ax.l2p(node.x),y:ay._offset+ay.l2p(node.y)}),x,y,
       touch?{edgeRadius:14,nodeRadius:16}:undefined);
-    return result?{...result,x,y,width:box.width,height:box.height}:null;
+    return {...result,x,y,width:box.width,height:box.height};
   }
   function move(event){
     if(event.buttons||event.pointerType==="touch"){setEdgePreview(null);return;}
@@ -46,13 +46,22 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
     pointer.current={id:event.pointerId,x:event.clientX,y:event.clientY};
     setEdgePreview(null);
   }
+  function clearSelection(){
+    const axes=host.current?._fullLayout;
+    if(!follow&&axes?.xaxis?.range&&axes?.yaxis?.range){
+      clearCamera.current={xaxis:{range:[...axes.xaxis.range],autorange:false},
+        yaxis:{range:[...axes.yaxis.range],autorange:false}};
+    }
+    onClear?.();
+  }
   function up(event){
     const start=pointer.current;
     pointer.current=null;
     if(!start||start.id!==event.pointerId||Math.hypot(start.x-event.clientX,start.y-event.clientY)>6)return;
     const target=hit(event,event.pointerType==="touch");
-    if(target?.edge)onRelation(target.edge);
-    else if(target?.node)onInspect(target.node);
+    if(target?.edge)onRelation?.(target.edge);
+    else if(target?.node)onInspect?.(target.node);
+    else if(target&&(selected||relation))clearSelection();
   }
   release.current=up;
   useEffect(()=>{
@@ -60,10 +69,16 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
     // receives the release even when the plot retargets a mouse interaction.
     const onRelease=event=>release.current?.(event);
     const onCancel=()=>{pointer.current=null;};
+    const onMovement=event=>{
+      const start=pointer.current;
+      if(start?.id===event.pointerId&&Math.hypot(start.x-event.clientX,start.y-event.clientY)>6)onCancel();
+    };
     window.addEventListener("pointerup",onRelease,true);
+    window.addEventListener("pointermove",onMovement,true);
     window.addEventListener("pointercancel",onCancel,true);
     return()=>{
       window.removeEventListener("pointerup",onRelease,true);
+      window.removeEventListener("pointermove",onMovement,true);
       window.removeEventListener("pointercancel",onCancel,true);
     };
   },[]);
@@ -173,8 +188,10 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
       }
       const xs=data.nodes.map(v=>v.x),ys=data.nodes.map(v=>v.y);
       const xr=[Math.min(...xs)-4,Math.max(...xs)+4],yr=[Math.min(...ys)-3,Math.max(...ys)+3];
+      const preservedCamera=clearCamera.current;
+      clearCamera.current=null;
       const camera=follow?followNetwork(view.nodes,shape,el._fullLayout,
-        matchMedia("(prefers-reduced-motion: reduce)").matches):{};
+        matchMedia("(prefers-reduced-motion: reduce)").matches):preservedCamera??{};
       return P.react(el,traces,{uirevision:"fixed-lineage-layout",showlegend:false,dragmode:"pan",hovermode:"closest",
         paper_bgcolor:color.paper,plot_bgcolor:color.paper,margin:{l:4,r:4,t:28,b:0},
         xaxis:{visible:false,range:xr,...camera.xaxis},yaxis:{visible:false,range:yr,scaleanchor:"x",scaleratio:1,...camera.yaxis},shapes:[...concentrationLayer,...shape],
@@ -205,9 +222,14 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
       {rotation!==0&&<p className="hint">Rotated for display. Reset to see the fitted orientation.</p>}
     </details>
     {error&&<p role="status">The plot could not load. Use the enterprise directory to read the same records.</p>}
-    <div className="network-hit-area" onPointerMoveCapture={move} onPointerDownCapture={down}
+    <div className="network-hit-area" tabIndex={0} onKeyDown={event=>{
+        if(event.key==="Escape"&&(selected||relation)){
+          event.stopPropagation();
+          clearSelection();
+        }
+      }} onPointerMoveCapture={move} onPointerDownCapture={down}
       onPointerLeave={()=>setEdgePreview(null)} onPointerCancel={()=>{pointer.current=null;setEdgePreview(null);}}>
-      <div ref={host} className="plot" data-testid="network-plot" aria-label="Interactive enterprise relationship graph. The directory and Connections list provide keyboard access to evidence."/>
+      <div ref={host} className="plot" data-testid="network-plot" aria-label="Interactive enterprise relationship graph. The directory and Connections list provide keyboard access to evidence. Press Escape to clear the current selection."/>
       {visibleEdge&&<div className="network-tooltip" role="tooltip"
         style={{left:edgePreview.x,top:edgePreview.y,
           transform:`translate(${edgePreview.x>edgePreview.width/2?"calc(-100% - 10px)":"10px"}, ${edgePreview.y>edgePreview.height/2?"calc(-100% - 10px)":"10px"})`}}>

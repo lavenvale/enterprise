@@ -19,7 +19,7 @@ async function positions(page){
       nodes.every(other=>other.id===n.id||Math.hypot(n.pos[0]-other.pos[0],n.pos[1]-other.pos[1])>15))};
   });
 }
-test("companies and connections open dated evidence without a page reload",async({page},info)=>{
+async function simpleArchive(page){
   await page.route("**/data/archive.json",async route=>{
     const response=await route.fetch(),archive=await response.json();
     const edge=archive.edges.find(edge=>edge.source!==edge.target&&edge.source_url);
@@ -27,6 +27,10 @@ test("companies and connections open dated evidence without a page reload",async
       .map((node,i)=>({...node,x:i?6:-6,y:0}));
     await route.fulfill({json:{...archive,nodes,edges:[edge]}});
   });
+}
+
+test("companies and connections open dated evidence without a page reload",async({page},info)=>{
+  await simpleArchive(page);
   await page.goto("/");
   const plot=page.getByTestId("network-plot");
   await plot.scrollIntoViewIfNeeded();
@@ -54,4 +58,49 @@ test("companies and connections open dated evidence without a page reload",async
   await expect(page).toHaveURL(/relation=/);
   await page.reload();
   await expect(evidence).toBeVisible();
+  const day=new URL(page.url()).searchParams.get("day");
+  const blank=await blankPoint(plot);
+  if(!touch){
+    await page.mouse.move(...blank);
+    await page.mouse.down();
+    await page.mouse.move(blank[0]+30,blank[1],{steps:4});
+    await page.mouse.move(...blank,{steps:4});
+    await page.mouse.up();
+    await expect(page).toHaveURL(/relation=/);
+  }
+  const range=await plot.evaluate(el=>el._fullLayout.xaxis.range);
+  await tap(...await blankPoint(plot));
+  await expect(evidence).toHaveCount(0);
+  await expect(page.getByRole("heading",{name:"Select an enterprise"})).toBeVisible();
+  expect(new URL(page.url()).searchParams.has("entity")).toBe(false);
+  expect(new URL(page.url()).searchParams.get("day")).toBe(day);
+  expect(await plot.evaluate(el=>el._fullLayout.xaxis.range)).toEqual(range);
+});
+
+async function blankPoint(plot){
+  await plot.scrollIntoViewIfNeeded();
+  return plot.evaluate(el=>{
+    const {xaxis,yaxis}=el._fullLayout,box=el.getBoundingClientRect();
+    return [box.left+xaxis._offset+xaxis._length*.5,box.top+yaxis._offset+yaxis._length*.25];
+  });
+}
+
+test("the studies network can select and clear its own points",async({page},info)=>{
+  await simpleArchive(page);
+  await page.goto("/studies/enterprises-annual/");
+  const plot=page.getByTestId("network-plot");
+  await plot.scrollIntoViewIfNeeded();
+  await expect.poll(()=>plot.evaluate(el=>el.data?.some(t=>t.customdata?.length))).toBe(true);
+  const touch=info.project.name==="mobile";
+  const tap=(x,y)=>touch?page.touchscreen.tap(x,y):page.mouse.click(x,y);
+  const {node}=await positions(page);
+  await tap(...node.pos);
+  await expect(page.getByRole("link",{name:"Original enterprise evidence"})).toBeVisible();
+  await expect(page).toHaveURL(/entity=/);
+  if(touch)await tap(...await blankPoint(plot));
+  else {
+    await page.locator(".network-hit-area").press("Escape");
+  }
+  await expect(page.getByRole("link",{name:"Original enterprise evidence"})).toHaveCount(0);
+  expect(new URL(page.url()).searchParams.has("entity")).toBe(false);
 });
