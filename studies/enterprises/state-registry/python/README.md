@@ -135,27 +135,44 @@ than add the previously reviewed-day sample when reporting statewide coverage.
 ### Capped Mississippi public workbook
 
 ```sh
-poetry sync --extras postgres
+poetry sync --extras public-report
 eval "$(poetry env activate)"
 python -m playwright install chromium
-python tools/mississippi_public.py /path/to/new-private-capture
+python tools/mississippi_public.py /path/to/private/new-capture \
+  --failure-receipt /path/to/private/ms-public-stop.json \
+  --formation-start 2021-01-01 --formation-end 2025-12-31 --check-only
 ```
 
-The tool clicks the state's unfiltered Excel export exactly once. For an
-already acquired official workbook, add `--workbook /path/to/report.xlsx`.
-It accepts XLSX or XLS, rejects HTML error responses, verifies unique business
-IDs, and writes only the six-field SQLite projection and a checksum receipt.
-No raw workbook is retained by the automatic route. The 300,000 ceiling
-applies to the whole run. Even a cap-sized workbook remains partial: count
-new unique IDs against the separately reviewed one-day sample, not both totals.
-If the server fails or a workbook does not reconcile, no snapshot is published.
+Use one fixed report cohort. The collector selects the state's visible
+Formation Date bounds, then verifies the result count on the public grid. A
+single-day check remains available with `--formation-date YYYY-MM-DD`.
+Do not tile date ranges, use hidden endpoints, or bypass the publisher's
+300,000-row limit. The unfiltered grid can report more than 300,000 and its
+Excel action can attempt to submit that larger total; the collector now
+refuses to click until the grid reports a positive total at or below the cap.
+The date span above is a cohort, not statewide coverage or a guarantee of
+any particular total. On December 8, 2026, this exact read-only cohort showed
+278,330 eligible grid results; no workbook was requested during that check.
 
-For a low-volume diagnostic, add `--formation-date YYYY-MM-DD`. The
-adapter uses the report's visible date filter without an extra local row
-cutoff. It validates the returned count against the publisher's filtered total
-and published 300,000-row maximum. The export resets to page 1 independently of the
-grid's row pagination. The diagnostic is not a way to shard the whole state
-around its 300,000-row export limit.
+After checking the displayed count and that the saved stop receipt allows it,
+omit `--check-only` for one ordinary UI export. Use the same receipt path for
+all MS public runs. A lock excludes concurrent requests and a private,
+atomically written one-day reservation persists **before** the workbook click,
+including if the browser loses the response. HTTP 429 or transient server
+errors honor the publisher's `Retry-After`, or one day when absent. A denial
+stops the lane; an error is never recorded as zero. Only an ordinary page
+navigation can retry in-process, up to two short additional attempts when
+the server has not indicated a cooldown; the filter and workbook requests
+never auto-resubmit.
+
+For an already acquired official workbook, add `--workbook /path/to/report.xlsx`
+instead; offline validation does not use the publisher gate. The adapter
+accepts XLS or XLSX, reconciles every row with the live grid count when acquired
+through the UI, validates the date bounds and unique business IDs, and only
+publishes a private six-field SQLite projection and checksum receipt. It does
+not retain the raw workbook on the automatic route. A bounded public report
+is partial; deduplicate its business IDs against the separately reviewed
+one-day cohort, and keep earlier validated snapshots intact if a later run fails.
 
 ### Resume and aggregate Mississippi intake
 
@@ -183,14 +200,6 @@ inferences. An unfinished input cannot become site evidence. If the
 publisher stops during the workbook generation/download, start a new
 official request; the publisher does not document byte-range continuation.
 Keep raw files and checkpoint databases out of Git and the web output.
-
-The collector stops a failed export as soon as Mississippi returns a non-2xx
-response. With `--failure-receipt /path/to/stop.json`, HTTP 429 and 5xx return
-a retryable status and the provider's `Retry-After` time (or one day by default).
-Other HTTP errors return a stop decision, not an empty dataset. No loop
-automatically resubmits the export within the same run. Reuse the same receipt
-path on scheduled runs to prevent requests before the retry time (or after a
-recorded terminal denial).
 
 ### Parallel collection and recovery
 

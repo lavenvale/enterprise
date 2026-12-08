@@ -10,7 +10,8 @@ from contextlib import closing
 from datetime import UTC, date, datetime, timedelta
 from importlib import import_module
 from pathlib import Path
-from unittest.mock import patch
+from types import SimpleNamespace
+from unittest.mock import MagicMock, patch
 
 TOOLS = Path(__file__).resolve().parents[1] / "tools"
 with patch.object(sys, "path", [str(TOOLS), *sys.path]):
@@ -106,6 +107,90 @@ class MississippiPublicTests(unittest.TestCase):
             receipt = public.capture(self.target, existing=self.original)
         self.assertTrue(receipt["cap_reached"])
         self.assertFalse(receipt["full_registry"])
+
+    def test_range_projection_rejects_rows_outside_both_inclusive_bounds(self):
+        self.workbook([ROW])
+        with self.assertRaisesRegex(ValueError, "outside the diagnostic date"):
+            public.capture(self.target, existing=self.original, day=date(2024, 1, 1), end=date(2024, 1, 11))
+        self.assertEqual(public.capture(
+            self.target, existing=self.original, day=date(2024, 1, 12), end=date(2024, 1, 15)
+        )["formation_end_filter"], "2024-01-15")
+
+    def test_visible_report_count_enforces_one_workbook_ceiling(self):
+        self.assertEqual(public.report_count("1 - 20 of 1,044,847 items"), 1_044_847)
+        self.assertEqual(public.report_count("No items to display"), 0)
+        self.assertEqual(public.report_count("1 - 20 of 287483 items"), 287_483)
+        for total in (0, 300_001, 1_044_847):
+            with self.subTest(total=total), self.assertRaisesRegex(ValueError, "no workbook"):
+                public.require_exportable(total)
+        self.assertIsNone(public.require_exportable(300_000))
+        with self.assertRaises(ValueError):
+            public.report_count("Service unavailable")
+
+    def test_only_ordinary_get_retries_are_bounded_and_denials_are_terminal(self):
+        def response(status, headers=None):
+            return SimpleNamespace(ok=status == 200, status=status, headers=headers or {})
+
+        page = MagicMock(url=public.REPORT)
+        pause = MagicMock()
+        page.goto.side_effect = [response(503), response(502), response(200)]
+        public.load_report(page, TimeoutError, pause=pause)
+        self.assertEqual(page.goto.call_count, 3)
+        self.assertEqual([call.args[0] for call in pause.call_args_list], [2, 4])
+
+        for status, headers in [(403, {}), (429, {}), (503, {"retry-after": "60"})]:
+            with self.subTest(status=status):
+                page.reset_mock()
+                page.goto.side_effect = [response(status, headers), response(200)]
+                with self.assertRaises(public.PublisherStop) as result:
+                    public.load_report(page, TimeoutError, pause=pause)
+                self.assertEqual(result.exception.stage, "page")
+                self.assertEqual(page.goto.call_count, 1)
+
+    def test_reservation_survives_uncertain_delivery_and_preserves_previous_rows(self):
+        gate = self.root / "gate.json"
+        existing = self.root / "validated"
+        existing.mkdir()
+        (existing / "evidence.json").write_text('{"normalized_rows":80}')
+
+        def interrupted(_output, *, before_export, **_options):
+            before_export()
+            raise ValueError("connection lost after click")
+
+        with patch.object(public, "capture", side_effect=interrupted) as capture:
+            with self.assertRaisesRegex(ValueError, "connection lost"):
+                public.public_pass(self.target, gate)
+            with self.assertRaises(public.GateActive):
+                public.public_pass(self.target, gate)
+        capture.assert_called_once()
+        self.assertFalse(self.target.exists())
+        self.assertEqual((existing / "evidence.json").read_text(), '{"normalized_rows":80}')
+        self.assertEqual(json.loads(gate.read_text())["reason"], "workbook submission reserved")
+
+    def test_failed_export_replaces_reservation_with_provider_retry_after(self):
+        gate = self.root / "gate.json"
+        failure = public.PublisherStop(503, "3600", now=datetime.now(UTC))
+
+        def rejected(_output, *, before_export, **_options):
+            before_export()
+            raise failure
+
+        with patch.object(public, "capture", side_effect=rejected):
+            with self.assertRaises(public.PublisherStop):
+                public.public_pass(self.target, gate)
+        self.assertEqual(public.pending_stop(gate), failure.evidence())
+        self.assertFalse(self.target.exists())
+
+    def test_check_only_never_enters_workbook_capture(self):
+        gate = self.root / "gate.json"
+        with patch.object(public, "capture") as capture, patch.object(public, "download", return_value=([], 268_418)) as read:
+            result = public.public_pass(self.target, gate, check_only=True)
+        capture.assert_not_called()
+        self.assertTrue(read.call_args.kwargs["check_only"])
+        self.assertEqual(result["publisher_filtered_count"], 268_418)
+        self.assertFalse(result["workbook_requested"])
+        self.assertFalse(gate.exists())
+        self.assertFalse(self.target.exists())
 
     def test_report_text_dates_preserve_the_source_calendar_day(self):
         self.assertEqual(public.parse_report_date("12/03/2026 12:00:00 AM"), "2026-12-03")
