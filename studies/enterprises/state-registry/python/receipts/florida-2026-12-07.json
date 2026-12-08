@@ -1,0 +1,242 @@
+{
+  "source": "https://dos.fl.gov/sunbiz/other-services/data-downloads/",
+  "definitions": "https://dos.sunbiz.org/data-definitions/cor.html",
+  "capture_as_of": "2026-12-07 (Eastern)",
+  "master_portal_path": "doc/Quarterly/Cor/cordata.zip",
+  "master_portal_modified": "2026-10-07 11:45:22 (portal local time)",
+  "master_compressed_bytes": 1793034019,
+  "master_uncompressed_bytes": 18728120642,
+  "compression": "Deflate64",
+  "scope": "private projections of quarterly corporate records and three separately captured daily workdays; event, nonprofit supplemental and other filing families not represented",
+  "quarterly": {
+    "members": 10,
+    "visited": 12987601,
+    "projected": 12987594,
+    "rejected": 7,
+    "status_counts": {
+      "I": 9168895,
+      "A": 3818699
+    },
+    "issues": {
+      "missing_date": 1964,
+      "bad_record_key_or_name": 7
+    },
+    "receipts": [
+      {
+        "visited": 1298631,
+        "projected": 1298631,
+        "rejected": 0,
+        "status_counts": {
+          "I": 916538,
+          "A": 382093
+        },
+        "issues": {
+          "missing_date": 191
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata0.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298943,
+        "projected": 1298939,
+        "rejected": 4,
+        "status_counts": {
+          "A": 382318,
+          "I": 916621
+        },
+        "issues": {
+          "missing_date": 207,
+          "bad_record_key_or_name": 4
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata1.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298877,
+        "projected": 1298877,
+        "rejected": 0,
+        "status_counts": {
+          "I": 916887,
+          "A": 381990
+        },
+        "issues": {
+          "missing_date": 210
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata2.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298863,
+        "projected": 1298863,
+        "rejected": 0,
+        "status_counts": {
+          "I": 916888,
+          "A": 381975
+        },
+        "issues": {
+          "missing_date": 188
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata3.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298859,
+        "projected": 1298858,
+        "rejected": 1,
+        "status_counts": {
+          "I": 917206,
+          "A": 381652
+        },
+        "issues": {
+          "missing_date": 201,
+          "bad_record_key_or_name": 1
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata4.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298693,
+        "projected": 1298692,
+        "rejected": 1,
+        "status_counts": {
+          "I": 917042,
+          "A": 381650
+        },
+        "issues": {
+          "missing_date": 194,
+          "bad_record_key_or_name": 1
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata5.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298685,
+        "projected": 1298685,
+        "rejected": 0,
+        "status_counts": {
+          "I": 917052,
+          "A": 381633
+        },
+        "issues": {
+          "missing_date": 187
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata6.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298711,
+        "projected": 1298710,
+        "rejected": 1,
+        "status_counts": {
+          "I": 916994,
+          "A": 381716
+        },
+        "issues": {
+          "missing_date": 179,
+          "bad_record_key_or_name": 1
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata7.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298685,
+        "projected": 1298685,
+        "rejected": 0,
+        "status_counts": {
+          "I": 916658,
+          "A": 382027
+        },
+        "issues": {
+          "missing_date": 210
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata8.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 1298654,
+        "projected": 1298654,
+        "rejected": 0,
+        "status_counts": {
+          "I": 917009,
+          "A": 381645
+        },
+        "issues": {
+          "missing_date": 197
+        },
+        "source_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+        "member": "cordata9.txt",
+        "source_family": "quarterly-master",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      }
+    ]
+  },
+  "daily": {
+    "members": 3,
+    "visited": 7915,
+    "projected": 7915,
+    "rejected": 0,
+    "status_counts": {
+      "A": 7915
+    },
+    "issues": {},
+    "receipts": [
+      {
+        "visited": 2801,
+        "projected": 2801,
+        "rejected": 0,
+        "status_counts": {
+          "A": 2801
+        },
+        "issues": {},
+        "source_sha256": "360932a2ba6acd6a21f1fe7dc6df187e907ae7b87d79fc8ff3938448e253f658",
+        "member": "20261201c.txt",
+        "source_family": "daily-filings",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 2567,
+        "projected": 2567,
+        "rejected": 0,
+        "status_counts": {
+          "A": 2567
+        },
+        "issues": {},
+        "source_sha256": "e49e6f43a5d49a0a6583ddef53b7eb98816d042b7dbb2f4e6042046ec97f8b7e",
+        "member": "20261204c.txt",
+        "source_family": "daily-filings",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      },
+      {
+        "visited": 2547,
+        "projected": 2547,
+        "rejected": 0,
+        "status_counts": {
+          "A": 2547
+        },
+        "issues": {},
+        "source_sha256": "e63044db6dc03332f6d25218c049d1f8d5b33236622ae2ffa5648828730cc9c0",
+        "member": "20261207c.txt",
+        "source_family": "daily-filings",
+        "format": "https://dos.sunbiz.org/data-definitions/cor.html"
+      }
+    ]
+  }
+}
