@@ -1,0 +1,43 @@
+.tray-divider{display:none}
+@media(min-width:1201px){
+  .explorer.explorer-trays{
+    --tray-hit:16px;
+    display:grid;
+    grid-template-columns:var(--left-tray-width,270px) var(--tray-hit) minmax(0,1fr) var(--tray-hit) var(--right-tray-width,288px);
+    column-gap:0;
+  }
+  .explorer-trays .directory{grid-area:1/1}
+  .explorer-trays .figure-panel{grid-area:1/3}
+  .explorer-trays .details{grid-area:1/5}
+  .explorer-trays>.tray-divider{
+    position:relative;
+    align-self:stretch;
+    display:grid;
+    place-items:center;
+    min-width:0;
+    min-height:44px;
+    grid-row:1;
+    touch-action:none;
+    cursor:col-resize;
+    z-index:1;
+  }
+  .tray-divider--left{grid-column:2}
+  .tray-divider--right{grid-column:4}
+  .tray-divider span{
+    position:sticky;
+    top:calc(50vh - 20px);
+    display:block;
+    width:3px;
+    height:40px;
+    background:var(--line);
+    border-radius:99px;
+    pointer-events:none;
+  }
+  .tray-divider:is(:hover,:focus-visible) span{background:var(--lv-primary,var(--accent))}
+  .tray-divider:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .explorer-trays[data-left-collapsed="true"] .directory,
+  .explorer-trays[data-right-collapsed="true"] .details{display:none}
+}
+@media(min-width:1201px) and (any-pointer:coarse){
+  .explorer.explorer-trays{--tray-hit:24px}
+}

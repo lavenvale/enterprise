@@ -153,6 +153,17 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
     const el=host.current;
     if(!el)return;
     let alive=true;
+    let resizeFrame=0;
+    const observer=new ResizeObserver(entries=>{
+      const width=Math.round(entries[0].contentRect.width);
+      if(!width||!ready.current)return;
+      cancelAnimationFrame(resizeFrame);
+      resizeFrame=requestAnimationFrame(()=>{
+        if(!alive||Math.abs((el._fullLayout?.width??width)-width)<2)return;
+        ready.current.Plots.resize(el).catch(()=>{});
+      });
+    });
+    observer.observe(el);
     const detach=attachPlotPinch(el,()=>ready.current);
     loadPlotly().then(P=>{if(!alive)return;el.addEventListener("gvmt-cleanup",()=>P.purge(el),{once:true});
       return P.newPlot(el,[],{},{responsive:true,displaylogo:false}).then(()=>{if(alive){
@@ -166,7 +177,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
         }));
       }else P.purge(el);});
     }).catch(e=>alive&&setError(e.message));
-    return()=>{alive=false;ready.current=null;detach();el.dispatchEvent(new Event("gvmt-cleanup"));};
+    return()=>{alive=false;observer.disconnect();cancelAnimationFrame(resizeFrame);ready.current=null;detach();el.dispatchEvent(new Event("gvmt-cleanup"));};
   },[]);
   useEffect(()=>{
     let alive=true;
