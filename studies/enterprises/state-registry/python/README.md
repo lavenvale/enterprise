@@ -169,10 +169,21 @@ For an already acquired official workbook, add `--workbook /path/to/report.xlsx`
 instead; offline validation does not use the publisher gate. The adapter
 accepts XLS or XLSX, reconciles every row with the live grid count when acquired
 through the UI, validates the date bounds and unique business IDs, and only
-publishes a private six-field SQLite projection and checksum receipt. It does
-not retain the raw workbook on the automatic route. A bounded public report
-is partial; deduplicate its business IDs against the separately reviewed
+publishes a private six-field SQLite projection and checksum receipt. A bounded
+public report is partial; deduplicate its business IDs against the separately reviewed
 one-day cohort, and keep earlier validated snapshots intact if a later run fails.
+
+A completed public download is saved in a private sibling directory named
+`OUTPUT.download` before parsing; use `--checkpoint-dir` to put it in another
+private workspace. Keep that directory out of version control and site builds:
+the original export may contain fields omitted from the public ledger. Re-run
+the same command, output and formation dates to resume validation offline. The
+checkpoint verifies the source, exact date filters, publisher count, and file
+hash. A mismatched or incomplete checkpoint is an error, not a reason to request
+another workbook. Formatting-only rows and exact repeated headers are skipped;
+malformed business rows still prevent publication and produce a no-values
+diagnostic. A saved workbook remains inspectable after parser failure even if
+the publisher is unavailable.
 
 ### Resume and aggregate Mississippi intake
 
