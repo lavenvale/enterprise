@@ -32,7 +32,13 @@ export function concentrationAt(series,day){
   return series[first-1]??null;
 }
 
-export function gaussianShapes(fit,offsetDegrees=0,contours=false){
+export const DEFAULT_SIGMA_LIMIT=3;
+export const MAX_SIGMA_LIMIT=4;
+export function displaySigmaLimit(value){
+  return /^[1-4]$/.test(String(value))?Number(value):DEFAULT_SIGMA_LIMIT;
+}
+
+export function gaussianShapes(fit,offsetDegrees=0,contours=false,sigmaLimit=DEFAULT_SIGMA_LIMIT){
   if(!fit)return [];
   const angle=fit.angle+offsetDegrees*Math.PI/180;
   const cos=Math.cos(angle),sin=Math.sin(angle),shapes=[];
@@ -45,15 +51,16 @@ export function gaussianShapes(fit,offsetDegrees=0,contours=false){
     return path.join(" ")+" Z";
   }
   // Contour fills approximate exp(-r²/2) opacity without a WebGL layer.
+  const limit=displaySigmaLimit(sigmaLimit);
   let previous=0;
   for(let band=CONCENTRATION_STEPS;band>=1;band--){
-    const r=(band-.5)*3.5/CONCENTRATION_STEPS;
+    const r=band*limit/CONCENTRATION_STEPS;
     const opacity=.14*Math.exp(-r*r/2);
     shapes.push({type:"path",name:"Company concentration",path:ellipse(r),xref:"x",yref:"y",
       line:{width:0},layer:"below",fillcolor:"rgb(89,112,135)",opacity:(opacity-previous)/(1-previous)});
     previous=opacity;
   }
-  if(contours)for(const sigma of [1,2,3]){
+  if(contours)for(let sigma=1;sigma<=limit;sigma++){
     shapes.push({type:"path",name:`${sigma}σ concentration contour`,path:ellipse(sigma),xref:"x",yref:"y",
       line:{color:"rgba(70,89,110,.43)",width:1,dash:sigma===1?"solid":"dot"},layer:"below",fillcolor:"rgba(0,0,0,0)"});
   }

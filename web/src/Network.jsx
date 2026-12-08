@@ -9,7 +9,7 @@ import {followNetwork} from "./playback-camera.mjs";
 import {attachPlotPinch} from "./plot-pinch.mjs";
 import {distinctNodeNames,positionNetworkLabels,suppressHoveredLabel} from "./network-labels.mjs";
 
-import {CONCENTRATION_METRICS,concentrationAt,gaussianShapes} from "./concentration.mjs";
+import {CONCENTRATION_METRICS,DEFAULT_SIGMA_LIMIT,MAX_SIGMA_LIMIT,concentrationAt,displaySigmaLimit,gaussianShapes} from "./concentration.mjs";
 
 let plotly;
 function loadPlotly(){return plotly ??= import("plotly.js-basic-dist-min").then(mod=>mod.default);}
@@ -75,6 +75,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
   const setConcentrationMetric=metric=>onViewOptions?.({metric});
   const reconstructed=viewOptions.fitEvidence==="reconstructed";
   const contours=viewOptions.sigma==="show";
+  const sigmaLimit=displaySigmaLimit(viewOptions.sigmaLimit);
   const cadence=viewOptions.cadence==="year"?"year":"month";
   const archiveFit=data.concentration;
   const calendar=archiveFit?.[reconstructed?"estimatedCalendar":"calendar"]?.[cadence]?.[concentrationMetric];
@@ -82,8 +83,8 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
   const periodFit=concentrationAt(calendar,day);
   const snapshot=reconstructed?periodFit:periodFit?.day===day?periodFit:eventFit;
   const concentration=snapshot?.fit;
-  const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation,contours):[],
-    [concentrationVisible,concentration,rotation,contours]);
+  const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation,contours,sigmaLimit):[],
+    [concentrationVisible,concentration,rotation,contours,sigmaLimit]);
   const reportScale=useRef(onPlotScale),hovered=useRef(null);
   reportScale.current=onPlotScale;
   useEffect(()=>{
@@ -220,7 +221,12 @@ export default function Network({data,view,day,selected,onInspect,onRelation,rel
         {concentrationMetric==="pe"&&" Positive trailing multiples only; this is not a measure of wealth."}</p>
       <label><input type="checkbox" checked={concentrationVisible} onChange={e=>setConcentrationVisible(e.target.checked)}/> Show shading</label>
       {" · "}
-      <label><input type="checkbox" checked={contours} onChange={e=>onViewOptions?.({sigma:e.target.checked?"show":""})}/> Show 1σ, 2σ, 3σ contours</label>
+      <label><input type="checkbox" checked={contours} onChange={e=>onViewOptions?.({sigma:e.target.checked?"show":""})}/> Show standard-deviation contours</label>
+      {" · "}
+      <label>Maximum displayed standard deviations <input type="range" min="1" max={MAX_SIGMA_LIMIT} step="1"
+        value={sigmaLimit} aria-valuetext={`${sigmaLimit} standard deviations`}
+        disabled={!concentration||!concentrationVisible}
+        onChange={e=>onViewOptions?.({sigmaLimit:Number(e.target.value)===DEFAULT_SIGMA_LIMIT?"":e.target.value})}/> <span>{sigmaLimit}σ</span></label>
       {" · "}
       <label>Display rotation <input type="range" min="-90" max="90" step="1" value={rotation}
         disabled={!concentration||!concentrationVisible} onChange={e=>setRotation(Number(e.target.value))}/> {rotation}°</label>

@@ -5,7 +5,7 @@ const figureIds=new Set([DEFAULT_FIGURE,"enterprises-monthly","enterprise-firms"
 const slug=/^[a-z0-9][a-z0-9-]{0,110}$/;
 const plotKeys=["frame","option","hidden","fit","speed","entity","metric","rotation","shading"];
 const registryKeys=["state","report","page","ownership"];
-const enterpriseKeys=["rings","fit","speed","names","detail","relation","metric","rotation","shading","fitEvidence","sigma","issuer","issuerQuery","reviewed"];
+const enterpriseKeys=["rings","fit","speed","names","detail","relation","metric","rotation","shading","fitEvidence","sigma","sigmaLimit","issuer","issuerQuery","reviewed"];
 const clean=(value)=>typeof value==="string"?value.slice(0,200):"";
 export function groupPath(group){
   return "group-"+group.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");

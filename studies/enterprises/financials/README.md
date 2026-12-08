@@ -43,6 +43,12 @@ source manifest lists the three Companyfacts URLs and frozen payload digests.
 
 ## Precomputed Gaussian fit and coverage questions
 
+The maximum-standard-deviation slider defaults to 3σ and ranges from 1σ to 4σ.
+It only changes the drawn shading and contour extent, not the fit, weights, or
+count. The Pages build regenerates the dated fits from the exported evidence on
+each build. When new evidence lands, rerun the archive export and fit build before
+comparing changed monthly or yearly fits; missing evidence remains missing.
+
 Every build emits documented/as-of and reconstructed month-end and year-end
 records, including the partial final period. Each metric/frame stores the
 eligible and named-graph counts, explicitly null results and reasons when

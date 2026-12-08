@@ -116,6 +116,7 @@ export function buildConcentration(archive){
       dates.add(cap.as_of);
       dates.add(cap.market_date);
       dates.add(nextMonth(cap.market_date));
+      if(cap.market_basis){dates.add(nextMonth(cap.as_of));dates.add(iso(utc(cap.market_date)+61*DAY));}
     }
   }
   const metrics=metricSeries(),calendar={month:metricSeries(),year:metricSeries()};
