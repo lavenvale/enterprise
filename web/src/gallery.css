@@ -1,5 +1,5 @@
 .gallery{margin:1.25rem 0 2rem;border-top:1px solid var(--line);padding-top:1rem}
-.gallery h2{font-size:1.8rem}.gallery h3{font-size:1.4rem}
+.gallery h2{font-size:calc(1.8rem * var(--display-type-scale))}.gallery h3{font-size:calc(1.4rem * var(--display-type-scale))}
 .figure-selection{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-weight:600}
 .figure-selection select{min-width:0;max-width:100%;padding:.35rem .45rem;background:var(--lv-purple-25);border:1px solid var(--accent);color:var(--ink);border-radius:.2rem}
 .gallery-panel{border:1px solid var(--line);padding:clamp(.65rem,2vw,1.2rem);background:var(--lv-purple-25)}

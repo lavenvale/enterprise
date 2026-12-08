@@ -22,7 +22,7 @@ footer.lavenvale-footer {
   width: fit-content;
   align-items: center;
   gap: .7rem;
-  font-size: 1.22rem;
+  font-size: calc(1.22rem * var(--display-type-scale));
   font-weight: 650;
   line-height: 1;
 }
