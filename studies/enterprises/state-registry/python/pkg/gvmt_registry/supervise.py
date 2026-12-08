@@ -3,16 +3,18 @@
 import argparse
 import fcntl
 import json
-from concurrent.futures import ThreadPoolExecutor
+import os
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from contextlib import closing
 from datetime import UTC, datetime, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from threading import Lock
+from time import monotonic
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 
 from .api import get_adapter
+from .collection.concurrency import ThroughputController
 from .ingest import ingest_api, signature
 from .models import Access
 from .store import Store
@@ -61,6 +63,7 @@ def collect(root, adapter, source, pages, page_size, recheck):
     store = Store.sqlite(ledger_path)
     with closing(store.connection):
         checkpoint = store.get_checkpoint(code, source.key)
+        starting_rows = (checkpoint or {}).get("accepted", 0)
         if checkpoint and checkpoint["done"]:
             result.update(status="exhausted", checkpoint=checkpoint, already_complete=True, attempts=0)
         else:
@@ -90,45 +93,103 @@ def collect(root, adapter, source, pages, page_size, recheck):
                 result["normalized_rows"] != checkpoint["source_rows"] or checkpoint["rejected"]
             ):
                 result.update(status="blocked", error="Publisher system rows did not reconcile with the local ledger.")
+    result["new_rows"] = max(0, (result.get("checkpoint") or {}).get("accepted", 0) - starting_rows)
     result["checked_at"] = datetime.now(UTC).isoformat()
     write_json(status_path, result)
     return result
 
 
-def run(root, jobs, workers=4, pages=10, page_size=10000, recheck=False):
+DEFAULT_WORKERS = 10
+MAX_WORKERS = 64
+
+
+def run(root, jobs, workers=DEFAULT_WORKERS, pages=10, page_size=10000, recheck=False, *, adaptive=False):
+    if not 1 <= workers <= MAX_WORKERS:
+        raise ValueError(f"Workers must be between 1 and {MAX_WORKERS}.")
+    jobs = tuple(jobs)
     root.mkdir(parents=True, exist_ok=True)
-    hosts = {urlsplit(s.url).hostname: Lock() for _, s in jobs}
-
-    def work(job):
-        a, s = job
-        with hosts[urlsplit(s.url).hostname]:
-            return collect(root, a, s, pages, page_size, recheck)
-
+    pending = dict(enumerate(jobs))
+    hosts = {i: urlsplit(source.url).hostname for i, (_, source) in pending.items()}
+    cap = min(workers, max(1, len(set(hosts.values()))))
+    controller = ThroughputController(cap) if adaptive else None
+    results = {}
+    samples = []
     with (root / "collector.lock").open("a") as lease:
         try:
             fcntl.flock(lease, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError as error:
             raise RuntimeError("A collection pass is already using this workspace.") from error
-        with ThreadPoolExecutor(max_workers=workers) as executor:
-            futures = [(job, executor.submit(work, job)) for job in jobs]
-            results = []
-            for (adapter, source), future in futures:
-                try:
-                    results.append(future.result())
-                except Exception as error:
-                    # Surprise failures need operator review, but must not cancel independent sources.
-                    results.append(
-                        {"state": adapter.profile.code, "source": source.key, "status": "error", "error": str(error)}
-                    )
-        write_json(root / "latest-pass.json", results)
-        return results
+        cooldown_path = root / "publisher-cooldowns.json"
+        cooldowns = json.loads(cooldown_path.read_text()) if cooldown_path.exists() else {}
+        with ThreadPoolExecutor(max_workers=cap) as pool:
+            running = {}
+            sample_start = monotonic()
+            observed_rows = 0
+            while pending or running:
+                busy = {hosts[i] for i in running.values()}
+                limit = controller.limit if controller else cap
+                for i, (adapter, source) in list(pending.items()):
+                    host = hosts[i]
+                    until = cooldowns.get(host)
+                    if until and datetime.fromisoformat(until) > datetime.now(UTC):
+                        results[i] = {"state": adapter.profile.code, "source": source.key, "status": "retry",
+                                      "deferred": True, "retry_after": until, "reason": "publisher cooldown"}
+                        del pending[i]
+                    elif len(running) < limit and host not in busy:
+                        running[pool.submit(collect, root, adapter, source, pages, page_size, recheck)] = i
+                        busy.add(host)
+                        del pending[i]
+                if not running:
+                    continue
+                done, _ = wait(running, return_when=FIRST_COMPLETED)
+                congested = False
+                for future in sorted(done, key=running.__getitem__):
+                    i = running.pop(future)
+                    adapter, source = jobs[i]
+                    try:
+                        result = future.result()
+                    except Exception as error:
+                        # Preserve independent source progress when an adapter raises unexpectedly.
+                        result = {"state": adapter.profile.code, "source": source.key, "status": "error",
+                                  "error": str(error)}
+                    results[i] = result
+                    if not result.get("deferred") and not result.get("already_complete"):
+                        observed_rows += result.get("new_rows", 0)
+                    if result.get("retry_after"):
+                        host = hosts[i]
+                        until = result["retry_after"]
+                        if host not in cooldowns or datetime.fromisoformat(until) > datetime.fromisoformat(cooldowns[host]):
+                            cooldowns[host] = until
+                            write_json(cooldown_path, cooldowns)
+                        congested |= not result.get("deferred")
+                if controller and (congested or observed_rows > 0):
+                    elapsed = max(monotonic() - sample_start, 0.001)
+                    rate = observed_rows / elapsed
+                    next_limit = controller.observe(rate, congested=congested)
+                    samples.append({"rows_per_second": round(rate, 2), "congested": congested,
+                                    "previous_limit": limit, "next_limit": next_limit})
+                    observed_rows = 0
+                    sample_start = monotonic()
+        ordered = [results[i] for i in sorted(results)]
+        write_json(root / "latest-pass.json", ordered)
+        write_json(root / "latest-workers.json", {"adaptive": adaptive, "configured_ceiling": workers,
+                                                  "eligible_hosts": len(set(hosts.values())),
+                                                  "effective_ceiling": cap, "samples": samples})
+        return ordered
+
+
+def cpu_workers():
+    count = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else (os.cpu_count() or 1)
+    return min(MAX_WORKERS, max(1, count))
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("workspace", type=Path)
     p.add_argument("sources", metavar="STATE:SOURCE", nargs="+")
-    p.add_argument("--workers", type=int, default=4, choices=range(1, 5))
+    p.add_argument("--workers", type=int, default=DEFAULT_WORKERS, choices=range(MAX_WORKERS + 1),
+                   metavar="0..64", help="Default 10; use 0 for the available CPU affinity count.")
+    p.add_argument("--adaptive", action="store_true", help="Use bounded PID control based on completed rows/sec.")
     p.add_argument("--pages", type=int, default=10)
     p.add_argument("--page-size", type=int, default=10000)
     p.add_argument("--recheck-blocked", action="store_true", help="After a reviewed access or adapter correction")
@@ -146,7 +207,8 @@ def main():
         if source.access is not Access.API or urlsplit(source.url or "").scheme != "https":
             p.error(f"{item} is not a verified public HTTPS API source.")
         jobs.append((adapter, source))
-    print(json.dumps(run(args.workspace, jobs, args.workers, args.pages, args.page_size, args.recheck_blocked), indent=2))
+    print(json.dumps(run(args.workspace, jobs, args.workers or cpu_workers(), args.pages, args.page_size, args.recheck_blocked,
+                         adaptive=args.adaptive), indent=2))
 
 
 if __name__ == "__main__":
