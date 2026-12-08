@@ -201,7 +201,7 @@ a total-row cap. For example:
 
 ```sh
 python -m gvmt_registry.supervise /path/to/durable/captures \
-  CO:filings CT:filings --workers 2 --pages 10
+  CO:filings CT:filings --adaptive --pages 10
 ```
 
 Re-run the same command to continue from the committed page. Overlapping passes
@@ -235,3 +235,17 @@ circumvented. Receipts and raw archives must remain separate.
 The completeness audit and graph admission do different jobs. Use `gvmt-enterprise-graph PROPOSALS.ndjson --known REVIEWED.json [--existing EVENTS.json]` on private reviewed inputs before adding a node or edge. Seven new questions run for each proposal: identity, kind, direction, effective date, continuity, primary evidence, and conflict/frontier disposition. A new legal entity is not the same as an alias, brand or division. The typed role pairs distinguish acquisitions and ownership from statutory absorption, spin-offs and trust breakups. Historical nodes remain; accepted proposals never rewrite the published graph automatically. Holding company and subsidiary links are not inferred from a filing role. Unrecognized predecessor/successor IDs appear in the private research frontier. A date when an event was announced does not qualify as its legal effective date.
 
 A proposal batch contains explicit `action`, reviewed parties, legal or economic kind, endpoint roles, effective date basis and evidence locators. Date, source, and role checks are not title or legal advice. Run results remain private unless reduced to reviewed, source-backed assertions.
+
+
+### Worker admission
+
+The fixed-mode default is **10 concurrent jobs**. Add `--adaptive` to start with two independent
+publishers, then adjust admissions using PID feedback from accepted records per second.
+Use `--workers N` to set a ceiling or `--workers 0` to use the CPU affinity count
+(capped at 64). One publisher host and one source checkpoint never have two simultaneous jobs.
+The adaptive controller tests throughput as capacity changes; it is not a guarantee of a global
+optimum, particularly when a capture has only a few sources or very different feeds.
+A transient provider failure reduces admissions; a publisher cooldown blocks sibling jobs in
+the same pass and later passes until its retry time. Existing pagination and delay rules stay
+in effect. The private `latest-workers.json` receipt records the ceiling and control samples;
+it is not a registry coverage receipt.
