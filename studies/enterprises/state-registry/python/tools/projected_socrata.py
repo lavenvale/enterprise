@@ -12,10 +12,15 @@ import hashlib
 import io
 import json
 import time
+from datetime import UTC, datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
-from urllib.request import Request, urlopen
+from urllib.parse import urlencode, urlsplit
+from urllib.request import Request, build_opener
+
+from gvmt_registry.retry import retry_at
+from gvmt_registry.supervise import publisher_lease, read_host_hold, save_host_hold
+from gvmt_registry.transport import NoRedirect
 
 SOURCES = {
     "DE-active-licenses": (
@@ -57,21 +62,30 @@ SOURCES = {
 
 
 def fetch(url):
-    for attempt in range(4):
-        try:
-            with urlopen(
-                Request(url, headers={"User-Agent": "Lavenvale registry research/1.0"}),
-                timeout=35,
-            ) as response:
-                return response.read(), response.headers.get("x-soda2-truth-last-modified")
-        except (HTTPError, TimeoutError, URLError) as exc:
-            if attempt == 3 or isinstance(exc, HTTPError) and exc.code not in (429, 500, 502, 503, 504):
-                raise
-            retry_after = getattr(exc, "headers", {}).get("Retry-After", "")
-            time.sleep(max(int(retry_after) if retry_after.isdigit() else 0, 2 ** (attempt + 1)))
+    with build_opener(NoRedirect).open(
+        Request(url, headers={"User-Agent": "Lavenvale registry research/1.0"}),
+        timeout=35,
+    ) as response:
+        return response.read(), response.headers.get("x-soda2-truth-last-modified")
 
 
 def download(source, root, limit, max_pages):
+    host = urlsplit(SOURCES[source][0]).hostname
+    with publisher_lease(root, host):
+        until = read_host_hold(root, host)
+        if until and datetime.fromisoformat(until) > datetime.now(UTC):
+            raise RuntimeError(f"Publisher cooldown until {until}; no requests made.")
+        try:
+            return _download(source, root, limit, max_pages)
+        except (HTTPError, TimeoutError, URLError) as exc:
+            if isinstance(exc, HTTPError) and exc.code not in (429, 500, 502, 503, 504):
+                raise
+            until = retry_at(exc, datetime.now(UTC), 1).isoformat()
+            save_host_hold(root, host, until)
+            raise RuntimeError(f"Publisher deferred until {until}; resume with the same output.") from exc
+
+
+def _download(source, root, limit, max_pages):
     host, identifier, fields, sort, coverage = SOURCES[source]
     meta, _ = fetch(f"{host}/api/views/{identifier}.json")
     endpoint = f"{host}/resource/{identifier}"

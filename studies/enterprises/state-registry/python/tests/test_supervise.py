@@ -4,6 +4,7 @@ import tempfile
 import unittest
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from email.message import Message
 from threading import Barrier
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -12,7 +13,8 @@ from urllib.parse import urlsplit
 
 from gvmt_registry import get_adapter
 from gvmt_registry.collection.concurrency import ThroughputController
-from gvmt_registry.supervise import publisher_shards, retry_at, run, run_processes
+from gvmt_registry.retry import MANUAL_HOLD, retry_at
+from gvmt_registry.supervise import publisher_lease, publisher_shards, read_host_hold, run, run_processes
 
 
 def jobs(*items):
@@ -94,19 +96,89 @@ class SupervisorTests(unittest.TestCase):
             self.assertTrue(all(x["status"] == "progress" for x in run(Path(tmp), items)))
 
     def test_publisher_cooldown_carries_across_siblings_and_passes(self):
-        a = SimpleNamespace(profile=SimpleNamespace(code="CT"))
-        first = SimpleNamespace(key="filings", url="https://publisher.example/filings")
-        second = SimpleNamespace(key="entities", url="https://publisher.example/entities")
-        until = (datetime.now(UTC) + timedelta(hours=2)).isoformat()
+        inputs = jobs(("CT", "filings"), ("CT", "entities"))
+        exc = HTTPError(inputs[0][1].url, 429, "Too Many Requests", {"retry-after": " 7200 "}, None)
+        with tempfile.TemporaryDirectory() as tmp, patch("gvmt_registry.supervise.ingest_api", side_effect=exc) as capture:
+            root = Path(tmp)
+            rows = run(root, inputs, adaptive=True)
+            self.assertTrue(rows[1]["deferred"])
+            self.assertEqual(rows[1]["retry_after"], rows[0]["retry_after"])
+            self.assertEqual(run(root, inputs[1:])[0]["reason"], "publisher cooldown")
+            self.assertEqual(run_processes(root, inputs[1:])[0]["retry_after"], rows[0]["retry_after"])
+            self.assertEqual(capture.call_count, 1)
+
+    def test_header_cases_do_not_shorten_holds(self):
+        now = datetime(2026, 12, 7, 12, tzinfo=UTC)
+        def error(headers):
+            return HTTPError("https://example.test", 429, "Limited", headers, None)
+
+        self.assertEqual(retry_at(error({"Retry-After": "9" * 5000}), now, 1), MANUAL_HOLD)
+        self.assertEqual(retry_at(error({"Retry-After": "0" * 5000 + "7200"}), now, 1), now + timedelta(hours=2))
+        for header in ({}, {"Retry-After": "-100"}, {"Retry-After": "nonsense"}):
+            with self.subTest(header=header):
+                self.assertEqual(retry_at(error(header), now, 9), now + timedelta(hours=6))
+        headers = Message()
+        headers["Retry-After"] = "7200"
+        headers["Retry-After"] = "Mon, 07 Dec 2026 16:00:00 GMT"
+        self.assertEqual(retry_at(error(headers), now, 1), now + timedelta(hours=4))
+
+    def test_virtual_clock_does_not_resume_before_hold(self):
+        original = datetime(2026, 12, 7, 12, tzinfo=UTC)
+
+        class Clock(datetime):
+            instant = original
+
+            @classmethod
+            def now(cls, tz=None):
+                return cls.instant
+
+        items = jobs(("CT", "filings"), ("CT", "entities"))
+        too_many = HTTPError(items[0][1].url, 429, "Limited", {"Retry-After": "7201"}, None)
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch("gvmt_registry.supervise.datetime", Clock),
+            patch("gvmt_registry.supervise.ingest_api", side_effect=[too_many, {"done": False}]) as ingest,
+        ):
+            root = Path(tmp)
+            run(root, items[:1])
+            Clock.instant = original + timedelta(seconds=7200)
+            self.assertTrue(run(root, items[1:])[0]["deferred"])
+            self.assertEqual(ingest.call_count, 1)
+            Clock.instant += timedelta(seconds=1)
+            self.assertEqual(run(root, items[1:])[0]["status"], "progress")
+            self.assertEqual(ingest.call_count, 2)
+
+    def test_active_shared_publisher_lease_does_not_block_other_hosts(self):
+        items = jobs(("CT", "filings"), ("CO", "filings"))
         with tempfile.TemporaryDirectory() as tmp, patch(
-            "gvmt_registry.supervise.collect", return_value={"status": "retry", "retry_after": until},
+            "gvmt_registry.supervise.ingest_api", return_value={"done": False, "source_rows": 1},
         ) as capture:
             root = Path(tmp)
-            rows = run(root, [(a, first), (a, second)], adaptive=True)
-            self.assertTrue(rows[1]["deferred"])
-            self.assertEqual(rows[1]["retry_after"], until)
-            self.assertEqual(run(root, [(a, second)])[0]["reason"], "publisher cooldown")
+            with publisher_lease(root, urlsplit(items[0][1].url).hostname):
+                rows = run(root, items, workers=2)
+            self.assertTrue(rows[0]["deferred"])
+            self.assertEqual(rows[1]["status"], "progress")
             self.assertEqual(capture.call_count, 1)
+
+    def test_projected_downloader_persists_and_reuses_hold(self):
+        from importlib.util import module_from_spec, spec_from_file_location
+
+        path = Path(__file__).parents[1] / "tools" / "projected_socrata.py"
+        spec = spec_from_file_location("projected_socrata", path)
+        projected = module_from_spec(spec)
+        spec.loader.exec_module(projected)
+        response = HTTPError("https://data.ct.gov", 429, "Limited", {"Retry-After": "Sat, 07 Dec 2030 16:00:00 GMT"}, None)
+        with tempfile.TemporaryDirectory() as tmp, patch.object(projected, "fetch", side_effect=response) as fetch:
+            root = Path(tmp)
+            with self.assertRaisesRegex(RuntimeError, "deferred until"):
+                projected.download("CT-master", root, 10, 1)
+            self.assertEqual(read_host_hold(root, "data.ct.gov"), "2030-12-07T16:00:00+00:00")
+            with self.assertRaisesRegex(RuntimeError, "no requests made"):
+                projected.download("CT-master", root, 10, 1)
+            self.assertEqual(fetch.call_count, 1)
+            row = run(root, jobs(("CT", "entities")))[0]
+            self.assertTrue(row["deferred"])
+            self.assertEqual(row["retry_after"], "2030-12-07T16:00:00+00:00")
 
     def test_bounded_throughput_feedback(self):
         control = ThroughputController(10)
