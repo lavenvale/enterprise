@@ -10,8 +10,11 @@
 
 .concentration-settings{margin:.5rem .55rem 0;color:var(--muted);font-size:.82rem}
 .concentration-primary{display:flex;align-items:center;gap:.4rem .85rem;flex-wrap:wrap}
+.figure-heading .graph-options{width:100%}
+.figure-heading .concentration-settings{margin:0;width:100%}
+.figure-heading .concentration-primary{row-gap:.3rem}
 .concentration-primary label{display:inline-flex;align-items:center;gap:.35rem;flex-wrap:wrap}
-.concentration-primary select{font-size:inherit}
+.concentration-primary select,.concentration-controls select{font-size:inherit;padding:.24rem .36rem;border:1px solid var(--accent);background:#fff;color:var(--ink);max-width:100%}
 .concentration-primary input[type="range"]{width:6rem}
 .concentration-settings>.hint{margin:.35rem 0}
 .concentration-controls{margin-top:.4rem}

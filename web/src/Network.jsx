@@ -1,5 +1,5 @@
 import {antitrustAt} from "./antitrust.mjs";
-import React,{useEffect,useId,useMemo,useRef,useState} from "react";
+import React,{useEffect,useMemo,useRef,useState} from "react";
 import {financial,formatDay,valuation} from "./model.mjs";
 import {RING_METRICS,ringMaximum,ringRadius} from "./rings.mjs";
 
@@ -12,7 +12,8 @@ import {distinctNodeNames,positionNetworkLabels} from "./network-labels.mjs";
 import {viewPath} from "./routes.mjs";
 
 import {sectorSpokes} from "./sector-layout.mjs";
-import {CONCENTRATION_METRICS,DEFAULT_SIGMA_LIMIT,MAX_SIGMA_LIMIT,concentrationAt,displaySigmaLimit,gaussianBounds,gaussianShapes} from "./concentration.mjs";
+import ConcentrationControls from "./ConcentrationControls.jsx";
+import {concentrationView,gaussianBounds,gaussianShapes} from "./concentration.mjs";
 
 let plotly;
 function loadPlotly(){return plotly ??= import("plotly.js-basic-dist-min").then(mod=>mod.default);}
@@ -25,7 +26,7 @@ function chartColors(el){
 }
 const PREVIEW_GRACE_MS=900;
 const esc=(s)=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[c]);
-export default function Network({data,view,day,selected,onInspect,onRelation,onClear,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions,sectorMode=false,bearingSectors,bearingVersion}){
+export default function Network({data,view,day,selected,onInspect,onRelation,onClear,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions,sectorMode=false,bearingSectors,bearingVersion,externalFit}){
   const host=useRef(null),ready=useRef(null),[error,setError]=useState(null);
   const [preview,setPreview]=useState(null),pointer=useRef(null),release=useRef(null),clearCamera=useRef(null);
   const previewHost=useRef(null),hideTimer=useRef(null);
@@ -127,24 +128,8 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
       window.removeEventListener("pointercancel",onCancel,true);
     };
   },[]);
-  const concentrationVisible=viewOptions.shading!=="off";
-  const rotation=Math.max(-90,Math.min(90,Number(viewOptions.rotation)||0));
-  const concentrationMetric=Object.hasOwn(CONCENTRATION_METRICS,viewOptions.metric)?viewOptions.metric:"revenue";
-  const setConcentrationVisible=checked=>onViewOptions?.({shading:checked?"":"off"});
-  const setRotation=value=>onViewOptions?.({rotation:value?String(value):""},true);
-  const setConcentrationMetric=metric=>onViewOptions?.({metric});
-  const reconstructed=viewOptions.fitEvidence==="reconstructed";
-  const contours=viewOptions.sigma!=="off";
-  const sigmaLimit=displaySigmaLimit(viewOptions.sigmaLimit);
-  const cadence=viewOptions.cadence==="year"?"year":"month";
-  const sectorFit=data.concentration?.sectorLayout;
-  const archiveFit=sectorMode?bearingVersion&&sectorFit?.bearingVersion===bearingVersion?sectorFit:null:data.concentration;
-  const calendar=archiveFit?.[reconstructed?"estimatedCalendar":"calendar"]?.[cadence]?.[concentrationMetric];
-  const eventFit=concentrationAt(archiveFit?.metrics?.[concentrationMetric],day);
-  const periodFit=concentrationAt(calendar,day);
-  const snapshot=reconstructed?periodFit:periodFit?.day===day?periodFit:eventFit;
-  const concentration=snapshot?.fit;
-  const fitAvailability=useId();
+  const fitSettings=externalFit??concentrationView({data,day,viewOptions,sectorMode,bearingVersion});
+  const {concentrationVisible,rotation,contours,sigmaLimit,concentration}=fitSettings;
   const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation,contours,sigmaLimit,view.nodes):[],
     [concentrationVisible,concentration,rotation,contours,sigmaLimit,view.nodes]);
   const fitBounds=useMemo(()=>concentrationVisible?gaussianBounds(concentration,rotation,sigmaLimit):null,
@@ -264,53 +249,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
   return <div className="plot-shell">
     <div className="plot-tools"><PlotIcon name="fit" label="Fit graph" onClick={fit}/><span>Hover for a preview · Click or tap for evidence · Drag to pan</span></div>
     <p className="antitrust-key"><span aria-hidden="true">◆</span> Documented antitrust ruling or court-ordered remedy</p>
-    <section className="concentration-settings" aria-label="Gaussian fit configuration">
-      <div className="concentration-primary">
-        <label>Fit metric <select value={concentrationMetric} onChange={e=>setConcentrationMetric(e.target.value)}>
-          {Object.entries(CONCENTRATION_METRICS).map(([key,name])=><option key={key} value={key}>{name}</option>)}
-        </select></label>
-        <label>Max. standard deviations <input type="range" min="1" max={MAX_SIGMA_LIMIT} step="1"
-          aria-label="Maximum displayed standard deviations" aria-valuetext={`${sigmaLimit} standard deviations`}
-          aria-describedby={!concentration||!concentrationVisible?fitAvailability:undefined}
-          value={sigmaLimit} disabled={!concentration||!concentrationVisible}
-          onChange={e=>onViewOptions?.({sigmaLimit:Number(e.target.value)===DEFAULT_SIGMA_LIMIT?"":e.target.value})}/>
-          <span aria-hidden="true">{sigmaLimit}σ</span>
-        </label>
-      </div>
-      {(!concentration||!concentrationVisible)&&<p id={fitAvailability} className="hint">
-        {!concentration?"No fit is available for this metric and date. Try another metric or date.":"Turn on shading in Gaussian fit options to adjust the cutoff."}
-      </p>}
-      <details className="concentration-controls">
-      <summary>Gaussian fit options · {CONCENTRATION_METRICS[concentrationMetric]} concentration{snapshot?` · ${snapshot.count} of ${snapshot.total} named companies`:""}</summary>
-      <label>Fit evidence <select value={reconstructed?"reconstructed":"observed"}
-        onChange={e=>onViewOptions?.({fitEvidence:e.target.value==="reconstructed"?"reconstructed":""})}>
-        <option value="observed">Documented as of this date</option>
-        <option value="reconstructed">Include interpolated estimates</option>
-      </select></label>
-      {reconstructed&&<p className="hint">Reconstructed at {cadence==="year"?"year":"month"} ends. Estimates use later evidence only between comparable dates for the same company. Nothing is extrapolated.</p>}
-      {snapshot&&reconstructed&&<p className="hint"><time dateTime={snapshot.day}>{formatDay(snapshot.day)}</time>{snapshot.partial?" (partial period)":""} · {snapshot.observedCount} documented, {snapshot.estimatedCount} estimated</p>}
-      {concentration&&<p className="hint" aria-label="Fitted standard deviations">
-        Major σ {concentration.major.toFixed(2)} · Minor σ {concentration.minor.toFixed(2)} · Fitted angle {(concentration.angle*180/Math.PI).toFixed(1)}° (graph units)
-      </p>}
-      <p className="hint">{concentration
-        ? sectorMode?"Fits the evidence-backed sector positions for this date. Shading describes this layout, not economy-wide concentration."
-          :"Fits the full graph for the selected date. Shading describes the layout, not geography or economy-wide concentration."
-        : concentrationMetric==="marketCap"?"Not enough verified market-cap observations at this date. No other metric is substituted."
-        :concentrationMetric==="pe"?"Not enough eligible P/E observations at this date. No other metric is substituted."
-        :snapshot?.reason==="degenerate_geometry"?"The eligible companies do not span two dimensions at this date."
-        :"Not enough comparable records at this date to fit an ellipse."}
-        {concentrationMetric==="profit"&&" Positive profits only; losses are not weights."}
-        {concentrationMetric==="pe"&&" Positive trailing multiples only; this is not a measure of wealth."}</p>
-      <label><input type="checkbox" checked={concentrationVisible} onChange={e=>setConcentrationVisible(e.target.checked)}/> Show shading</label>
-      {" · "}
-      <label><input type="checkbox" checked={contours} onChange={e=>onViewOptions?.({sigma:e.target.checked?"":"off"})}/> Show inner standard-deviation contours</label>
-      {" · "}
-      <label>Display rotation <input type="range" min="-90" max="90" step="1" value={rotation}
-        disabled={!concentration||!concentrationVisible} onChange={e=>setRotation(Number(e.target.value))}/> {rotation}°</label>
-      {" "}<button type="button" className="text-button" disabled={!rotation} onClick={()=>setRotation(0)}>Reset to fitted angle</button>
-      {rotation!==0&&<p className="hint">Rotated for display. Reset to see the fitted orientation.</p>}
-      </details>
-    </section>
+    {!externalFit&&<ConcentrationControls fit={fitSettings} sectorMode={sectorMode} onViewOptions={onViewOptions}/>}
     {error&&<p role="status">The plot could not load. Use the enterprise directory to read the same records.</p>}
     <div className="network-hit-area" tabIndex={0} onKeyDown={event=>{
         if(event.key!=="Escape")return;
