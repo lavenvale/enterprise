@@ -1,3 +1,6 @@
+.figure-heading{flex-wrap:wrap}
+.graph-options{display:flex;align-items:center;gap:.4rem .75rem;flex-wrap:wrap}
+.graph-options select{font-size:inherit}
 .ring-scale-select{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
 .ring-scale-select select{padding:.24rem .36rem;border:1px solid var(--accent);background:#fff;color:var(--ink)}
 .ring-guide-row .actual-scale-ring{overflow:hidden;aspect-ratio:auto;height:2.5rem}

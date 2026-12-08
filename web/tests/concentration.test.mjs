@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {test} from "node:test";
 import {buildConcentration} from "../scripts/export_concentration.mjs";
-import {CONCENTRATION_STEPS,fitConcentration,gaussianShapes,concentrationAt,displaySigmaLimit} from "../src/concentration.mjs";
+import {CONCENTRATION_STEPS,fitConcentration,gaussianShapes,gaussianBounds,concentrationAt,displaySigmaLimit} from "../src/concentration.mjs";
 
 test("recovers the axes and angle of a rotated weighted cloud",()=>{
   const angle=Math.PI/6,translate=([u,v])=>({x:7+u*Math.cos(angle)-v*Math.sin(angle),y:-3+u*Math.sin(angle)+v*Math.cos(angle),weight:7});
@@ -10,7 +10,7 @@ test("recovers the axes and angle of a rotated weighted cloud",()=>{
   for(const [a,b] of [[fit.x,7],[fit.y,-3],[fit.angle,angle],[fit.major,6/Math.SQRT2],[fit.minor,2/Math.SQRT2]]){
     assert.ok(Math.abs(a-b)<1e-10);
   }
-  const base=gaussianShapes(fit),rotated=gaussianShapes(fit,90);
+  const base=gaussianShapes(fit).slice(0,CONCENTRATION_STEPS),rotated=gaussianShapes(fit,90).slice(0,CONCENTRATION_STEPS);
   assert.equal(base.length,CONCENTRATION_STEPS);
   assert.notEqual(base[0].path,rotated[0].path);
   assert.ok(base.every(s=>s.layer==="below"&&s.opacity>0));
@@ -23,12 +23,37 @@ test("the display limit changes extent and contour count without changing the fi
   for(const invalid of ["","0","5","2.5","04","4x"])assert.equal(displaySigmaLimit(invalid),3);
   for(const limit of [1,2,3,4]){
     const shapes=gaussianShapes(fit,0,true,limit);
-    assert.equal(shapes.length,CONCENTRATION_STEPS+limit);
+    const inner=shapes.filter(s=>s.name.endsWith("concentration contour"));
+    assert.equal(inner.length,limit*2-1);
+    assert.ok(inner.every((s,i)=>s.line.dash===(i%2?"solid":"dash")));
+    const cutoff=shapes.find(s=>s.name==="Concentration cutoff");
     assert.match(shapes[0].path,new RegExp(`^M ${(2+2*limit).toFixed(5)},1.00000 `));
-    assert.equal(shapes.at(-1).name,`${limit}σ concentration contour`);
-    assert.equal(shapes.at(-1).path,shapes[0].path);
+    assert.equal(cutoff.path,shapes[0].path);
+    assert.ok(shapes[0].opacity>.025);
   }
-  assert.deepEqual(gaussianShapes(fit),gaussianShapes(fit,0,false,3));
+  assert.deepEqual(gaussianShapes(fit),gaussianShapes(fit,0,true,3));
+});
+
+test("fitted axes rotate together, avoid nodes, and fit in computed camera bounds",()=>{
+  const fit={x:2,y:1,major:2,minor:1,angle:Math.PI/6,count:3};
+  const rotation=30,limit=4;
+  const axis=shapes=>shapes.filter(s=>s.name.endsWith("concentration axis"));
+  const shapes=gaussianShapes(fit,rotation,false,limit);
+  const bounds=gaussianBounds(fit,rotation,limit);
+  assert.equal(axis(shapes).length,4);
+  const slope=s=>(s.y1-s.y0)/(s.x1-s.x0);
+  assert.ok(Math.abs(slope(axis(shapes)[0])-Math.sqrt(3))<1e-9);
+  assert.ok(Math.abs(slope(axis(shapes)[0])*slope(axis(shapes)[2])+1)<1e-9);
+  const guide=shapes.filter(s=>s.type==="line");
+  assert.equal(guide.filter(s=>s.name==="Fitted mean").length,2);
+  for(const s of guide)for(const suffix of ["0","1"]){
+    assert.ok(s["x"+suffix]>=bounds.x0-1e-9&&s["x"+suffix]<=bounds.x1+1e-9);
+    assert.ok(s["y"+suffix]>=bounds.y0-1e-9&&s["y"+suffix]<=bounds.y1+1e-9);
+  }
+  const near=axis(shapes)[0];
+  assert.equal(axis(gaussianShapes(fit,rotation,false,limit,[{x:near.x0,y:near.y0}])).length,3);
+  assert.ok(shapes.some(s=>s.name==="Concentration cutoff"));
+  assert.ok(!shapes.some(s=>s.name.endsWith("concentration contour")));
 });
 
 test("larger revenue pulls the center; missing and foreign-currency reports do not count",()=>{

@@ -4,6 +4,7 @@ import {ANTITRUST_LABELS,antitrustAt} from "./antitrust.mjs";
 import {RegistryEvidence} from "./RegistryEvidence.jsx";
 import {LineageDirectory} from "./LineageDirectory.jsx";
 import RingGuide from "./RingGuide.jsx";
+import {RADIUS_SCALES} from "./rings.mjs";
 import PlotIcon from "./PlotIcon.jsx";
 import PlaybackSpeed from "./PlaybackSpeed.jsx";
 import {playbackDelay} from "./playback-speed.mjs";
@@ -281,10 +282,17 @@ export default function App(){
         </aside>
         <section className="figure-panel" aria-labelledby="figure-heading">
           <div className="figure-heading"><div><p className="eyebrow">History graph</p><h2 id="figure-heading">Recorded relationships</h2></div>
-            <label><input type="checkbox" checked={showNames} onChange={e=>set({names:e.target.checked?"":"off"})}/> Names</label></div>
+            <div className="graph-options" role="group" aria-label="Plot configuration">
+              <label><input type="checkbox" checked={showNames} onChange={e=>set({names:e.target.checked?"":"off"})}/> Names</label>
+              <label className="ring-scale-select">Radius scale
+                <select value={ringScale} onChange={e=>set({rings:e.target.value})}>
+                  {RADIUS_SCALES.map(option=><option key={option.id} value={option.id}>{option.label}</option>)}
+                </select>
+              </label>
+            </div></div>
           <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={view} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} onClear={()=>set({selected:"",relation:"",detail:""})} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
             <Populations population={population} day={state.day} coverage={archive.coverage}/></div>
-          <RingGuide scale={archive.scale} pixelsPerUnit={ringPixelsPerUnit} mode={ringScale} setMode={rings=>set({rings})}/>
+          <RingGuide scale={archive.scale} pixelsPerUnit={ringPixelsPerUnit} mode={ringScale}/>
           <p className="hint figure-note">Named nodes and source populations answer different questions.</p>
         </section>
         <Details detailsRef={detailsRef} relation={state.relation} setRelation={selectRelation} entity={entity} archive={archive} day={state.day} setEntity={select} tab={["connections","financials"].includes(state.detail)?state.detail:"timeline"} setTab={detail=>set({detail})}/>
