@@ -3,6 +3,7 @@ import "./lavenvale-footer.css";
 import {ANTITRUST_LABELS,antitrustAt} from "./antitrust.mjs";
 import {RegistryEvidence} from "./RegistryEvidence.jsx";
 import {LineageDirectory} from "./LineageDirectory.jsx";
+import {sectorFrame} from "./sector-layout.mjs";
 import RingGuide from "./RingGuide.jsx";
 import {RADIUS_SCALES} from "./rings.mjs";
 import PlotIcon from "./PlotIcon.jsx";
@@ -156,6 +157,15 @@ export default function App(){
     if(canonical)canonical.href=new URL(location.pathname==="/"?"/":viewPath(state).split("?")[0],"https://enterprise.lavenvale.com").href;
   },[state.tab,state.figure,state.workspace]);
   const net=state.tab==="enterprises"&&state.workspace!=="registries";
+  const sectorMode=state.layout==="sectors";
+  const [bearings,setBearings]=useState(undefined);
+  useEffect(()=>{
+    if(!net||!sectorMode||bearings!==undefined)return;
+    let active=true;
+    loadAtlasJSON("data/sector-bearings.json").then(value=>active&&setBearings(value.schema===1?value:null))
+      .catch(()=>active&&setBearings(null));
+    return()=>{active=false;};
+  },[net,sectorMode,bearings]);
   const needsArchive=net||state.tab==="sources";
   useEffect(()=>{
     if(!needsArchive||dataset)return;
@@ -187,6 +197,7 @@ export default function App(){
     return()=>clearTimeout(timer);
   },[archive,playing,state.day,frameDelay]);
   const view=useMemo(()=>archive&&net?observed(archive,state.day,state):null,[archive,net,state.day,state.query,state.scope,state.selected]);
+  const sectorView=useMemo(()=>sectorMode&&view?sectorFrame(view,bearings,state.day):null,[sectorMode,view,bearings,state.day]);
   const candidate=archive&&net&&archive.nodes.find(n=>n.id===state.selected);
   const entity=candidate&&(candidate.history.some(e=>e.date<=state.day)
     ||archive.edges.some(e=>e.date<=state.day&&(e.source===candidate.id||e.target===candidate.id))
@@ -289,8 +300,23 @@ export default function App(){
                   {RADIUS_SCALES.map(option=><option key={option.id} value={option.id}>{option.label}</option>)}
                 </select>
               </label>
+              <label>Layout
+                <select aria-label="Layout" value={sectorMode?"sectors":"relationships"} onChange={e=>set({layout:e.target.value==="sectors"?"sectors":""})}>
+                  <option value="relationships">Relationships</option><option value="sectors">Sector bearings</option>
+                </select>
+              </label>
+              {sectorMode&&<label><input type="checkbox" checked={state.mixGlyph==="on"}
+                onChange={e=>set({mixGlyph:e.target.checked?"on":""})}/> Revenue mix</label>}
             </div></div>
-          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={view} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} onClear={()=>set({selected:"",relation:"",detail:""})} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
+          {sectorMode&&<section className="sector-layout-summary" aria-label="Sector placement coverage">
+            {bearings===undefined?<p role="status">Loading sector evidence…</p>:bearings===null?<p>Sector evidence could not load. The Relationships layout is still available.</p>:<>
+              <p className="hint">{sectorView.nodes.length} of {view.nodes.length} named companies placed · {sectorView.mixed} mixed · {sectorView.unknown} unplaced.
+                Angles use the fixed <Link url={bearings.source.url}>2025 BEA buyer profiles</Link>. Higher reported annual USD revenue is closer to the center.</p>
+              <p className="hint">Unplaced companies remain in the directory. Fits here use only the evidence-backed sector positions.
+                {state.mixGlyph==="on"&&" Spokes show disclosed revenue share, not market share."}</p>
+            </>}
+          </section>}
+          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={sectorView??view} sectorMode={sectorMode} bearingSectors={bearings?.sectors} bearingVersion={bearings?.version} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} onClear={()=>set({selected:"",relation:"",detail:""})} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
             <Populations population={population} day={state.day} coverage={archive.coverage}/></div>
           <RingGuide scale={archive.scale} pixelsPerUnit={ringPixelsPerUnit} mode={ringScale}/>
           <p className="hint figure-note">Named nodes and source populations answer different questions.</p>
