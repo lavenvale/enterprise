@@ -36,7 +36,6 @@ The enterprise animation spans 1776 to the present. The federal Sherman Act date
 | Apple e-books, 2013 | [DOJ case docket](https://www.justice.gov/atr/case/us-v-apple-inc-et-al) | Add Apple and the publishers as exact entities; the litigated Apple judgment and publisher settlements are distinct. |
 | Adobe recruiting agreements, 2011 | [Entered final judgment](https://www.justice.gov/atr/case/us-v-adobe-systems-inc-et-al) | Google and Pixar are linked; Adobe, Apple, Intel, and Intuit need reviewed respondent nodes. |
 | Google ad tech, 2026 | [DOJ remedies announcement](https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google) | Retrieve the entered EDVA order and confirm entry date and appellate posture before marking this separate case. |
-
 | Bigelow v. RKO Radio Pictures, 1946 | [327 U.S. 251](https://www.govinfo.gov/content/pkg/USREPORTS-327/pdf/USREPORTS-327-251.pdf) | Private damages action. The Supreme Court reversed the intermediate appellate judgment on February 25, 1946, holding the damages evidence sufficient. The trial court had trebled the $120,000 jury award to $360,000 for the case, not per defendant. Original respondent IDs still require admission. |
 
 The plotted records live in [antitrust-outcomes.csv](antitrust-outcomes.csv). Public docket holdings and the graph identity backlog are incomplete; these are working leads, not coverage endpoints.
