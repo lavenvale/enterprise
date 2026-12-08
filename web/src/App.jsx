@@ -1,3 +1,5 @@
+import TrayDivider from "./TrayDivider.jsx";
+import "./explorer-trays.css";
 import {relationKey} from "./network-inspection.mjs";
 import "./lavenvale-footer.css";
 import {ANTITRUST_LABELS,antitrustAt} from "./antitrust.mjs";
@@ -60,12 +62,12 @@ function Populations({population,day,coverage}){
 }
 function Details({entity,archive,day,setEntity,tab,setTab,relation,setRelation,detailsRef}){
   const byId=useMemo(()=>new Map(archive.nodes.map(n=>[n.id,n])),[archive]);
-  if(!entity)return <section className="details placeholder"><p className="eyebrow">Evidence</p><h2>Select an enterprise</h2><p>Select a node or a directory entry to read its sources, timeline, and documented connections.</p></section>;
+  if(!entity)return <section id="enterprise-evidence" className="details placeholder" aria-label="Enterprise evidence"><p className="eyebrow">Evidence</p><h2>Select an enterprise</h2><p>Select a node or a directory entry to read its sources, timeline, and documented connections.</p></section>;
   const annual=financial(entity,day),pe=valuation(entity,day),antitrust=antitrustAt(entity,day);
   const relations=archive.edges.filter(e=>e.date<=day&&(e.source===entity.id||e.target===entity.id)).slice().reverse();
   const selectedRelation=relations.find(edge=>relationKey(edge)===relation);
   const history=entity.history.filter(h=>h.date<=day).slice().reverse();
-  return <section className="details" aria-label="Enterprise evidence" tabIndex={-1} ref={detailsRef}>
+  return <section id="enterprise-evidence" className="details" aria-label="Enterprise evidence" tabIndex={-1} ref={detailsRef}>
     <p className="eyebrow">Enterprise evidence</p><h2>{entity.name}</h2>{entity.state_basis&&<p className="hint">{entity.state_basis}</p>}
     {!!antitrust.length&&<section className="antitrust-evidence" aria-label="Documented antitrust outcomes">
       <h3>Documented antitrust outcomes</h3><ul>{antitrust.map(event=><li key={event.case_id}>
@@ -204,6 +206,8 @@ export default function App(){
     ||financial(candidate,state.day)||valuation(candidate,state.day))?candidate:null;
   const jump=(day)=>{setPlaying(false);set({day:clampDay(day,archive)});};
   const detailsRef=useRef(null), focusDetails=useRef(false);
+  const [leftWidth,setLeftWidth]=useState(270),[rightWidth,setRightWidth]=useState(288);
+  const [leftCollapsed,setLeftCollapsed]=useState(false),[rightCollapsed,setRightCollapsed]=useState(false);
   useEffect(()=>{
     if(focusDetails.current&&detailsRef.current){
       focusDetails.current=false;
@@ -216,9 +220,9 @@ export default function App(){
       });
     }
   });
-  const select=(id)=>set({selected:id,relation:""});
-  const inspectNode=id=>{focusDetails.current=true;setPlaying(false);set({selected:id,relation:"",detail:"timeline"});};
-  const inspectRelation=edge=>{focusDetails.current=true;setPlaying(false);set({selected:edge.source,relation:relationKey(edge),detail:"connections"});};
+  const select=id=>{setRightCollapsed(false);set({selected:id,relation:""});};
+  const inspectNode=id=>{setRightCollapsed(false);focusDetails.current=true;setPlaying(false);set({selected:id,relation:"",detail:"timeline"});};
+  const inspectRelation=edge=>{setRightCollapsed(false);focusDetails.current=true;setPlaying(false);set({selected:edge.source,relation:relationKey(edge),detail:"connections"});};
   const selectRelation=edge=>set({relation:relationKey(edge),detail:"connections"});
   const share=async()=>{
     const url=new URL(viewPath(state),location.origin).href;
@@ -282,8 +286,9 @@ export default function App(){
         <div className="date-labels" aria-hidden="true">{[[archive.start,"1776"],["1800-01-01","1800"],["1850-01-01","1850"],["1900-01-01","1900"],["1950-01-01","1950"],["2000-01-01","2000"],[archive.cutoff,archive.cutoff.slice(0,4)]].map(([position,text])=>
           <span key={position} style={{left:100*(utc(position)-utc(archive.start))/(utc(archive.cutoff)-utc(archive.start))+"%"}}>{text}</span>)}</div>
       </section>
-      <div className="explorer">
-        <aside className="directory" aria-label="Enterprise directory">
+      <div className="explorer explorer-trays" data-left-collapsed={leftCollapsed} data-right-collapsed={rightCollapsed}
+        style={{"--left-tray-width":`${leftCollapsed?0:leftWidth}px`,"--right-tray-width":`${rightCollapsed?0:rightWidth}px`}}>
+        <aside id="enterprise-directory" className="directory" aria-label="Enterprise directory">
           <p className="eyebrow">Directory</p><h2>Enterprises</h2>
           <label htmlFor="search" className="visually-hidden">Search enterprises</label>
           <input id="search" type="search" placeholder="Search name or state" value={state.query} onChange={e=>set({query:e.target.value},true)}/>
@@ -291,6 +296,8 @@ export default function App(){
           <ul>{view.nodes.map(n=><li key={n.id}><button aria-pressed={state.selected===n.id} onClick={()=>select(n.id)}>{n.name}{n.state&&<span>{n.state}</span>}</button></li>)}</ul>
           {view.nodes.length===0&&<p className="hint">No named entities match this date and filter.</p>}
         </aside>
+        <TrayDivider side="left" pane={{id:"enterprise-directory",label:"Directory"}} width={leftWidth} collapsed={leftCollapsed}
+          onOpen={()=>setLeftCollapsed(false)} onToggle={()=>setLeftCollapsed(value=>!value)} onResize={setLeftWidth}/>
         <section className="figure-panel" aria-labelledby="figure-heading">
           <div className="figure-heading"><div><p className="eyebrow">History graph</p><h2 id="figure-heading">Recorded relationships</h2></div>
             <div className="graph-options" role="group" aria-label="Plot configuration">
@@ -321,6 +328,8 @@ export default function App(){
           <RingGuide scale={archive.scale} pixelsPerUnit={ringPixelsPerUnit} mode={ringScale}/>
           <p className="hint figure-note">Named nodes and source populations answer different questions.</p>
         </section>
+        <TrayDivider side="right" pane={{id:"enterprise-evidence",label:"Evidence"}} width={rightWidth} collapsed={rightCollapsed}
+          onOpen={()=>setRightCollapsed(false)} onToggle={()=>setRightCollapsed(value=>!value)} onResize={setRightWidth}/>
         <Details detailsRef={detailsRef} relation={state.relation} setRelation={selectRelation} entity={entity} archive={archive} day={state.day} setEntity={select} tab={["connections","financials"].includes(state.detail)?state.detail:"timeline"} setTab={detail=>set({detail})}/>
       </div>
       <LineageDirectory state={state} setRoute={set}/>
