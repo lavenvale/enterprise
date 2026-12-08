@@ -1,9 +1,6 @@
 import {expect,test} from "@playwright/test";
 import {readFileSync} from "node:fs";
-import {populationAt} from "../src/model.mjs";
 const archive=JSON.parse(readFileSync(new URL("../public/data/archive.json",import.meta.url)));
-const population=JSON.parse(readFileSync(new URL("../public/data/enterprise-population.json",import.meta.url)));
-const latestSec=populationAt(population,archive.cutoff,"sec").toLocaleString("en-US");
 test("latest, early archive, dated selections, and sources use the deployed entry point",async({page,request})=>{
   const errors=[];page.on("pageerror",e=>errors.push(e.message));
   await page.goto("/#tab=enterprises");
@@ -11,7 +8,7 @@ test("latest, early archive, dated selections, and sources use the deployed entr
   await expect(page.getByLabel("Timeline position")).toHaveAttribute("min","0");
   await expect(page.locator("#date")).toHaveAttribute("min","1776-01-01");
   await expect(page.locator("#date")).toHaveValue(archive.cutoff);
-  await expect(page.getByTestId("count-sec")).toHaveText(latestSec);
+  await expect(page.getByTestId("count-sec")).toHaveCount(0);
   await expect(page.locator(".js-plotly-plot .main-svg").first()).toBeAttached();
   await expect.poll(async()=>await page.evaluate(()=>{
     const rects=[...document.querySelectorAll(".scatterlayer .textpoint text")].filter(e=>getComputedStyle(e).visibility==="visible")
@@ -36,6 +33,7 @@ test("latest, early archive, dated selections, and sources use the deployed entr
   expect(page.url()).toBe(pageUrl);
   await page.getByRole("link",{name:"Sources",exact:true}).click();
   await expect(page.getByRole("heading",{name:"Sources and boundaries"})).toBeVisible();
+  await expect(page.getByRole("heading",{name:"SEC EDGAR",exact:true})).toBeVisible();
   await page.goBack();
   await expect(page.getByRole("searchbox",{name:"Search enterprises"})).toHaveValue("Carnegie");
   await page.getByRole("link",{name:"Studies",exact:true}).click();
@@ -64,7 +62,7 @@ test("monthly and yearly change the same date-driven graph; calendar gap stays v
   await page.getByRole("button",{name:"Pause"}).click();
   await page.getByRole("button",{name:"Latest",exact:true}).click();
   await expect(page.locator("#date")).toHaveValue(archive.cutoff);
-  await expect(page.getByTestId("count-sec")).toHaveText(latestSec);
+  await expect(page.getByTestId("count-sec")).toHaveCount(0);
 });
 
 test("studies draw from native records, never image or video assets",async({page})=>{
