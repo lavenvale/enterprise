@@ -12,6 +12,8 @@ The enterprise animation spans 1776 to the present. The federal Sherman Act date
 | Source lane | Review status / next pass |
 | --- | --- |
 | [DOJ Antitrust Case Filings](https://www.justice.gov/atr/antitrust-case-filings-alpha) | Selected judgments linked; enumerate pages and record dispositions. Distinguish final and proposed judgments, criminal matters, and amicus filings. |
+| [DOJ Judgment Termination Initiative](https://www.justice.gov/atr/JudgmentTermination) | Selected legacy judgments by federal district; links separate original judgments, termination motions and entered termination orders. This is not a census of antitrust cases. Next cursor: Northern District of Illinois, General Order 19-0021, remaining listed dockets. |
+| [FTC competition enforcement downloads](https://www.ftc.gov/policy-notices/open-government/data-sets) | Public merger and nonmerger CSVs and dictionaries cover FY1996–2026 and link to individual matters. Use as a discovery index; reconcile with court records before marking any node. [FTC decision volumes](https://www.ftc.gov/legal-library/browse/cases-proceedings/commission-decision-volumes) begin in 1915 and also include non-competition matters. |
 | [FTC Cases and Proceedings](https://www.ftc.gov/legal-library/browse/cases-proceedings) | Enumerate antitrust matters; distinguish court outcomes from final administrative orders; never imply a liability ruling from either a settlement or an allegation. |
 | [U.S. Reports](https://www.govinfo.gov/app/collection/USREPORTS) and [DOJ historical records, RG 60.6](https://www.archives.gov/research/guide-fed-records/groups/060.html) | Selected historical decisions sourced. Enumerate reporter and archival holdings for pre-web coverage, including name variants. |
 | [U.S. Courts Opinions](https://www.govinfo.gov/app/collection/USCOURTS) and [RECAP archive](https://www.courtlistener.com/recap/) | Selected private litigation sourced; district and appellate coverage varies. Verify docket entries and deduplicate across levels. |
@@ -36,3 +38,16 @@ The enterprise animation spans 1776 to the present. The federal Sherman Act date
 | Google ad tech, 2026 | [DOJ remedies announcement](https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google) | Retrieve the entered EDVA order and confirm entry date and appellate posture before marking this separate case. |
 
 The plotted records live in [antitrust-outcomes.csv](antitrust-outcomes.csv). Public docket holdings and the graph identity backlog are incomplete; these are working leads, not coverage endpoints.
+
+
+## Verified remedy history: Swift (N.D. Ill., Equity No. 26291)
+
+| Date | Event | Primary evidence |
+| --- | --- | --- |
+| 1902-05-10 | Case opened. Not a plot outcome. | [DOJ legacy docket](https://www.justice.gov/atr/legacy-antitrust-judgment-swift-and-company-et-al) |
+| 1903-05-26 | District court entered final judgment. | [DOJ legacy docket, Final Judgment](https://www.justice.gov/atr/legacy-antitrust-judgment-swift-and-company-et-al) |
+| 1905-01-30 | Supreme Court decision, 196 U.S. 375. | [U.S. Reports](https://www.govinfo.gov/app/details/USREPORTS-196/USREPORTS-196-375) |
+| 1905-04-10 | District court modified the judgment. This is distinct from the Supreme Court decision date. | [DOJ legacy docket, Modification](https://www.justice.gov/atr/legacy-antitrust-judgment-swift-and-company-et-al) |
+| 2019-06-12 | General Order 19-0021 terminated the final judgment. Page 1 identifies this docket; page 15 contains the termination order. | [Named docket](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=1), [entered order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) |
+
+The 2019 entry is a remedy termination, not a new enforcement win and not an erasure of the original historical outcome. This case remains in the evidence queue: the original defendants have not yet cleared legal-identity matching. Do not attribute the outcome to a present-day Swift brand or owner.
