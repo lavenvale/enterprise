@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Import state-published corporate records using projected SODA2 pages.
 
-Files include only identity and entity lifecycle fields. A snapshot receipt is
+Files include only allow-listed business fields. A snapshot receipt is
 complete only on matching source-version headers and the expected row count.
 """
 
@@ -18,6 +18,13 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 SOURCES = {
+    "DE-active-licenses": (
+        "https://data.delaware.gov",
+        "5zy2-grhr",
+        ":id AS publisher_row_id,business_name,trade_name,category,current_license_valid_from,current_license_valid_to,license_number",
+        ":id",
+        "Current Division of Revenue business licenses; not corporate registry or ownership",
+    ),
     "CT-master": (
         "https://data.ct.gov",
         "n7gp-d28j",
@@ -82,7 +89,7 @@ def download(source, root, limit, max_pages):
         "coverage": coverage,
         "version": version,
         "expected_rows": expected,
-        "fields": fields.split(","),
+        "fields": [part.rsplit(" AS ", 1)[-1] for part in fields.split(",")],
         "parts": [],
         "imported_rows": 0,
         "complete": False,
