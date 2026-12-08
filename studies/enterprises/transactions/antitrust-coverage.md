@@ -37,6 +37,8 @@ The enterprise animation spans 1776 to the present. The federal Sherman Act date
 | Adobe recruiting agreements, 2011 | [Entered final judgment](https://www.justice.gov/atr/case/us-v-adobe-systems-inc-et-al) | Google and Pixar are linked; Adobe, Apple, Intel, and Intuit need reviewed respondent nodes. |
 | Google ad tech, 2026 | [DOJ remedies announcement](https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google) | Retrieve the entered EDVA order and confirm entry date and appellate posture before marking this separate case. |
 
+| Bigelow v. RKO Radio Pictures, 1946 | [327 U.S. 251](https://www.govinfo.gov/content/pkg/USREPORTS-327/pdf/USREPORTS-327-251.pdf) | Private damages action. The Supreme Court reversed the intermediate appellate judgment on February 25, 1946, holding the damages evidence sufficient. The trial court had trebled the $120,000 jury award to $360,000 for the case, not per defendant. Original respondent IDs still require admission. |
+
 The plotted records live in [antitrust-outcomes.csv](antitrust-outcomes.csv). Public docket holdings and the graph identity backlog are incomplete; these are working leads, not coverage endpoints.
 
 
@@ -90,3 +92,7 @@ Reviewed seven more original judgments in the [DOJ district index](https://www.j
 | 11634 | Corn Derivatives Institute, et al. | [1932-04-06](https://www.justice.gov/atr/page/file/1147246/dl?inline=#page=1) | Entered consent decree directing dissolution of the Institute and enjoining covered restraints. |
 
 **Receipt:** Seven distinct original judgments inspected; six paired with the later termination order; one termination unverified. No graph identities admitted and no plot markers added. Check each operative party clause and match exact legal entities before admitting markers. Next unreviewed original: Tile Contractors’ Association of America, No. 1761.
+
+### Separate Balaban & Katz evidence: Bigelow (1946)
+
+The [Supreme Court opinion, printed p. 255](https://www.govinfo.gov/content/pkg/USREPORTS-327/pdf/USREPORTS-327-251.pdf#page=5) identifies Balaban & Katz Corporation as a motion-picture exhibitor and a subsidiary of Paramount Pictures, Inc. in the circumstances described by the case. That supports historical identity and control, but does not supply a date on which control began, a formation date, or a marker for any modern successor. This private damages appeal is separate from the 1932 consent decree in Equity No. 8854; it neither proves that decree was violated nor establishes its later termination. The existing named transaction entities do not contain an exact Balaban & Katz Corporation entry. Do not assign the outcome to a similarly named studio or use the decision date as a parentage effective date.
