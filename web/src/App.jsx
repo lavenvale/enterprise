@@ -295,12 +295,12 @@ export default function App(){
     <a className="skip" href="#main-content" onClick={event=>{
       event.preventDefault();document.getElementById("main-content").focus();
     }}>Skip to content</a>
-    <header><div className="brand"><a href="/" aria-label="Enterprise home"><img className="enterprise-logo" src={assetBase+"enterprise-logo.svg"} width="36" height="36" alt=""/></a><div><p className="eyebrow">Lavenvale research</p><a className="wordmark" href={titlePath} onClick={hasPlot?resetPlot:undefined} title={hasPlot?"Reset this plot to its opening view":undefined}>Enterprise</a></div></div>
+    <header className="site-header"><div className="site-header__inner"><div className="brand"><a href="/" aria-label="Enterprise home"><img className="enterprise-logo" src={assetBase+"enterprise-logo.svg"} width="36" height="36" alt=""/></a><div><p className="eyebrow">Lavenvale research</p><a className="wordmark" href={titlePath} onClick={hasPlot?resetPlot:undefined} title={hasPlot?"Reset this plot to its opening view":undefined}>Enterprise</a></div></div>
       <nav aria-label="Main views" className="view-links">{[["enterprises","Network"],["studies","Studies"],["sources","Sources"]].map(([id,label])=>
         <a key={id} {...navigate(id)} aria-current={state.tab===id&&!(id==="enterprises"&&state.workspace==="registries")?"page":undefined}>{label}</a>)}
         <a {...navigate("enterprises",null,"registries")} aria-current={state.tab==="enterprises"&&state.workspace==="registries"?"page":undefined}>Registries</a>
       </nav>
-    </header>
+    </div></header>
     <main id="main-content" tabIndex={-1}>
     {(state.tab==="sources")&&<div className="static-share">
       <PlotIcon name="share" label="Share" onClick={share}/>
