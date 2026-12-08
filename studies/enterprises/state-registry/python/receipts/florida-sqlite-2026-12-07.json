@@ -1,0 +1,67 @@
+{
+  "state": "FL",
+  "source": "https://dos.fl.gov/sunbiz/other-services/data-downloads/quarterly-data/",
+  "archive_sha256": "f85264b1443a7f60c8a95ec69bebc9407cc87367fe5acef59a17b58068d5bee9",
+  "snapshot_revision": "2026-10-07",
+  "captured_as_of_eastern": "2026-12-07",
+  "rows": 12987594,
+  "source_rows_visited": 12987601,
+  "source_rows_withheld": 7,
+  "unique_registry_ids": 12987594,
+  "off_partition_ids": 0,
+  "sqlite_integrity": "ok on all 10 parts",
+  "date_basis": "Florida date filed only; not necessarily original formation",
+  "scope": "Official quarterly corporate master only; does not claim completeness of event or filing history, distinct national companies, or graph admission",
+  "parts": [
+    {
+      "member": "cordata0.txt",
+      "rows": 1298631,
+      "csv_sha256": "370dae803dca55f09bc6b94cdc247a404618bb1780c879758144963cfd8b21bf"
+    },
+    {
+      "member": "cordata1.txt",
+      "rows": 1298939,
+      "csv_sha256": "b5bf852756d49fbd9512008315312649e991db49bd9114f38a99131b08583c8d"
+    },
+    {
+      "member": "cordata2.txt",
+      "rows": 1298877,
+      "csv_sha256": "f39fcd21f6eb6c15c65cb82c85d7d562c2c872afaa4ce53ef6748e1a7c6f9df0"
+    },
+    {
+      "member": "cordata3.txt",
+      "rows": 1298863,
+      "csv_sha256": "709c0c7a8b3faa416328baa620562a11b5c16f94894b66fc1da321dbdff50c76"
+    },
+    {
+      "member": "cordata4.txt",
+      "rows": 1298858,
+      "csv_sha256": "5aa63c206910d50f7c675d5ebbf0fe572f5c2c8d814de096a7564c5be49a0a32"
+    },
+    {
+      "member": "cordata5.txt",
+      "rows": 1298692,
+      "csv_sha256": "36b36b57cb978ff0c77f5063d6d32b030faa945cf14ecc691b64600f2e87a89c"
+    },
+    {
+      "member": "cordata6.txt",
+      "rows": 1298685,
+      "csv_sha256": "25452c77ce7620546e1a3d3fbd9177eefce405ab934f7cd6da3737c992b2d543"
+    },
+    {
+      "member": "cordata7.txt",
+      "rows": 1298710,
+      "csv_sha256": "48202f7180db9fb69503a6de8424b54d01a2dcadea7ed41a54111159c7361a14"
+    },
+    {
+      "member": "cordata8.txt",
+      "rows": 1298685,
+      "csv_sha256": "5913429c991419db9a526975e061202911be07dd8aef3d87094fc6b5b0b0b6bc"
+    },
+    {
+      "member": "cordata9.txt",
+      "rows": 1298654,
+      "csv_sha256": "aa9183e0cea4959660d815967785d4344fb43f5045f84f93c785c9bd29bec71f"
+    }
+  ]
+}

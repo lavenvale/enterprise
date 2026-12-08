@@ -204,6 +204,13 @@
           "access": "public_login",
           "citation": "https://dos.fl.gov/sunbiz/other-services/data-downloads/",
           "coverage": "Sunbiz offers quarterly bulk and daily additions via documented public login; do not use the interactive lookup as a bulk API."
+        },
+        {
+          "key": "quarterly-master",
+          "title": "Sunbiz quarterly corporate master",
+          "access": "public_login",
+          "citation": "https://dos.fl.gov/sunbiz/other-services/data-downloads/quarterly-data/",
+          "coverage": "Official quarterly corporate snapshot with observed active and inactive statuses. Distinct from the event archive, daily additions and a complete historical registry."
         }
       ]
     },
