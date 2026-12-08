@@ -96,6 +96,30 @@ test("the built sitemap and route metadata are useful without JavaScript",async(
   }
 });
 
+test("the published OpenAPI describes the actual public data surface",async({request})=>{
+  const response=await request.get("/openapi.json");
+  expect(response.ok()).toBe(true);
+  expect(response.headers()["content-type"]).toContain("application/json");
+  const spec=await response.json();
+  expect(spec.openapi).toBe("3.1.0");
+  expect(spec.servers).toEqual([{url:origin}]);
+  const observed=spec.paths["/data/archive.json"].get;
+  expect(observed.responses["200"].content["application/json"].schema.$ref).toBe("#/components/schemas/EnterpriseArchive");
+  expect(observed.parameters).toBeUndefined();
+  expect(spec.paths["/enterprises/network/"].get["x-lavenvale-view-state-only"]).toBe(true);
+  for(const [root,template,name,prefix] of [
+    ["/gallery/index.json","/gallery/data/{study}.json","study","/gallery/data/"],
+    ["/data/registry/index.json","/data/registry/{registryPage}.json","registryPage","/data/registry/"],
+    ["/data/lineage/directory.json","/data/lineage/{issuerShard}.json","issuerShard","/data/lineage/"],
+  ]){
+    const operation=spec.paths[template].get;
+    expect(spec.paths[root].get["x-lavenvale-traversal"].operationId).toBe(operation.operationId);
+    const values=operation.parameters.find(p=>p.name===name).schema.enum;
+    for(const value of values)expect(endpoints.some(([path])=>path===prefix+value+".json")).toBe(true);
+    expect((await request.get(prefix+values[0]+".json")).ok()).toBe(true);
+  }
+});
+
 test("generated historical, study and registry links open selected records",async({page})=>{
   await page.goto(viewPath({tab:"enterprises",workspace:"network",day:"1901-12-31",query:"Carnegie",rings:"log"}));
   await expect(page.locator("#date")).toHaveValue("1901-12-31");

@@ -87,6 +87,7 @@ export function renderLanding(template,page,pages){
   const landing='<main class="main-layout" id="main-content"><p class="eyebrow">'+brand+'</p><h1>'+
     escape(page.heading)+'</h1><p>'+escape(page.description)+'</p><p>'+escape(page.text)+'</p>'+
     '<noscript><p>Enable JavaScript to use the interactive charts and filters.</p></noscript>'+
+    (page.path==="/sources/"?'<p><a href="/openapi.json">Enterprise OpenAPI specification</a></p>':"")+
     '<h2>Explore Enterprise</h2><ul>'+menu+'</ul></main>';
   // The dev template is independently useful; production replaces only the declared regions.
   const ranges=[["SEO",head],["LANDING",landing]];

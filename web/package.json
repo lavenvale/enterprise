@@ -7,7 +7,7 @@
     "predev": "node scripts/export_concentration.mjs",
     "dev": "vite",
     "prebuild": "node scripts/export_concentration.mjs",
-    "build": "vite build && node scripts/materialize_routes.mjs",
+    "build": "vite build && node scripts/materialize_routes.mjs && node scripts/export-openapi.mjs",
     "preview": "vite preview",
     "test": "node --test",
     "test:browser": "playwright test",
@@ -21,6 +21,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.58.2",
+    "ajv": "8.20.0",
     "vite": "8.4.1"
   }
 }
