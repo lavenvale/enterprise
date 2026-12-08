@@ -115,7 +115,7 @@ async function loadAtlasJSON(path){
   return response.json();
 }
 
-function Library({state,set,share,shareStatus}){
+function Library({state,set,share,shareStatus,resetVersion}){
   return <section className="library studies-library">
     <div className="study-copy">
       <p className="eyebrow">Research library</p><h1>Studies and figures</h1>
@@ -124,7 +124,7 @@ function Library({state,set,share,shareStatus}){
       {shareStatus&&<span role="status" className="share-status">{shareStatus}</span>}
     </div>
     <Suspense fallback={<p className="study-copy hint" role="status">Loading study plots…</p>}>
-      <Gallery state={state} setRoute={set}/>
+      <Gallery key={resetVersion} state={state} setRoute={set}/>
     </Suspense>
   </section>;
 }
@@ -136,6 +136,12 @@ function Provenance({archive}){
     <p className="hint">This website requests no automated access, indexing or AI reuse. Those signals do not block someone who can reach a public URL.</p>
   </section>;
 }
+// A figure selection is navigation; date, playback and configurations are not.
+function routeIdentity({tab,workspace,figure}){
+  return tab==="studies"?`studies:${figure}`:`${tab}:${workspace??""}`;
+}
+const currentPath=()=>location.pathname+location.search+location.hash;
+
 export default function App(){
   const [dataset,setDataset]=useState(null);
   const [ringPixelsPerUnit,setRingPixelsPerUnit]=useState(null);
@@ -145,14 +151,26 @@ export default function App(){
   const followPlayback=state.fit!=="off",speed=playbackRate(state.speed),showNames=state.names!=="off";
   const [playing,setPlaying]=useState(false),[shareStatus,setShareStatus]=useState("");
   const stateRef=useRef(state);stateRef.current=state;
+  const [resetVersion,setResetVersion]=useState(0);
+  const entry=useRef(null);
+  if(!entry.current)entry.current={identity:routeIdentity(state),path:currentPath()};
+  const recordEntry=(next,path)=>{
+    const identity=routeIdentity(next);
+    if(entry.current.identity!==identity)entry.current={identity,path};
+  };
   const set=(patch,replace=false)=>{
     const next={...stateRef.current,...(typeof patch==="function"?patch(stateRef.current):patch)};
     const path=viewPath(next);
-    if(location.pathname+location.search+location.hash!==path)history[replace?"replaceState":"pushState"]({}, "",path);
+    recordEntry(next,path);
+    if(currentPath()!==path)history[replace?"replaceState":"pushState"]({}, "",path);
     stateRef.current=next;setState(next);
   };
   useEffect(()=>{
-    const restore=()=>{setPlaying(false);setShareStatus("");setState(routeState(location,archive));};
+    const restore=()=>{
+      const next=routeState(location,archive);
+      recordEntry(next,currentPath());
+      setPlaying(false);setShareStatus("");stateRef.current=next;setState(next);
+    };
     window.addEventListener("hashchange",restore);window.addEventListener("popstate",restore);
     return()=>{window.removeEventListener("hashchange",restore);window.removeEventListener("popstate",restore);};
   },[archive]);
@@ -246,6 +264,23 @@ export default function App(){
     try{await navigator.clipboard.writeText(url);setShareStatus("Link copied");}
     catch{setShareStatus("Could not copy the view link. You can copy it from the address bar.");}
   };
+  const hasPlot=net||state.tab==="studies";
+  const titlePath=hasPlot?entry.current.path:"/";
+  const resetPlot=event=>{
+    if(!hasPlot||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();
+    const opening=new URL(entry.current.path,location.origin);
+    const next=routeState(opening,archive);
+    const path=entry.current.path;
+    if(currentPath()!==path)history.pushState({},"",path);
+    setPlaying(false);setShareStatus("");focusDetails.current=false;
+    setLeftCollapsed(false);setRightCollapsed(false);
+    setLeftWidth(270);setRightWidth(288);setLeftHeight(272);setRightHeight(320);
+    setRingPixelsPerUnit(null);
+    stateRef.current=next;setState(next);
+    // A fresh plotting instance discards transient interaction state, not the page.
+    setResetVersion(value=>value+1);
+  };
   const navigate=(tab,figure=null,workspace="network")=>{
     const cadence=tab==="enterprises"&&!net?DEFAULT_NETWORK_CADENCE:state.cadence;
     return {
@@ -260,7 +295,7 @@ export default function App(){
     <a className="skip" href="#main-content" onClick={event=>{
       event.preventDefault();document.getElementById("main-content").focus();
     }}>Skip to content</a>
-    <header><div className="brand"><a href="/" aria-label="Enterprise home"><img className="enterprise-logo" src={assetBase+"enterprise-logo.svg"} width="36" height="36" alt=""/></a><div><p className="eyebrow">Lavenvale research</p><a className="wordmark" href="/">Enterprise</a></div></div>
+    <header><div className="brand"><a href="/" aria-label="Enterprise home"><img className="enterprise-logo" src={assetBase+"enterprise-logo.svg"} width="36" height="36" alt=""/></a><div><p className="eyebrow">Lavenvale research</p><a className="wordmark" href={titlePath} onClick={hasPlot?resetPlot:undefined} title={hasPlot?"Reset this plot to its opening view":undefined}>Enterprise</a></div></div>
       <nav aria-label="Main views" className="view-links">{[["enterprises","Network"],["studies","Studies"],["sources","Sources"]].map(([id,label])=>
         <a key={id} {...navigate(id)} aria-current={state.tab===id&&!(id==="enterprises"&&state.workspace==="registries")?"page":undefined}>{label}</a>)}
         <a {...navigate("enterprises",null,"registries")} aria-current={state.tab==="enterprises"&&state.workspace==="registries"?"page":undefined}>Registries</a>
@@ -341,7 +376,7 @@ export default function App(){
                 {state.mixGlyph==="on"&&" Spokes show disclosed revenue share, not market share."}</p>
             </>}
           </section>}
-          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network data={archive} view={sectorView??view} sectorMode={sectorMode} bearingSectors={bearings?.sectors} bearingVersion={bearings?.version} externalFit={fitSettings} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} onClear={()=>set({selected:"",relation:"",detail:""})} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
+          <div className="figure-body"><Suspense fallback={<p className="loading" role="status">Loading the plot…</p>}><Network key={resetVersion} data={archive} view={sectorView??view} sectorMode={sectorMode} bearingSectors={bearings?.sectors} bearingVersion={bearings?.version} externalFit={fitSettings} day={state.day} selected={state.selected} onInspect={inspectNode} onRelation={inspectRelation} onClear={()=>set({selected:"",relation:"",detail:""})} relation={state.relation} showNames={showNames} onPlotScale={setRingPixelsPerUnit} ringScale={ringScale} follow={playing&&followPlayback} viewOptions={state} onViewOptions={set}/></Suspense>
             <Populations population={population} day={state.day} coverage={archive.coverage}/></div>
           <RingGuide scale={archive.scale} pixelsPerUnit={ringPixelsPerUnit} mode={ringScale}/>
           <p className="hint figure-note">Named nodes and source populations answer different questions.</p>
@@ -352,7 +387,7 @@ export default function App(){
       </div>
       <LineageDirectory state={state} setRoute={set}/>
     </div>}
-    {state.tab==="studies"&&<Library state={state} set={set} share={share} shareStatus={shareStatus}/>}
+    {state.tab==="studies"&&<Library resetVersion={resetVersion} state={state} set={set} share={share} shareStatus={shareStatus}/>}
     {archive&&state.tab==="sources"&&<Provenance archive={archive}/>}
     </main>
     <footer className="lavenvale-footer"><div className="lavenvale-footer__inner">
