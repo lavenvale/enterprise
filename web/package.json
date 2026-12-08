@@ -10,7 +10,8 @@
     "build": "vite build && node scripts/materialize_routes.mjs",
     "preview": "vite preview",
     "test": "node --test",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "test:endpoints": "playwright test --config playwright.endpoints.config.mjs"
   },
   "dependencies": {
     "plotly.js-basic-dist-min": "3.3.0",
