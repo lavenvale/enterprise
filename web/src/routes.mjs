@@ -3,7 +3,7 @@ import {stateFromHash} from "./model.mjs";
 export const DEFAULT_FIGURE = "enterprises-annual";
 const figureIds=new Set([DEFAULT_FIGURE,"enterprises-monthly","enterprise-firms","enterprise-cluster","group-enterprises"]);
 const slug=/^[a-z0-9][a-z0-9-]{0,110}$/;
-const plotKeys=["frame","option","hidden","fit","speed","entity","metric","rotation","shading"];
+const plotKeys=["frame","option","hidden","fit","speed","entity","relation","metric","rotation","shading"];
 const registryKeys=["state","report","page","ownership"];
 const enterpriseKeys=["rings","fit","speed","names","detail","relation","metric","rotation","shading","issuer","issuerQuery","reviewed"];
 const clean=(value)=>typeof value==="string"?value.slice(0,200):"";

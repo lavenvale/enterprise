@@ -1,3 +1,4 @@
+import {relationKey} from "./network-inspection.mjs";
 import React,{lazy,Suspense,useEffect,useMemo,useRef,useState} from "react";
 import {buildPlot,framesOf,optionsOf} from "./gallery-plots.mjs";
 import {observed,usableLink} from "./model.mjs";
@@ -111,15 +112,21 @@ function FigureModel({model,title,reset,follow}){
 }
 function EnterpriseFrame({day,follow,viewOptions,setView}){
   const {body:archive,error}=useJSON(base+"data/archive.json");
-  const selected=viewOptions.entity??"",select=entity=>setView({entity});
+  const selected=viewOptions.entity??"",relation=viewOptions.relation??"";
+  const select=entity=>setView({entity,relation:""});
+  const selectRelation=edge=>setView({entity:edge.source,relation:relationKey(edge)});
+  const clear=()=>setView({entity:"",relation:""});
   const view=useMemo(()=>archive?observed(archive,day):null,[archive,day]);
-  const current=archive?.nodes.find(n=>n.id===selected);
+  const current=view?.nodes.find(n=>n.id===selected);
+  const currentRelation=view?.edges.find(edge=>relationKey(edge)===relation);
   if(error)return <p role="status">The documented enterprise layer could not load.</p>;
   if(!archive||!view)return <p role="status" className="hint">Loading dated enterprise records…</p>;
   return <><Suspense fallback={<p role="status" className="hint">Loading native Plotly graph…</p>}>
-    <Network data={archive} view={view} day={day} selected={selected} onSelect={select} showNames follow={follow} viewOptions={viewOptions} onViewOptions={setView}/>
+    <Network data={archive} view={view} day={day} selected={selected} onInspect={select} onRelation={selectRelation} onClear={clear} relation={relation} showNames follow={follow} viewOptions={viewOptions} onViewOptions={setView}/>
   </Suspense>
   <p className="hint">{view.nodes.length} named nodes with documented records by this frame. The full Enterprises workspace includes an evidence sidebar and separate source-population lanes.</p>
+  {currentRelation&&<p><strong>{currentRelation.kind.replaceAll("-"," ")}</strong>{" · "}{currentRelation.date}{" · "}
+    {usableLink(currentRelation.source_url)&&<a href={usableLink(currentRelation.source_url)} target="_blank" rel="noopener noreferrer">Original relationship source</a>}</p>}
   {current&&<p><strong>{current.name}</strong>{" "}
     {usableLink(current.source_url)&&<a href={usableLink(current.source_url)} target="_blank" rel="noopener noreferrer">Original enterprise evidence</a>}</p>}
   </>;
