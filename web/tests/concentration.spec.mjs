@@ -12,9 +12,9 @@ test("the enterprise graph draws, rotates, and switches its precomputed backdrop
   const baseline=(await layers(plot))[0];
   await controls.locator("summary").click();
   await expect(controls.getByLabel("Fitted standard deviations")).toContainText("Major σ");
-  const sigma=controls.getByLabel("Show standard-deviation contours");
-  await sigma.check();
-  await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith("concentration contour")).length)).toBe(3);
+  const sigma=controls.getByLabel("Show inner standard-deviation contours");
+  await expect(sigma).toBeChecked();
+  await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith("concentration contour")).length)).toBe(5);
   const maxSigma=controls.getByRole("slider",{name:/Maximum displayed standard deviations/});
   const fitted=await controls.getByLabel("Fitted standard deviations").textContent();
   await expect(maxSigma).toHaveValue("3");
@@ -22,7 +22,7 @@ test("the enterprise graph draws, rotates, and switches its precomputed backdrop
   await maxSigma.focus();
   await maxSigma.press("ArrowRight");
   await expect(maxSigma).toHaveValue("4");
-  await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith("concentration contour")).length)).toBe(4);
+  await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith("concentration contour")).length)).toBe(7);
   await expect.poll(async()=> (await layers(plot))[0]).not.toBe(baseline);
   await expect(controls.getByLabel("Fitted standard deviations")).toHaveText(fitted);
   await expect(page).toHaveURL(/sigmaLimit=4/);
@@ -30,10 +30,32 @@ test("the enterprise graph draws, rotates, and switches its precomputed backdrop
   await controls.locator("summary").click();
   await expect(maxSigma).toHaveValue("4");
   await maxSigma.fill("2");
-  await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith("concentration contour")).length)).toBe(2);
+  await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith("concentration contour")).length)).toBe(3);
   await maxSigma.fill("3");
   await expect.poll(async()=> (await layers(plot))[0]).toBe(baseline);
   await sigma.uncheck();
+  await expect(page).toHaveURL(/sigma=off/);
+  await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith("concentration contour")).length)).toBe(0);
+  const axisGuides=()=>plot.evaluate(el=>el.layout.shapes.filter(s=>s.name?.endsWith(" concentration axis")));
+  const originalAxes=await axisGuides();
+  expect(originalAxes.length).toBeGreaterThan(0);
+  await expect.poll(()=>plot.evaluate(el=>el.layout.shapes.some(s=>s.name==="Concentration cutoff"))).toBe(true);
+  await controls.getByRole("slider",{name:"Display rotation"}).fill("35");
+  await expect.poll(axisGuides).not.toEqual(originalAxes);
+  await page.getByRole("button",{name:"Fit graph",exact:true}).click();
+  await expect.poll(()=>plot.evaluate(el=>{
+    const {xaxis:x,yaxis:y}=el._fullLayout;
+    const ratio=Math.abs(x._length/(x.range[1]-x.range[0])/(y._length/(y.range[1]-y.range[0])));
+    const cutoff=el.layout.shapes.find(s=>s.name==="Concentration cutoff");
+    const inside=cutoff.path.match(/-?\d+\.\d+,-?\d+\.\d+/g).every(pair=>{
+      const [xx,yy]=pair.split(",").map(Number);
+      return xx>x.range[0]&&xx<x.range[1]&&yy>y.range[0]&&yy<y.range[1];
+    });
+    return Math.abs(ratio-1)<.001&&inside;
+  })).toBe(true);
+  await page.reload();
+  await controls.locator("summary").click();
+  await expect(sigma).not.toBeChecked();
   const rotation=controls.getByRole("slider",{name:"Display rotation"});
   await rotation.fill("35");
   await expect.poll(async()=> (await layers(plot))[0]).not.toBe(baseline);

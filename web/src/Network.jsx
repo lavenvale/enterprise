@@ -11,7 +11,7 @@ import {distinctNodeNames,positionNetworkLabels} from "./network-labels.mjs";
 
 import {viewPath} from "./routes.mjs";
 
-import {CONCENTRATION_METRICS,DEFAULT_SIGMA_LIMIT,MAX_SIGMA_LIMIT,concentrationAt,displaySigmaLimit,gaussianShapes} from "./concentration.mjs";
+import {CONCENTRATION_METRICS,DEFAULT_SIGMA_LIMIT,MAX_SIGMA_LIMIT,concentrationAt,displaySigmaLimit,gaussianBounds,gaussianShapes} from "./concentration.mjs";
 
 let plotly;
 function loadPlotly(){return plotly ??= import("plotly.js-basic-dist-min").then(mod=>mod.default);}
@@ -133,7 +133,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
   const setRotation=value=>onViewOptions?.({rotation:value?String(value):""},true);
   const setConcentrationMetric=metric=>onViewOptions?.({metric});
   const reconstructed=viewOptions.fitEvidence==="reconstructed";
-  const contours=viewOptions.sigma==="show";
+  const contours=viewOptions.sigma!=="off";
   const sigmaLimit=displaySigmaLimit(viewOptions.sigmaLimit);
   const cadence=viewOptions.cadence==="year"?"year":"month";
   const archiveFit=data.concentration;
@@ -142,8 +142,10 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
   const periodFit=concentrationAt(calendar,day);
   const snapshot=reconstructed?periodFit:periodFit?.day===day?periodFit:eventFit;
   const concentration=snapshot?.fit;
-  const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation,contours,sigmaLimit):[],
-    [concentrationVisible,concentration,rotation,contours,sigmaLimit]);
+  const concentrationLayer=useMemo(()=>concentrationVisible?gaussianShapes(concentration,rotation,contours,sigmaLimit,view.nodes):[],
+    [concentrationVisible,concentration,rotation,contours,sigmaLimit,view.nodes]);
+  const fitBounds=useMemo(()=>concentrationVisible?gaussianBounds(concentration,rotation,sigmaLimit):null,
+    [concentrationVisible,concentration,rotation,sigmaLimit]);
   const reportScale=useRef(onPlotScale);
   reportScale.current=onPlotScale;
   useEffect(()=>{
@@ -221,10 +223,11 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
           textfont:{family:"EB Garamond, serif",size:13,color:color.ink},hoverinfo:"skip"});
       }
       const xs=data.nodes.map(v=>v.x),ys=data.nodes.map(v=>v.y);
+      if(fitBounds){xs.push(fitBounds.x0,fitBounds.x1);ys.push(fitBounds.y0,fitBounds.y1);}
       const xr=[Math.min(...xs)-4,Math.max(...xs)+4],yr=[Math.min(...ys)-3,Math.max(...ys)+3];
       const preservedCamera=clearCamera.current;
       clearCamera.current=null;
-      const camera=follow?followNetwork(view.nodes,shape,el._fullLayout,
+      const camera=follow?followNetwork(view.nodes,fitBounds?[...shape,fitBounds]:shape,el._fullLayout,
         matchMedia("(prefers-reduced-motion: reduce)").matches):preservedCamera??{};
       return P.react(el,traces,{uirevision:"fixed-lineage-layout",showlegend:false,dragmode:"pan",hovermode:"closest",
         paper_bgcolor:color.paper,plot_bgcolor:color.paper,margin:{l:4,r:4,t:28,b:0},
@@ -233,8 +236,14 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
         {responsive:true,scrollZoom:true,displaylogo:false,modeBarButtonsToRemove:["select2d","lasso2d","zoomIn2d","zoomOut2d","toImage","autoScale2d"]}).then(()=>requestAnimationFrame(()=>{if(alive)positionNetworkLabels(el);}));
     }).catch(e=>alive&&setError(e.message));
     return()=>{alive=false;};
-  },[data,view,day,selected,showNames,ringScale,follow,concentrationLayer,relation]);
-  function fit(){loadPlotly().then(P=>host.current&&P.relayout(host.current,{"xaxis.autorange":true,"yaxis.autorange":true})).catch(e=>setError(e.message));}
+  },[data,view,day,selected,showNames,ringScale,follow,concentrationLayer,fitBounds,relation]);
+  function fit(){loadPlotly().then(P=>{
+    if(!host.current)return;
+    const el=host.current;
+    if(!fitBounds||!view.nodes.length)return P.relayout(el,{"xaxis.autorange":true,"yaxis.autorange":true});
+    const {xaxis,yaxis}=followNetwork(view.nodes,[...el.layout.shapes,fitBounds],null,true);
+    return P.relayout(el,{"xaxis.autorange":false,"yaxis.autorange":false,"xaxis.range":xaxis.range,"yaxis.range":yaxis.range});
+  }).catch(e=>setError(e.message));}
   return <div className="plot-shell">
     <div className="plot-tools"><PlotIcon name="fit" label="Fit graph" onClick={fit}/><span>Hover for a preview · Click or tap for evidence · Drag to pan</span></div>
     <p className="antitrust-key"><span aria-hidden="true">◆</span> Documented antitrust ruling or court-ordered remedy</p>
@@ -263,7 +272,7 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
         {concentrationMetric==="pe"&&" Positive trailing multiples only; this is not a measure of wealth."}</p>
       <label><input type="checkbox" checked={concentrationVisible} onChange={e=>setConcentrationVisible(e.target.checked)}/> Show shading</label>
       {" · "}
-      <label><input type="checkbox" checked={contours} onChange={e=>onViewOptions?.({sigma:e.target.checked?"show":""})}/> Show standard-deviation contours</label>
+      <label><input type="checkbox" checked={contours} onChange={e=>onViewOptions?.({sigma:e.target.checked?"":"off"})}/> Show inner standard-deviation contours</label>
       {" · "}
       <label>Maximum displayed standard deviations <input type="range" min="1" max={MAX_SIGMA_LIMIT} step="1"
         value={sigmaLimit} aria-valuetext={`${sigmaLimit} standard deviations`}

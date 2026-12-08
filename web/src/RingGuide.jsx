@@ -1,5 +1,5 @@
 import React from "react";
-import {RADIUS_SCALES,RING_METRICS,ringLabel,ringMaximum,ringRadius} from "./rings.mjs";
+import {RING_METRICS,ringLabel,ringMaximum,ringRadius} from "./rings.mjs";
 
 import "./ring-guide-zoom.css";
 const capMultiplier=new Intl.NumberFormat("en-US",{minimumFractionDigits:1,maximumFractionDigits:1});
@@ -14,15 +14,9 @@ function RingExample({value,cap,metric,pixelsPerUnit,mode}){
     {pixelsPerUnit&&<small className="ring-diameter">{(2*r).toFixed(1)} px</small>}
   </li>;
 }
-export default function RingGuide({scale,pixelsPerUnit,mode,setMode}){
+export default function RingGuide({scale,pixelsPerUnit,mode}){
   return <section className="ring-guide" aria-label="Financial ring guide">
-    <div className="ring-guide-head"><h3>Financial ring sizes</h3>
-      <label className="ring-scale-select">Radius scale
-        <select value={mode} onChange={event=>setMode(event.target.value)}>
-          {RADIUS_SCALES.map(option=><option key={option.id} value={option.id}>{option.label}</option>)}
-        </select>
-      </label>
-    </div>
+    <div className="ring-guide-head"><h3>Financial ring sizes</h3></div>
     <p className="hint">Example diameters follow the graph zoom. Large examples may extend beyond their swatches.</p>
     <div className="ring-guide-grid">
       {RING_METRICS.map(metric=>{

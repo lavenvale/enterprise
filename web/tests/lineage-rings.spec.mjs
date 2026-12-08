@@ -5,7 +5,11 @@ test("ring legend shares calibration, scaling options, colors and dashed losses"
   await page.goto("/#tab=enterprises&day="+archive.cutoff);
   const guide=page.getByRole("region",{name:"Financial ring guide"});
   await expect(guide.getByRole("heading",{name:"Financial ring sizes"})).toBeVisible();
-  await expect(guide.getByLabel("Radius scale")).toHaveValue("sqrt");
+  const config=page.getByRole("group",{name:"Plot configuration"});
+  await expect(config.getByRole("checkbox",{name:"Names",exact:true})).toBeVisible();
+  const scale=config.getByLabel("Radius scale");
+  await expect(page.getByLabel("Radius scale")).toHaveCount(1);
+  await expect(scale).toHaveValue("sqrt");
   await expect(guide.getByText(/Example diameters follow/)).toBeVisible();
   await expect(guide.getByRole("list",{name:"Revenue reference sizes"})).toContainText("$100B");
   await expect(guide.getByRole("list",{name:"Net income reference sizes"})).toContainText("$100M");
@@ -20,16 +24,21 @@ test("ring legend shares calibration, scaling options, colors and dashed losses"
   await page.locator("#date").fill("2023-02-03");
   await expect.poll(async()=>await page.getByTestId("network-plot").evaluate(el=>
     (el.layout?.shapes??[]).some(s=>s.type==="circle"&&s.line.color.toLowerCase()==="#49633f"&&s.line.dash==="dash"))).toBe(true);
-  expect(await radii()).toEqual(examples);
+  // The Gaussian extent may change the camera; numeric ring ratios stay calibrated.
+  const nextExamples=await radii();
+  for(const [i,value] of nextExamples.entries())expect(value/nextExamples[0]).toBeCloseTo(examples[i]/examples[0],8);
   const graph=page.getByTestId("network-plot");
   const shapeWidth=()=>graph.evaluate(el=>el.layout.shapes.find(s=>s.type==="circle"&&s.line.color.toLowerCase()==="#315d78").x1-
     el.layout.shapes.find(s=>s.type==="circle"&&s.line.color.toLowerCase()==="#315d78").x0);
   const sqrtWidth=await shapeWidth();
-  await guide.getByLabel("Radius scale").selectOption("linear");
+  await scale.selectOption("linear");
   await expect.poll(shapeWidth).toBeLessThan(sqrtWidth);
-  await expect.poll(async()=>(await radii())[0]).toBeLessThan(examples[0]);
-  await guide.getByLabel("Radius scale").selectOption("log");
-  await expect.poll(async()=>(await radii())[0]).toBeGreaterThan(examples[0]);
+  await expect.poll(async()=>(await radii())[0]).toBeLessThan(nextExamples[0]);
+  await scale.selectOption("log");
+  await expect.poll(async()=>(await radii())[0]).toBeGreaterThan(nextExamples[0]);
+  await expect(page).toHaveURL(/rings=log/);
+  await page.reload();
+  await expect(scale).toHaveValue("log");
   await page.locator("#date").fill("1776-01-01");
   await expect.poll(colors).toEqual([]);
 });
