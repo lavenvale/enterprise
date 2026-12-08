@@ -48,6 +48,23 @@ test("companies and connections open dated evidence without a page reload",async
   else await expect(panel).toBeFocused();
   await expect(page.getByRole("region",{name:"Enterprise evidence"}).getByRole("heading",{level:2})).toHaveText(node.name);
   await plot.scrollIntoViewIfNeeded();
+  if(touch){
+    // The narrow layout stacks the evidence tray below the graph. Selecting
+    // a company scrolls to that tray; align the next tap with the plot's
+    // live hit coordinates rather than the bounding box of the entire plot.
+    await expect.poll(async()=>{
+      const candidate=(await positions(page)).edge;
+      if(!candidate)return false;
+      return plot.evaluate((el,[x,y])=>{
+        const height=window.visualViewport?.height??window.innerHeight;
+        if(y<40||y>height-40){
+          window.scrollBy({top:y-height/2,behavior:"instant"});
+          return false;
+        }
+        return el.contains(document.elementFromPoint(x,y));
+      },candidate);
+    }).toBe(true);
+  }
   ({edge}=await positions(page));
   if(!touch){
     await page.mouse.move(...edge);

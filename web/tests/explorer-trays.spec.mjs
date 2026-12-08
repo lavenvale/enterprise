@@ -7,6 +7,9 @@ test("enterprise tray dividers open, close, and resize without reloading the plo
   const directory=page.getByRole("complementary",{name:"Enterprise directory"});
   const evidence=page.getByRole("region",{name:"Enterprise evidence"});
   const plot=page.getByTestId("network-plot");
+  await expect(page.locator('[aria-controls="enterprise-directory"]')).toHaveCount(1);
+  await expect(page.locator('[aria-controls="enterprise-evidence"]')).toHaveCount(1);
+  await expect(page.getByRole("button",{name:/^(open|hide|toggle|collapse) (directory|evidence)$/i})).toHaveCount(0);
   await expect.poll(()=>plot.evaluate(el=>Boolean(el._fullLayout?.xaxis))).toBe(true);
   const url=page.url();
   if(info.project.name==="mobile"){
