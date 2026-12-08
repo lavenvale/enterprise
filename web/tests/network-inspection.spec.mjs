@@ -60,31 +60,37 @@ test("companies and connections open dated evidence without a page reload",async
   await expect(page).toHaveURL(/relation=/);
   await page.reload();
   await expect(evidence).toBeVisible();
+  await expect.poll(()=>plot.evaluate(el=>el.data?.some(t=>t.customdata?.length))).toBe(true);
   const day=new URL(page.url()).searchParams.get("day");
-  const blank=await blankPoint(plot);
+  const blank=await blankPoint(plot,.25);
+  const axes=()=>plot.evaluate(el=>[...el._fullLayout.xaxis.range,...el._fullLayout.yaxis.range]);
   if(!touch){
+    const originalRange=await axes();
     await page.mouse.move(...blank);
     await page.mouse.down();
     await page.mouse.move(blank[0]+30,blank[1],{steps:4});
-    await page.mouse.move(...blank,{steps:4});
     await page.mouse.up();
+    await expect.poll(axes).not.toEqual(originalRange);
+    // Separate gestures beyond Plotly's native double-click/autofit window.
+    const doubleClickDelay=await plot.evaluate(el=>el._context.doubleClickDelay);
+    await page.waitForTimeout(doubleClickDelay+50);
     await expect(page).toHaveURL(/relation=/);
   }
-  const range=await plot.evaluate(el=>el._fullLayout.xaxis.range);
+  const range=await axes();
   await tap(...await blankPoint(plot));
   await expect(evidence).toHaveCount(0);
   await expect(page.getByRole("heading",{name:"Select an enterprise"})).toBeVisible();
   expect(new URL(page.url()).searchParams.has("entity")).toBe(false);
   expect(new URL(page.url()).searchParams.get("day")).toBe(day);
-  expect(await plot.evaluate(el=>el._fullLayout.xaxis.range)).toEqual(range);
+  await expect.poll(async()=>Math.max(...(await axes()).map((value,i)=>Math.abs(value-range[i])))).toBeLessThan(1e-5);
 });
 
-async function blankPoint(plot){
+async function blankPoint(plot,horizontal=.5){
   await plot.scrollIntoViewIfNeeded();
-  return plot.evaluate(el=>{
+  return plot.evaluate((el,horizontal)=>{
     const {xaxis,yaxis}=el._fullLayout,box=el.getBoundingClientRect();
-    return [box.left+xaxis._offset+xaxis._length*.5,box.top+yaxis._offset+yaxis._length*.25];
-  });
+    return [box.left+xaxis._offset+xaxis._length*horizontal,box.top+yaxis._offset+yaxis._length*.25];
+  },horizontal);
 }
 
 test("the studies network can select and clear its own points",async({page},info)=>{
