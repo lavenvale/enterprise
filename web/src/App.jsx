@@ -299,7 +299,6 @@ export default function App(){
       <nav aria-label="Main views" className="view-links">{[["enterprises","Network"],["studies","Studies"],["sources","Sources"]].map(([id,label])=>
         <a key={id} {...navigate(id)} aria-current={state.tab===id&&!(id==="enterprises"&&state.workspace==="registries")?"page":undefined}>{label}</a>)}
         <a {...navigate("enterprises",null,"registries")} aria-current={state.tab==="enterprises"&&state.workspace==="registries"?"page":undefined}>Registries</a>
-        <a href="https://government.lavenvale.com/">Government ↗</a>
       </nav>
     </header>
     <main id="main-content" tabIndex={-1}>

@@ -118,13 +118,17 @@ test("studies draw from native records, never image or video assets",async({page
   expect(seen.filter(u=>u.includes("/gallery/")).some(u=>/\.(png|gif|mp4|webm|svg)(\?|$)/.test(u))).toBe(false);
 });
 
-test("the homepage is corporate, links civic material externally, and real files serve sharing links",async({page,request})=>{
+test("the homepage links Government only in the footer and real files serve sharing links",async({page,request})=>{
   await page.goto("/");
   await expect(page.getByRole("heading",{level:1,name:"Enterprise lineages"})).toBeVisible();
   const nav=page.getByRole("navigation",{name:"Main views"});
   await expect(nav.getByRole("link",{name:"Network"})).toHaveAttribute("aria-current","page");
-  await expect(nav.getByRole("link",{name:"Government"})).toHaveAttribute("href","https://government.lavenvale.com/");
+  await expect(nav.getByRole("link",{name:"Government"})).toHaveCount(0);
   const footer=page.getByRole("contentinfo");
+  const government=footer.getByRole("navigation",{name:"Lavenvale sites"}).getByRole("link",{name:"Government",exact:true});
+  await expect(government).toBeVisible();
+  await expect(government).toHaveAttribute("href","https://government.lavenvale.com/");
+  await expect(page.locator('a[href^="https://government.lavenvale.com"]')).toHaveCount(1);
   await expect(footer.getByRole("navigation",{name:"Lavenvale sites"}).getByRole("link",{name:"Enterprise"})).toHaveAttribute("aria-current","page");
   await expect(footer.locator(".lavenvale-footer__brand img")).toHaveAttribute("src","/lavenvale-organization-mark.png");
   const archive=await request.get("/gallery/index.json");
