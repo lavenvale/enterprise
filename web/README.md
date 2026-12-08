@@ -31,6 +31,8 @@ Direct routes are emitted as HTML by the Pages build: network and issuer
 exploration under `/enterprises/`, state coverage at `/enterprises/registries/`,
 native business studies under `/studies/`,
 and evidence notes under `/sources/`. Dates, playback and figure controls can
-be shared in the URL. The former enterprise hash links remain readable. The
-`robots.txt` and metadata request no indexing or AI use; a public Pages site is
-not access-controlled by these directives.
+be shared in the URL. The former enterprise hash links remain readable. The build emits unique page metadata, useful text and links without JavaScript,
+and a canonical `/sitemap.xml`. Aliases and parameter variations resolve to the
+same canonical landing page. Ordinary search crawling is allowed for landing
+pages; `robots.txt` excludes data paths and requests no AI training or input.
+These voluntary rules are not access controls for a public Pages site.

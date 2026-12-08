@@ -31,7 +31,7 @@ npm test
 npm run build
 ```
 
-The [Pages workflow](.github/workflows/enterprise-pages.yml) tests the registry package, reconstructs the public evidence, runs frontend and browser checks, and deploys only the verified default-branch build. Public-site crawl directives request no indexing or AI use; they are not access controls.
+The [Pages workflow](.github/workflows/enterprise-pages.yml) tests the registry package, reconstructs the public evidence, runs frontend and browser checks, and deploys only the verified default-branch build. The sitemap lists canonical public landing pages. Crawler directives allow ordinary search but request no AI training or AI input; they are not access controls.
 
 ## Manual registry collection in GitHub Actions
 

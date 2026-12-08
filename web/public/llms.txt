@@ -1,2 +1,2 @@
 # Lavenvale Enterprise
-This public site requests no automated crawling, indexing, AI training, or AI input. See /robots.txt.
+Ordinary search indexing of public landing pages is permitted. AI training and AI input are not permitted. See /robots.txt for the crawler policy.
