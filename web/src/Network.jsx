@@ -11,6 +11,7 @@ import {distinctNodeNames,positionNetworkLabels} from "./network-labels.mjs";
 
 import {viewPath} from "./routes.mjs";
 
+import {sectorSpokes} from "./sector-layout.mjs";
 import {CONCENTRATION_METRICS,DEFAULT_SIGMA_LIMIT,MAX_SIGMA_LIMIT,concentrationAt,displaySigmaLimit,gaussianBounds,gaussianShapes} from "./concentration.mjs";
 
 let plotly;
@@ -24,7 +25,7 @@ function chartColors(el){
 }
 const PREVIEW_GRACE_MS=900;
 const esc=(s)=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[c]);
-export default function Network({data,view,day,selected,onInspect,onRelation,onClear,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions}){
+export default function Network({data,view,day,selected,onInspect,onRelation,onClear,relation,showNames,ringScale="sqrt",onPlotScale,follow=false,viewOptions={},onViewOptions,sectorMode=false,bearingSectors,bearingVersion}){
   const host=useRef(null),ready=useRef(null),[error,setError]=useState(null);
   const [preview,setPreview]=useState(null),pointer=useRef(null),release=useRef(null),clearCamera=useRef(null);
   const previewHost=useRef(null),hideTimer=useRef(null);
@@ -136,7 +137,8 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
   const contours=viewOptions.sigma!=="off";
   const sigmaLimit=displaySigmaLimit(viewOptions.sigmaLimit);
   const cadence=viewOptions.cadence==="year"?"year":"month";
-  const archiveFit=data.concentration;
+  const sectorFit=data.concentration?.sectorLayout;
+  const archiveFit=sectorMode?bearingVersion&&sectorFit?.bearingVersion===bearingVersion?sectorFit:null:data.concentration;
   const calendar=archiveFit?.[reconstructed?"estimatedCalendar":"calendar"]?.[cadence]?.[concentrationMetric];
   const eventFit=concentrationAt(archiveFit?.metrics?.[concentrationMetric],day);
   const periodFit=concentrationAt(calendar,day);
@@ -205,6 +207,8 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
             line:{color:color.ring[metric.id],width:1,dash:metric.id==="profit"&&+value<0?"dash":"solid"},layer:"below"});
         }
       }
+      if(sectorMode&&viewOptions.mixGlyph==="on")
+        for(const n of view.nodes)shape.push(...sectorSpokes(n,bearingSectors,color.ink));
       const affected=new Set(view.nodes.filter(node=>antitrustAt(node,day).length).map(node=>node.id));
       traces.push({type:"scatter",mode:"markers",x:view.nodes.map(v=>v.x),y:view.nodes.map(v=>v.y),
         text:view.nodes.map(v=>esc(names.get(v.id))),customdata:view.nodes.map(v=>v.id),hoverinfo:"skip",
@@ -223,21 +227,22 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
             markerRadii:labels.map(v=>v.id===selected?5.5:affected.has(v.id)?4:3)},
           textfont:{family:"EB Garamond, serif",size:13,color:color.ink},hoverinfo:"skip"});
       }
-      const xs=data.nodes.map(v=>v.x),ys=data.nodes.map(v=>v.y);
+      const boundsNodes=sectorMode?view.nodes:data.nodes;
+      const xs=boundsNodes.length?boundsNodes.map(v=>v.x):[-1,1],ys=boundsNodes.length?boundsNodes.map(v=>v.y):[-1,1];
       if(fitBounds){xs.push(fitBounds.x0,fitBounds.x1);ys.push(fitBounds.y0,fitBounds.y1);}
       const xr=[Math.min(...xs)-4,Math.max(...xs)+4],yr=[Math.min(...ys)-3,Math.max(...ys)+3];
       const preservedCamera=clearCamera.current;
       clearCamera.current=null;
       const camera=follow?followNetwork(view.nodes,fitBounds?[...shape,fitBounds]:shape,el._fullLayout,
         matchMedia("(prefers-reduced-motion: reduce)").matches):preservedCamera??{};
-      return P.react(el,traces,{uirevision:"fixed-lineage-layout",showlegend:false,dragmode:"pan",hovermode:"closest",
+      return P.react(el,traces,{uirevision:sectorMode?"sector-bearings-layout":"fixed-lineage-layout",showlegend:false,dragmode:"pan",hovermode:"closest",
         paper_bgcolor:color.paper,plot_bgcolor:color.paper,margin:{l:4,r:4,t:28,b:0},
         xaxis:{visible:false,range:xr,...camera.xaxis},yaxis:{visible:false,range:yr,scaleanchor:"x",scaleratio:1,...camera.yaxis},shapes:[...concentrationLayer,...shape],
-        annotations:view.nodes.length?[]:[{xref:"paper",yref:"paper",x:.5,y:.5,text:"No matching named records at this date",showarrow:false,font:{color:color.muted,size:16}}]},
+        annotations:view.nodes.length?[]:[{xref:"paper",yref:"paper",x:.5,y:.5,text:sectorMode?"No documented sector placement at this date":"No matching named records at this date",showarrow:false,font:{color:color.muted,size:16}}]},
         {responsive:true,scrollZoom:true,displaylogo:false,modeBarButtonsToRemove:["select2d","lasso2d","zoomIn2d","zoomOut2d","toImage","autoScale2d"]}).then(()=>requestAnimationFrame(()=>{if(alive)positionNetworkLabels(el);}));
     }).catch(e=>alive&&setError(e.message));
     return()=>{alive=false;};
-  },[data,view,day,selected,showNames,ringScale,follow,concentrationLayer,fitBounds,relation]);
+  },[data,view,day,selected,showNames,ringScale,follow,concentrationLayer,fitBounds,relation,sectorMode,bearingSectors,viewOptions.mixGlyph]);
   function fit(){loadPlotly().then(P=>{
     if(!host.current)return;
     const el=host.current;
@@ -277,7 +282,8 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
         Major σ {concentration.major.toFixed(2)} · Minor σ {concentration.minor.toFixed(2)} · Fitted angle {(concentration.angle*180/Math.PI).toFixed(1)}° (graph units)
       </p>}
       <p className="hint">{concentration
-        ? "Fits the full graph for the selected date. Shading describes the layout, not geography or economy-wide concentration."
+        ? sectorMode?"Fits the evidence-backed sector positions for this date. Shading describes this layout, not economy-wide concentration."
+          :"Fits the full graph for the selected date. Shading describes the layout, not geography or economy-wide concentration."
         : concentrationMetric==="marketCap"?"Not enough verified market-cap observations at this date. No other metric is substituted."
         :concentrationMetric==="pe"?"Not enough eligible P/E observations at this date. No other metric is substituted."
         :snapshot?.reason==="degenerate_geometry"?"The eligible companies do not span two dimensions at this date."
@@ -317,6 +323,10 @@ export default function Network({data,view,day,selected,onInspect,onRelation,onC
           <span>{previewEdge.kind.replaceAll("-"," ")} · {formatDay(previewEdge.date)}</span></>:
           <><strong>{names.get(previewNode.id)}</strong>
             {previewNode.state&&<span>{previewNode.state}</span>}
+            {previewNode.sectorBearing&&<span>
+              {previewNode.sectorBearing.label} · {(previewNode.sectorBearing.angle*180/Math.PI).toFixed(1)}°
+              {previewNode.sectorBearing.source&&<> · <a href={previewNode.sectorBearing.source} target="_blank" rel="noreferrer">Source filing</a></>}
+            </span>}
             <span>{relations.get(previewNode.id)??0} visible relationship{relations.get(previewNode.id)===1?"":"s"}</span>
             {antitrustAt(previewNode,day).length>0&&<span>Documented antitrust outcome</span>}</>}
         <a href={previewHref} onClick={event=>{
