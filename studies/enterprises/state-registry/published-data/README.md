@@ -12,8 +12,10 @@ The provenance receipt lists each artifact checksum. Future snapshots append dur
 
 ## Pennsylvania active registration index
 
-- 111,000 distinct filing IDs and business names from six contiguous pages of the [Pennsylvania Department of State active registration index](https://data.pa.gov/d/3urc-uaba), captured December 8, 2026.
-- Three chunks (50,000, 50,000 and 11,000 rows). This is an immutable captured prefix, not an exhaustive or historical registry. Business type, dates and status were not supplied in this projection; null values do not imply a negative.
-- [Pennsylvania provenance receipt](pennsylvania-receipt.json) records the actual source publication revision, queries, offsets and per-page hashes. The catalog revision also identifies the projection and prefix. Later versions should be published as distinct scopes without overwriting this one.
+- **2,395,094 distinct filing identifiers** from the [Pennsylvania Department of State active registration index](https://data.pa.gov/d/3urc-uaba), captured December 8, 2026, for the publisher revision dated December 3, 2026.
+- **95 SQLite chunks:** the three unchanged chunks from the 111,000-row prefix, plus 92 continuation chunks. The captured publisher index is exhausted for this revision. This is not the complete Pennsylvania registry or its inactive history.
+- Only filing identifiers and published legal business names are projected. No addresses, officers, agents, ownership claims, or original filings are included. Unprovided business types, dates, and statuses remain null.
+- [Full-capture receipt](pennsylvania-active-index-20261203-receipt.json) records exact continuation offsets, source hashes and shard checksums. The [original prefix receipt](pennsylvania-receipt.json), [original catalog](catalog-pennsylvania-prefix-111000.sqlite), and all original chunks are preserved unchanged.
+- The main catalog indexes a single Pennsylvania snapshot so the federated reader does not enumerate the overlapping prefix twice. Use the preserved prefix catalog when reproducing a query against the older publication.
 
-Use `gvmt-registry-query --catalog catalog.sqlite search --state PA` or `--state AK` to read either state from the same catalog.
+Use `gvmt-registry-query --catalog catalog.sqlite search --state PA` or `--state AK` to read either state from the same catalog. Continue using the returned cursor with the same catalog and filters.

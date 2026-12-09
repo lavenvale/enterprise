@@ -1,0 +1,1503 @@
+{
+  "publisher": "Pennsylvania Department of State",
+  "landing": "https://data.pa.gov/d/3urc-uaba",
+  "source_publication_revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+  "catalog_revision": "http-last-modified=2026-12-03T18:13:11Z;projection=filing-number-and-name-v1;active-index=2395094",
+  "coverage": "Complete traversal of this specific active-registration source revision, not a complete or historic registry.",
+  "included_fields": [
+    "filing_number",
+    "business_name"
+  ],
+  "source_offsets": {
+    "unchanged_prefix": [
+      0,
+      111000
+    ],
+    "continuation": [
+      111000,
+      2395094
+    ],
+    "exhausted": true
+  },
+  "rows": 2395094,
+  "new_rows": 2284094,
+  "shards": 95,
+  "continuation_pages": [
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=111000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 111000,
+      "next_offset": 136000,
+      "rows": 25000,
+      "sha256": "94bb492b9244c7db96fd2bd45c432a383fd7cca0b2bf16eaad43b7732886f44d",
+      "checked_at": "2026-12-08T15:18:14.865563+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=136000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 136000,
+      "next_offset": 161000,
+      "rows": 25000,
+      "sha256": "cd035d51917ab1bf4ffda30530af1341202e7e981f467f06a8230a6f0e4443a9",
+      "checked_at": "2026-12-08T15:18:33.970782+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=161000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 161000,
+      "next_offset": 186000,
+      "rows": 25000,
+      "sha256": "85495e5fa98173eac4f126b95904e2f88ff2e72f68261f7ffc005c4f3bd2622e",
+      "checked_at": "2026-12-08T15:18:52.093217+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=186000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 186000,
+      "next_offset": 211000,
+      "rows": 25000,
+      "sha256": "2837c15e2501f79c43e83c26d5f294c10d30cf6c6ad6e1a93551354c9bad18ea",
+      "checked_at": "2026-12-08T15:19:15.250950+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=211000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 211000,
+      "next_offset": 236000,
+      "rows": 25000,
+      "sha256": "20379be7179d0ff89d4414d493c7473d86ab02f8f0c2448d4ab8d28786e8a04c",
+      "checked_at": "2026-12-08T15:19:33.767521+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=236000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 236000,
+      "next_offset": 261000,
+      "rows": 25000,
+      "sha256": "2b9bbef62cc1bffdc5199fd01ed12fbe5380292df5331a5d296f69f856fc1b56",
+      "checked_at": "2026-12-08T15:19:56.177098+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=261000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 261000,
+      "next_offset": 286000,
+      "rows": 25000,
+      "sha256": "5dee620dfef49f1e362f1aeb9d154c2690f2e9e803d9553bb7a74f2b82403bf9",
+      "checked_at": "2026-12-08T15:20:05.491358+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=286000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 286000,
+      "next_offset": 311000,
+      "rows": 25000,
+      "sha256": "5037b58d7ec6c4cb1c8606cdd5a99a19e501df776f3ffb48728a3f9a62a397cd",
+      "checked_at": "2026-12-08T15:20:24.214899+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=311000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 311000,
+      "next_offset": 336000,
+      "rows": 25000,
+      "sha256": "049d2359a9614fe3f06a7cfc89323a7cc2b2b3fb5000075b1a1e7e72c2d86716",
+      "checked_at": "2026-12-08T15:20:42.155509+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=336000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 336000,
+      "next_offset": 361000,
+      "rows": 25000,
+      "sha256": "87c09d9d683719eb7c5469b352bb5abe3249a2d4858790d6614dff89e7525787",
+      "checked_at": "2026-12-08T15:21:00.651853+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=361000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 361000,
+      "next_offset": 386000,
+      "rows": 25000,
+      "sha256": "2b86229aa7dde3d6b349368f0245d844662455815b0e8d3954974dfecb53cc42",
+      "checked_at": "2026-12-08T15:21:21.313364+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=386000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 386000,
+      "next_offset": 411000,
+      "rows": 25000,
+      "sha256": "775f3d8b331b75cee3cdb938746c7652a3430f49d935e09f8b1ad5ef1dfdfa21",
+      "checked_at": "2026-12-08T15:21:42.537846+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=411000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 411000,
+      "next_offset": 436000,
+      "rows": 25000,
+      "sha256": "9964d8e826f52871de124e04f8b981beec2575fcb3d02d52f423be6228eeac39",
+      "checked_at": "2026-12-08T15:22:00.499624+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=436000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 436000,
+      "next_offset": 461000,
+      "rows": 25000,
+      "sha256": "609d84f928b50c481b19d8b98510659ebe4af9d22c4753846e2ce3e867e2c847",
+      "checked_at": "2026-12-08T15:22:19.280789+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=461000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 461000,
+      "next_offset": 486000,
+      "rows": 25000,
+      "sha256": "01f99fb9a51f30cf8693c01ca53238dc811beb52975b7e1d104dedc7742fc22d",
+      "checked_at": "2026-12-08T15:22:38.086807+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=486000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 486000,
+      "next_offset": 511000,
+      "rows": 25000,
+      "sha256": "1ca98ff11d0518f936ad111e82e74ddf68bc14d15b6a57af4895b49d3977a448",
+      "checked_at": "2026-12-08T15:22:58.319665+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=511000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 511000,
+      "next_offset": 536000,
+      "rows": 25000,
+      "sha256": "90b9c6b0fcad75cf70a276fc7366e046f3d3dd4c9092e20d072ee1e08bdb1b86",
+      "checked_at": "2026-12-08T15:23:19.088639+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=536000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 536000,
+      "next_offset": 561000,
+      "rows": 25000,
+      "sha256": "94c5be88a33555bf0d420953282cf224ba0a39727b94994c5b0e9cb5656adb45",
+      "checked_at": "2026-12-08T15:23:36.451331+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=561000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 561000,
+      "next_offset": 586000,
+      "rows": 25000,
+      "sha256": "6f059fa3b4366820be22596f8173a3a9a632e87aa3215aa2efa09f7cd9b2bf38",
+      "checked_at": "2026-12-08T15:23:53.057908+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=586000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 586000,
+      "next_offset": 611000,
+      "rows": 25000,
+      "sha256": "0264311eb16ab7dd6c15b4bf5386310b03e07933655da812ce70e9bafc0ea473",
+      "checked_at": "2026-12-08T15:24:17.066307+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=611000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 611000,
+      "next_offset": 636000,
+      "rows": 25000,
+      "sha256": "afc0d0622e9a296d56c16be03936768cb15a73613bb1a7af1b1419817222e3fd",
+      "checked_at": "2026-12-08T15:24:37.733166+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=636000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 636000,
+      "next_offset": 661000,
+      "rows": 25000,
+      "sha256": "d3ececf131479aa00a6c94c2865c20916706030a69015580de5a2c98d5dce068",
+      "checked_at": "2026-12-08T15:25:00.487725+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=661000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 661000,
+      "next_offset": 686000,
+      "rows": 25000,
+      "sha256": "c283fc59d2d642a809b24c17f7b494e4a47dc4d96314518edff72eca7459d1f6",
+      "checked_at": "2026-12-08T15:25:28.790293+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=686000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 686000,
+      "next_offset": 711000,
+      "rows": 25000,
+      "sha256": "d8a75ac34bf7a227dcb184e8c2d627ed059d7780be145c81878e4bd9768b2e08",
+      "checked_at": "2026-12-08T15:25:40.710962+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=711000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 711000,
+      "next_offset": 736000,
+      "rows": 25000,
+      "sha256": "327ab0bbd056a8db219ea30e66a21fbceda81518d8928c327103f033aa128282",
+      "checked_at": "2026-12-08T15:26:01.228098+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=736000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 736000,
+      "next_offset": 761000,
+      "rows": 25000,
+      "sha256": "106d5dca756e75663ec288a1bff1e365b56a50699520c64b60877a488642ca33",
+      "checked_at": "2026-12-08T15:26:24.775857+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=761000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 761000,
+      "next_offset": 786000,
+      "rows": 25000,
+      "sha256": "18d7388a93ea3a8b0bc09c05df119cb2acde6e4e66f66718eda4c809e4047aeb",
+      "checked_at": "2026-12-08T15:26:50.987475+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=786000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 786000,
+      "next_offset": 811000,
+      "rows": 25000,
+      "sha256": "ac9fe94f367644a643b7b51820dbb28d7f230e8885dd1d6471899ad6277d1a18",
+      "checked_at": "2026-12-08T15:27:10.846121+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=811000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 811000,
+      "next_offset": 836000,
+      "rows": 25000,
+      "sha256": "997e590962ef65f84f627f2f16c471158660377e889b24d67a9f268c2126e11d",
+      "checked_at": "2026-12-08T15:27:36.090501+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=836000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 836000,
+      "next_offset": 861000,
+      "rows": 25000,
+      "sha256": "1329b0493db502943c79289cd6b3c5b9db8b4950a11a204459f023d38186ce1f",
+      "checked_at": "2026-12-08T15:27:57.891849+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=861000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 861000,
+      "next_offset": 886000,
+      "rows": 25000,
+      "sha256": "5563108424c49e67058d20ba614f3a34650ea228ea6fe57cb8b22608ee069151",
+      "checked_at": "2026-12-08T15:28:22.114545+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=886000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 886000,
+      "next_offset": 911000,
+      "rows": 25000,
+      "sha256": "515a707c2c73e286c6f9f50f33988b67635814430307299f5b7d983bbe65898d",
+      "checked_at": "2026-12-08T15:29:16.321518+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=911000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 911000,
+      "next_offset": 936000,
+      "rows": 25000,
+      "sha256": "4d17825cb76abf9695ebb876518ab55b8c27452e25db8e710d08b960fb541f6b",
+      "checked_at": "2026-12-08T15:29:49.669276+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=936000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 936000,
+      "next_offset": 961000,
+      "rows": 25000,
+      "sha256": "e59960724be5fc5870fd53777eb57bc460f7b8a9ff1a37a24b0c340f55340be5",
+      "checked_at": "2026-12-08T15:30:13.294839+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=961000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 961000,
+      "next_offset": 986000,
+      "rows": 25000,
+      "sha256": "345b33a97948930157db91a6614b2da37063950001ca100929fe7d61db218633",
+      "checked_at": "2026-12-08T15:30:37.820900+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=986000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 986000,
+      "next_offset": 1011000,
+      "rows": 25000,
+      "sha256": "45a3099b6f080ec7902bcfd9db59e164ae9ee36a8c2f9081e87b3e2c27c503ae",
+      "checked_at": "2026-12-08T15:31:05.955136+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1011000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1011000,
+      "next_offset": 1036000,
+      "rows": 25000,
+      "sha256": "6982c1ca3a4c57948e8d58b02964ae5bad57f873510d0a384bb29a9569e1b4e1",
+      "checked_at": "2026-12-08T15:31:30.538044+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1036000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1036000,
+      "next_offset": 1061000,
+      "rows": 25000,
+      "sha256": "485cbc775a3618113c7b09bf958e3abac7f8bc72b3e6a22be9921a5e7bffc03f",
+      "checked_at": "2026-12-08T15:31:55.018588+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1061000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1061000,
+      "next_offset": 1086000,
+      "rows": 25000,
+      "sha256": "b51e0eed95877279e7510615e9159f68e78fd4172f0d4c76097f77f1057adda7",
+      "checked_at": "2026-12-08T15:32:16.289457+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1086000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1086000,
+      "next_offset": 1111000,
+      "rows": 25000,
+      "sha256": "c8f049fdaa0eeba5f304d80fa20e3122eb1c025cbee9cbf8c114f60cf288ae9b",
+      "checked_at": "2026-12-08T15:32:43.020566+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1111000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1111000,
+      "next_offset": 1136000,
+      "rows": 25000,
+      "sha256": "22fa7e0e77347d9b5968ac478d91b599dc455f968baaa339ea931a8d192ba34f",
+      "checked_at": "2026-12-08T15:33:02.638151+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1136000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1136000,
+      "next_offset": 1161000,
+      "rows": 25000,
+      "sha256": "1e24cd39f33a074bea6fc0de50571057370c6c559a0b61f406f8a378ef50a603",
+      "checked_at": "2026-12-08T15:33:28.857832+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1161000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1161000,
+      "next_offset": 1186000,
+      "rows": 25000,
+      "sha256": "888355f84e2ea5a976be0e517e2f7dad60d0d1b9d234a7112982648baa338545",
+      "checked_at": "2026-12-08T15:33:51.804266+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1186000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1186000,
+      "next_offset": 1211000,
+      "rows": 25000,
+      "sha256": "fbca64a7a0a110d862bcb0ffce5ab56a4372d3e02d09bd3f5fdabe526c897e17",
+      "checked_at": "2026-12-08T15:34:14.174043+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1211000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1211000,
+      "next_offset": 1236000,
+      "rows": 25000,
+      "sha256": "74697eb552a7536f2405d403ecaa36352e632e8f5e086b429b9bf8d2b0ed1b40",
+      "checked_at": "2026-12-08T15:34:37.614512+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1236000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1236000,
+      "next_offset": 1261000,
+      "rows": 25000,
+      "sha256": "2d271402296da1388b9d9019accce56b5cf25e94cf6de65b24d5ce0a9409c9d5",
+      "checked_at": "2026-12-08T15:35:01.716236+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1261000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1261000,
+      "next_offset": 1286000,
+      "rows": 25000,
+      "sha256": "a536f8840b55cf70cec3ce2b39186afb90326fbafe5663af0ba6d158d7d8cddb",
+      "checked_at": "2026-12-08T15:35:25.797679+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1286000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1286000,
+      "next_offset": 1311000,
+      "rows": 25000,
+      "sha256": "052340a5031526db2cc5917cb953a0f0f8ec9d41539cd2a41d06f3d4ff2a4c7a",
+      "checked_at": "2026-12-08T15:35:47.745359+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1311000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1311000,
+      "next_offset": 1336000,
+      "rows": 25000,
+      "sha256": "bb0e400b5a0f38f91ba3f0c6d984a0823fb60aed2ed818d4ffa9ea5c85f49c69",
+      "checked_at": "2026-12-08T15:36:13.066654+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1336000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1336000,
+      "next_offset": 1361000,
+      "rows": 25000,
+      "sha256": "a554e83ad0ead9778b9aca9a1683bc07b946ba6328ce4a3ed83248706f35e777",
+      "checked_at": "2026-12-08T15:36:35.449673+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1361000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1361000,
+      "next_offset": 1386000,
+      "rows": 25000,
+      "sha256": "fc2ebbabda9f9e166333884c568a2f63dc337fe698d58418a3e46a7d50247b95",
+      "checked_at": "2026-12-08T15:36:51.797207+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1386000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1386000,
+      "next_offset": 1411000,
+      "rows": 25000,
+      "sha256": "8ef17f48255f2ca6a0be90a4aa5ce8889738a7e5799ed3ea6c8e6ef7645fd0b1",
+      "checked_at": "2026-12-08T15:37:16.080203+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1411000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1411000,
+      "next_offset": 1436000,
+      "rows": 25000,
+      "sha256": "ae824d0fe9fe0d54f518c25193e41d7aa4be5017439dd3d1c31c475d87e4201a",
+      "checked_at": "2026-12-08T15:37:43.518374+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1436000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1436000,
+      "next_offset": 1461000,
+      "rows": 25000,
+      "sha256": "0fe29f0439dc1700e8d4277bf694e73368d3694c7d6fb89ebf85d4e023ffea5f",
+      "checked_at": "2026-12-08T15:38:09.779236+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1461000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1461000,
+      "next_offset": 1486000,
+      "rows": 25000,
+      "sha256": "5b8ebc83ad711fcd0b4deb7b6da301360c40c96d3dbb326aa85749236cab6a6d",
+      "checked_at": "2026-12-08T15:38:33.073623+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1486000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1486000,
+      "next_offset": 1511000,
+      "rows": 25000,
+      "sha256": "ae1da2f5acd53629322ef27d47577eba125cbbd2cf47b5e390b717b503ea37e9",
+      "checked_at": "2026-12-08T15:38:54.093438+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1511000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1511000,
+      "next_offset": 1536000,
+      "rows": 25000,
+      "sha256": "562747aeca46633c415a39d79f3bbf08ddbf5f9dd5ddda5fc58e178396d1c417",
+      "checked_at": "2026-12-08T15:39:21.816804+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1536000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1536000,
+      "next_offset": 1561000,
+      "rows": 25000,
+      "sha256": "f2a2dd5e2c54555f93a37d528b7613e6a88b09918f1f7049e1d11c34408b97b2",
+      "checked_at": "2026-12-08T15:39:47.805865+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1561000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1561000,
+      "next_offset": 1586000,
+      "rows": 25000,
+      "sha256": "1df024e5185a65017460e633d8c84bb829ef7750a44ec39d6ddea7d42c55c1d3",
+      "checked_at": "2026-12-08T15:40:13.119921+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1586000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1586000,
+      "next_offset": 1611000,
+      "rows": 25000,
+      "sha256": "7f766ae05ef9f705fa9ba56f1027fae23d5043af70116f6a66d287391366e5f4",
+      "checked_at": "2026-12-08T15:40:38.554838+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1611000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1611000,
+      "next_offset": 1636000,
+      "rows": 25000,
+      "sha256": "ad33befc5e2b3759fa3d63ff70921c1209e3cf5d48da8b22d6e1708ed8e765aa",
+      "checked_at": "2026-12-08T15:41:06.099789+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1636000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1636000,
+      "next_offset": 1661000,
+      "rows": 25000,
+      "sha256": "7a9c34dabf38d9483cbb4cd81c8ca8275758f0e3d101cb6148d8b4895430d89c",
+      "checked_at": "2026-12-08T15:41:34.572668+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1661000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1661000,
+      "next_offset": 1686000,
+      "rows": 25000,
+      "sha256": "ae507955ddcbf2858d6baf3a32a46c062f4bd2275f541c28c110f483120da6d2",
+      "checked_at": "2026-12-08T15:42:06.220549+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1686000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1686000,
+      "next_offset": 1711000,
+      "rows": 25000,
+      "sha256": "9c7c953b0c0e18485a895df3cbfd86aa98a0e3cb854d35294c71406a2591dcd1",
+      "checked_at": "2026-12-08T15:42:33.308708+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1711000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1711000,
+      "next_offset": 1736000,
+      "rows": 25000,
+      "sha256": "b19cfb5370d3056279b76201513ed60cf176cdf6c1c9b8b133091d8222c4d770",
+      "checked_at": "2026-12-08T15:43:00.625444+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1736000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1736000,
+      "next_offset": 1761000,
+      "rows": 25000,
+      "sha256": "a6bc8cd2a12e4f4916e09aeb402cdf9ccca3b9cd5ca1d515bab5475a196463f1",
+      "checked_at": "2026-12-08T15:43:30.265468+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1761000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1761000,
+      "next_offset": 1786000,
+      "rows": 25000,
+      "sha256": "3c5aaeeb16a226b971b189b6013996443a90eead73e65484b8fd2f6acc28aab7",
+      "checked_at": "2026-12-08T15:43:49.277579+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1786000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1786000,
+      "next_offset": 1811000,
+      "rows": 25000,
+      "sha256": "23bb0828dd9dd3b5bb3046ed6a03f6f8f0b1a0e26c33f4680ba3357e4fea873e",
+      "checked_at": "2026-12-08T15:47:36.159250+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1811000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1811000,
+      "next_offset": 1836000,
+      "rows": 25000,
+      "sha256": "bca415b843bb67993531458cbcd1106afb1ad008107714ab4eae1b62db43a0fe",
+      "checked_at": "2026-12-08T15:47:54.360318+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1836000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1836000,
+      "next_offset": 1861000,
+      "rows": 25000,
+      "sha256": "813a6eaa448b865622b43f5fadc3012e0967bf6577f1d6d28b4983b4c90678f7",
+      "checked_at": "2026-12-08T15:48:24.828791+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1861000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1861000,
+      "next_offset": 1886000,
+      "rows": 25000,
+      "sha256": "4679a3b11513b8994de60b7f6e3b6d27156b8467a9e254bc71dc75612639266c",
+      "checked_at": "2026-12-08T15:48:54.112122+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1886000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1886000,
+      "next_offset": 1911000,
+      "rows": 25000,
+      "sha256": "afc0d1a473fc87695eb27cac2f1cc70cb86bc9b26a27982c13d8ed7bffec7b93",
+      "checked_at": "2026-12-08T15:49:23.725400+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1911000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1911000,
+      "next_offset": 1936000,
+      "rows": 25000,
+      "sha256": "2466ac3087b4923a20474d2748f8149f2f05a26b4b48bd6a913e092975ffa00c",
+      "checked_at": "2026-12-08T15:49:48.641327+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1936000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1936000,
+      "next_offset": 1961000,
+      "rows": 25000,
+      "sha256": "30648d74fd5429bec207c4ca7bb6d29f221e06c09589da54f64b6e8badff9465",
+      "checked_at": "2026-12-08T15:50:17.985704+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1961000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1961000,
+      "next_offset": 1986000,
+      "rows": 25000,
+      "sha256": "06793093c791972995e311a39c3896d591c8e39dac6145e08cb896f98710bc6d",
+      "checked_at": "2026-12-08T15:50:43.877699+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=1986000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 1986000,
+      "next_offset": 2011000,
+      "rows": 25000,
+      "sha256": "fdd68172da3033e1a24060f4b39fd7dd35faad186dc00c17e108e2ad664be8b7",
+      "checked_at": "2026-12-08T15:51:14.756050+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2011000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2011000,
+      "next_offset": 2036000,
+      "rows": 25000,
+      "sha256": "2c9e30c4947c7066c7e0fdbf913d687c026de3e78e39ebd219923fb0dc022a1e",
+      "checked_at": "2026-12-08T15:51:41.262004+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2036000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2036000,
+      "next_offset": 2061000,
+      "rows": 25000,
+      "sha256": "0915edc0264fce347d78b801d415902a5b12148788d6c7766680a9ade10ae396",
+      "checked_at": "2026-12-08T15:52:08.113536+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2061000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2061000,
+      "next_offset": 2086000,
+      "rows": 25000,
+      "sha256": "303738f3bdf9244b9c507d81caf9c5535319dbd8ef063ffbf880bc0bc38905c9",
+      "checked_at": "2026-12-08T15:52:35.551841+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2086000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2086000,
+      "next_offset": 2111000,
+      "rows": 25000,
+      "sha256": "c62a63d4506ed8b1f9625b9181092f490579331b444e1b1a58de1128f4d2c104",
+      "checked_at": "2026-12-08T15:53:03.080538+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2111000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2111000,
+      "next_offset": 2136000,
+      "rows": 25000,
+      "sha256": "b592cd7cd681cbae41cb1445ae086437767a371fb3602e73208284455b414098",
+      "checked_at": "2026-12-08T15:53:27.959796+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2136000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2136000,
+      "next_offset": 2161000,
+      "rows": 25000,
+      "sha256": "e830ad54d9707f9239a859c9763096f948382d5959988b5248e2a50b71cb7e97",
+      "checked_at": "2026-12-08T15:53:56.598715+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2161000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2161000,
+      "next_offset": 2186000,
+      "rows": 25000,
+      "sha256": "faacc7dcab580486653c02f96fff6a427f0a5b5e74a6dd721b367445f2e56ee3",
+      "checked_at": "2026-12-08T15:54:22.565267+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2186000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2186000,
+      "next_offset": 2211000,
+      "rows": 25000,
+      "sha256": "3351dce56995d324c7ceb7e7ce466e47544eca87b8d50f92350ff736e60d06f9",
+      "checked_at": "2026-12-08T15:54:49.396859+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2211000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2211000,
+      "next_offset": 2236000,
+      "rows": 25000,
+      "sha256": "74e0f1904404dfb9cf6350c77364f839d8ab29970c1514b46e0d54d920ffa442",
+      "checked_at": "2026-12-08T15:55:15.706894+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2236000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2236000,
+      "next_offset": 2261000,
+      "rows": 25000,
+      "sha256": "51f7d4962ea3bfb3ae7990be712cae018f8372c871a1b7566cc5f898476eaee3",
+      "checked_at": "2026-12-08T15:55:40.110400+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2261000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2261000,
+      "next_offset": 2286000,
+      "rows": 25000,
+      "sha256": "24646f204e7992640fb0c01ef78211c857b5629bf65312a8997befa6dad290c9",
+      "checked_at": "2026-12-08T15:56:07.595359+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2286000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2286000,
+      "next_offset": 2311000,
+      "rows": 25000,
+      "sha256": "52279c881ecdf374da0d6634497efa605fef260f9915b285cc4572885a969a81",
+      "checked_at": "2026-12-08T15:56:33.446884+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2311000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2311000,
+      "next_offset": 2336000,
+      "rows": 25000,
+      "sha256": "67d9ca0b5894b96e572ca2b4de02c72581e1f08cb1d2116f3f12271aff41ba98",
+      "checked_at": "2026-12-08T15:57:04.395248+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2336000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2336000,
+      "next_offset": 2361000,
+      "rows": 25000,
+      "sha256": "f3de3f9d379f4408a516c022a4bb7a5c56bd60ef9a11286f23c2b557cbb82e72",
+      "checked_at": "2026-12-08T15:57:39.703565+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2361000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2361000,
+      "next_offset": 2386000,
+      "rows": 25000,
+      "sha256": "33aae7a36481d2b01b5dd64f44fe9f2a3cf6fd658bf12807c8cc66583ae7c968",
+      "checked_at": "2026-12-08T15:58:07.334090+00:00"
+    },
+    {
+      "source": "https://data.pa.gov/resource/3urc-uaba.csv?%24select=filing_number%2Cbusiness_name&%24order=filing_number%2C%3Aid&%24offset=2386000&%24limit=25000",
+      "revision": "Thu, 03 Dec 2026 18:13:11 GMT",
+      "offset": 2386000,
+      "next_offset": 2395094,
+      "rows": 9094,
+      "sha256": "2bf307c08fe0e0c8d7b4df8fa84afd8d9d4372472c54e3ec02012b7d031d639e",
+      "checked_at": "2026-12-08T15:58:32.134808+00:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000003-4e49fb2a3e74bc14f618d1b13eef8564cf13cd01bf38a0982fa46caaa262eb65.sqlite",
+      "sha256": "4e49fb2a3e74bc14f618d1b13eef8564cf13cd01bf38a0982fa46caaa262eb65",
+      "rows": 25000,
+      "first_source_key": "00000000000000111000",
+      "last_source_key": "00000000000000135999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000004-8dd194b21326f20f4b457db0bfa70156c6175eed4624e17fd45e50efe0e169d4.sqlite",
+      "sha256": "8dd194b21326f20f4b457db0bfa70156c6175eed4624e17fd45e50efe0e169d4",
+      "rows": 25000,
+      "first_source_key": "00000000000000136000",
+      "last_source_key": "00000000000000160999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000005-3a573ac1f3affbc14acf7352eeecd25e960613d8d1391ff14a44e0810e93f0be.sqlite",
+      "sha256": "3a573ac1f3affbc14acf7352eeecd25e960613d8d1391ff14a44e0810e93f0be",
+      "rows": 25000,
+      "first_source_key": "00000000000000161000",
+      "last_source_key": "00000000000000185999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000006-0b4fe3e65620b37a5a6791c09f666e12bc7efd24e44798ea695f302253278607.sqlite",
+      "sha256": "0b4fe3e65620b37a5a6791c09f666e12bc7efd24e44798ea695f302253278607",
+      "rows": 25000,
+      "first_source_key": "00000000000000186000",
+      "last_source_key": "00000000000000210999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000007-ac69bfcb288584bc1577cfc14184684494de73189c08275c5fcfc55c30bab5ed.sqlite",
+      "sha256": "ac69bfcb288584bc1577cfc14184684494de73189c08275c5fcfc55c30bab5ed",
+      "rows": 25000,
+      "first_source_key": "00000000000000211000",
+      "last_source_key": "00000000000000235999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000008-dc1759a4d2648b1d9abaed9bda8b3c9845f8ca0ab07353ffd6a617c68b6e26ae.sqlite",
+      "sha256": "dc1759a4d2648b1d9abaed9bda8b3c9845f8ca0ab07353ffd6a617c68b6e26ae",
+      "rows": 25000,
+      "first_source_key": "00000000000000236000",
+      "last_source_key": "00000000000000260999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000009-630f900a3d3cc659556c7d46d5e2e4b28cf1567b5631dd50b94b07b63fe5aefd.sqlite",
+      "sha256": "630f900a3d3cc659556c7d46d5e2e4b28cf1567b5631dd50b94b07b63fe5aefd",
+      "rows": 25000,
+      "first_source_key": "00000000000000261000",
+      "last_source_key": "00000000000000285999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000010-f55c70b3b27bc11c18d1ba6247c1fde3a64527e95d210cfba771cba425899152.sqlite",
+      "sha256": "f55c70b3b27bc11c18d1ba6247c1fde3a64527e95d210cfba771cba425899152",
+      "rows": 25000,
+      "first_source_key": "00000000000000286000",
+      "last_source_key": "00000000000000310999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000011-6899a96adae5dde11c6dd84a66601beb1f0579799c5bbd5b8ec884a5e89d3642.sqlite",
+      "sha256": "6899a96adae5dde11c6dd84a66601beb1f0579799c5bbd5b8ec884a5e89d3642",
+      "rows": 25000,
+      "first_source_key": "00000000000000311000",
+      "last_source_key": "00000000000000335999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000012-4f399a6996f67a29a3fb5506b0af1664f6d4f5a614983ee7b0d9e81e6218fb5c.sqlite",
+      "sha256": "4f399a6996f67a29a3fb5506b0af1664f6d4f5a614983ee7b0d9e81e6218fb5c",
+      "rows": 25000,
+      "first_source_key": "00000000000000336000",
+      "last_source_key": "00000000000000360999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000013-ff1d422ba9264d7d6acf531a4d1c0083f991131d788f7568b48a1be83b1416b2.sqlite",
+      "sha256": "ff1d422ba9264d7d6acf531a4d1c0083f991131d788f7568b48a1be83b1416b2",
+      "rows": 25000,
+      "first_source_key": "00000000000000361000",
+      "last_source_key": "00000000000000385999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000014-295edf8e0212e8f80e4e6508f31fc9db11e155558e0389003bb5a2b5c0c29a63.sqlite",
+      "sha256": "295edf8e0212e8f80e4e6508f31fc9db11e155558e0389003bb5a2b5c0c29a63",
+      "rows": 25000,
+      "first_source_key": "00000000000000386000",
+      "last_source_key": "00000000000000410999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000015-eb87a786559d3113ddd24aab84cf7a648fb071d946b6f28825680d2dae53a000.sqlite",
+      "sha256": "eb87a786559d3113ddd24aab84cf7a648fb071d946b6f28825680d2dae53a000",
+      "rows": 25000,
+      "first_source_key": "00000000000000411000",
+      "last_source_key": "00000000000000435999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000016-4f2af61295dd5d54ac2714fe7eb6cf5a0ec9bd97b5a24dabf257d7468d1cfac2.sqlite",
+      "sha256": "4f2af61295dd5d54ac2714fe7eb6cf5a0ec9bd97b5a24dabf257d7468d1cfac2",
+      "rows": 25000,
+      "first_source_key": "00000000000000436000",
+      "last_source_key": "00000000000000460999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000017-115dceb906852c0a581fbf9599d22519294c81bdb859b8d353a94f3d35322b9b.sqlite",
+      "sha256": "115dceb906852c0a581fbf9599d22519294c81bdb859b8d353a94f3d35322b9b",
+      "rows": 25000,
+      "first_source_key": "00000000000000461000",
+      "last_source_key": "00000000000000485999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000018-b410ae5563cb29ce4ee26d1dd0e2130e0c9696d415474aadb59d06de12e86ff1.sqlite",
+      "sha256": "b410ae5563cb29ce4ee26d1dd0e2130e0c9696d415474aadb59d06de12e86ff1",
+      "rows": 25000,
+      "first_source_key": "00000000000000486000",
+      "last_source_key": "00000000000000510999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000019-4aa851f8261135a729cce670ca644b1cd56359ac18ecb01796a648035375a503.sqlite",
+      "sha256": "4aa851f8261135a729cce670ca644b1cd56359ac18ecb01796a648035375a503",
+      "rows": 25000,
+      "first_source_key": "00000000000000511000",
+      "last_source_key": "00000000000000535999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000020-eed352482ea33e9ecf174d9b404847303a58ba6641285bc6a7f5422b08cc0bae.sqlite",
+      "sha256": "eed352482ea33e9ecf174d9b404847303a58ba6641285bc6a7f5422b08cc0bae",
+      "rows": 25000,
+      "first_source_key": "00000000000000536000",
+      "last_source_key": "00000000000000560999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000021-3ab47250428f749026653d784123bff1d5206c6c2d56bc1acc610113a06b15aa.sqlite",
+      "sha256": "3ab47250428f749026653d784123bff1d5206c6c2d56bc1acc610113a06b15aa",
+      "rows": 25000,
+      "first_source_key": "00000000000000561000",
+      "last_source_key": "00000000000000585999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000022-e2a7c5472ea97981717c00dbfbbdf3700d77689b8bccc301190ce6b18e53ade7.sqlite",
+      "sha256": "e2a7c5472ea97981717c00dbfbbdf3700d77689b8bccc301190ce6b18e53ade7",
+      "rows": 25000,
+      "first_source_key": "00000000000000586000",
+      "last_source_key": "00000000000000610999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000023-36ad2fd1dacd01e27c39c41e7bfdcf81adac2d529b578ebcc25c8fe41f9c87d9.sqlite",
+      "sha256": "36ad2fd1dacd01e27c39c41e7bfdcf81adac2d529b578ebcc25c8fe41f9c87d9",
+      "rows": 25000,
+      "first_source_key": "00000000000000611000",
+      "last_source_key": "00000000000000635999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000024-7e3606e3b7a470ff72dd2a688bfc988b00776481b8bbbdba7c5e16d6f2d1473e.sqlite",
+      "sha256": "7e3606e3b7a470ff72dd2a688bfc988b00776481b8bbbdba7c5e16d6f2d1473e",
+      "rows": 25000,
+      "first_source_key": "00000000000000636000",
+      "last_source_key": "00000000000000660999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000025-4a15c2e7de6e56ff088fab7dd8ca861cac3ddd073b2bc7221d23b7c2b194b75b.sqlite",
+      "sha256": "4a15c2e7de6e56ff088fab7dd8ca861cac3ddd073b2bc7221d23b7c2b194b75b",
+      "rows": 25000,
+      "first_source_key": "00000000000000661000",
+      "last_source_key": "00000000000000685999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000026-887820964e5fe5b744befcf108bcd4916ee0fc363487109d98d4030968cc2ebc.sqlite",
+      "sha256": "887820964e5fe5b744befcf108bcd4916ee0fc363487109d98d4030968cc2ebc",
+      "rows": 25000,
+      "first_source_key": "00000000000000686000",
+      "last_source_key": "00000000000000710999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000027-4c414ace8e4cc85d061fdce18b971981cd316df5a30066c605391d59af6088bb.sqlite",
+      "sha256": "4c414ace8e4cc85d061fdce18b971981cd316df5a30066c605391d59af6088bb",
+      "rows": 25000,
+      "first_source_key": "00000000000000711000",
+      "last_source_key": "00000000000000735999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000028-81ac3463fda5b041a4df891c201619adc881a144f2255bdb7eff134dc0204919.sqlite",
+      "sha256": "81ac3463fda5b041a4df891c201619adc881a144f2255bdb7eff134dc0204919",
+      "rows": 25000,
+      "first_source_key": "00000000000000736000",
+      "last_source_key": "00000000000000760999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000029-38f1421e12a3ad71d2c3324b950d25bd6d57434adf10dc60b65628888a19dda1.sqlite",
+      "sha256": "38f1421e12a3ad71d2c3324b950d25bd6d57434adf10dc60b65628888a19dda1",
+      "rows": 25000,
+      "first_source_key": "00000000000000761000",
+      "last_source_key": "00000000000000785999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000030-8e59c011302a301ce15d461daa19e990d552254be52e3fe987012ee1e60ea0a3.sqlite",
+      "sha256": "8e59c011302a301ce15d461daa19e990d552254be52e3fe987012ee1e60ea0a3",
+      "rows": 25000,
+      "first_source_key": "00000000000000786000",
+      "last_source_key": "00000000000000810999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000031-463be74cac128ff8118335d6aa6069d4484d8d8cd6f27e70d9d0837f8b87c09c.sqlite",
+      "sha256": "463be74cac128ff8118335d6aa6069d4484d8d8cd6f27e70d9d0837f8b87c09c",
+      "rows": 25000,
+      "first_source_key": "00000000000000811000",
+      "last_source_key": "00000000000000835999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000032-babf3f27c1746ca816cc68d1ebe553d1425a73672aea4e735815fa135c1b3f46.sqlite",
+      "sha256": "babf3f27c1746ca816cc68d1ebe553d1425a73672aea4e735815fa135c1b3f46",
+      "rows": 25000,
+      "first_source_key": "00000000000000836000",
+      "last_source_key": "00000000000000860999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000033-07edb3549af3ea034e029074a0d88695eb4ae76962aba5eef321f35df8e2069c.sqlite",
+      "sha256": "07edb3549af3ea034e029074a0d88695eb4ae76962aba5eef321f35df8e2069c",
+      "rows": 25000,
+      "first_source_key": "00000000000000861000",
+      "last_source_key": "00000000000000885999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000034-33108655a992b7285029bb46097e02e9d438fa4699c78609238ccf5a1e4783c6.sqlite",
+      "sha256": "33108655a992b7285029bb46097e02e9d438fa4699c78609238ccf5a1e4783c6",
+      "rows": 25000,
+      "first_source_key": "00000000000000886000",
+      "last_source_key": "00000000000000910999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000035-7753a1a386210817449ebfe277724425e2246c304d60edaa03b62071a3f10d67.sqlite",
+      "sha256": "7753a1a386210817449ebfe277724425e2246c304d60edaa03b62071a3f10d67",
+      "rows": 25000,
+      "first_source_key": "00000000000000911000",
+      "last_source_key": "00000000000000935999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000036-d1bfe2e976859bcc502fe1efaa5d3a33c32a657225efbe8a2bfbb4fce4a978f5.sqlite",
+      "sha256": "d1bfe2e976859bcc502fe1efaa5d3a33c32a657225efbe8a2bfbb4fce4a978f5",
+      "rows": 25000,
+      "first_source_key": "00000000000000936000",
+      "last_source_key": "00000000000000960999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000037-4da76abb254228a1dcfb45778960340bfc548127b67603b534b7a879a90c55ea.sqlite",
+      "sha256": "4da76abb254228a1dcfb45778960340bfc548127b67603b534b7a879a90c55ea",
+      "rows": 25000,
+      "first_source_key": "00000000000000961000",
+      "last_source_key": "00000000000000985999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000038-2d599fbdf61d0da0bfcd31ed275f6026534197ee375e5e9085ae6838e36e354d.sqlite",
+      "sha256": "2d599fbdf61d0da0bfcd31ed275f6026534197ee375e5e9085ae6838e36e354d",
+      "rows": 25000,
+      "first_source_key": "00000000000000986000",
+      "last_source_key": "00000000000001010999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000039-75cea79212a43d10aca939711300fcb68962cfe30e1c0ee84cff4040f1f4466c.sqlite",
+      "sha256": "75cea79212a43d10aca939711300fcb68962cfe30e1c0ee84cff4040f1f4466c",
+      "rows": 25000,
+      "first_source_key": "00000000000001011000",
+      "last_source_key": "00000000000001035999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000040-ac849a262486aaf39311c9b0072156f268972b2b5f753a93f9052acb211c5642.sqlite",
+      "sha256": "ac849a262486aaf39311c9b0072156f268972b2b5f753a93f9052acb211c5642",
+      "rows": 25000,
+      "first_source_key": "00000000000001036000",
+      "last_source_key": "00000000000001060999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000041-bc97c3a57fcf0361e1d37f33eda73250ab96011064e705cd7ae4b7ff78b1e60d.sqlite",
+      "sha256": "bc97c3a57fcf0361e1d37f33eda73250ab96011064e705cd7ae4b7ff78b1e60d",
+      "rows": 25000,
+      "first_source_key": "00000000000001061000",
+      "last_source_key": "00000000000001085999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000042-01cb4e1b1d414019d533b0eb35e597cca18a0368f4245a00d0fe9f0cd89fbcc7.sqlite",
+      "sha256": "01cb4e1b1d414019d533b0eb35e597cca18a0368f4245a00d0fe9f0cd89fbcc7",
+      "rows": 25000,
+      "first_source_key": "00000000000001086000",
+      "last_source_key": "00000000000001110999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000043-948da3236ea4cc25501cbdfabdcf8d484befd241bba13855d12c3bb525c1ff10.sqlite",
+      "sha256": "948da3236ea4cc25501cbdfabdcf8d484befd241bba13855d12c3bb525c1ff10",
+      "rows": 25000,
+      "first_source_key": "00000000000001111000",
+      "last_source_key": "00000000000001135999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000044-b5c4b30ac57b8a93665ebd2aaf843659afbc5904e9bc4bce60449a7c6bcef3f7.sqlite",
+      "sha256": "b5c4b30ac57b8a93665ebd2aaf843659afbc5904e9bc4bce60449a7c6bcef3f7",
+      "rows": 25000,
+      "first_source_key": "00000000000001136000",
+      "last_source_key": "00000000000001160999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000045-48beff008ac9764f97525e60b6844565224d65e249965cc651d81dc4b50d615c.sqlite",
+      "sha256": "48beff008ac9764f97525e60b6844565224d65e249965cc651d81dc4b50d615c",
+      "rows": 25000,
+      "first_source_key": "00000000000001161000",
+      "last_source_key": "00000000000001185999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000046-3c463ecd7ccbfdcd22c75d3d5d21c9bacc7dfd3b8d336629a14dc3853cb01baf.sqlite",
+      "sha256": "3c463ecd7ccbfdcd22c75d3d5d21c9bacc7dfd3b8d336629a14dc3853cb01baf",
+      "rows": 25000,
+      "first_source_key": "00000000000001186000",
+      "last_source_key": "00000000000001210999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000047-f873ac1b618acbb21161ee969ae92bf2d163d1f4e89c421fe40cbfe6dd34caab.sqlite",
+      "sha256": "f873ac1b618acbb21161ee969ae92bf2d163d1f4e89c421fe40cbfe6dd34caab",
+      "rows": 25000,
+      "first_source_key": "00000000000001211000",
+      "last_source_key": "00000000000001235999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000048-269d7f468a7778cb565b426e0c77bacdb5f70f7e7f6afb1135f7bf1629b95e1c.sqlite",
+      "sha256": "269d7f468a7778cb565b426e0c77bacdb5f70f7e7f6afb1135f7bf1629b95e1c",
+      "rows": 25000,
+      "first_source_key": "00000000000001236000",
+      "last_source_key": "00000000000001260999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000049-f4909852ddc07fcf9264d2ad49fdbe4f7288b9d9c28c62dd269adbf1512b816b.sqlite",
+      "sha256": "f4909852ddc07fcf9264d2ad49fdbe4f7288b9d9c28c62dd269adbf1512b816b",
+      "rows": 25000,
+      "first_source_key": "00000000000001261000",
+      "last_source_key": "00000000000001285999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000050-d4f414b58a13ca12f1df678796340d56f9155c76192d3718c81bd891fd41e11c.sqlite",
+      "sha256": "d4f414b58a13ca12f1df678796340d56f9155c76192d3718c81bd891fd41e11c",
+      "rows": 25000,
+      "first_source_key": "00000000000001286000",
+      "last_source_key": "00000000000001310999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000051-9a5cf886ae7fc6e1fd24cb376bc732cc185109d96832b81c40ddfde992a8e88c.sqlite",
+      "sha256": "9a5cf886ae7fc6e1fd24cb376bc732cc185109d96832b81c40ddfde992a8e88c",
+      "rows": 25000,
+      "first_source_key": "00000000000001311000",
+      "last_source_key": "00000000000001335999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000052-6ff0629db92109490062712e4caec46448b750475f838bfab2ef40836c5fd79f.sqlite",
+      "sha256": "6ff0629db92109490062712e4caec46448b750475f838bfab2ef40836c5fd79f",
+      "rows": 25000,
+      "first_source_key": "00000000000001336000",
+      "last_source_key": "00000000000001360999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000053-b83ddcaa0e5b8a2b6c8f587e6965942ba3b4723f1a34ca773ed09cd543cf460f.sqlite",
+      "sha256": "b83ddcaa0e5b8a2b6c8f587e6965942ba3b4723f1a34ca773ed09cd543cf460f",
+      "rows": 25000,
+      "first_source_key": "00000000000001361000",
+      "last_source_key": "00000000000001385999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000054-26945edf5e2c97cf6f4ba23e0c8bc319c14f6ea9a4ea7405f80be3e6f5d8c6a6.sqlite",
+      "sha256": "26945edf5e2c97cf6f4ba23e0c8bc319c14f6ea9a4ea7405f80be3e6f5d8c6a6",
+      "rows": 25000,
+      "first_source_key": "00000000000001386000",
+      "last_source_key": "00000000000001410999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000055-1517b534833162835b35e8ce26222acb5008dbc5062e71a30bb6e9399574f3b7.sqlite",
+      "sha256": "1517b534833162835b35e8ce26222acb5008dbc5062e71a30bb6e9399574f3b7",
+      "rows": 25000,
+      "first_source_key": "00000000000001411000",
+      "last_source_key": "00000000000001435999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000056-7513a05a64ec04a04556d04720b2663a88842ea60105c48388704d3058ed70bd.sqlite",
+      "sha256": "7513a05a64ec04a04556d04720b2663a88842ea60105c48388704d3058ed70bd",
+      "rows": 25000,
+      "first_source_key": "00000000000001436000",
+      "last_source_key": "00000000000001460999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000057-7f3c37cec4e1c561fd43ffa3cc3d55c4ed16b4ce1befec39d3d15935e0b52563.sqlite",
+      "sha256": "7f3c37cec4e1c561fd43ffa3cc3d55c4ed16b4ce1befec39d3d15935e0b52563",
+      "rows": 25000,
+      "first_source_key": "00000000000001461000",
+      "last_source_key": "00000000000001485999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000058-aa079baee87afe34e1bfb809d349eac27bda87e2e06d830466fbb04f2e2b5388.sqlite",
+      "sha256": "aa079baee87afe34e1bfb809d349eac27bda87e2e06d830466fbb04f2e2b5388",
+      "rows": 25000,
+      "first_source_key": "00000000000001486000",
+      "last_source_key": "00000000000001510999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000059-f9c6da1307a1b086e1ac37ebe5b7aa1e2062bad497c622d1f1ab864f06e2551a.sqlite",
+      "sha256": "f9c6da1307a1b086e1ac37ebe5b7aa1e2062bad497c622d1f1ab864f06e2551a",
+      "rows": 25000,
+      "first_source_key": "00000000000001511000",
+      "last_source_key": "00000000000001535999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000060-88ba66ba5408b05f67d0ab2f9051585814eae86bf8cf016a3135578350a089fb.sqlite",
+      "sha256": "88ba66ba5408b05f67d0ab2f9051585814eae86bf8cf016a3135578350a089fb",
+      "rows": 25000,
+      "first_source_key": "00000000000001536000",
+      "last_source_key": "00000000000001560999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000061-1d4eed0d9f22a04de8e6dacd2dd4f7d4ae508cdce1734294237510af428d7572.sqlite",
+      "sha256": "1d4eed0d9f22a04de8e6dacd2dd4f7d4ae508cdce1734294237510af428d7572",
+      "rows": 25000,
+      "first_source_key": "00000000000001561000",
+      "last_source_key": "00000000000001585999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000062-a0eb60fcda4b83af33844e7e641ca18893abbf786eab7d5e6e35402465889dad.sqlite",
+      "sha256": "a0eb60fcda4b83af33844e7e641ca18893abbf786eab7d5e6e35402465889dad",
+      "rows": 25000,
+      "first_source_key": "00000000000001586000",
+      "last_source_key": "00000000000001610999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000063-77a75c15c8a69a94568ef9a26e4c12beeebcfe2967bc8bfff2832807d6faf183.sqlite",
+      "sha256": "77a75c15c8a69a94568ef9a26e4c12beeebcfe2967bc8bfff2832807d6faf183",
+      "rows": 25000,
+      "first_source_key": "00000000000001611000",
+      "last_source_key": "00000000000001635999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000064-b830323137431c284e6ba4979251961f512fca9117c6262a228ae94c5d222c83.sqlite",
+      "sha256": "b830323137431c284e6ba4979251961f512fca9117c6262a228ae94c5d222c83",
+      "rows": 25000,
+      "first_source_key": "00000000000001636000",
+      "last_source_key": "00000000000001660999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000065-cc80bb71fd227e35f6d69664718bee1ea66f85c7f4a4038f43fd8c4f18cbdcef.sqlite",
+      "sha256": "cc80bb71fd227e35f6d69664718bee1ea66f85c7f4a4038f43fd8c4f18cbdcef",
+      "rows": 25000,
+      "first_source_key": "00000000000001661000",
+      "last_source_key": "00000000000001685999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000066-6f0ae36c309fefacfed64ea0e37fef477faf45afee2e984cfd089f45202d0c1f.sqlite",
+      "sha256": "6f0ae36c309fefacfed64ea0e37fef477faf45afee2e984cfd089f45202d0c1f",
+      "rows": 25000,
+      "first_source_key": "00000000000001686000",
+      "last_source_key": "00000000000001710999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000067-87ede008e9fe0808441a0d3f6a7dee374c721fd89c755546578c838fd8b46961.sqlite",
+      "sha256": "87ede008e9fe0808441a0d3f6a7dee374c721fd89c755546578c838fd8b46961",
+      "rows": 25000,
+      "first_source_key": "00000000000001711000",
+      "last_source_key": "00000000000001735999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000068-2e96ea7d35c18a53d3b9649266b20d72bc245ae1f0087e34797764bc4fa4bf41.sqlite",
+      "sha256": "2e96ea7d35c18a53d3b9649266b20d72bc245ae1f0087e34797764bc4fa4bf41",
+      "rows": 25000,
+      "first_source_key": "00000000000001736000",
+      "last_source_key": "00000000000001760999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000069-9332ddbb16369d0eb8f8f08469806a2cd750025ccd29f82d30a50c968eb2d6d1.sqlite",
+      "sha256": "9332ddbb16369d0eb8f8f08469806a2cd750025ccd29f82d30a50c968eb2d6d1",
+      "rows": 25000,
+      "first_source_key": "00000000000001761000",
+      "last_source_key": "00000000000001785999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000070-097efd5eb33155b0b5e60ad71604bfd0dde2b25e4fce8c7121511bfbdc4c5c12.sqlite",
+      "sha256": "097efd5eb33155b0b5e60ad71604bfd0dde2b25e4fce8c7121511bfbdc4c5c12",
+      "rows": 25000,
+      "first_source_key": "00000000000001786000",
+      "last_source_key": "00000000000001810999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000071-fa8b0fe48f38b71f4762e4188818a1a6b27b1bd412e5e1a5c4211d71d0c1e6b0.sqlite",
+      "sha256": "fa8b0fe48f38b71f4762e4188818a1a6b27b1bd412e5e1a5c4211d71d0c1e6b0",
+      "rows": 25000,
+      "first_source_key": "00000000000001811000",
+      "last_source_key": "00000000000001835999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000072-f1749d7d1efa35a1b9927d3c797b1f679b1dc6960a33a3789f58a83d6133f38d.sqlite",
+      "sha256": "f1749d7d1efa35a1b9927d3c797b1f679b1dc6960a33a3789f58a83d6133f38d",
+      "rows": 25000,
+      "first_source_key": "00000000000001836000",
+      "last_source_key": "00000000000001860999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000073-ca8b977beb11959ce5fbc4b7950df8e6a7b408d0eb44789f7067b1839451a9b0.sqlite",
+      "sha256": "ca8b977beb11959ce5fbc4b7950df8e6a7b408d0eb44789f7067b1839451a9b0",
+      "rows": 25000,
+      "first_source_key": "00000000000001861000",
+      "last_source_key": "00000000000001885999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000074-6b21bf7864e0bd731fc830aebe26c23d31ea7582ec4116aac706ceaad548f31d.sqlite",
+      "sha256": "6b21bf7864e0bd731fc830aebe26c23d31ea7582ec4116aac706ceaad548f31d",
+      "rows": 25000,
+      "first_source_key": "00000000000001886000",
+      "last_source_key": "00000000000001910999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000075-18b68702788a3b62392c892ac0cc2a639ec826e91c57246f0c036415100bf40d.sqlite",
+      "sha256": "18b68702788a3b62392c892ac0cc2a639ec826e91c57246f0c036415100bf40d",
+      "rows": 25000,
+      "first_source_key": "00000000000001911000",
+      "last_source_key": "00000000000001935999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000076-5623c919817783769c653ff332ec0b9b35b74d8373f55841ba7bee208c206c03.sqlite",
+      "sha256": "5623c919817783769c653ff332ec0b9b35b74d8373f55841ba7bee208c206c03",
+      "rows": 25000,
+      "first_source_key": "00000000000001936000",
+      "last_source_key": "00000000000001960999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000077-547c6544a7b8612a108c14144c75dd4e1fe25b78b2046b0a75462a4705f77dd6.sqlite",
+      "sha256": "547c6544a7b8612a108c14144c75dd4e1fe25b78b2046b0a75462a4705f77dd6",
+      "rows": 25000,
+      "first_source_key": "00000000000001961000",
+      "last_source_key": "00000000000001985999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000078-ef8c7bd3f6384a467d28f91ac57ded427453b0f4d09ea5bb34974f6d70fe90e3.sqlite",
+      "sha256": "ef8c7bd3f6384a467d28f91ac57ded427453b0f4d09ea5bb34974f6d70fe90e3",
+      "rows": 25000,
+      "first_source_key": "00000000000001986000",
+      "last_source_key": "00000000000002010999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000079-a5a6d451d8388b8ebf7a84ff36a5c9698c079eefc2e5727749c65c05302b049a.sqlite",
+      "sha256": "a5a6d451d8388b8ebf7a84ff36a5c9698c079eefc2e5727749c65c05302b049a",
+      "rows": 25000,
+      "first_source_key": "00000000000002011000",
+      "last_source_key": "00000000000002035999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000080-33976ffb82fcd6c8a325948a0c47681f362720d1765fe8176238bb1e63a1981e.sqlite",
+      "sha256": "33976ffb82fcd6c8a325948a0c47681f362720d1765fe8176238bb1e63a1981e",
+      "rows": 25000,
+      "first_source_key": "00000000000002036000",
+      "last_source_key": "00000000000002060999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000081-c6800def5bdd30fb203f923960f2a63935d9c5ad17266d780f763bc86bebdd23.sqlite",
+      "sha256": "c6800def5bdd30fb203f923960f2a63935d9c5ad17266d780f763bc86bebdd23",
+      "rows": 25000,
+      "first_source_key": "00000000000002061000",
+      "last_source_key": "00000000000002085999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000082-109a83cc07e2ab4c0a210222da2154ef14487e91334c5eef31098c9914223de4.sqlite",
+      "sha256": "109a83cc07e2ab4c0a210222da2154ef14487e91334c5eef31098c9914223de4",
+      "rows": 25000,
+      "first_source_key": "00000000000002086000",
+      "last_source_key": "00000000000002110999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000083-96b1dd59184936ba5b5b900ea8aaebbca428aff21e99120b8b98923621373172.sqlite",
+      "sha256": "96b1dd59184936ba5b5b900ea8aaebbca428aff21e99120b8b98923621373172",
+      "rows": 25000,
+      "first_source_key": "00000000000002111000",
+      "last_source_key": "00000000000002135999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000084-60b1e3a4ebbc80ad7258e848020155425b3dbbf3b7becd124ffd51f583ae8630.sqlite",
+      "sha256": "60b1e3a4ebbc80ad7258e848020155425b3dbbf3b7becd124ffd51f583ae8630",
+      "rows": 25000,
+      "first_source_key": "00000000000002136000",
+      "last_source_key": "00000000000002160999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000085-3edd84b9fa446f69d6d2f50660241ceb03514451ca0851bf7fd526bbaf13bfc6.sqlite",
+      "sha256": "3edd84b9fa446f69d6d2f50660241ceb03514451ca0851bf7fd526bbaf13bfc6",
+      "rows": 25000,
+      "first_source_key": "00000000000002161000",
+      "last_source_key": "00000000000002185999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000086-faf92831ab09a4985f028435d89ac13a10eb53bc85731a16a25cdbd3eb1417a1.sqlite",
+      "sha256": "faf92831ab09a4985f028435d89ac13a10eb53bc85731a16a25cdbd3eb1417a1",
+      "rows": 25000,
+      "first_source_key": "00000000000002186000",
+      "last_source_key": "00000000000002210999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000087-c030659534dd1c79e9ac4d3520e09b207c6d567fc6bca7357976824d8c924144.sqlite",
+      "sha256": "c030659534dd1c79e9ac4d3520e09b207c6d567fc6bca7357976824d8c924144",
+      "rows": 25000,
+      "first_source_key": "00000000000002211000",
+      "last_source_key": "00000000000002235999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000088-15f468e3a604a6bd7244a80ddf0353e73f3675d23111882c50b00f06ee0359f8.sqlite",
+      "sha256": "15f468e3a604a6bd7244a80ddf0353e73f3675d23111882c50b00f06ee0359f8",
+      "rows": 25000,
+      "first_source_key": "00000000000002236000",
+      "last_source_key": "00000000000002260999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000089-7239506a1320ac9dbc009aeec781cce6ddc0ccbf9ad1d3b778ae2c0b3c31af3a.sqlite",
+      "sha256": "7239506a1320ac9dbc009aeec781cce6ddc0ccbf9ad1d3b778ae2c0b3c31af3a",
+      "rows": 25000,
+      "first_source_key": "00000000000002261000",
+      "last_source_key": "00000000000002285999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000090-cc26533e7ca618796eebc8997e529cf97352fa7eb11553e85849bda5647b228c.sqlite",
+      "sha256": "cc26533e7ca618796eebc8997e529cf97352fa7eb11553e85849bda5647b228c",
+      "rows": 25000,
+      "first_source_key": "00000000000002286000",
+      "last_source_key": "00000000000002310999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000091-0a54269ee2ade61497b20025b4e80e521054c0d8ef652c63612a22878e965630.sqlite",
+      "sha256": "0a54269ee2ade61497b20025b4e80e521054c0d8ef652c63612a22878e965630",
+      "rows": 25000,
+      "first_source_key": "00000000000002311000",
+      "last_source_key": "00000000000002335999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000092-2cedf749c85786fe21d269308a6a200151a711116adcde28fcf43b000de84626.sqlite",
+      "sha256": "2cedf749c85786fe21d269308a6a200151a711116adcde28fcf43b000de84626",
+      "rows": 25000,
+      "first_source_key": "00000000000002336000",
+      "last_source_key": "00000000000002360999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000093-196ea011c2c96ab7c4ddeebc646adc69ae7ae28e04975f31ff5c01de7e62fba0.sqlite",
+      "sha256": "196ea011c2c96ab7c4ddeebc646adc69ae7ae28e04975f31ff5c01de7e62fba0",
+      "rows": 25000,
+      "first_source_key": "00000000000002361000",
+      "last_source_key": "00000000000002385999"
+    },
+    {
+      "path": "shards/PA/active/0a04f9faace1c8c7eacb2dd2f001389df629a0c869a0ef06d65bc0ae021da165/000094-1a454a17ba094d460cb42ad5f888d3ef10e19a8dfd89089db55a207deea8a352.sqlite",
+      "sha256": "1a454a17ba094d460cb42ad5f888d3ef10e19a8dfd89089db55a207deea8a352",
+      "rows": 9094,
+      "first_source_key": "00000000000002386000",
+      "last_source_key": "00000000000002395093"
+    }
+  ],
+  "prefix_provenance": "pennsylvania-receipt.json",
+  "preserved_prefix_catalog": "catalog-pennsylvania-prefix-111000.sqlite"
+}
