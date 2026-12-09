@@ -1,0 +1,368 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_title": "Maine Secretary of State, Business Corporations, Public Documents of Maine for 1892",
+  "pdf_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "verification_date": "2026-12-09",
+  "row_count": 2078,
+  "unit": "source index observation",
+  "pdf_page_first": 5,
+  "pdf_page_last": 63,
+  "complete": false,
+  "csv_sha256": "bceaabd1cd4447b58ec9fb313c404b20bf945ffdabd6d7d30fbceb418762ea6e",
+  "pages": [
+    {
+      "pdf_page": 5,
+      "printed_page": null,
+      "rows": 16,
+      "review_render_sha256": "6be97802dfb88b06b0cbf8a04200c34f23b8e6c1cc9ad732d108c8302d76a46f"
+    },
+    {
+      "pdf_page": 6,
+      "printed_page": 4,
+      "rows": 33,
+      "review_render_sha256": "3149215119e9a1853c952b755906578fd6ba3871048643022717c58d5c7b72ee"
+    },
+    {
+      "pdf_page": 7,
+      "printed_page": 5,
+      "rows": 38,
+      "review_render_sha256": "92051ee9ff718254e6e5f2e556c9aa5e044edad5ccdfaec18da9b778a95a8850"
+    },
+    {
+      "pdf_page": 8,
+      "printed_page": 6,
+      "rows": 38,
+      "review_render_sha256": "79fdb10a2d46c35b64429230fa3af2d7aa0119b3ebb0f3b085075f5583a08344"
+    },
+    {
+      "pdf_page": 9,
+      "printed_page": 7,
+      "rows": 36,
+      "review_render_sha256": "19ce2de32e9c3455fefa5d38a94322a7b6ecf410ede3c2b02d615b187b08b030"
+    },
+    {
+      "pdf_page": 10,
+      "printed_page": 8,
+      "rows": 37,
+      "review_render_sha256": "29ccb60b293d4bfee2292572fe4e39c77501b50f0f6370f45926ac6e6d280009"
+    },
+    {
+      "pdf_page": 11,
+      "printed_page": 9,
+      "rows": 38,
+      "review_render_sha256": "568667a54e2b51208d2e8e69f279e6d4dc34a62c10366913e0898e08665af2f3"
+    },
+    {
+      "pdf_page": 12,
+      "printed_page": 10,
+      "rows": 36,
+      "review_render_sha256": "605dc1a4b1df3c0fec19b6ef5ded30b7dec90b660fc6de6e05abc6a3bedd6a0d"
+    },
+    {
+      "pdf_page": 13,
+      "printed_page": 11,
+      "rows": 38,
+      "review_render_sha256": "2e4a55bcb20322bf38c9112cd3f2c2edba353363c8e170b7c43ff56d7965c6bc"
+    },
+    {
+      "pdf_page": 14,
+      "printed_page": 12,
+      "rows": 35,
+      "review_render_sha256": "718bcd8a11d2b3cb77d871f6f2a577e877641e865edf7bee8c4689c884aba111"
+    },
+    {
+      "pdf_page": 15,
+      "printed_page": 13,
+      "rows": 32,
+      "review_render_sha256": "ce81364f1cc07dd3472a2bd4c1e46ee339414b9b85d06d65d6b2f7aadc7cc53a"
+    },
+    {
+      "pdf_page": 16,
+      "printed_page": 14,
+      "rows": 35,
+      "review_render_sha256": "83a874fbc502745f9863aa9b5301b0572af4182b9821b9e1429468d67d7c5ce1"
+    },
+    {
+      "pdf_page": 17,
+      "printed_page": 15,
+      "rows": 35,
+      "review_render_sha256": "31a14c16f793b3569e245e47b2a60007a6f48f4befba940d684628d173fdd934"
+    },
+    {
+      "pdf_page": 18,
+      "printed_page": 16,
+      "rows": 40,
+      "review_render_sha256": "c7640ebb0e0fc65a5e8ef99f4f8c4fd5f15336264b31f2611adec6a84b0be3dc"
+    },
+    {
+      "pdf_page": 19,
+      "printed_page": 17,
+      "rows": 37,
+      "review_render_sha256": "71af3e2fef3ba8338fae55d0835d676d80ccb3b925e7f5bcaa6a628921704b5c"
+    },
+    {
+      "pdf_page": 20,
+      "printed_page": 18,
+      "rows": 34,
+      "review_render_sha256": "128c1d52a630c2bb65b694f967204240059f5fc68f29e6b81ef8dfa7fbc64175"
+    },
+    {
+      "pdf_page": 21,
+      "printed_page": 19,
+      "rows": 36,
+      "review_render_sha256": "e62e322b564ec7ad4f182c40ffd2ccbe665c7ee6b7bf2ccf6870545d12a08333"
+    },
+    {
+      "pdf_page": 22,
+      "printed_page": 20,
+      "rows": 37,
+      "review_render_sha256": "3ebb32e858aa25cef1c6703bc326d2a43af3bacd24300e17eac5cbed172c116a"
+    },
+    {
+      "pdf_page": 23,
+      "printed_page": 21,
+      "rows": 36,
+      "review_render_sha256": "4ef1bb159b67306bfaa6b07136751e112c8f9f23f2a2420ae74e1c1e67cb8b38"
+    },
+    {
+      "pdf_page": 24,
+      "printed_page": 22,
+      "rows": 40,
+      "review_render_sha256": "3ce9cdae4031ef6d49eb782c6e2d5b7437e4e7f77b3801f6812964e363406fb1"
+    },
+    {
+      "pdf_page": 25,
+      "printed_page": 23,
+      "rows": 37,
+      "review_render_sha256": "721101413a1afb128c15bdf20ec2c030e374ef676f32b94e70bb0113f3101ebe"
+    },
+    {
+      "pdf_page": 26,
+      "printed_page": 24,
+      "rows": 37,
+      "review_render_sha256": "d4ee68ee32d94501f9fc7ed23606b7bc12d5a319e4460de7a454cb8ba2d1171c"
+    },
+    {
+      "pdf_page": 27,
+      "printed_page": 25,
+      "rows": 38,
+      "review_render_sha256": "cab031610a3439675d59acec1bd28fa05ed9ce8e54d7f43121c9b1c2b798d2bf"
+    },
+    {
+      "pdf_page": 28,
+      "printed_page": 26,
+      "rows": 37,
+      "review_render_sha256": "405be823e34beb3efd46fa6b744d6710128e21196a6300be131732e9d4ff8db2"
+    },
+    {
+      "pdf_page": 29,
+      "printed_page": 27,
+      "rows": 35,
+      "review_render_sha256": "a46bc0cc4fc51c32bfd6e79ff8ce59121656d69222d7a8def70444c9bf6efc0c"
+    },
+    {
+      "pdf_page": 30,
+      "printed_page": 28,
+      "rows": 37,
+      "review_render_sha256": "35fe792f976dd9a8d02b1709dfd1ce7a2fbc600f68c0d6f735c5bd796ace8a81"
+    },
+    {
+      "pdf_page": 31,
+      "printed_page": 29,
+      "rows": 37,
+      "review_render_sha256": "d2cab710f85910a38153f53aeeeba7977e8e4b4efbf4f298601f23412385f58e"
+    },
+    {
+      "pdf_page": 32,
+      "printed_page": 30,
+      "rows": 34,
+      "review_render_sha256": "ba3129f0e91eabcaa95ada5d0d74cbdbc576d623ffccb97e62624e40b2b93eac"
+    },
+    {
+      "pdf_page": 33,
+      "printed_page": 31,
+      "rows": 35,
+      "review_render_sha256": "0676b524a3d2108b0bad858baed298d8dcc11485ca67d6d927cda5b73fdc2e9d"
+    },
+    {
+      "pdf_page": 34,
+      "printed_page": 32,
+      "rows": 35,
+      "review_render_sha256": "719307c4e54d777686159dbb3d4fcc8470c884eae23eb2248fd968a0b7888685"
+    },
+    {
+      "pdf_page": 35,
+      "printed_page": 33,
+      "rows": 34,
+      "review_render_sha256": "60c55a252a2650a049a179e0eefce1cb5ce2d4bfab18acc196d27102afe02c77"
+    },
+    {
+      "pdf_page": 36,
+      "printed_page": 34,
+      "rows": 32,
+      "review_render_sha256": "dd21448d30b440d095ea4584446c5e51aeec3762bdb8f021093363b6df046dce"
+    },
+    {
+      "pdf_page": 37,
+      "printed_page": 35,
+      "rows": 37,
+      "review_render_sha256": "417243b5bb372d91c638076b848db7e96e2f78b9e234841868bb52c81e74d1d0"
+    },
+    {
+      "pdf_page": 38,
+      "printed_page": 36,
+      "rows": 35,
+      "review_render_sha256": "6d4128dac09e551833562eee28f65fe8ffb9d666f9ea3fc9a739a6552a47edbb"
+    },
+    {
+      "pdf_page": 39,
+      "printed_page": 37,
+      "rows": 31,
+      "review_render_sha256": "406e844b61a284c7f215a7c4bab18744a7be2dea19843b54b560c049fc9fd513"
+    },
+    {
+      "pdf_page": 40,
+      "printed_page": 38,
+      "rows": 32,
+      "review_render_sha256": "8b940802bd5ddd9cef1bf7f2ce8e500c946e2dabe715e926b5e9e0d59fc1a41a"
+    },
+    {
+      "pdf_page": 41,
+      "printed_page": 39,
+      "rows": 38,
+      "review_render_sha256": "35a64bdfd0a629a37b6704b801421d14363ec98f4cf25575d8ed146cafc12571"
+    },
+    {
+      "pdf_page": 42,
+      "printed_page": 40,
+      "rows": 35,
+      "review_render_sha256": "f126f91e68a8c6ec78aced87bf4a07bdd5424a3e6b9f3bb4c7acee2076696f85"
+    },
+    {
+      "pdf_page": 43,
+      "printed_page": 41,
+      "rows": 37,
+      "review_render_sha256": "2df43a59ebd9093148794b2aa4d1872c843946718b7b6e66921a07fa94a7fdef"
+    },
+    {
+      "pdf_page": 44,
+      "printed_page": 42,
+      "rows": 32,
+      "review_render_sha256": "98501c76d35467c5c9848ada51d649257c7a824c51817b58b9910a83a8eb2713"
+    },
+    {
+      "pdf_page": 45,
+      "printed_page": 43,
+      "rows": 35,
+      "review_render_sha256": "eac8750b3d12e5e149d5c60c65affe848db2b085a23ce1ebcf2b035d1db4ab94"
+    },
+    {
+      "pdf_page": 46,
+      "printed_page": 44,
+      "rows": 39,
+      "review_render_sha256": "54b0874a46a0ed4f2886338da9abbab185dc22956fcd6ae5dd9d2c620ce729db"
+    },
+    {
+      "pdf_page": 47,
+      "printed_page": 45,
+      "rows": 33,
+      "review_render_sha256": "79550611e821be1ef6f0fdca6f4aff3310bbe8f43b27ae3dc0d10e71fb688329"
+    },
+    {
+      "pdf_page": 48,
+      "printed_page": 46,
+      "rows": 37,
+      "review_render_sha256": "641bc44986daf539631d09c527ea85842ce719caa335366af2f3efa6d55a01e6"
+    },
+    {
+      "pdf_page": 49,
+      "printed_page": 47,
+      "rows": 33,
+      "review_render_sha256": "4f56234a7ad47b62b91cd986775fced4845b3f72594a5e362894a97d5658832d"
+    },
+    {
+      "pdf_page": 50,
+      "printed_page": 48,
+      "rows": 30,
+      "review_render_sha256": "8e3a005588c834207a77b2ddc86287c589d51cf4a40beb8debfa8e38e6d09a6e"
+    },
+    {
+      "pdf_page": 51,
+      "printed_page": 49,
+      "rows": 32,
+      "review_render_sha256": "e4d92e8cf69d1a76369f9d1980f82071e5d8887ffdfea7c3bce8a3ac13218919"
+    },
+    {
+      "pdf_page": 52,
+      "printed_page": 50,
+      "rows": 35,
+      "review_render_sha256": "e07abcf1d7c7ed2183ccbd396ce8c27cf20a50ca530c232c36ae6527c30f8e34"
+    },
+    {
+      "pdf_page": 53,
+      "printed_page": 51,
+      "rows": 34,
+      "review_render_sha256": "6e469d7b262fa6d464af1bba44817074215335889cf8a96171661023d259eb32"
+    },
+    {
+      "pdf_page": 54,
+      "printed_page": 52,
+      "rows": 33,
+      "review_render_sha256": "cf1a4a268393f40873490e5f1c82354655e12ee696591bf262643f00337a8810"
+    },
+    {
+      "pdf_page": 55,
+      "printed_page": 53,
+      "rows": 39,
+      "review_render_sha256": "0fbd1931373e37b4abd3b72f0e22f801d7354fbaa2d4c7daf7f9075377b0c809"
+    },
+    {
+      "pdf_page": 56,
+      "printed_page": 54,
+      "rows": 35,
+      "review_render_sha256": "451e5dd419ebe7923691b2ae0faf72bae02714bf14a3f62678d9a3674fdf423b"
+    },
+    {
+      "pdf_page": 57,
+      "printed_page": 55,
+      "rows": 37,
+      "review_render_sha256": "90ef85cc67b5ecac1f77d5bb1b0559306e7ac2f97cb66992c0d3d308c404efb2"
+    },
+    {
+      "pdf_page": 58,
+      "printed_page": 56,
+      "rows": 32,
+      "review_render_sha256": "84af08ca70b0af267510e6e08301473625f07155b6cbec4ca6123476085b1c4c"
+    },
+    {
+      "pdf_page": 59,
+      "printed_page": 57,
+      "rows": 36,
+      "review_render_sha256": "bb2478aea993d247d290f275f8877d0a6ae98b3478a471ac0df716dbd894aad0"
+    },
+    {
+      "pdf_page": 60,
+      "printed_page": 58,
+      "rows": 35,
+      "review_render_sha256": "66650555d7fb02087221ab8dc333ce9b45d2db490a745648359afc9b8fcbfd57"
+    },
+    {
+      "pdf_page": 61,
+      "printed_page": 59,
+      "rows": 36,
+      "review_render_sha256": "1e5e6354aedf780ce78988e110dbc27d54277c21583ea97829c6c4cd655be031"
+    },
+    {
+      "pdf_page": 62,
+      "printed_page": 60,
+      "rows": 37,
+      "review_render_sha256": "330e1eaaf69e95ca6a5e9f8e2e709f87aa814af0fe2b9b2157f781b1b992bf04"
+    },
+    {
+      "pdf_page": 63,
+      "printed_page": 61,
+      "rows": 38,
+      "review_render_sha256": "364dd226ea911c23db8cdf4be774183f97afeadd54b5ac286e281621a6ba2d6e"
+    }
+  ]
+}
