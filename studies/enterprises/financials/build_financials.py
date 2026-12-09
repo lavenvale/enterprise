@@ -25,16 +25,20 @@ ISSUERS = {
     "exxonmobil-holdings": (2115436, "2026-07-01", None),
     "google": (1288776, None, "2015-10-02"),
     "jpmorgan-chase": (19617, None, None),
+    "marathon-oil": (101778, "2012-01-01", "2024-11-22"),
     "marathon-petroleum": (1510295, "2012-01-01", None),
     "meta": (1326801, None, None),
     "microsoft": (789019, None, None),
     "phillips-66": (1534701, "2013-01-01", None),
+    "united-states-steel": (1163302, "2002-01-01", "2025-06-18"),
 }
 # Start at the first full standalone operating year, not the partial spin-off year.
 FULL_PERIOD_START = {
     "diamondback-energy": "2013-01-01",
+    "marathon-oil": "2012-01-01",
     "marathon-petroleum": "2012-01-01",
     "phillips-66": "2013-01-01",
+    "united-states-steel": "2002-01-01",
 }
 REVENUES = (
     "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -209,3 +213,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -76,3 +76,12 @@ Only positive profits are fit weights; losses stay in the financial evidence.
 The as-of series may use the last annual filing inside its allowed freshness
 window; a monthly frame is not a monthly financial statement. The reconstruction
 is a separately selectable layer, not a substitute when no anchors exist.
+
+## Pre-acquisition U.S. Steel and Marathon Oil disclosures
+
+This cohort pins two SEC Companyfacts captures and adds 31 annual disclosures for reviewed graph IDs, each with a reported revenue and signed parent net-income amount in nominal USD. Figures are historical and do not populate post-acquisition financials.
+
+- **United States Steel Corporation**, CIK 1163302: [2001 USX separation](https://www.sec.gov/Archives/edgar/data/1163302/000095017202000012/s273249.txt), [FY 2024 Form 10-K](https://www.sec.gov/Archives/edgar/data/1163302/000116330225000018/x-20241231.htm), and [June 18, 2025 merger completion filing](https://www.sec.gov/Archives/edgar/data/1163302/000110465925060674/tm2517314d1_8k.htm). This bounded series starts no earlier than the first full post-separation fiscal year and ends before the Nippon Steel North America closing. It does not transfer accounting observations to the parent or to the historical 1901 constituent entities. The [issuer’s statements](https://www.ussteel.com/investors) are a discovery link; the SEC filing is the primary metric source.
+- **Marathon Oil Corporation**, CIK 101778: [Marathon Petroleum separation](https://www.sec.gov/Archives/edgar/data/101778/000010177811000040/exhibit99-1.htm), [FY 2023 Form 10-K](https://www.sec.gov/Archives/edgar/data/101778/000010177824000023/mro-20231231.htm), and [November 22, 2024 acquirer closing announcement](https://www.conocophillips.com/news-media/story/conocophillips-completes-acquisition-of-marathon-oil-corporation/). First full post-spin fiscal year is 2012; the acquirer’s statements and Marathon Petroleum’s statements are not Marathon Oil’s. Its legacy issuer IR is not substituted with acquirer disclosures.
+
+The new observations have no verified dated share-price or compatible TTM P/E inputs and add no market capitalization or P/E rows; no non-affiliate float or merger consideration is treated as current market cap. U.S. Steel FY2024 net earnings of $384m and Marathon Oil FY2023 net income of $1,554m were cross-checked against their 10-K statements. The previous 216 observation rows are unchanged, taking the source ledger to 247.
