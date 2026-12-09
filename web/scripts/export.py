@@ -3,6 +3,7 @@
 import argparse
 import csv
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -15,6 +16,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 REPO = "https://github.com/lavenvale/enterprise"
+# The outer reference ring is 0.53 graph units. Allow a small margin for
+# its stroke while keeping the radius calibration and the full test reserve.
+RING_CENTER_CLEARANCE = 1.14
 
 
 def read_csv(file):
@@ -24,6 +28,41 @@ def read_csv(file):
 
 def put(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def reserve_ring_space(nodes):
+    """Move only newly conflicting positions; keep the offset of each label."""
+    ringed = [node for node in nodes if node["annual"] or node["pe"]]
+    ringed.sort(key=lambda node: node["id"])
+    plain = [node for node in nodes if not (node["annual"] or node["pe"])]
+    offsets = [(math.cos(math.tau * i / 24), math.sin(math.tau * i / 24)) for i in range(24)]
+    fixed = []
+    for node in ringed:
+        x, y = node["x"], node["y"]
+        # If our ring fits, leave the source coordinates exactly as published.
+        if all(math.hypot(x - n["x"], y - n["y"]) >= RING_CENTER_CLEARANCE for n in fixed):
+            fixed.append(node)
+            continue
+        # Do not introduce new collisions with currently unringed nodes, or
+        # displace another ringed node whose original position is already clear.
+        others = [n for n in ringed if n is not node]
+        nearest_plain = min((math.hypot(x - n["x"], y - n["y"]) for n in plain), default=0.20)
+        plain_gap = min(0.20, nearest_plain)
+        for step in range(1, 41):
+            for dx, dy in offsets:
+                dx, dy = dx * step * 0.05, dy * step * 0.05
+                if any(math.hypot(x + dx - n["x"], y + dy - n["y"]) < RING_CENTER_CLEARANCE for n in others):
+                    continue
+                if any(math.hypot(x + dx - n["x"], y + dy - n["y"]) < plain_gap for n in plain):
+                    continue
+                node.update(x=x + dx, y=y + dy, label_x=node["label_x"] + dx, label_y=node["label_y"] + dy)
+                break
+            else:
+                continue
+            break
+        else:
+            raise ValueError(f"No collision-free financial-ring placement near {node['id']}")
+        fixed.append(node)
 
 
 def export_lineage(study, output):
@@ -198,6 +237,7 @@ def main():
             pe=sorted(pe.get(i, []), key=lambda e: e["date"]),
             earnings=sorted(earnings.get(i, [])),
         )
+    reserve_ring_space(nodes)
     members = {v["id"] for v in nodes}
     if len(members) != len(nodes) or any(e["date"] > cutoff or not {e["source"], e["target"]} <= members for e in edges):
         raise ValueError("Invalid lineage endpoints or dates")
