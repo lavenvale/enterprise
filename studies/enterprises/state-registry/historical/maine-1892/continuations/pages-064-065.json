@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "Same historical charter index as ../receipt.json; partial observations, not unique entities or modern statewide registry.",
+  "csv": "pages-064-065.csv",
+  "csv_sha256": "6e9d1ee356a112dffa1f90c1ff9b388fd949d204cfa625f35f706ba3a123bbe7",
+  "rows": 72,
+  "pages": [
+    {
+      "pdf_page": 64,
+      "printed_page": 62,
+      "review_render_sha256": "2a32405c892649f5c357323197fe38c4041a54acd35decfdeb13f55d1578d203",
+      "rows": 38
+    },
+    {
+      "pdf_page": 65,
+      "printed_page": 63,
+      "review_render_sha256": "fad263072e2e5733bc39487b73ae39d931425aa4b690d9c8de87a4879a04c022",
+      "rows": 34
+    }
+  ]
+}
