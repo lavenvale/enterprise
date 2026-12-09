@@ -1,0 +1,28 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "Partial historical index; observations, not unique entities or modern registrations.",
+  "csv": "pages-066-068.csv",
+  "csv_sha256": "a6caff5708b8515f0d5b0068a7a208f07e17e4dfde53720f8c8f9556e8fbe6c4",
+  "rows": 102,
+  "pages": [
+    {
+      "pdf_page": 66,
+      "printed_page": 64,
+      "rows": 32,
+      "review_render_sha256": "61c1ec7da64b6d1f1a8904173385cabe7aa62778340e33fccf8f987448121d2d"
+    },
+    {
+      "pdf_page": 67,
+      "printed_page": 65,
+      "rows": 33,
+      "review_render_sha256": "31b15a96206fdd409cadc3f09c49c41862285aefd1088f6926174ee63ae33122"
+    },
+    {
+      "pdf_page": 68,
+      "printed_page": 66,
+      "rows": 37,
+      "review_render_sha256": "c25600ebe774cf898d6709db63c8e52ddffaf4081d2d965af67ad6b94a0206c6"
+    }
+  ]
+}
