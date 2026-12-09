@@ -13,6 +13,12 @@ This pilot adds a [source inventory for all 50 states](states.json), four tested
 
 The sampler uses only documented government APIs, selects company fields directly at the source, retains provenance and response hashes, and excludes raw agent, organizer, and address data. The committed results are bounded observations, not a random sample or a universe count. Missing names are kept unknown. Absence from an active-only snapshot is not evidence of dissolution, and authorization to operate in a state is not proof of incorporation there.
 
+## Minnesota: research export and historical holdings
+
+- **Modern state bulk files: request-gated; redistribution restricted; not collected.** The [Secretary of State bulk program](https://sos.mn.gov/business-liens/business-liens-data/business-data-available/) offers a no-fee research copy after a signed request. Its [research agreement](https://sos.mn.gov/media/5123/bulkrequestcorp_non-paying.pdf#page=1) prohibits sale or publication of the whole database or any substantial portion. Do not use that copy for the public atlas, public SQLite shards, or evidence of statewide public coverage. No request has been submitted.
+- **CSV adapter contract: published specification only.** Use the [official record layouts](https://www.sos.mn.gov/media/5126/business-bulk-order-implementation-guide-and-record-layout.pdf#page=3) to develop synthetic fixtures. Keep entity records, filing history, and current names and addresses separate. Retain the stable Master ID as the join key, and reconcile reissued histories for changed businesses rather than appending duplicate filings. Do not expose address or agent fields in projections.
+- **Historical corporations: archival holdings, not ingested.** The [Minnesota Historical Society finding aid](https://libguides.mnhs.org/businessresearch/filings) lists corporate index microfilm SAM 117/118 and articles of incorporation dating from 1858 to 1946, concentrated through 1936. Verify scan access, page coverage, and reuse before collecting; the finding aid alone establishes no record count.
+
 ## Ownership is a separate evidence layer
 
 ![Dated Diamond Green Diesel corporate hierarchy, with two disclosed 50% members](ownership.svg)
