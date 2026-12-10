@@ -1,0 +1,6 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-CS:229:001,Belfast Manufacturing Company,"July 8, 1889",229,227,1
+ME:1892-CS:229:002,Downes and Adams Silk Manufacturing Company,"February 13, 1882",229,227,2
+ME:1892-CS:229:003,Pembroke Ship Building Company,"July 19, 1873; special charter",229,227,3
+ME:1892-CS:229:004,Portland Leather Company,"May 17, 1875; special charter",229,227,4
+ME:1892-CS:229:005,Revere Silver Mining Company,"December 22, 1881",229,227,5
