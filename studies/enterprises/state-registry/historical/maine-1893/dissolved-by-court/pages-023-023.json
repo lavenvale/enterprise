@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1893v1/PD1893v1_12.pdf",
+  "source_sha256": "a05e743d36c9d10ce1264f5a38ca63c4dd28a72e6e86235f3bb94d7e2ea0ba80",
+  "scope": "Dissolved by Decree of Court index; dates as printed, decree files not independently examined. Printed page number omitted because the scan clips the number.",
+  "csv": "pages-023-023.csv",
+  "csv_sha256": "f0ab878c544aaf284a03f96d4ed968333ab085e349cf82c14568633cef5f6630",
+  "rows": 24,
+  "pages": [
+    {
+      "pdf_page": 23,
+      "printed_page": null,
+      "rows": 24,
+      "review_render_sha256": "da2932c255508912f5c98341c338f000b9886cd99cf6ad54fabf0416d118e51c"
+    }
+  ]
+}
