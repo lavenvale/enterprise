@@ -1,0 +1,69 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1897-GL:013:001,Kimball Industrial Manufacturing Company,"May 20, 1896",13,11,1
+ME:1897-GL:013:002,Kozy Camera Company,"November 30, 1896",13,11,2
+ME:1897-GL:013:003,Kershner Steel Wrench Company,"December 28, 1896",13,11,3
+ME:1897-GL:013:004,Lester-Shire Manufacturing Company,"January 24, 1896",13,11,4
+ME:1897-GL:013:005,Lewis Sanders Company,"January 24, 1896",13,11,5
+ME:1897-GL:013:006,Lasted Toe Cap Company,"February 27, 1896",13,11,6
+ME:1897-GL:013:007,Lime Peak Mining and Milling Company,"July 13, 1896",13,11,7
+ME:1897-GL:013:008,Lawrence Pulling-over Machine Company,"September 1, 1896",13,11,8
+ME:1897-GL:013:009,Legro & Spalding Shoe Company,"October 14, 1896",13,11,9
+ME:1897-GL:013:010,Lubron Manufacturing Company,"October 21, 1896",13,11,10
+ME:1897-GL:013:011,Lothrop Manufacturing Company,"November 21, 1896",13,11,11
+ME:1897-GL:013:012,"Loring, Short & Harmon","November 23, 1896",13,11,12
+ME:1897-GL:013:013,Miller Safety Shackle Company,"January 2, 1896",13,11,13
+ME:1897-GL:013:014,Maine Outings Company,"January 20, 1896",13,11,14
+ME:1897-GL:013:015,Mail Publishing Company,"March 11, 1896",13,11,15
+ME:1897-GL:013:016,Mechanics Real Estate and Building Company,"March 16, 1896",13,11,16
+ME:1897-GL:013:017,Montague Drug Company,"March 18, 1896",13,11,17
+ME:1897-GL:013:018,Massachusetts Steam Joint Company,"March 21, 1896",13,11,18
+ME:1897-GL:013:019,Maine Real Estate Company,"May 7, 1896",13,11,19
+ME:1897-GL:013:020,Mason Azim Company,"May 12, 1896",13,11,20
+ME:1897-GL:013:021,Marsh & Blair Company,"May 16, 1896",13,11,21
+ME:1897-GL:013:022,Maine Pulp and Paper Company,"May 18, 1896; Capital stock increased June 15, 1896.",13,11,22
+ME:1897-GL:013:023,Maine Navigation Company,"May 23, 1896",13,11,23
+ME:1897-GL:013:024,Maine Sardine Company,"June 4, 1896",13,11,24
+ME:1897-GL:013:025,Mineral Anti-Friction Manufacturing Company,"June 17, 1896",13,11,25
+ME:1897-GL:013:026,Marsh & Bailey,"June 26, 1896",13,11,26
+ME:1897-GL:013:027,Massachusetts Year Clock Company,"June 29, 1896",13,11,27
+ME:1897-GL:013:028,Mewer Tool Company,"July 11, 1896",13,11,28
+ME:1897-GL:013:029,Maine Iron Company,"July 16, 1896",13,11,29
+ME:1897-GL:013:030,M. & H. Manufacturing Company,"July 17, 1896",13,11,30
+ME:1897-GL:013:031,Mohegan Gold Mining Company,"August 1, 1896",13,11,31
+ME:1897-GL:013:032,MacCoy Music Company,"August 28, 1896",13,11,32
+ME:1897-GL:013:033,Metropolitan Separating Company,"November 20, 1896",13,11,33
+ME:1897-GL:013:034,Moore Lithograph Manufacturing Company,"November 23, 1896",13,11,34
+ME:1897-GL:014:001,Massachusetts Electric Company,"November 24, 1896",14,12,1
+ME:1897-GL:014:002,Mattawamkeag Lumber Company,"November 24, 1896",14,12,2
+ME:1897-GL:014:003,Merchants Association,"December 15, 1896",14,12,3
+ME:1897-GL:014:004,Merchants Stock Exchange,"December 18, 1896",14,12,4
+ME:1897-GL:014:005,Northampton Lead and Zinc Company,"January 11, 1896",14,12,5
+ME:1897-GL:014:006,Nemo Heater Company,"January 27, 1896",14,12,6
+ME:1897-GL:014:007,Neal-Morse Company,"January 29, 1896",14,12,7
+ME:1897-GL:014:008,New England Gramophone Company,"January 29, 1896",14,12,8
+ME:1897-GL:014:009,New York Fire Notification Company,"February 8, 1896",14,12,9
+ME:1897-GL:014:010,Neilson Manufacturing Company,"February 13, 1896",14,12,10
+ME:1897-GL:014:011,New Sweden Starch Company,"February 14, 1896",14,12,11
+ME:1897-GL:014:012,National Cloth Cutter Company,"February 19, 1896",14,12,12
+ME:1897-GL:014:013,New England Hotel Cabinet Company,"February 19, 1896",14,12,13
+ME:1897-GL:014:014,New York Stock and Grain Exchange,"February 21, 1896",14,12,14
+ME:1897-GL:014:015,New England Sanitary Company,"February 26, 1896",14,12,15
+ME:1897-GL:014:016,New England Automatic Banjo Company,"February 26, 1896",14,12,16
+ME:1897-GL:014:017,New England Leather Company,"March 19, 1896",14,12,17
+ME:1897-GL:014:018,New England Weighing Machine Company,"March 30, 1896",14,12,18
+ME:1897-GL:014:019,Norfolk Manufacturing Company,"April 2, 1896",14,12,19
+ME:1897-GL:014:020,New England Advertising Company,"April 6, 1896",14,12,20
+ME:1897-GL:014:021,New England Sun Power Company,"April 21, 1896",14,12,21
+ME:1897-GL:014:022,New England Typewriter Company,"April 28, 1896",14,12,22
+ME:1897-GL:014:023,Nickell Company,"May 1, 1896",14,12,23
+ME:1897-GL:014:024,New Portland and Farmington Telephone Company,"May 14, 1896",14,12,24
+ME:1897-GL:014:025,New Sharon and Norridgewock Telephone Company,"May 25, 1896",14,12,25
+ME:1897-GL:014:026,New England Stock Yards,"June 13, 1896",14,12,26
+ME:1897-GL:014:027,National Shoemakers,"July 6, 1896",14,12,27
+ME:1897-GL:014:028,Nantasket Chute Company,"July 11, 1896",14,12,28
+ME:1897-GL:014:029,Newport Woolen Company,"July 18, 1896",14,12,29
+ME:1897-GL:014:030,National Flax Pulp Company,"July 18, 1896",14,12,30
+ME:1897-GL:014:031,National Computing Scale Company,"August 13, 1896",14,12,31
+ME:1897-GL:014:032,Norumbega Park Company,"August 18, 1896",14,12,32
+ME:1897-GL:014:033,New England Talc Company,"August 21, 1896",14,12,33
+ME:1897-GL:014:034,Nova Manufacturing and Mining Company,"September 3, 1896",14,12,34
