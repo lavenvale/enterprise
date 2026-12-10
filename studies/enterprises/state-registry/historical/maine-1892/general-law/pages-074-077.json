@@ -1,0 +1,34 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "General-law section of 1892 volume; PDF p.74 is unnumbered. Dates are index references, not all filings; verify underlying event type and exact date before graph use. Not unique entities or modern registrations.",
+  "csv": "pages-074-077.csv",
+  "csv_sha256": "86ea2fa5511bc52e1665a65484aedb9fd9308fbf7adec0aad626070c794ffecc",
+  "rows": 100,
+  "pages": [
+    {
+      "pdf_page": 74,
+      "printed_page": null,
+      "rows": 21,
+      "review_render_sha256": "7dac3bd0b64a2028b7d7508f1eaa1073e714b2170dec15eaeab887c9b3e035c8"
+    },
+    {
+      "pdf_page": 75,
+      "printed_page": 73,
+      "rows": 28,
+      "review_render_sha256": "680407b3302fd9451d0d896ff444f3cad796a9a2c4a1d7ada20ef7ca063429e6"
+    },
+    {
+      "pdf_page": 76,
+      "printed_page": 74,
+      "rows": 26,
+      "review_render_sha256": "c9fbd628cebc3330efafd14bd97101302b5437effaf1d1b5866699952de2edd8"
+    },
+    {
+      "pdf_page": 77,
+      "printed_page": 75,
+      "rows": 25,
+      "review_render_sha256": "35309048a5d505d9c4f14d20ac238d0bf85f3ef97ae65a7446175499818d44fb"
+    }
+  ]
+}
