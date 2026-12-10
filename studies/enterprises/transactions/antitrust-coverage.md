@@ -107,3 +107,15 @@ Three separate court-entered consent decrees, each without a merits finding. The
 | 2088 | The Borden Company, et al. | [1940-09-16](https://www.justice.gov/atr/page/file/1147231/dl?inline=#page=2) | Consent injunction addressing coordinated price and distribution restraints on milk and cream in Chicago. Check each operative clause before linking any respondent. This is distinct from later Borden docket 51 C 947. |
 
 **Receipt:** 3 original entered decrees inspected; 3 matched to the later termination; 0 unresolved termination matches, duplicate dockets, or proposed-only outcomes in this tranche. 0 graph identities admitted and 0 markers added pending exact entity review. Next unreviewed original: Kearney & Trecker Corporation, No. 3337.
+
+## Northern District of Illinois legacy dockets: fourth source tranche
+
+Three dockets in the [DOJ district index](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district) continue the earlier pass. [General Order 19-0021, PDF page 4](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=4) identifies each docket and [its operative text](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) terminates the listed judgments on June 12, 2019. This is separate from the original relief.
+
+| Docket | Historic caption | Original entry | Disposition and scope |
+| --- | --- | --- | --- |
+| 3337 | Kearney & Trecker Corporation; Brown & Sharpe Manufacturing Company; The Cincinnati Milling Machine Company | [1941-08-22](https://www.justice.gov/atr/page/file/1147266/dl?inline=#page=1) | Entered consent decree, not a merits finding. The defendants were ordered to give up their rights to the milling-machine spindle and tool patent and make the rights available to the public without royalties. |
+| 43 C 1295 | The Rail Joint Company, et al. | [1944-09-20](https://www.justice.gov/atr/page/file/1147526/dl?inline=#page=2) | Entered consent judgment requiring the dedication of specified patents and restraining specified pricing, licensing, and market-allocation agreements for rail-joint bar reforming. The [DOJ index](https://www.justice.gov/atr/legacy-antitrust-judgment-the-rail-joint-company-et-al) separately lists a June 25, 1946 judgment for McKenna Process Company and George Langford in the same docket; the linked original could not be retrieved in this pass, so no separate remedy or entity marker is asserted. |
+| 45 C 620 | U. S. Machine Corporation | [1945-05-03](https://www.justice.gov/atr/page/file/1147271/dl?inline=#page=2) | Entered consent judgment restraining coordinated pricing and bid practices for stoker installation and requiring destruction of protected-inquiry files. No findings of fact entered. |
+
+**Receipt:** Three original entered judgments inspected across three dockets; each docket matched the termination order. A fourth original in the Rail Joint docket is indexed but not inspected. Zero graph identities admitted or plot markers added pending exact entity review. Next new district-table docket: White Cap Company, 46 C 861; retain the June 1946 Rail Joint original as an unresolved document.
