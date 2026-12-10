@@ -1,0 +1,63 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:188:001,Stronaway Boot and Shoe Company,"May 15, 1891",188,186,1
+ME:1892-GL:188:002,Springvale Cotton Mills Company,"May 26, 1891",188,186,2
+ME:1892-GL:188:003,Springfield Specialty Manufacturing Company,"June 6, 1891",188,186,3
+ME:1892-GL:188:004,Swain Fuller Manufacturing Company,"June 6, 1891",188,186,4
+ME:1892-GL:188:005,Sheepscot Island Company,"June 8, 1891",188,186,5
+ME:1892-GL:188:006,"Swan and Sibley Company of Belfast, Maine","June 12, 1891",188,186,6
+ME:1892-GL:188:007,S. S. Andrews Company,"June 13, 1891",188,186,7
+ME:1892-GL:188:008,Swett Car Wheel and Foundry Company,"June 25, 1891",188,186,8
+ME:1892-GL:188:009,Southern Information Bureau,"June 29, 1891",188,186,9
+ME:1892-GL:188:010,Sterling Stitch and Staple Company,"June 30, 1891",188,186,10
+ME:1892-GL:188:011,Sargent and Ham Company,"July 3, 1891",188,186,11
+ME:1892-GL:188:012,Shawmut Mining Company,"July 11, 1891",188,186,12
+ME:1892-GL:188:013,Syndicate Grain and Stock Company,"July 15, 1891",188,186,13
+ME:1892-GL:188:014,Sanative Medicine Company,"July 15, 1891",188,186,14
+ME:1892-GL:188:015,Sea Bay Coal Company,"July 21, 1891",188,186,15
+ME:1892-GL:188:016,Stanton Manufacturing Company,"July 24, 1891",188,186,16
+ME:1892-GL:188:017,Stillman Light Railway Development Company,"July 25, 1891",188,186,17
+ME:1892-GL:188:018,Salixis Chemical Company,"July 25, 1891",188,186,18
+ME:1892-GL:188:019,St. Helena Phosphate Company,"August 7, 1891",188,186,19
+ME:1892-GL:188:020,Sullivan Shoe Company,"August 8, 1891",188,186,20
+ME:1892-GL:188:021,Standard Manufacturing Company,"August 18, 1891",188,186,21
+ME:1892-GL:188:022,Standard Railway Gate Company,"August 24, 1891",188,186,22
+ME:1892-GL:188:023,Skoda Discovery Company,"September 4, 1891",188,186,23
+ME:1892-GL:188:024,Seam Improved Shoe Company,"September 5, 1891",188,186,24
+ME:1892-GL:188:025,Standard Smoke Consumer Company,"September 9, 1891",188,186,25
+ME:1892-GL:188:026,Silver Grill Café Company,"September 15, 1891",188,186,26
+ME:1892-GL:188:027,Superior Stopper Company,"September 17, 1891",188,186,27
+ME:1892-GL:188:028,Safety Vending Machine Company,"September 29, 1891",188,186,28
+ME:1892-GL:188:029,Sewall Steel Heddle Company,"October 7, 1891",188,186,29
+ME:1892-GL:188:030,Spher-Electro Power and Development Company,"October 16, 1891",188,186,30
+ME:1892-GL:188:031,Stevens and Jones Company,"October 26, 1891",188,186,31
+ME:1892-GL:188:032,Seaver Sewing Machine Company,"November 7, 1891",188,186,32
+ME:1892-GL:188:033,Sanford Fair Trotting Association,"November 10, 1891",188,186,33
+ME:1892-GL:188:034,Shaw Radial Car Truck Company,"November 27, 1891",188,186,34
+ME:1892-GL:188:035,Slocum and Gage Lumber Company,"December 2, 1891; Change in stock, December 23, 1891",188,186,35
+ME:1892-GL:188:036,Star Brick Company,"December 17, 1891",188,186,36
+ME:1892-GL:188:037,Security Tag Company,"December 24, 1891",188,186,37
+ME:1892-GL:188:038,Smith-Harris Pilot Switch Company,"December 28, 1891",188,186,38
+ME:1892-GL:189:001,Tucker Printing Company,"Portland, May 12, 1870",189,187,1
+ME:1892-GL:189:002,Thomaston Boot and Shoe Manufacturing Company,"December 2, 1871",189,187,2
+ME:1892-GL:189:003,Thorn Brook Slate Company,"Kingsbury, March 10, 1874",189,187,3
+ME:1892-GL:189:004,Turner and Buckfield Cheese Company,"Snell's Hill, May 5, 1876",189,187,4
+ME:1892-GL:189:005,Todd Non-Freezing Hydrant Company,"Portland, August 25, 1877",189,187,5
+ME:1892-GL:189:006,Thomas-Hill Slate Company,"Brownville, October 19, 1877",189,187,6
+ME:1892-GL:189:007,Tobie and Clark Manufacturing Company,"Auburn or Lewiston, January 3, 1878",189,187,7
+ME:1892-GL:189:008,Twin Lead Copper Mining Company,"Bangor, December 5, 1879",189,187,8
+ME:1892-GL:189:009,Trescott Mining and Manufacturing Company,"Portland, February 17, 1880",189,187,9
+ME:1892-GL:189:010,Trio Silver Mining Company,"Bangor, April 19, 1880",189,187,10
+ME:1892-GL:189:011,Tucker Woodstock Gold and Silver Mining Company,"Lewiston, May 25, 1880",189,187,11
+ME:1892-GL:189:012,Titus Consolidated Silver Mining Company,"Kittery, August 28, 1880",189,187,12
+ME:1892-GL:189:013,Titus Consolidated Mining Company,"Kittery, December 6, 1880; Capital stock increased, June 10, 1881",189,187,13
+ME:1892-GL:189:014,Tremont Silver Mining Company,"Ellsworth, March 22, 1881",189,187,14
+ME:1892-GL:189:015,Twin Lead Copper Mining and Smelting Company,"Bangor, August 1, 1881; Name changed to Twin Lead Mining and Smelting Company, August 23, 1881",189,187,15
+ME:1892-GL:189:016,Thompson Mining and Sulphate Process Company,"Kittery, August 18, 1881",189,187,16
+ME:1892-GL:189:017,Twin Lead Mining and Smelting Company,"August 23, 1881; Name changed from Twin Lead Copper Mining and Smelting Company",189,187,17
+ME:1892-GL:189:018,Tremont Consolidated Mining Company,"Portland, September 19, 1881",189,187,18
+ME:1892-GL:189:019,Tyler Manufacturing Company,"Portland, November 8, 1881; Dissolved",189,187,19
+ME:1892-GL:189:020,"Tapley Copper Mine, Maine","Portland, May 10, 1882",189,187,20
+ME:1892-GL:189:021,Tampico Oil and Refining Company,"Portland, July 11, 1882",189,187,21
+ME:1892-GL:189:022,Thiery Watch Case Company,"Portland, September 25, 1882; Capital increased, November 18, 1882",189,187,22
+ME:1892-GL:189:023,Taber Water Filter Company,"Portland, April 14, 1883",189,187,23
+ME:1892-GL:189:024,Thermo Gas Carbonizer Company,"Portland, May 12, 1883; Capital stock increased, November 4, 1884; Reduced, November 17, 1885",189,187,24

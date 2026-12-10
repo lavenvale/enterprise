@@ -1,0 +1,62 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:178:001,Royal Fossil Flour Company,"October 27, 1891",178,176,1
+ME:1892-GL:178:002,Reliable Manufacturing Company,"December 4, 1891",178,176,2
+ME:1892-GL:178:003,Royal Electric Shield Company,"December 22, 1891",178,176,3
+ME:1892-GL:178:004,St. Croix Gas Light Company,"Calais, June 23, 1871; Authority declared by act of Legislature, February 23, 1876",178,176,4
+ME:1892-GL:178:005,Sebago Manufacturing Company,"October 16, 1871",178,176,5
+ME:1892-GL:178:006,South Newburgh Cheese Factory,"February 18, 1873",178,176,6
+ME:1892-GL:178:007,Sandy River Iron Foundry,"Farmington, April 10, 1873",178,176,7
+ME:1892-GL:178:008,Searsmont and Montville Manufacturing Company,"May 29, 1873",178,176,8
+ME:1892-GL:178:009,Stetson Cheese Company,"March 5, 1874",178,176,9
+ME:1892-GL:178:010,South Paris Dairying Association,"June 3, 1874",178,176,10
+ME:1892-GL:178:011,Springvale Mills,"February 4, 1874",178,176,11
+ME:1892-GL:178:012,Small Point Ice Company,"Phippsburg, February 13, 1874",178,176,12
+ME:1892-GL:178:013,Searsport Savings Bank,"April 10, 1874",178,176,13
+ME:1892-GL:178:014,Six Mile Falls Cheese Factory,"Bangor, May 2, 1874",178,176,14
+ME:1892-GL:178:015,Skowhegan Woolen Manufacturing Company,"October 10, 1874",178,176,15
+ME:1892-GL:178:016,South Hope Manufacturing Company,"South Hope, April 12, 1875",178,176,16
+ME:1892-GL:178:017,Sebago Wood Board Company,"August 14, 1875; Authorized to increase its capital stock to $300,000, by act of Legislature, February 17, 1876",178,176,17
+ME:1892-GL:178:018,Sullivan Quarry Company,"Sullivan, November 13, 1875",178,176,18
+ME:1892-GL:178:019,South Paris Building Association,"February 6, 1877",178,176,19
+ME:1892-GL:178:020,Sanford Mills,"Sanford, July 2, 1877; Increase of capital stock, April 11, 1885; Further increased, October 2, 1889",178,176,20
+ME:1892-GL:178:021,Sovereigns of Industry Co-operative Store Company,"Saco, July 25, 1877",178,176,21
+ME:1892-GL:178:022,"South Etna Council No. 53, S. of I., Co-operative Association","South Etna, January 21, 1878",178,176,22
+ME:1892-GL:178:023,Searsport Spool and Block Manufacturing Company,"April 22, 1878",178,176,23
+ME:1892-GL:178:024,Sullivan Silver Mining Company,"Sullivan, June 6, 1878",178,176,24
+ME:1892-GL:178:025,St. Albans Silver Mining and Quarrying Company,"St. Albans, December 3, 1878",178,176,25
+ME:1892-GL:178:026,Sandy River Railroad Company,"March 31, 1879",178,176,26
+ME:1892-GL:178:027,Stover Hill Mining Company,"Bangor, May 1, 1879",178,176,27
+ME:1892-GL:178:028,St. Croix Railroad Company,"Vanceboro, July 22, 1879",178,176,28
+ME:1892-GL:178:029,Saco River Woolen Company,"Hollis, November 7, 1879",178,176,29
+ME:1892-GL:178:030,Snow Silver Mining Company,"Bucksport, February 11, 1880",178,176,30
+ME:1892-GL:178:031,Sebec Woolen Company,"Sebec, February 14, 1880",178,176,31
+ME:1892-GL:179:001,Silver Reef Mining Company,"Bluehill, February 23, 1880",179,177,1
+ME:1892-GL:179:002,Swan Mining Company,"Franklin, February 26, 1880",179,177,2
+ME:1892-GL:179:003,Swan's Island Mining Company,"Swan's Island Plantation, February 27, 1880",179,177,3
+ME:1892-GL:179:004,Star Consolidated Coal Mining Company,"Portland, April 26, 1880; Dissolved by decree of court, January 1, 1886",179,177,4
+ME:1892-GL:179:005,Shelburn Mining Company,"Portland, May 10, 1880",179,177,5
+ME:1892-GL:179:006,Steuben Silver Mining Company,"Ellsworth, July 7, 1880",179,177,6
+ME:1892-GL:179:007,Star Emery Wheel Company,"Portland, July 19, 1880",179,177,7
+ME:1892-GL:179:008,Sanitary Improvement Company,"Portland, July 26, 1880",179,177,8
+ME:1892-GL:179:009,Shorey Mining and Milling Company,"Portland, July 31, 1880",179,177,9
+ME:1892-GL:179:010,Silver Mountain Mining Company,"Portland, August 23, 1880",179,177,10
+ME:1892-GL:179:011,Sonora Antimony Company,"Portland, September 22, 1880",179,177,11
+ME:1892-GL:179:012,Saint Francis Gold Mining Company,"Bangor, September 25, 1880",179,177,12
+ME:1892-GL:179:013,Specie Payment Mining Company,"Name changed to Atrato Mining Company, October 1, 1880",179,177,13
+ME:1892-GL:179:014,St. George Gold and Silver Mining Company,"Lewiston, October 9, 1880",179,177,14
+ME:1892-GL:179:015,St. Clair Silver Mining Company,"Rockland, October 29, 1880",179,177,15
+ME:1892-GL:179:016,Sawin Heel Company,"Portland, October 30, 1880",179,177,16
+ME:1892-GL:179:017,Stewart Copper Mining Company,"Bluehill, November 9, 1880",179,177,17
+ME:1892-GL:179:018,Simonds Treeing Machine Company,"Portland, November 10, 1880",179,177,18
+ME:1892-GL:179:019,Salem Sullivan Silver Mining Company,"Sullivan, December 11, 1880",179,177,19
+ME:1892-GL:179:020,Sawyer Crystal Blue Company,"Saco, December 13, 1880",179,177,20
+ME:1892-GL:179:021,Sullivan and Waukeag Mining Company,"Sullivan, December 16, 1880",179,177,21
+ME:1892-GL:179:022,Security Gravel Mining Company,"Portland, January 28, 1881",179,177,22
+ME:1892-GL:179:023,Silver Brook Silver Mining Company,"Franklin, February 12, 1881",179,177,23
+ME:1892-GL:179:024,Shaw Fire Escape Ladder Manufacturing Company,"Portland, February 21, 1881",179,177,24
+ME:1892-GL:179:025,South Western Radiant Company,"Portland, March 18, 1881",179,177,25
+ME:1892-GL:179:026,Southard Manufacturing Company,"Richmond, March 19, 1881",179,177,26
+ME:1892-GL:179:027,Standard Box Company,"Portland, March 21, 1881",179,177,27
+ME:1892-GL:179:028,Sampson River Gold Mining Company,"Kittery, April 25, 1881; Company dissolved, January 8, 1883",179,177,28
+ME:1892-GL:179:029,Sullivan Mining Company,"Sullivan, May 10, 1881; Dissolved by decree of court, January 1, 1886",179,177,29
+ME:1892-GL:179:030,Sphinx Mining Company,"Ellsworth, June 21, 1881",179,177,30
