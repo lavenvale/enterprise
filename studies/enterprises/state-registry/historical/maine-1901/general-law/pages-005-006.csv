@@ -1,0 +1,60 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1901-GL:005:001,Algonquin Electric Brake Company,"January 17, 1900.",5,3,1
+ME:1901-GL:005:002,A. W. Eustis Company,"January 18, 1900.",5,3,2
+ME:1901-GL:005:003,American Insole Company,"January 18, 1900.",5,3,3
+ME:1901-GL:005:004,American Construction Company,"January 20, 1900.",5,3,4
+ME:1901-GL:005:005,A. W. Fowles Company,"January 24, 1900.",5,3,5
+ME:1901-GL:005:006,A. A. Knights & Son Corporation,"February 1, 1900.",5,3,6
+ME:1901-GL:005:007,American Spring Water Company,"February 7, 1900.",5,3,7
+ME:1901-GL:005:008,A. Merriam Company,"February 20, 1900.",5,3,8
+ME:1901-GL:005:009,Auburn Box & Lumber Company,"February 23, 1900.",5,3,9
+ME:1901-GL:005:010,Abram French Sons Company,"March 13, 1900.",5,3,10
+ME:1901-GL:005:011,American Paper Feeder Company,"March 22, 1900.",5,3,11
+ME:1901-GL:005:012,American Investment Securities Company,"March 26, 1900.",5,3,12
+ME:1901-GL:005:013,Alvin Streeter Manufacturing Company,"April 3, 1900.",5,3,13
+ME:1901-GL:005:014,Agamenticus Light and Power Company,"April 6, 1900.",5,3,14
+ME:1901-GL:005:015,A. J. Tower Company,"April 11, 1900.",5,3,15
+ME:1901-GL:005:016,Atlantic Grindstone Company,"April 19, 1900.",5,3,16
+ME:1901-GL:005:017,American Incandescent Light Company,"April 28, 1900.",5,3,17
+ME:1901-GL:005:018,American Tenon Joint Company,"May 14, 1900.",5,3,18
+ME:1901-GL:005:019,Aroostook Farm Company,"May 16, 1900.",5,3,19
+ME:1901-GL:005:020,Anaconda-Zinc Mines Company,"May 19, 1900.",5,3,20
+ME:1901-GL:005:021,American Engraving Company,"June 2, 1900.",5,3,21
+ME:1901-GL:005:022,Ashburton Mining Company,"June 9, 1900.",5,3,22
+ME:1901-GL:005:023,Aurora Gas Light Company,"June 13, 1900.",5,3,23
+ME:1901-GL:006:001,American Hook and Eyelet Company,"June 13, 1900.",6,4,1
+ME:1901-GL:006:002,"Austin, Young & Company","June 23, 1900.",6,4,2
+ME:1901-GL:006:003,Auto-King Vehicle Company,"July 4, 1900.",6,4,3
+ME:1901-GL:006:004,Ash-Flanders Piano Company,"July 5, 1900.",6,4,4
+ME:1901-GL:006:005,American Bottler's and Canner's Supply Company,"July 19, 1900.",6,4,5
+ME:1901-GL:006:006,Albert Walker Company,"August 4, 1900.",6,4,6
+ME:1901-GL:006:007,Atherton Furniture Company,"August 6, 1900.",6,4,7
+ME:1901-GL:006:008,American Automatic Arms Company,"August 17, 1900.",6,4,8
+ME:1901-GL:006:009,American Drug and Chemical Company,"August 21, 1900.",6,4,9
+ME:1901-GL:006:010,American Remedy Company,"August 28, 1900.",6,4,10
+ME:1901-GL:006:011,American Mining and Metal Extraction Company,"September 12, 1900.",6,4,11
+ME:1901-GL:006:012,Allen & Paisley Company,"September 19, 1900.",6,4,12
+ME:1901-GL:006:013,American Stone Company,"October 9, 1900.",6,4,13
+ME:1901-GL:006:014,Andover Manufacturing Company,"October 12, 1900.",6,4,14
+ME:1901-GL:006:015,American Slate Company,"November 6, 1900.",6,4,15
+ME:1901-GL:006:016,Allston Foundry Company,"November 9, 1900.",6,4,16
+ME:1901-GL:006:017,Arlington Manufacturing Company,"November 19, 1900.",6,4,17
+ME:1901-GL:006:018,American Claims and Assets Company,"December 14, 1900.",6,4,18
+ME:1901-GL:006:019,American Finance Company,"December 15, 1900.",6,4,19
+ME:1901-GL:006:020,American Cigar Machine Company,"December 15, 1900.",6,4,20
+ME:1901-GL:006:021,Anglo American Trading Company,"December 21, 1900.",6,4,21
+ME:1901-GL:006:022,Atwood Hamburger Steak and Beef Company,"December 22, 1900.",6,4,22
+ME:1901-GL:006:023,Arion Opera Company,"December 27, 1900.",6,4,23
+ME:1901-GL:006:024,Aero Apparatus Company,"December 29, 1900.",6,4,24
+ME:1901-GL:006:025,Brookline Zinc and Lead Mining Company,"January 1, 1900.",6,4,25
+ME:1901-GL:006:026,Boston and Alabama Gold Mining Company,"January 6, 1900.",6,4,26
+ME:1901-GL:006:027,Beacon Construction Company,"January 8, 1900.",6,4,27
+ME:1901-GL:006:028,Boston Fibre Company,"January 12, 1900.",6,4,28
+ME:1901-GL:006:029,Bear River Exploration Company,"January 16, 1900.",6,4,29
+ME:1901-GL:006:030,Bohemia Gold Mining Company,"February 1, 1900.",6,4,30
+ME:1901-GL:006:031,Boston Electric Heating and Power Company,"February 20, 1900.",6,4,31
+ME:1901-GL:006:032,Boston Petroleum Company,"February 24, 1900.",6,4,32
+ME:1901-GL:006:033,Boston National Acetylene Gas Company,"February 26, 1900.",6,4,33
+ME:1901-GL:006:034,Boston and Endicott Granite Company,"March 7, 1900.",6,4,34
+ME:1901-GL:006:035,Boston Saint Croix Nickel Mining Company,"March 10, 1900.",6,4,35
+ME:1901-GL:006:036,Boston & Portland Mining and Smelting Company,"March 15, 1900.",6,4,36
