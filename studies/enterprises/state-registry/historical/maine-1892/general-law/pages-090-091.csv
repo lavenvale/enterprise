@@ -1,0 +1,55 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:090:001,Bay State Mica Company,"February 8, 1886",90,88,1
+ME:1892-GL:090:002,"British American Manufacturing, Mining and Milling Company","February 12, 1886",90,88,2
+ME:1892-GL:090:003,Bass Harbor Packing Company,"February 23, 1886",90,88,3
+ME:1892-GL:090:004,Brown Endless Cutter Company,"March 11, 1886",90,88,4
+ME:1892-GL:090:005,Boston Alaska Mining Company,"March 23, 1886",90,88,5
+ME:1892-GL:090:006,Ball Electric Light Company,"April 23, 1886",90,88,6
+ME:1892-GL:090:007,Blue Ridge Gold Mining Company,"May 1, 1886",90,88,7
+ME:1892-GL:090:008,Bangor Furniture Manufacturing Company,"May 5, 1886",90,88,8
+ME:1892-GL:090:009,Boston Eden Musée,"May 12, 1886",90,88,9
+ME:1892-GL:090:010,Boston Steel Nail and Tack Works,"June 2, 1886",90,88,10
+ME:1892-GL:090:011,Bay State Fire Escape Company,"June 7, 1886",90,88,11
+ME:1892-GL:090:012,Bickford Railway Station Indicator Company,"June 19, 1886",90,88,12
+ME:1892-GL:090:013,Boston and Maine Steamship Company,"July 8, 1886",90,88,13
+ME:1892-GL:090:014,Bridgton Leather Company,"July 12, 1886",90,88,14
+ME:1892-GL:090:015,Belfast Publishing Company,"July 20, 1886",90,88,15
+ME:1892-GL:090:016,Boston Type-Writer Company,"August 20, 1886",90,88,16
+ME:1892-GL:090:017,Boston Needle Case Company,"August 25, 1886",90,88,17
+ME:1892-GL:090:018,Brennan National Faucet Company,"August 26, 1886",90,88,18
+ME:1892-GL:090:019,Belmont Oil Manufacturing Company,"September 3, 1886",90,88,19
+ME:1892-GL:090:020,Boston Cash Indicator and Recorder Company,"September 21, 1886",90,88,20
+ME:1892-GL:090:021,Boston Auxiliary Fire Alarm Company,"October 6, 1886",90,88,21
+ME:1892-GL:090:022,Barrett Manufacturing Company,"October 29, 1886",90,88,22
+ME:1892-GL:090:023,Bay State Shirt Company,"November 11, 1886",90,88,23
+ME:1892-GL:090:024,Bickmore Self-leveling Ship-berth,"November 15, 1886",90,88,24
+ME:1892-GL:090:025,Bay State Boot and Shoe Company,"November 17, 1886",90,88,25
+ME:1892-GL:090:026,Boston Electric Light Company,"November 22, 1886",90,88,26
+ME:1892-GL:090:027,Boston Rapid Steamship Company,"November 26, 1886",90,88,27
+ME:1892-GL:090:028,Bar Harbor Press Company,"December 10, 1886",90,88,28
+ME:1892-GL:091:001,Burnham Shutter Worker Company,"December 23, 1886",91,89,1
+ME:1892-GL:091:002,Boot and Shoe Channeling Machine Company,"November 19, 1887",91,89,2
+ME:1892-GL:091:003,Bacon Boiler and Furnace Company,"January 20, 1887",91,89,3
+ME:1892-GL:091:004,Blaisdell Chair Company,"January 31, 1887",91,89,4
+ME:1892-GL:091:005,Boston Excelsior Company,"February 2, 1887",91,89,5
+ME:1892-GL:091:006,Bay State Fruit Company,"February 17, 1887",91,89,6
+ME:1892-GL:091:007,Battery Incandescent Light Company of New England,"February 18, 1887",91,89,7
+ME:1892-GL:091:008,Bangor and Bar Harbor Steamboat Company,"March 2, 1887",91,89,8
+ME:1892-GL:091:009,Brunswick Electric Light and Power Company,"March 4, 1887",91,89,9
+ME:1892-GL:091:010,Bay State Pharmacal Company,"April 12, 1887",91,89,10
+ME:1892-GL:091:011,Burleigh Stocking Company,"April 15, 1887",91,89,11
+ME:1892-GL:091:012,Brown Seamless Boot and Shoe Company,"April 25, 1887",91,89,12
+ME:1892-GL:091:013,Boston and Quebec Air Line Railroad,"May 16, 1887",91,89,13
+ME:1892-GL:091:014,Bennington Electric Light and Power Company,"May 17, 1887",91,89,14
+ME:1892-GL:091:015,Boston Mailing Company,"May 18, 1887",91,89,15
+ME:1892-GL:091:016,Beattie Battery Zinc and Electrical Company,"May 20, 1887",91,89,16
+ME:1892-GL:091:017,Boston Food Supply Company,"May 28, 1887",91,89,17
+ME:1892-GL:091:018,Bar Harbor Land Company,"May 27, 1887",91,89,18
+ME:1892-GL:091:019,Bar Harbor and Mt. Desert Island Land and Investment Company,"June 2, 1887",91,89,19
+ME:1892-GL:091:020,Bay View Grange Co-operative Company,"June 4, 1887",91,89,20
+ME:1892-GL:091:021,Boston Twist Drill Company,"June 25, 1887",91,89,21
+ME:1892-GL:091:022,Buck's Harbor Packing Company,"June 28, 1887",91,89,22
+ME:1892-GL:091:023,Boston Blank Book Manufacturing Company,"August 13, 1887",91,89,23
+ME:1892-GL:091:024,Bay State Boiler Compound Company,"September 9, 1887",91,89,24
+ME:1892-GL:091:025,Brown and Company,"October 1, 1887",91,89,25
+ME:1892-GL:091:026,Bay State Gravel Mining Company,"October 13, 1887",91,89,26

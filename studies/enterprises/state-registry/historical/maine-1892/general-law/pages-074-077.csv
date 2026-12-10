@@ -1,0 +1,101 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:074:001,Androscoggin Pulp Company,"September 26, 1870",74,,1
+ME:1892-GL:074:002,Alna Steam Mill Company,"February 3, 1873",74,,2
+ME:1892-GL:074:003,Aero-Steam Power Company,"December 5, 1873",74,,3
+ME:1892-GL:074:004,Atlantic Oil Company,"April 13, 1874",74,,4
+ME:1892-GL:074:005,Auburn Foundry Company,"October 23, 1876",74,,5
+ME:1892-GL:074:006,Addison Granite Company,"June 23, 1877",74,,6
+ME:1892-GL:074:007,Auburn Valve Company,"May 8, 1878",74,,7
+ME:1892-GL:074:008,American Mercantile Agency Company,"May 9, 1878",74,,8
+ME:1892-GL:074:009,Auburn Cheese Company,"April 26, 1878",74,,9
+ME:1892-GL:074:010,Ashley Silver Mining Company,"July 30, 1879",74,,10
+ME:1892-GL:074:011,Atlantic Copper Mining Company,"September 20, 1879",74,,11
+ME:1892-GL:074:012,Acton Silver Mining Company,"October 15, 1879",74,,12
+ME:1892-GL:074:013,Ammonusic Mining Company,"November 19, 1879",74,,13
+ME:1892-GL:074:014,Androscoggin Greenback Publishing Company,"January 17, 1880",74,,14
+ME:1892-GL:074:015,Arctic Ice Company,"February 27, 1880, 1881",74,,15
+ME:1892-GL:074:016,Androscoggin Acton Silver Mining Company,"March 19, 1880",74,,16
+ME:1892-GL:074:017,Appleton Mining and Smelting Company,"March 20, 1880",74,,17
+ME:1892-GL:074:018,American Union Silver Mining Company,"April 22, 1880",74,,18
+ME:1892-GL:074:019,Atlantic Silver Mining Company,"May 1, 1880",74,,19
+ME:1892-GL:074:020,Adrie Consolidated Gold and Silver Mining Company,"May 11, 1880",74,,20
+ME:1892-GL:074:021,Adjustable Table Manufacturing Company,"May 24, 1880",74,,21
+ME:1892-GL:075:001,American Automatic Organ Company,"June 4, 1880",75,73,1
+ME:1892-GL:075:002,Arnold's Patent Dry Process Preserving Company,"June 7, 1880",75,73,2
+ME:1892-GL:075:003,Augusta Shoe Company,"June 29, 1880",75,73,3
+ME:1892-GL:075:004,American Wrench Company,"July 9, 1880",75,73,4
+ME:1892-GL:075:005,Antelope Gold Mining Company,"August 28, 1880",75,73,5
+ME:1892-GL:075:006,Atrato Mining Company,"October 1, 1880",75,73,6
+ME:1892-GL:075:007,American Grain Cutting Machine Manufacturing Company,"November 16, 1880",75,73,7
+ME:1892-GL:075:008,Arizona Queen Mining Company,"November 30, 1881",75,73,8
+ME:1892-GL:075:009,American Railway Signal Company,"January 28, 1881",75,73,9
+ME:1892-GL:075:010,American Turning Company,"Special act, 1881",75,73,10
+ME:1892-GL:075:011,American Gas Carbonizer Company,"February 10, 1881",75,73,11
+ME:1892-GL:075:012,Auburn Boot and Shoe Company,"February 19, 1881",75,73,12
+ME:1892-GL:075:013,Atlantic Silver Mining Company,"April 2, 1881",75,73,13
+ME:1892-GL:075:014,Acme Gas Machine Company,"April 6, 1881",75,73,14
+ME:1892-GL:075:015,American Chaudiere Gold Mining Company,"April 29, 1881",75,73,15
+ME:1892-GL:075:016,Aorta Mining Company,"May 2, 1881",75,73,16
+ME:1892-GL:075:017,Automatic Stop Motion Company,"June 7, 1881",75,73,17
+ME:1892-GL:075:018,Aroostook Railroad Company,"July 7, 1881",75,73,18
+ME:1892-GL:075:019,Azure Mining Company of Little Deer Isle,"August 23, 1881",75,73,19
+ME:1892-GL:075:020,Alton Mining Company,"August 27, 1881",75,73,20
+ME:1892-GL:075:021,Art Embroidery and Rug Manufacturing Company,"August 30, 1881",75,73,21
+ME:1892-GL:075:022,American Fastening Company,"September 10, 1881",75,73,22
+ME:1892-GL:075:023,American Freight Car Heater Company,"September 19, 1881",75,73,23
+ME:1892-GL:075:024,American Railroad Rail Joint Company,"October 7, 1881",75,73,24
+ME:1892-GL:075:025,Atlantic Horse Nail Company,"December 22, 1881",75,73,25
+ME:1892-GL:075:026,Atlantic Manufacturing Company,"December 31, 1881",75,73,26
+ME:1892-GL:075:027,Acacia Silver Mining Company,"March 9, 1882",75,73,27
+ME:1892-GL:075:028,Arnoux Electric Light Company,"March 11, 1882",75,73,28
+ME:1892-GL:076:001,Arnoux Electric Light and Power Company of Maine,"April 5, 1882",76,74,1
+ME:1892-GL:076:002,American Electric and Illuminating Company of Bangor,"April 18, 1882",76,74,2
+ME:1892-GL:076:003,Arcadia Mining Company,"May 4, 1882",76,74,3
+ME:1892-GL:076:004,Adams Manufacturing Company,"May 12, 1882",76,74,4
+ME:1892-GL:076:005,Atrato Mining and Developing Company,"May 12, 1882",76,74,5
+ME:1892-GL:076:006,Alarm Bell Knob Company,"May 23, 1882",76,74,6
+ME:1892-GL:076:007,Arnoux Electric Light and Power Company of Maine,"May 24, 1882",76,74,7
+ME:1892-GL:076:008,Auburn Medicinal Spring Water Company,"May 25, 1882",76,74,8
+ME:1892-GL:076:009,Automatic Edge Setter Company,"May 26, 1882",76,74,9
+ME:1892-GL:076:010,American Rapid Dredging Company,"June 15, 1882",76,74,10
+ME:1892-GL:076:011,Arispe Mining and Smelting Company,"June 27, 1882",76,74,11
+ME:1892-GL:076:012,American Edge Setter Company,"June 28, 1882",76,74,12
+ME:1892-GL:076:013,Avon Manufacturing Company,"July 18, 1882",76,74,13
+ME:1892-GL:076:014,American Lock Hinge Manufacturing Company,"August 10, 1882",76,74,14
+ME:1892-GL:076:015,American Filter Company,"August 31, 1882",76,74,15
+ME:1892-GL:076:016,Alden Crystal Door Company,"September 2, 1882",76,74,16
+ME:1892-GL:076:017,American Metallic Heel and Sole Protector Company,"September 19, 1882",76,74,17
+ME:1892-GL:076:018,Ayer Railway Advertising Company,"October 13, 1887",76,74,18
+ME:1892-GL:076:019,American Illuminating Company,"September 26, 1882",76,74,19
+ME:1892-GL:076:020,Atlantic Rubber Company,"September 29, 1882",76,74,20
+ME:1892-GL:076:021,Argo Mining Company,"September 29, 1882",76,74,21
+ME:1892-GL:076:022,Arlington Guarantee Gold Mining Company,"October 19, 1882",76,74,22
+ME:1892-GL:076:023,American Reciprocating Propeller Company,"December, 1882",76,74,23
+ME:1892-GL:076:024,Auburn Suspender Company,"January 2, 1883",76,74,24
+ME:1892-GL:076:025,Automatic Railway Company,"January 5, 1883",76,74,25
+ME:1892-GL:076:026,Applegate Boot and Shoe Lasting Company,"January 9, 1883",76,74,26
+ME:1892-GL:077:001,Ashler Marble and Slating Company,"February 8, 1883",77,75,1
+ME:1892-GL:077:002,American Standard Slate Company,"February 20, 1883",77,75,2
+ME:1892-GL:077:003,American Pneumatic Signal Company,"February 24, 1883",77,75,3
+ME:1892-GL:077:004,Avery Car Coupler Company,"March 26, 1883",77,75,4
+ME:1892-GL:077:005,American Spiral Telephone Wire Company,"March 27, 1883",77,75,5
+ME:1892-GL:077:006,American Ostrich Company,"April 23, 1883",77,75,6
+ME:1892-GL:077:007,American Wood and Lumber Company,"May 16, 1883",77,75,7
+ME:1892-GL:077:008,Austin Safety Gas Lamp Company,"June 12, 1883",77,75,8
+ME:1892-GL:077:009,Alamosa Consolidated Mining Company,"June 14, 1883",77,75,9
+ME:1892-GL:077:010,American Electric and Illuminating Company,"June 25, 1883",77,75,10
+ME:1892-GL:077:011,Atlantic and Pacific Telephone Company,"June 25, 1883",77,75,11
+ME:1892-GL:077:012,Athol Silk Company,"July 11, 1883",77,75,12
+ME:1892-GL:077:013,Automatic Fire Alarm Association,"August 25, 1883",77,75,13
+ME:1892-GL:077:014,American Midland Mining Company,"September 20, 1883",77,75,14
+ME:1892-GL:077:015,Adams Paper Company,"November 7, 1883",77,75,15
+ME:1892-GL:077:016,Automatic House Pump Company,"November 22, 1883",77,75,16
+ME:1892-GL:077:017,Automatic Air Draught Carpet Sweeper Company,"December 17, 1883",77,75,17
+ME:1892-GL:077:018,Anson and New Portland Railway,"December 31, 1883",77,75,18
+ME:1892-GL:077:019,American Ball Bearing Roller Skate Company,"January 19, 1884",77,75,19
+ME:1892-GL:077:020,Arlington Gold Mining Company,"February 4, 1884",77,75,20
+ME:1892-GL:077:021,American Railway Gate Company,"March 3, 1884",77,75,21
+ME:1892-GL:077:022,American Scale Company,"March 20, 1884",77,75,22
+ME:1892-GL:077:023,Acme Telephone Manufacturing Company,"March 24, 1884",77,75,23
+ME:1892-GL:077:024,American Metallic Fabric Company,"March 24, 1884",77,75,24
+ME:1892-GL:077:025,Austin and Soule Tack Company,"March 26, 1884",77,75,25

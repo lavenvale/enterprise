@@ -1,0 +1,55 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:084:001,Augusta and Bath Steamboat Company,"May 23, 1891",84,82,1
+ME:1892-GL:084:002,American Ship Furniture Company,"August 10, 1891",84,82,2
+ME:1892-GL:084:003,Andrews and Horigan Company,"September 17, 1891",84,82,3
+ME:1892-GL:084:004,Alba Company,"September 30, 1891",84,82,4
+ME:1892-GL:084:005,Anchor Pearl Company,"October 2, 1891",84,82,5
+ME:1892-GL:084:006,American Directory and Publishing Company,"October 21, 1891",84,82,6
+ME:1892-GL:084:007,Atwood Lock Company,"October 23, 1891",84,82,7
+ME:1892-GL:084:008,Aurraytoon Paper Tube Company,"November 4, 1891",84,82,8
+ME:1892-GL:084:009,Atlantic Advertising Company,"November 4, 1891",84,82,9
+ME:1892-GL:084:010,A. F. Crockett Company,"November 28, 1891",84,82,10
+ME:1892-GL:084:011,Acme Pure Water Company,"December 4, 1891",84,82,11
+ME:1892-GL:084:012,American Talc Company,"December 12, 1891",84,82,12
+ME:1892-GL:084:013,Allen's Sarsaparilla Company,"December 19, 1891",84,82,13
+ME:1892-GL:084:014,Brewer Brick Company,"July 8, 1870, 1873",84,82,14
+ME:1892-GL:084:015,Boothbay Marine Railway Company,"February 14, 1871",84,82,15
+ME:1892-GL:084:016,Bangor Abel Loom Company,"March 16, 1871",84,82,16
+ME:1892-GL:084:017,Bodwell Granite Company,"May 27, 1871",84,82,17
+ME:1892-GL:084:018,Blackwell Slate Quarry,"December 14, 1871",84,82,18
+ME:1892-GL:084:019,Belfast Manufacturing Company,"April 20, 1872",84,82,19
+ME:1892-GL:084:020,Bates College,"Special act January 17, 1873; charter accepted June 24, 1873; certificate filed June 8, 1877",84,82,20
+ME:1892-GL:084:021,Border Publishing Company,"January 21, 1873",84,82,21
+ME:1892-GL:084:022,Blanchard Boiler Company,"February 3, 1873",84,82,22
+ME:1892-GL:084:023,Brown's Slate Quarry Company,"June 9, 1873",84,82,23
+ME:1892-GL:084:024,Brooks Dairy Company,"September 2, 1873",84,82,24
+ME:1892-GL:084:025,Bridgewater Cheese Manufacturing Company,"May 18, 1875",84,82,25
+ME:1892-GL:084:026,Brownville Slate Company,"May 31, 1875",84,82,26
+ME:1892-GL:084:027,Bangor Publishing Company,"July 1, 1875",84,82,27
+ME:1892-GL:084:028,Boston Slate Company,"August 21, 1875",84,82,28
+ME:1892-GL:084:029,"Bangor Council, No. 26, S. of I. Co-operative Association","March 14, 1877",84,82,29
+ME:1892-GL:085:001,Bluehill Copper Mining and Smelting Company,"May 16, 1877",85,83,1
+ME:1892-GL:085:002,Bangor and Bluehill Copper Mining Company,"November 7, 1877",85,83,2
+ME:1892-GL:085:003,Bangor and Bar Harbor Steamboat Corporation,"May 5, 1879",85,83,3
+ME:1892-GL:085:004,Bisbee Copper Mining and Smelting Company,"June 25, 1879",85,83,4
+ME:1892-GL:085:005,Blanchard Slate Mining Company,"December 20, 1879",85,83,5
+ME:1892-GL:085:006,Boston Acton Silver Mining Company,"January 30, 1880",85,83,6
+ME:1892-GL:085:007,Bay View Silver and Copper Mining Company,"February 2, 1880",85,83,7
+ME:1892-GL:085:008,Boston Silver Mining Company,"February 2, 1880",85,83,8
+ME:1892-GL:085:009,Bucksport Silver Mining Company,"March 5, 1880",85,83,9
+ME:1892-GL:085:010,Bluehill Central Copper Mining Company,"March 8, 1880",85,83,10
+ME:1892-GL:085:011,Bluehill Bay Mining Company,"March 10, 1880",85,83,11
+ME:1892-GL:085:012,Bullion Mining and Milling Company,"March 13, 1880",85,83,12
+ME:1892-GL:085:013,Boston Wrench Company,"April 13, 1880",85,83,13
+ME:1892-GL:085:014,Beacon Light Mica Company,"May 8, 1880",85,83,14
+ME:1892-GL:085:015,Boston Water Purifier Company,"May 15, 1880",85,83,15
+ME:1892-GL:085:016,Britton Silver Mining Company,"May 7, 1880",85,83,16
+ME:1892-GL:085:017,Boston and Bucksport Mining Company,"June 26, 1880",85,83,17
+ME:1892-GL:085:018,Boston Galvanic Battery Company,"August 6, 1880",85,83,18
+ME:1892-GL:085:019,Bachelder Machine Company,"August 10, 1880",85,83,19
+ME:1892-GL:085:020,Bangor and Northport Steamboat Company,"August 11, 1880",85,83,20
+ME:1892-GL:085:021,Black Dragon Consolidated Mining Company,"August 16, 1880",85,83,21
+ME:1892-GL:085:022,Black Wonder Consolidated Mining Company,"September 29, 1880",85,83,22
+ME:1892-GL:085:023,Boston Gas Check Company,"October 4, 1880",85,83,23
+ME:1892-GL:085:024,Bell of Deer Isle Silver Mining Company,"October 4, 1880",85,83,24
+ME:1892-GL:085:025,Boston and Chaudiere Gold Mining Company,"November 17, 1880",85,83,25

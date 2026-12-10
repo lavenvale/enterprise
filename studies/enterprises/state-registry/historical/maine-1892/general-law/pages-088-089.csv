@@ -1,0 +1,63 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:088:001,Boston Placer Mining Company,"June 11, 1883",88,86,1
+ME:1892-GL:088:002,Boston Boot Treeing and Drying Company,"June 12, 1883",88,86,2
+ME:1892-GL:088:003,Backus Manufacturing Company,"June 12, 1883",88,86,3
+ME:1892-GL:088:004,Brewer Water Company,"June 13, 1883",88,86,4
+ME:1892-GL:088:005,Boot and Shoe Manufacturers and Dealers Mutual Benefit Association,"July 17, 1883",88,86,5
+ME:1892-GL:088:006,Boston Silver Company,"September 3, 1883",88,86,6
+ME:1892-GL:088:007,Byron Car Coupler Company,"October 3, 1883",88,86,7
+ME:1892-GL:088:008,Boston Wax Paper Company,"October 9, 1883",88,86,8
+ME:1892-GL:088:009,Barclay Lubricator Company,"October 10, 1883",88,86,9
+ME:1892-GL:088:010,Bullard Repeating Arms Company,"October 18, 1883",88,86,10
+ME:1892-GL:088:011,Beal Lasting Machine Company,"October 22, 1883",88,86,11
+ME:1892-GL:088:012,Boston Sewing Machine Company,"October 24, 1883",88,86,12
+ME:1892-GL:088:013,Biddeford Stove Foundry Company,1883,88,86,13
+ME:1892-GL:088:014,Batcheller Stitched-Down Shoe Company,"October 24, 1883",88,86,14
+ME:1892-GL:088:015,Boston Household Journal,"November 22, 1883",88,86,15
+ME:1892-GL:088:016,Bath Water Company,"November 27, 1883",88,86,16
+ME:1892-GL:088:017,Baker Safety Elevator Company,"December 15, 1883",88,86,17
+ME:1892-GL:088:018,Boston Elastic Paint Company,"December 22, 1883",88,86,18
+ME:1892-GL:088:019,Boston Lubricant Company,"December 22, 1883",88,86,19
+ME:1892-GL:088:020,Brown Manufacturing Company,"January 2, 1884",88,86,20
+ME:1892-GL:088:021,Bridgton Shoe Manufacturing Company,"January 15, 1884",88,86,21
+ME:1892-GL:088:022,Buell Automatic Alarm and Fire Extinguisher Company,"January 18, 1884",88,86,22
+ME:1892-GL:088:023,Boston Tack Company,"January 23, 1884",88,86,23
+ME:1892-GL:088:024,Bijou Consolidated Mining Company,"January 28, 1884",88,86,24
+ME:1892-GL:088:025,Brownville Slate Company,"February 1, 1884",88,86,25
+ME:1892-GL:088:026,Boston and Bangor Express Company,"February 14, 1884",88,86,26
+ME:1892-GL:088:027,Brooksville Marble Company,"February 18, 1884",88,86,27
+ME:1892-GL:088:028,Brunswick Ship's Berth Company,"February 27, 1884",88,86,28
+ME:1892-GL:088:029,Bay State Chemical Company,"March 22, 1884",88,86,29
+ME:1892-GL:088:030,Bay State Mining Company,"April 15, 1884",88,86,30
+ME:1892-GL:088:031,Boston Woven Hose Company,"April 21, 1884",88,86,31
+ME:1892-GL:088:032,Boston Vegetable Anaesthetic Company,"April 28, 1884",88,86,32
+ME:1892-GL:089:001,Bluehill and Ellsworth Steamboat Company,"May 21, 1884",89,87,1
+ME:1892-GL:089:002,Boot and Shoe Sole Laying Company,"July 14, 1884",89,87,2
+ME:1892-GL:089:003,Bullard Cattle Company,"July 15, 1884",89,87,3
+ME:1892-GL:089:004,Bedford Chemical Company,"August 11, 1884",89,87,4
+ME:1892-GL:089:005,Belfast Coliseum Company,"August 13, 1884",89,87,5
+ME:1892-GL:089:006,Boston Live Stock Company,"August 25, 1884",89,87,6
+ME:1892-GL:089:007,Boston Electric Time Company,"September 4, 1884",89,87,7
+ME:1892-GL:089:008,Bath Iron Works,"October 20, 1884",89,87,8
+ME:1892-GL:089:009,Brooklyn Roller Skating Rink,"November 18, 1884",89,87,9
+ME:1892-GL:089:010,Bartlett Live Stock Company,"November 25, 1884",89,87,10
+ME:1892-GL:089:011,Burleigh Seat and Chair Company,"December 3, 1884",89,87,11
+ME:1892-GL:089:012,Banner Roller Skate Company,"January 23, 1885",89,87,12
+ME:1892-GL:089:013,Blackman's Book Binder Company,"February 10, 1885",89,87,13
+ME:1892-GL:089:014,Brigham Journal Bearing Company,"March 4, 1885",89,87,14
+ME:1892-GL:089:015,Blue and Gray Publishing Company,"April 3, 1885",89,87,15
+ME:1892-GL:089:016,Black Diamond Granite Company,"April 28, 1885",89,87,16
+ME:1892-GL:089:017,Boston Antique Glass Company,"April 30, 1885",89,87,17
+ME:1892-GL:089:018,Bangor Electric Light and Power Company,"May 2, 1885",89,87,18
+ME:1892-GL:089:019,Belgrade Brick Company,"June 6, 1885",89,87,19
+ME:1892-GL:089:020,Bispool Sewing Machine Company,"June 15, 1885",89,87,20
+ME:1892-GL:089:021,Bay State Monthly Company,"August 1, 1885",89,87,21
+ME:1892-GL:089:022,Bay State Trimming Machine Company,"August 3, 1885",89,87,22
+ME:1892-GL:089:023,Beer's Inebriates and Opium Eaters' Hope Company,"August 15, 1885",89,87,23
+ME:1892-GL:089:024,Boston Electric Register Company,"August 18, 1885",89,87,24
+ME:1892-GL:089:025,Braddock Garment Supporter Company,"October 13, 1885",89,87,25
+ME:1892-GL:089:026,Boston Wheel Company,"December 9, 1885",89,87,26
+ME:1892-GL:089:027,Beddall Patent Journal Bearing and Foundry Company,"December 14, 1885",89,87,27
+ME:1892-GL:089:028,Boston Vacuum Dredging Company,"January 30, 1886",89,87,28
+ME:1892-GL:089:029,Bryant Nail Company,"February 1, 1886",89,87,29
+ME:1892-GL:089:030,Bangor Loan and Building Association,"February 1, 1886",89,87,30
