@@ -1,0 +1,73 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1899-GL:009:001,Cling-Fast Button Company,"October 8, 1898",9,7,1
+ME:1899-GL:009:002,Cuba & Porto Rico Commercial Association,"October 22, 1898",9,7,2
+ME:1899-GL:009:003,Crawford Shoe Makers,"November 9, 1898",9,7,3
+ME:1899-GL:009:004,Co-operative Publishing Company,"November 10, 1898",9,7,4
+ME:1899-GL:009:005,Chapman Double Ball Bearing Company,"November 23, 1898",9,7,5
+ME:1899-GL:009:006,Chase Merritt Company,"November 23, 1898",9,7,6
+ME:1899-GL:009:007,Cayenne Pine Apple Company,"November 30, 1898",9,7,7
+ME:1899-GL:009:008,C. M. and H. T. Plummer,"December 1, 1898",9,7,8
+ME:1899-GL:009:009,Crawford Manufacturing Company,"December 8, 1898",9,7,9
+ME:1899-GL:009:010,Canadian Electric Extract Company,"December 26, 1898",9,7,10
+ME:1899-GL:009:011,Canadian Electrical Leather Process Company,"December 26, 1898",9,7,11
+ME:1899-GL:009:012,Creed Electric Heater Company,"December 30, 1898",9,7,12
+ME:1899-GL:009:013,Dr. J. F. True & Company,"February 4, 1898",9,7,13
+ME:1899-GL:009:014,Duff Construction Company,"February 8, 1898",9,7,14
+ME:1899-GL:009:015,Dresser-Gatley Machine Company,"February 17, 1898",9,7,15
+ME:1899-GL:009:016,"David Wilcox and Company, Incorporated","February 26, 1898",9,7,16
+ME:1899-GL:009:017,Dirigo Cycle Company,"March 7, 1898",9,7,17
+ME:1899-GL:009:018,Deering Coal and Wood Company,"May 17, 1898",9,7,18
+ME:1899-GL:009:019,Deering Electric Light Company,"June 2, 1898",9,7,19
+ME:1899-GL:009:020,Dow Machinery Manufacturing Company,"June 30, 1898",9,7,20
+ME:1899-GL:009:021,Dean Boiler Company,"July 8, 1898",9,7,21
+ME:1899-GL:009:022,Deering Packing Company,"August 26, 1898",9,7,22
+ME:1899-GL:009:023,Dunton Lumber Company,"October 18, 1898",9,7,23
+ME:1899-GL:009:024,Dominion Mining Company,"November 3, 1898",9,7,24
+ME:1899-GL:009:025,Davies Refrigerator Company,"December 23, 1898",9,7,25
+ME:1899-GL:009:026,Eastern Specialty Company,"January 11, 1898",9,7,26
+ME:1899-GL:009:027,Enamel Eyelet Company,"March 10, 1898",9,7,27
+ME:1899-GL:009:028,Eastern Telephone Company,"March 19, 1898",9,7,28
+ME:1899-GL:009:029,E. A. Corbett Company,"March 28, 1898",9,7,29
+ME:1899-GL:009:030,Eira Mining Company,"April 15, 1898",9,7,30
+ME:1899-GL:009:031,Eastern Mineral Color Company,"April 18, 1898",9,7,31
+ME:1899-GL:009:032,Electra Park Association,"April 20, 1898",9,7,32
+ME:1899-GL:009:033,Egremont Marble Company,"April 28, 1898",9,7,33
+ME:1899-GL:009:034,Elliott Mining Company,"May 18, 1898",9,7,34
+ME:1899-GL:009:035,Elastic Bicycle Boot Company,"May 28, 1898",9,7,35
+ME:1899-GL:009:036,East Pacific Mining Company,"July 2, 1898",9,7,36
+ME:1899-GL:009:037,Enos Sheet Holder Company,"July 12, 1898",9,7,37
+ME:1899-GL:010:001,Ellsworth Lumber Company,"August 6, 1898",10,8,1
+ME:1899-GL:010:002,"Elm Ridge Farm, Incorporated","August 10, 1898",10,8,2
+ME:1899-GL:010:003,Empire Consolidated Mining Company,"October 19, 1898",10,8,3
+ME:1899-GL:010:004,Eastern Maine Fidelity Rupture Cure Company,"October 22, 1898",10,8,4
+ME:1899-GL:010:005,Eastport Boot and Shoe Company,"Name changed to Eastport Shoe Company, October 26, 1898 [no filing date printed].",10,8,5
+ME:1899-GL:010:006,Eastern Rubber Company,"November 16, 1898",10,8,6
+ME:1899-GL:010:007,Eagle Heel Company,"December 1, 1898",10,8,7
+ME:1899-GL:010:008,Enterprise Shoe Company,"December 7, 1898",10,8,8
+ME:1899-GL:010:009,Elastic Tip Company,"December 17, 1898",10,8,9
+ME:1899-GL:010:010,"Emerson, Blake and Adams Company","December 22, 1898",10,8,10
+ME:1899-GL:010:011,Elevator Safety Lock Company,"December 23, 1898",10,8,11
+ME:1899-GL:010:012,Electric Mining and Reduction Company,"December 26, 1898",10,8,12
+ME:1899-GL:010:013,Frazar Tourist Company,"January 19, 1898",10,8,13
+ME:1899-GL:010:014,Frank J. Ross Company,"January 19, 1898",10,8,14
+ME:1899-GL:010:015,Fortuna Gold Mining Company,"February 12, 1898",10,8,15
+ME:1899-GL:010:016,Fairfield Floral Company,"February 25, 1898",10,8,16
+ME:1899-GL:010:017,Foster-Brown Company,"February 28, 1898",10,8,17
+ME:1899-GL:010:018,Forest City Manufacturing Company,"March 3, 1898",10,8,18
+ME:1899-GL:010:019,Frye's Remedy Company,"March 18, 1898",10,8,19
+ME:1899-GL:010:020,F. Hooper Manufacturing Company,"April 5, 1898",10,8,20
+ME:1899-GL:010:021,First National Bank Building Company,"April 5, 1898",10,8,21
+ME:1899-GL:010:022,Frank D. Sterling Shoe Company,"April 27, 1898",10,8,22
+ME:1899-GL:010:023,Fish Printing Company,"June 8, 1898",10,8,23
+ME:1899-GL:010:024,Fairfield Furniture Company,"June 28, 1898",10,8,24
+ME:1899-GL:010:025,F. E. Cheney Company,"June 29, 1898",10,8,25
+ME:1899-GL:010:026,Florida Orange-Fruit Syrup Company,"July 2, 1898",10,8,26
+ME:1899-GL:010:027,Feejic Mining Company,"August 11, 1898",10,8,27
+ME:1899-GL:010:028,F. H. Stevens Company,"August 17, 1898",10,8,28
+ME:1899-GL:010:029,Federal Manufacturing Company,"October 12, 1898",10,8,29
+ME:1899-GL:010:030,George H. Faxon Company,"January 25, 1898",10,8,30
+ME:1899-GL:010:031,Gordon Can Company,"February 17, 1898",10,8,31
+ME:1899-GL:010:032,Gue-Borner Company,"February 19, 1898",10,8,32
+ME:1899-GL:010:033,Geo. M. Smith Company,"April 13, 1898",10,8,33
+ME:1899-GL:010:034,Greendale Coal Mining Company,"April 19, 1898",10,8,34
+ME:1899-GL:010:035,Gentry-Storr Chainless Bicycle and Gear Company,"April 26, 1898",10,8,35
