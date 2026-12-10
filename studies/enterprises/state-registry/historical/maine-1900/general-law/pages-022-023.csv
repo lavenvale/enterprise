@@ -1,0 +1,74 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1900-GL:022:001,"Read Nichols Company, (The)","May 17, 1899. (Name changed to Read Nichols Company November 11.)",22,20,1
+ME:1900-GL:022:002,Rumrells Car Fender Company,"May 24, 1899.",22,20,2
+ME:1900-GL:022:003,R. I. Sherman Manufacturing Company,"June 6, 1899.",22,20,3
+ME:1900-GL:022:004,Roxbury Rubber Works Company,"July 10, 1899.",22,20,4
+ME:1900-GL:022:005,Rhode Island Liquid Air Company,"July 10, 1899.",22,20,5
+ME:1900-GL:022:006,Rhode Island Electrical Works,"July 19, 1899.",22,20,6
+ME:1900-GL:022:007,Roxoid Company,"July 28, 1899.",22,20,7
+ME:1900-GL:022:008,R. W. Willey Company,"August 2, 1899.",22,20,8
+ME:1900-GL:022:009,Riverside Woolen Company,"August 7, 1899.",22,20,9
+ME:1900-GL:022:010,Rocky Mountain Coal Company,"August 21, 1899.",22,20,10
+ME:1900-GL:022:011,Rice Gear Company,"September 9, 1899.",22,20,11
+ME:1900-GL:022:012,Richardson Shoe Company,"October 10, 1899.",22,20,12
+ME:1900-GL:022:013,"Review Company, (Limited)","November 8, 1899.",22,20,13
+ME:1900-GL:022:014,Royal Steel and Iron Company,"November 11, 1899.",22,20,14
+ME:1900-GL:022:015,Ranger and Ayer Manufacturing Company,"November 11, 1899.",22,20,15
+ME:1900-GL:022:016,Red Star Towing and Wrecking Company,"November 15, 1899.",22,20,16
+ME:1900-GL:022:017,R. G. Cross Company,"November 20, 1899.",22,20,17
+ME:1900-GL:022:018,Rock Creek Gold Mining Company,"November 25, 1899.",22,20,18
+ME:1900-GL:022:019,Rotary Motor Vehicle Company,"December 11, 1899.",22,20,19
+ME:1900-GL:022:020,Spaulding and Tewksbury Company,"January 4, 1899.",22,20,20
+ME:1900-GL:022:021,Suburban Park Company,"January 7, 1899.",22,20,21
+ME:1900-GL:022:022,Serpentine Slot Screw Company,"January 12, 1899.",22,20,22
+ME:1900-GL:022:023,Standard Flow Glass Company,"January 20, 1899.",22,20,23
+ME:1900-GL:022:024,Saco and Biddeford Ice Company,"January 25, 1899.",22,20,24
+ME:1900-GL:022:025,Standard Mining and Reduction Company,"January 26, 1899.",22,20,25
+ME:1900-GL:022:026,Standard Fire Escape and Manufacturing Company,"February 11, 1899.",22,20,26
+ME:1900-GL:022:027,Security Mining and Power Company,"March 3, 1899. (Directors increased May 8.)",22,20,27
+ME:1900-GL:022:028,Standard Sardine Company,"March 10, 1899.",22,20,28
+ME:1900-GL:022:029,Standard Acetylene Gas Company,"March 18, 1899.",22,20,29
+ME:1900-GL:022:030,Sumners Seamless Shoe Company,"March 28, 1899.",22,20,30
+ME:1900-GL:022:031,Stockbridge Machine Company,"April 22, 1899.",22,20,31
+ME:1900-GL:022:032,Self-Adjusting Weather Strip Company,"April 26, 1899.",22,20,32
+ME:1900-GL:022:033,Sanford Construction Company,"April 27, 1899.",22,20,33
+ME:1900-GL:022:034,Standard Incandescent Burner Company,"May 6, 1899.",22,20,34
+ME:1900-GL:022:035,Somerset and Kennebec Company,"May 12, 1899.",22,20,35
+ME:1900-GL:022:036,Santo Domingo Development Company,"May 16, 1899.",22,20,36
+ME:1900-GL:023:001,Sudbury Manufacturing Company,"May 20, 1899.",23,21,1
+ME:1900-GL:023:002,Stuart Piano Company,"May 27, 1899.",23,21,2
+ME:1900-GL:023:003,Shawmut Machinery Company,"May 27, 1899.",23,21,3
+ME:1900-GL:023:004,Shooting the Cables Company,"June 16, 1899.",23,21,4
+ME:1900-GL:023:005,Sphinx Publishing Company,"June 17, 1899.",23,21,5
+ME:1900-GL:023:006,Stoughton Lumber Company,"June 22, 1899.",23,21,6
+ME:1900-GL:023:007,Saco River Tow Boat Company,"June 30, 1899.",23,21,7
+ME:1900-GL:023:008,Staff of Life Food Company,"July 1, 1899.",23,21,8
+ME:1900-GL:023:009,Standard Shoe Company,"July 10, 1899.",23,21,9
+ME:1900-GL:023:010,Standard Motor Carriage Company,"July 13, 1899.",23,21,10
+ME:1900-GL:023:011,Superior Manufacturing Company,"August 3, 1899.",23,21,11
+ME:1900-GL:023:012,Scates and Company,"August 24, 1899.",23,21,12
+ME:1900-GL:023:013,Scargo Mining Company,"August 26, 1899.",23,21,13
+ME:1900-GL:023:014,Strathmore Automobile Company,"August 29, 1899.",23,21,14
+ME:1900-GL:023:015,Sullivan County Mica Mining Company,"September 8, 1899.",23,21,15
+ME:1900-GL:023:016,Standard Novelty Manufacturing Company,"September 12, 1899.",23,21,16
+ME:1900-GL:023:017,Sprague Car Appliance Company,"September 19, 1899.",23,21,17
+ME:1900-GL:023:018,Steam Motor Engine Stop Company,"September 20, 1899.",23,21,18
+ME:1900-GL:023:019,Springvale Woolen Company,"September 22, 1899.",23,21,19
+ME:1900-GL:023:020,Salem Rubber Cement and Shoe Findings Company,"September 23, 1899.",23,21,20
+ME:1900-GL:023:021,Staple Heeling Machine Company,"September 27, 1899.",23,21,21
+ME:1900-GL:023:022,Sanford Carriage Company,"September 28, 1899.",23,21,22
+ME:1900-GL:023:023,Savena Manufacturing Company,"September 30, 1899.",23,21,23
+ME:1900-GL:023:024,"Slater and Morrill, Incorporated","October 13, 1899.",23,21,24
+ME:1900-GL:023:025,Safety Appliance and Equipment Company,"October 17, 1899.",23,21,25
+ME:1900-GL:023:026,Scott and Paine Company,"October 31, 1899.",23,21,26
+ME:1900-GL:023:027,Squirrel Brand Salted Nut Company,"November 8, 1899.",23,21,27
+ME:1900-GL:023:028,Standard Water Tower Company,"November 21, 1899.",23,21,28
+ME:1900-GL:023:029,Stewart-Potter Last Company,"November 22, 1899.",23,21,29
+ME:1900-GL:023:030,States Chemical Company,"November 23, 1899.",23,21,30
+ME:1900-GL:023:031,"Snow & Company, Incorporated","December 2, 1899.",23,21,31
+ME:1900-GL:023:032,South Portland Co-operative Association,"December 2, 1899.",23,21,32
+ME:1900-GL:023:033,Solo Leather Company,"December 15, 1899.",23,21,33
+ME:1900-GL:023:034,"Sultan Mining, Smelting & Power Company","December 26, 1899.",23,21,34
+ME:1900-GL:023:035,S. W. Thaxter & Company,"December 30, 1899.",23,21,35
+ME:1900-GL:023:036,Tympalyn Company,"January 14, 1899.",23,21,36
+ME:1900-GL:023:037,Tuolumne Mining Company,"January 27, 1899. (Name changed to Boston and Tuolumne Gold Mining Company February 11.)",23,21,37
