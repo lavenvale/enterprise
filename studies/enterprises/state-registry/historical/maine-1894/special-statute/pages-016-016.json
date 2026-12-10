@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1894v1/PD1894v1_04.pdf",
+  "source_sha256": "6888d984e1184718e841b7fce9d7bd841ef1aa9d16ba978f4e25a3c1ae638311",
+  "scope": "Corporations Chartered by Special Statute list in the Maine Secretary of State's 1894 report. Dates are retained as printed; the underlying acts and legal effective dates were not examined.",
+  "csv": "pages-016-016.csv",
+  "csv_sha256": "856fd748dbecfb42ae8ac8b3b58debd0803193d30e0308dc67db1a2dad2aec9f",
+  "rows": 12,
+  "pages": [
+    {
+      "pdf_page": 16,
+      "printed_page": 14,
+      "rows": 12,
+      "review_render_sha256": "c505c6caef13bf65c4e710dc1896b30f6c4556425f7384e42a2bd4445d41027f"
+    }
+  ]
+}
