@@ -1,0 +1,56 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:198:001,Warren Blanket Manufacturing Company,"Sebec, May 26, 1879",198,196,1
+ME:1892-GL:198:002,White Star Silver and Copper Mining Company,"Bluehill, February 26, 1880",198,196,2
+ME:1892-GL:198:003,Western Union Silver Mining Company,"Hancock, March 8, 1880",198,196,3
+ME:1892-GL:198:004,West and Sowle Silver Mining Company,"Ellsworth, March 9, 1880",198,196,4
+ME:1892-GL:198:005,West Bay Silver Mining Company,"Gouldsborough, March 27, 1880",198,196,5
+ME:1892-GL:198:006,Woodstock Gold and Silver Mining Company,"Lewiston, April 19, 1880",198,196,6
+ME:1892-GL:198:007,Warden Preserving Company,"Portland, July 8, 1880",198,196,7
+ME:1892-GL:198:008,Wiscasset Brick and Pottery Company,"Wiscasset, August 2, 1880; Increase of directors, December 5, 1881",198,196,8
+ME:1892-GL:198:009,White Rose Silver Mining Company,"Kittery, August 28, 1880",198,196,9
+ME:1892-GL:198:010,Woronoco Mining Company,"Portland, November 8, 1880",198,196,10
+ME:1892-GL:198:011,White Rose Mining Company,"Kittery, December 6, 1880; Notice of dissolution given by Treasurer, July 24, 1882",198,196,11
+ME:1892-GL:198:012,White Mountain Mining Company,"Bangor, December 18, 1880",198,196,12
+ME:1892-GL:198:013,Wood River Investment Company,"Sullivan, April 18, 1881",198,196,13
+ME:1892-GL:198:014,Western Land and Live Stock Company,"Portland, June 27, 1881; Name changed to Pacific Fur Company, May 29, 1882; Name changed to original, June 29, 1883",198,196,14
+ME:1892-GL:198:015,Whitney Spring Bed Company,"Portland, August 23, 1881",198,196,15
+ME:1892-GL:198:016,Winslow Beating-out Shoe Machinery Company,"Saco, August 30, 1881",198,196,16
+ME:1892-GL:198:017,Williams Slate Company,"Kittery, October 13, 1881; Increase of capital stock, October 7, 1882; Election of Secretary, June 3, 1886",198,196,17
+ME:1892-GL:198:018,Whitney Gaiter Shoe Company,"Portland, October 26, 1881",198,196,18
+ME:1892-GL:198:019,Winter Leather Measuring Machine Company,"Portland, November 8, 1881",198,196,19
+ME:1892-GL:198:020,White Cliff Mining Company,"Belfast, January 30, 1882",198,196,20
+ME:1892-GL:198:021,West Franklin Mining Company,"Portland, February 4, 1882",198,196,21
+ME:1892-GL:198:022,Winslow Packing Company,"Portland, May 9, 1882",198,196,22
+ME:1892-GL:198:023,Wing Rotary Engine Company,"Portland, July 20, 1882",198,196,23
+ME:1892-GL:198:024,Waterville Electric Light and Power Company,"Waterville, August 15, 1882",198,196,24
+ME:1892-GL:198:025,Whitney Patent Gaiter Company,"Portland, August 23, 1882",198,196,25
+ME:1892-GL:198:026,"Waldo Co-operative Association, No. 243","Belfast, September 7, 1882",198,196,26
+ME:1892-GL:198:027,White Rose Mining and Milling Company,"Kittery, September 14, 1882",198,196,27
+ME:1892-GL:199:001,Warren Building Association,"Warren, October 26, 1882",199,197,1
+ME:1892-GL:199:002,Woronoco Gold and Silver Mining Company,"Portland, November 16, 1882",199,197,2
+ME:1892-GL:199:003,Wachusett Electric Light Company,"Portland, March 20, 1883",199,197,3
+ME:1892-GL:199:004,Worcester Electric Light Company,"Portland, May 14, 1883; Dissolved by decree of court, January 11, 1886",199,197,4
+ME:1892-GL:199:005,Webster Mutual Fire Insurance Company,"Webster, June 25, 1883",199,197,5
+ME:1892-GL:199:006,Waltham Watch and Silver Plate Company,"Alfred, September 11, 1883",199,197,6
+ME:1892-GL:199:007,Wendell Paper Company,"Portland, November 7, 1883",199,197,7
+ME:1892-GL:199:008,Wiswell Mining Machinery Company,"Portland, May 20, 1884; Name changed to Wiswell Electric Mining Machinery Company, November 5, 1884",199,197,8
+ME:1892-GL:199:009,Wilder Automatic Machine and Screw Company,"Portland, January 14, 1884",199,197,9
+ME:1892-GL:199:010,Wilmot Mica Company,"Portland, February 1, 1884",199,197,10
+ME:1892-GL:199:011,Wool Scourings Process Company,"Portland, April 30, 1884",199,197,11
+ME:1892-GL:199:012,White Manufacturing Company,"Portland, May 9, 1884",199,197,12
+ME:1892-GL:199:013,Winterport Hall Corporation,"Winterport, May 16, 1884; Increase of capital stock, December 5, 1884",199,197,13
+ME:1892-GL:199:014,Waldo Steamboat Company,"Portland, June 3, 1884",199,197,14
+ME:1892-GL:199:015,Wainwright Manufacturing Company,"Portland, June 4, 1884; Number of directors increased, November 2, 1887",199,197,15
+ME:1892-GL:199:016,White Cross Mining and Milling Company,"Portland, July 22, 1884",199,197,16
+ME:1892-GL:199:017,Weston Gas-Light Company,"Portland, July 28, 1884",199,197,17
+ME:1892-GL:199:018,Winthrop Factory Company,"Winthrop, September 22, 1884; Increase of capital stock, December 8, 1884",199,197,18
+ME:1892-GL:199:019,Wilkins Locomotive Car Coupler Company,"Kittery, October 18, 1884",199,197,19
+ME:1892-GL:199:020,Whitehill Gold and Silver Mining Company,"Portland, December 8, 1884",199,197,20
+ME:1892-GL:199:021,Waukeag Land and Improvement Company,"Bangor, April 13, 1885",199,197,21
+ME:1892-GL:199:022,Wm. L. Blake and Company,"Portland, June 6, 1885",199,197,22
+ME:1892-GL:199:023,Wilson Manufacturing Company,"Kennebunkport, June 26, 1885",199,197,23
+ME:1892-GL:199:024,Whittier Elevator Company,"Portland, June 30, 1885",199,197,24
+ME:1892-GL:199:025,Worcester Electric Power Company,"Portland, July 24, 1885",199,197,25
+ME:1892-GL:199:026,Windsor Mineral Spring Company,"Lewiston, August 10, 1885; Increase of capital stock, August 19, 1886",199,197,26
+ME:1892-GL:199:027,Wilson Electric Company,"Portland, September 21, 1885",199,197,27
+ME:1892-GL:199:028,Willard Mining Company,"Portland, October 24, 1885; Directors increased, November 5, 1887",199,197,28
