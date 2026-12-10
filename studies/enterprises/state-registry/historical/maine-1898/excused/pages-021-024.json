@@ -1,0 +1,34 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1898v2/PD1898v2_08.pdf",
+  "source_sha256": "1071669b066358f899bbf2b1347e1eaaeb61f0fc04c63a1d0c78f07faa1b1813",
+  "scope": "1898 report covering January 1897 to January 1898. Excused from making annual returns. No individual dates; any printed aliases stay attached as notes.",
+  "csv": "pages-021-024.csv",
+  "csv_sha256": "7121354776b4a11c885a8b0ada44afc9fa79e74bdfa685eb8fce96120db52ba1",
+  "rows": 145,
+  "pages": [
+    {
+      "pdf_page": 21,
+      "printed_page": 19,
+      "rows": 36,
+      "review_render_sha256": "7e0904555cdf0c47dc71cf1e47792dcb14539d55fd8e44341552f81fae483c39"
+    },
+    {
+      "pdf_page": 22,
+      "printed_page": 20,
+      "rows": 35,
+      "review_render_sha256": "0acdb70b9d2afc67f3256f5b1e9be7e2df86250100aea6302f38f1408a41678f"
+    },
+    {
+      "pdf_page": 23,
+      "printed_page": 21,
+      "rows": 38,
+      "review_render_sha256": "cd7c4941ce2b74dfa1cc57a28e49d6c4b9ed114c8afa4f3160300aa355b53483"
+    },
+    {
+      "pdf_page": 24,
+      "printed_page": 22,
+      "rows": 36,
+      "review_render_sha256": "8047ff336a40eb66c0c61a4ecff6927ffa35c7fb883ea2fa150a8d17c5477d67"
+    }
+  ]
+}
