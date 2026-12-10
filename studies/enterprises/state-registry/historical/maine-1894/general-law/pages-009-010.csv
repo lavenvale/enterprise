@@ -1,0 +1,88 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1894-GL:009:001,Freeman-Rice Medicine Company,"June 13, 1893",9,7,1
+ME:1894-GL:009:002,French Brothers Company,"June 21, 1893",9,7,2
+ME:1894-GL:009:003,Fox Island Granite Company,"June 24, 1893",9,7,3
+ME:1894-GL:009:004,Foss and O'Connor Company,"December 1, 1893",9,7,4
+ME:1894-GL:009:005,Fells Ice Company,"December 21, 1893",9,7,5
+ME:1894-GL:009:006,Frank-Elmer Mirror Company,"December 28, 1893",9,7,6
+ME:1894-GL:009:007,Goodyear Shoe Machinery Company,"January 23, 1893",9,7,7
+ME:1894-GL:009:008,Garraty Manufacturing Company,"February 13, 1893",9,7,8
+ME:1894-GL:009:009,Goudy and Kent,"March 3, 1893; Number of directors increased, March 6, 1893.",9,7,9
+ME:1894-GL:009:010,Gastrosis Cure Company,"April 15, 1893",9,7,10
+ME:1894-GL:009:011,Graham Medicine Company,"April 18, 1893",9,7,11
+ME:1894-GL:009:012,Glaister Manufacturing Company,"June 13, 1893",9,7,12
+ME:1894-GL:009:013,Gillen Upholstering Company,"July 25, 1893",9,7,13
+ME:1894-GL:009:014,Golden Tonic Company,"August 10, 1893",9,7,14
+ME:1894-GL:009:015,Grand Beach Land and Improvement Company,"August 31, 1893",9,7,15
+ME:1894-GL:009:016,Globe Electric Light Company,"November 17, 1893",9,7,16
+ME:1894-GL:009:017,George Ropes Commercial Company,"December 14, 1893",9,7,17
+ME:1894-GL:009:018,Gardiner Woolen Company,"December 21, 1893",9,7,18
+ME:1894-GL:009:019,Giant Oxie Company,"December 30, 1893",9,7,19
+ME:1894-GL:009:020,Holley Patent Wagon Company,"January 19, 1893",9,7,20
+ME:1894-GL:009:021,Houston Cure Company of Maine,"February 4, 1893",9,7,21
+ME:1894-GL:009:022,"Hunt Mining, Milling and Smelting Company","February 16, 1893",9,7,22
+ME:1894-GL:009:023,Howard Manufacturing Company,"March 2, 1893",9,7,23
+ME:1894-GL:009:024,Haynes and Chalmers Company,"March 7, 1893",9,7,24
+ME:1894-GL:009:025,Houston Narcotic Cure Company of Bangor,"March 7, 1893",9,7,25
+ME:1894-GL:009:026,Hammond Cleat and Insulator Company,"April 1, 1893",9,7,26
+ME:1894-GL:009:027,Hub Drug Company,"April 4, 1893",9,7,27
+ME:1894-GL:009:028,Hub Fruit Company,"April 8, 1893",9,7,28
+ME:1894-GL:009:029,Hub Gore Makers,"April 17, 1893",9,7,29
+ME:1894-GL:009:030,Harris Payson Company,"April 22, 1893",9,7,30
+ME:1894-GL:009:031,Hughes Water Power and Life Saving Company,"May 9, 1893",9,7,31
+ME:1894-GL:009:032,Harlow Brook Cranberry Company,"May 17, 1893",9,7,32
+ME:1894-GL:009:033,Hotel Security and Checking Company,"May 27, 1893",9,7,33
+ME:1894-GL:009:034,Hot Water Fountain Company,"June 10, 1893",9,7,34
+ME:1894-GL:009:035,Hillside Creamery,"June 16, 1893",9,7,35
+ME:1894-GL:009:036,H. F. Webb Company,"July 3, 1893",9,7,36
+ME:1894-GL:009:037,Hubbell Improved Battery Company,"July 15, 1893",9,7,37
+ME:1894-GL:009:038,Holt Heating Company,"July 18, 1893",9,7,38
+ME:1894-GL:009:039,Housh and Smith Company,"July 20, 1893",9,7,39
+ME:1894-GL:009:040,Hecla Gold Mining Company,"August 21, 1893",9,7,40
+ME:1894-GL:009:041,Hampden Mutual Fire Insurance Company,"September 8, 1893",9,7,41
+ME:1894-GL:009:042,Household Art Tile Company,"November 16, 1893",9,7,42
+ME:1894-GL:009:043,Helburn Leather Company,"November 30, 1893",9,7,43
+ME:1894-GL:009:044,H. B. Bennett Company,"December 2, 1893",9,7,44
+ME:1894-GL:010:001,Island Steamboat Company,"March 20, 1893",10,8,1
+ME:1894-GL:010:002,Islesford and Mt. Desert Steamboat Company,"April 1, 1893",10,8,2
+ME:1894-GL:010:003,Ingalls Manufacturing Company,"July 19, 1893",10,8,3
+ME:1894-GL:010:004,India Extract Company,"October 27, 1893",10,8,4
+ME:1894-GL:010:005,John W. Watson Company,"February 11, 1893",10,8,5
+ME:1894-GL:010:006,John L. Purington's Sons,"March 25, 1893",10,8,6
+ME:1894-GL:010:007,J. B. Plummer Company,"April 12, 1893",10,8,7
+ME:1894-GL:010:008,Jordan Frost Lumber Company,"May 6, 1893",10,8,8
+ME:1894-GL:010:009,J. W. Anderson Cigar Company,"May 13, 1893",10,8,9
+ME:1894-GL:010:010,J. Reed Whipple Hotel Company,"May 16, 1893",10,8,10
+ME:1894-GL:010:011,Jordan Lumber Company,"June 21, 1893",10,8,11
+ME:1894-GL:010:012,Joseph W. Parker Company,"August 21, 1893",10,8,12
+ME:1894-GL:010:013,Jenkins and Bogert Manufacturing Company,"September 9, 1893",10,8,13
+ME:1894-GL:010:014,Kendall Gas Machinery Company,"February 11, 1893",10,8,14
+ME:1894-GL:010:015,Koal Spar Company,"March 2, 1893",10,8,15
+ME:1894-GL:010:016,Katahdin Pulp and Paper Company,"April 26, 1893",10,8,16
+ME:1894-GL:010:017,King Solomon's Bitters Company,"June 5, 1893",10,8,17
+ME:1894-GL:010:018,Kingfield and Dead River Railroad Company,"June 19, 1893",10,8,18
+ME:1894-GL:010:019,Kukunsook Club,"June 30, 1893",10,8,19
+ME:1894-GL:010:020,Kennebunk Manufacturing Company,"July 26, 1893",10,8,20
+ME:1894-GL:010:021,Lawrence Brothers Company,"February 23, 1893",10,8,21
+ME:1894-GL:010:022,Lock-Stub Check Company,"April 22, 1893",10,8,22
+ME:1894-GL:010:023,Livingston Manufacturing Company,"April 25, 1893",10,8,23
+ME:1894-GL:010:024,Lewis Boiler Company,"May 16, 1893",10,8,24
+ME:1894-GL:010:025,Linn Woolen Company,"Hartland, June 24, 1893",10,8,25
+ME:1894-GL:010:026,Lawrence Shaving Machine Company,"July 13, 1893",10,8,26
+ME:1894-GL:010:027,Lugrin Light Shaft Company,"July 18, 1893",10,8,27
+ME:1894-GL:010:028,Lynn Dredging Company,"September 27, 1893",10,8,28
+ME:1894-GL:010:029,Long Island Express Company,"October 18, 1893",10,8,29
+ME:1894-GL:010:030,Live Oak Phosphate Company,"October 26, 1893",10,8,30
+ME:1894-GL:010:031,Lepingwell Improvement Company,"October 27, 1893",10,8,31
+ME:1894-GL:010:032,Lewiston Daily Sun Publishing Company,"November 15, 1893",10,8,32
+ME:1894-GL:010:033,Libby and Smith,"December 6, 1893",10,8,33
+ME:1894-GL:010:034,Leighton and Frey Souvenir View Company,"December 11, 1893",10,8,34
+ME:1894-GL:010:035,Lake View Land Company,"December 22, 1893",10,8,35
+ME:1894-GL:010:036,Lawrence Duncan Cure Company,"December 29, 1893",10,8,36
+ME:1894-GL:010:037,Moxie Nerve Food Company of New England,"January 2, 1893",10,8,37
+ME:1894-GL:010:038,Merrill Thomes Company,"January 11, 1893",10,8,38
+ME:1894-GL:010:039,Mason Cobb Company,"January 12, 1893",10,8,39
+ME:1894-GL:010:040,Monfort Stamp and Envelope Company,"January 28, 1893",10,8,40
+ME:1894-GL:010:041,Martha's Vineyard Company,"February 1, 1893; Number of directors decreased, October 6, 1893.",10,8,41
+ME:1894-GL:010:042,McKenney Derrick Company,"February 10, 1893",10,8,42
+ME:1894-GL:010:043,Mark A. Torrey Company,"February 13, 1893",10,8,43
