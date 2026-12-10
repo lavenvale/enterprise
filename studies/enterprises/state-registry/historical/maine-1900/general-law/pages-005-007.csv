@@ -1,0 +1,81 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1900-GL:005:001,Athletic Punching Machine Company,"January 2, 1899",5,3,1
+ME:1900-GL:005:002,Automatic Clerk and Advertising Company,"January 4, 1899",5,3,2
+ME:1900-GL:005:003,"American Zinc, Lead and Smelting Company","January 26, 1899. (Capital stock increased April 24.)",5,3,3
+ME:1900-GL:005:004,American Health Company,"January 31, 1899",5,3,4
+ME:1900-GL:005:005,American Automobile Company,"February 9, 1899. (Name changed to United States Automobile Company March 14.)",5,3,5
+ME:1900-GL:005:006,Antioquvia Company,"February 10, 1899",5,3,6
+ME:1900-GL:005:007,Atlantic Manufacturing Company,"February 13, 1899. (Capital stock increased November 8.)",5,3,7
+ME:1900-GL:005:008,American Syndicate Company,"February 24, 1899",5,3,8
+ME:1900-GL:005:009,"American Rupture Cure Company, (Wiley's method,)","February 25, 1899",5,3,9
+ME:1900-GL:005:010,Armstrong Carriage Company,"March 1, 1899",5,3,10
+ME:1900-GL:005:011,Advertiser Publisher Company,"March 3, 1899",5,3,11
+ME:1900-GL:005:012,A. F. White Company,"March 4, 1899",5,3,12
+ME:1900-GL:005:013,Atlantic Motor Company,"March 4, 1899",5,3,13
+ME:1900-GL:005:014,Automatic Clerk and Advertising Company of Massachusetts,"March 4, 1899",5,3,14
+ME:1900-GL:005:015,Austin Marine Engine Governor Company,"March 4, 1899",5,3,15
+ME:1900-GL:005:016,American Food Company,"March 6, 1899",5,3,16
+ME:1900-GL:005:017,American Warp-Drawing Machine Company,"March 13, 1899",5,3,17
+ME:1900-GL:005:018,American Heating and Lighting Company,"March 13, 1899",5,3,18
+ME:1900-GL:005:019,"Ashe, Noyes and Small Company","March 14, 1899",5,3,19
+ME:1900-GL:006:001,American-Honduras Company,"March 14, 1899. (Preferred stock issued August 18.)",6,4,1
+ME:1900-GL:006:002,American Beverage Company,"March 15, 1899",6,4,2
+ME:1900-GL:006:003,Advertising Machine Company,"March 21, 1899",6,4,3
+ME:1900-GL:006:004,A. J. Hall Company,"March 28, 1899",6,4,4
+ME:1900-GL:006:005,Arizona and New England Consolidated Mining Company,"April 4, 1899. (Directors changed July 22.)",6,4,5
+ME:1900-GL:006:006,Automatic Bicycle Pump Company,"April 4, 1899",6,4,6
+ME:1900-GL:006:007,Automobile Company of America,"April 6, 1899",6,4,7
+ME:1900-GL:006:008,Amos Abbott Company,"April 13, 1899",6,4,8
+ME:1900-GL:006:009,American Motor Carriage and Truck Company,"April 17, 1899",6,4,9
+ME:1900-GL:006:010,American Carpet Seam Bind Company,"April 20, 1899",6,4,10
+ME:1900-GL:006:011,Austin Organ Company,"May 8, 1899",6,4,11
+ME:1900-GL:006:012,"Andover Fruit Farm, Incorporated","May 11, 1899",6,4,12
+ME:1900-GL:006:013,Antiseptic Mouthpiece Company,"May 11, 1899. (Capital stock and directors increased August 1.)",6,4,13
+ME:1900-GL:006:014,American Moistening Company,"May 13, 1899",6,4,14
+ME:1900-GL:006:015,Advertising Cigar Cutter and Lighting Company,"May 30, 1899",6,4,15
+ME:1900-GL:006:016,American Symmetroscope Company,"June 3, 1899",6,4,16
+ME:1900-GL:006:017,A. F. Leonard Corporation,"June 10, 1899",6,4,17
+ME:1900-GL:006:018,American Hygienic Society,"June 10, 1899",6,4,18
+ME:1900-GL:006:019,American Heel Manufacturing Company,"June 21, 1899",6,4,19
+ME:1900-GL:006:020,American Dyestuff and Chemical Company,"July 18, 1899",6,4,20
+ME:1900-GL:006:021,A. F. Dart Union Company,"July 26, 1899",6,4,21
+ME:1900-GL:006:022,Acetylene Apparatus Company,"August 1, 1899",6,4,22
+ME:1900-GL:006:023,Ames-Moret Company,"August 12, 1899",6,4,23
+ME:1900-GL:006:024,American Gem Company,"August 16, 1899",6,4,24
+ME:1900-GL:006:025,Atlantic Automobile Manufacturing Company,"August 18, 1899",6,4,25
+ME:1900-GL:006:026,Anglo Saxon Mining and Milling Company,"August 21, 1899",6,4,26
+ME:1900-GL:006:027,American Novelty Company,"September 9, 1899",6,4,27
+ME:1900-GL:006:028,American Torch and Heating Company,"September 11, 1899",6,4,28
+ME:1900-GL:006:029,American Sewage Disposal Company of Boston,"September 18, 1899",6,4,29
+ME:1900-GL:006:030,Appetizer Sauce Company,"September 26, 1899",6,4,30
+ME:1900-GL:006:031,Automatic Ice Machine Company of New York,"September 26, 1899",6,4,31
+ME:1900-GL:006:032,American Producer's Controlling Company,"November 4, 1899",6,4,32
+ME:1900-GL:006:033,American Power Carriage Company,"November 15, 1899",6,4,33
+ME:1900-GL:006:034,Aztec Gold and Copper Mining Company,"November 23, 1899",6,4,34
+ME:1900-GL:007:001,Aroostook County Pomona Grange Seed Association,"November 25, 1899",7,5,1
+ME:1900-GL:007:002,Automatic Heel Trimming and Burnishing Machine Company,"December 2, 1899",7,5,2
+ME:1900-GL:007:003,American Rotary Engine Company,"December 11, 1899",7,5,3
+ME:1900-GL:007:004,Augusta Opera House Company,"December 23, 1899",7,5,4
+ME:1900-GL:007:005,Berwick Shoe Company,"January 2, 1899",7,5,5
+ME:1900-GL:007:006,Bernstein Electric Manufacturing Company,"January 3, 1899",7,5,6
+ME:1900-GL:007:007,Biddeford Grocery Company,"January 4, 1899",7,5,7
+ME:1900-GL:007:008,Boston Cast Steel Casting Company,"January 7, 1899",7,5,8
+ME:1900-GL:007:009,Boston and West Indies Transportation Company,"January 19, 1899",7,5,9
+ME:1900-GL:007:010,Bowker Chemical Company,"February 16, 1899. (Capital stock divided August 1.)",7,5,10
+ME:1900-GL:007:011,Boston and British Columbia Copper Mining and Smelting Company,"February 18, 1899",7,5,11
+ME:1900-GL:007:012,Becker Brainard Milling Machinery Company,"February 21, 1899. (Name changed to Becker Brainard Machine Company June 22.)",7,5,12
+ME:1900-GL:007:013,"Burlington, Winooski and Colchester Mills","February 22, 1899",7,5,13
+ME:1900-GL:007:014,Boston and Buffalo Idaho Consolidated Gold Mining Company,"March 9, 1899",7,5,14
+ME:1900-GL:007:015,"Boston, Haverhill, Amesbury and Newburyport Steamship Company","March 14, 1899",7,5,15
+ME:1900-GL:007:016,Boulder and Boston Mining Company,"March 17, 1899",7,5,16
+ME:1900-GL:007:017,Boston Mine Development and Exploration Company,"March 17, 1899",7,5,17
+ME:1900-GL:007:018,Bennett Brothers Company,"March 18, 1899",7,5,18
+ME:1900-GL:007:019,Booth Soldering Machine Company,"March 24, 1899",7,5,19
+ME:1900-GL:007:020,Boston Brass Company,"March 25, 1899",7,5,20
+ME:1900-GL:007:021,Bristol Paper Company,"March 28, 1899",7,5,21
+ME:1900-GL:007:022,Benj. H. Sanborn & Company,"March 30, 1899",7,5,22
+ME:1900-GL:007:023,Bay State Chemical Company,"April 1, 1899",7,5,23
+ME:1900-GL:007:024,Boston Gold-Copper Smelting Company,"April 3, 1899. (Par value changed May 15.)",7,5,24
+ME:1900-GL:007:025,Belfast Livery Company,"April 7, 1899",7,5,25
+ME:1900-GL:007:026,Benoit Consolidated Clothing Company,"April 7, 1899",7,5,26
+ME:1900-GL:007:027,Bay State Machine Company,"April 8, 1899",7,5,27
