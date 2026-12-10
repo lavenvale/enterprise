@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1898v2/PD1898v2_08.pdf",
+  "source_sha256": "1071669b066358f899bbf2b1347e1eaaeb61f0fc04c63a1d0c78f07faa1b1813",
+  "scope": "1898 report covering January 1897 to January 1898. Complete special-statutes heading; PDF page 21 starts the excused list. Dates as indexed are not necessarily formation dates; notes remain attached.",
+  "csv": "pages-020-020.csv",
+  "csv_sha256": "09d05747b4848ddd7c92ca593bf2817fe25399a5f10bb9f8a38b84c51888bf92",
+  "rows": 17,
+  "pages": [
+    {
+      "pdf_page": 20,
+      "printed_page": 18,
+      "rows": 17,
+      "review_render_sha256": "636d58e494281f382cb50790d5cd654d44e1c345607737692463d05824f47e91"
+    }
+  ]
+}
