@@ -1,0 +1,62 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:098:001,Colby Manufacturing Company,"November 21, 1871",98,96,1
+ME:1892-GL:098:002,Center Montville Cheese Manufacturing Company,"May 29, 1873",98,96,2
+ME:1892-GL:098:003,Cumberland Bone Company,"November 28, 1873",98,96,3
+ME:1892-GL:098:004,"Cumberland Bone Company, No. 2","February 25, 1874",98,96,4
+ME:1892-GL:098:005,Colby Adjustable Hemmer Company,"November 30, 1874",98,96,5
+ME:1892-GL:098:006,Collins Granite Company,"March 29, 1875, 1881; name changed from Blue Hill Granite Company",98,96,6
+ME:1892-GL:098:007,Carmel Cheese Manufacturing Company,"May 12, 1875",98,96,7
+ME:1892-GL:098:008,Centennial Slate Quarry Company,"May 23, 1876",98,96,8
+ME:1892-GL:098:009,"Co-operative Stock Company, of Grange No. 103","July 11, 1877",98,96,9
+ME:1892-GL:098:010,Close Automatic Fog Bell Company,"January 12, 1879",98,96,10
+ME:1892-GL:098:011,Casco Bay Steamboat Company,"February 26, 1879",98,96,11
+ME:1892-GL:098:012,Canton Steam Mill Company,"April 28, 1879",98,96,12
+ME:1892-GL:098:013,Cold Spring Cheese Factory Company,"June 30, 1879",98,96,13
+ME:1892-GL:098:014,Cherryfield Silver Mining Company,"September 20, 1879",98,96,14
+ME:1892-GL:098:015,Colorado Chemical and Smelting Company,"November 18, 1879",98,96,15
+ME:1892-GL:098:016,Corinna Silver Mining Company,"December 1, 1879",98,96,16
+ME:1892-GL:098:017,Candage Copper Mining Company,"February 25, 1880",98,96,17
+ME:1892-GL:098:018,Carter Silver Mining Company,"March 10, 1880",98,96,18
+ME:1892-GL:098:019,Castine Mining Company,"March 24, 1880",98,96,19
+ME:1892-GL:098:020,Casco Silver Mining Company,"March 27, 1880",98,96,20
+ME:1892-GL:098:021,Carrol Silver Mining Company,"April 2, 1880",98,96,21
+ME:1892-GL:098:022,Curtis Copper and Silver Mining Company,"April 5, 1880",98,96,22
+ME:1892-GL:098:023,Clark Silver Mining Company,"April 7, 1880",98,96,23
+ME:1892-GL:098:024,Comstock Silver Mining Company,"March 2, 1880",98,96,24
+ME:1892-GL:098:025,Castine Copper and Silver Mining Company,"May 12, 1880",98,96,25
+ME:1892-GL:098:026,Commonwealth Copper and Silver Mining Company,"May 17, 1880",98,96,26
+ME:1892-GL:098:027,Cameron-Estes Plow Company,"July 8, 1880",98,96,27
+ME:1892-GL:098:028,Chamberlain Safety Elevator Company,"July 9, 1880; capital stock increased October 2, 1880",98,96,28
+ME:1892-GL:098:029,Crocker Filter Company,"September 23, 1880, 1881",98,96,29
+ME:1892-GL:098:030,Continental Water Meter Company,"September 29, 1880",98,96,30
+ME:1892-GL:098:031,Carmel Antimony Mining Company,"October 6, 1880",98,96,31
+ME:1892-GL:098:032,Copper Harbor Mining Company,"December 9, 1880; notice of dissolution received from Secretary July 22, 1882",98,96,32
+ME:1892-GL:098:033,Centennial Ice Company,"December 22, 1880",98,96,33
+ME:1892-GL:099:001,Chronicle Publishing Company,"December 8, 1880",99,97,1
+ME:1892-GL:099:002,Champion Gold and Silver Mining Company,"January 29, 1881",99,97,2
+ME:1892-GL:099:003,Co-operative Trading Company,"February 11, 1881",99,97,3
+ME:1892-GL:099:004,Copperopolis Mining Company,"March 21, 1881",99,97,4
+ME:1892-GL:099:005,Carlisle Mining and Smelting Company,"March 23, 1881; dissolved April 27, 1886",99,97,5
+ME:1892-GL:099:006,Charter Oak Gold Mining Company,"April 19, 1881",99,97,6
+ME:1892-GL:099:007,Continental Lubricating Company,"April 25, 1881",99,97,7
+ME:1892-GL:099:008,Connell Mining Company,"May 9, 1881",99,97,8
+ME:1892-GL:099:009,Carleton Mills Company,"May 26, 1881; capital stock increased November 29, 1881",99,97,9
+ME:1892-GL:099:010,Central Hall Company,"June 2, 1881",99,97,10
+ME:1892-GL:099:011,Cedar Spring Gold Mining Company,"June 9, 1881",99,97,11
+ME:1892-GL:099:012,Catarrhine Manufacturing Company,"June 10, 1881",99,97,12
+ME:1892-GL:099:013,Consolidated Nevada Mining Company,"July 8, 1881",99,97,13
+ME:1892-GL:099:014,Chandler and Silver Water Moter Company,"July 16, 1881; name changed to Chandler Water Moter Company February 10, 1883",99,97,14
+ME:1892-GL:099:015,Cocheco Heeler Company,"October 13, 1881",99,97,15
+ME:1892-GL:099:016,Cumberland Copper Mining Company,"October 18, 1881",99,97,16
+ME:1892-GL:099:017,Citizens Coal Company,"October 19, 1881",99,97,17
+ME:1892-GL:099:018,Coxheath Mining Company,"October 24, 1881",99,97,18
+ME:1892-GL:099:019,Contra Costa Silver Mining Company,"October 24, 1881",99,97,19
+ME:1892-GL:099:020,Combination Punch and Eyeletting Company,"October 25, 1881; capital stock reduced July 19, 1882",99,97,20
+ME:1892-GL:099:021,Commode and Cabinet Chair Manufacturing Company,"December 17, 1881",99,97,21
+ME:1892-GL:099:022,Cross Pen Company,"December 29, 1881",99,97,22
+ME:1892-GL:099:023,Champion Stopper Manufacturing Company,"January 4, 1882",99,97,23
+ME:1892-GL:099:024,Cumberland Mining Company,"January 7, 1882",99,97,24
+ME:1892-GL:099:025,Carmine Hill Gold and Silver Mining Company,"February 23, 1882",99,97,25
+ME:1892-GL:099:026,Copper King Mining Company,"March 11, 1882",99,97,26
+ME:1892-GL:099:027,Chrolithion Collar and Cuff Company,"March 29, 1882; dissolved October, 1889",99,97,27
+ME:1892-GL:099:028,Consolidated Golden Development Company,"March 30, 1882",99,97,28
