@@ -1,0 +1,94 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1897-EX:020:001,Aroostook Manufacturing Company,,20,18,1
+ME:1897-EX:020:002,American Projectile Company,,20,18,2
+ME:1897-EX:020:003,Aldine Art Publishing Company,,20,18,3
+ME:1897-EX:020:004,Asbury Remedy Company,,20,18,4
+ME:1897-EX:020:005,Auburn Electric Motor Company,,20,18,5
+ME:1897-EX:020:006,American Atomizing Aerator Company,,20,18,6
+ME:1897-EX:020:007,Bradbury Stone Electric Storage Company,,20,18,7
+ME:1897-EX:020:008,Boston Daily Publishing Company,,20,18,8
+ME:1897-EX:020:009,Boston Foundry Supply and Grinding Company,,20,18,9
+ME:1897-EX:020:010,Browne Mill Company,,20,18,10
+ME:1897-EX:020:011,Beaver Dam Mining Company,,20,18,11
+ME:1897-EX:020:012,Blazer Manufacturing Company,,20,18,12
+ME:1897-EX:020:013,Brunswick Remnant Company,,20,18,13
+ME:1897-EX:020:014,Baldwin Brothers Company,,20,18,14
+ME:1897-EX:020:015,B. G. Patten Company,,20,18,15
+ME:1897-EX:020:016,Bath Shoe Manufacturing Company,,20,18,16
+ME:1897-EX:020:017,Boothbay Harbor Cold Storage Company,,20,18,17
+ME:1897-EX:020:018,Brunswick Land Company,,20,18,18
+ME:1897-EX:020:019,Boston Paper Slate Pad Company,,20,18,19
+ME:1897-EX:020:020,Bryants Pond Steam Mill Company,,20,18,20
+ME:1897-EX:020:021,Boston and Colorado Gold and Silver Mining Company,,20,18,21
+ME:1897-EX:020:022,Boston Cash Register Company,,20,18,22
+ME:1897-EX:020:023,Blaine Masonic Hall Association,,20,18,23
+ME:1897-EX:020:024,Burnell Shoe Company,,20,18,24
+ME:1897-EX:020:025,Bell Specialty Company,,20,18,25
+ME:1897-EX:020:026,Business Improvement Company,,20,18,26
+ME:1897-EX:020:027,Brown Thurston Company,,20,18,27
+ME:1897-EX:020:028,Boston Switch Manufacturing Company,,20,18,28
+ME:1897-EX:021:001,Consolidated Electric Manufacturing Company,,21,19,1
+ME:1897-EX:021:002,Commonwealth Soap Company,,21,19,2
+ME:1897-EX:021:003,Columbia Looking Glass Company,,21,19,3
+ME:1897-EX:021:004,Carleton Company,,21,19,4
+ME:1897-EX:021:005,Columbian Clock Company,,21,19,5
+ME:1897-EX:021:006,Continental Silver Mining Company,,21,19,6
+ME:1897-EX:021:007,Commercial Coffee Company,,21,19,7
+ME:1897-EX:021:008,Chamber of Commerce Company,,21,19,8
+ME:1897-EX:021:009,Continental Grate Company,,21,19,9
+ME:1897-EX:021:010,Choco Hydraulic Mining Company,,21,19,10
+ME:1897-EX:021:011,Cheney Flexible Loom Reed Company,,21,19,11
+ME:1897-EX:021:012,Carbon Manufacturing Company,,21,19,12
+ME:1897-EX:021:013,Dirigo Roofing Company,,21,19,13
+ME:1897-EX:021:014,Dexter and Piscataquis Railroad Company,,21,19,14
+ME:1897-EX:021:015,Doucet Lock Stitch Machine Company,,21,19,15
+ME:1897-EX:021:016,Diamond Medicine Company,,21,19,16
+ME:1897-EX:021:017,Dexter Tool Company,,21,19,17
+ME:1897-EX:021:018,Dr. Earl S. Sloan Company,,21,19,18
+ME:1897-EX:021:019,Elmdale Gold Mining Company,,21,19,19
+ME:1897-EX:021:020,Edwin T. Stevens Company,,21,19,20
+ME:1897-EX:021:021,Eastern Ventilated Shoe and Shank Company,,21,19,21
+ME:1897-EX:021:022,Empire Manufacturing Company,,21,19,22
+ME:1897-EX:021:023,Elmira Coal Company,,21,19,23
+ME:1897-EX:021:024,E. B. Bean Company,,21,19,24
+ME:1897-EX:021:025,E. J. Hoadley Company,,21,19,25
+ME:1897-EX:021:026,Eagle Gold Mining Company,,21,19,26
+ME:1897-EX:021:027,Empire Mining Company of America,,21,19,27
+ME:1897-EX:021:028,Economic Lamp Company,,21,19,28
+ME:1897-EX:021:029,Foxcroft Improvement Company,,21,19,29
+ME:1897-EX:021:030,Fred Verplast Company,,21,19,30
+ME:1897-EX:021:031,Forest City Creamery,,21,19,31
+ME:1897-EX:021:032,"Forest Grange Co-operation Association, No. 125",,21,19,32
+ME:1897-EX:021:033,Fenwick Collar and Cuff Machine Company,,21,19,33
+ME:1897-EX:022:001,Green Mountain Compound Company,,22,20,1
+ME:1897-EX:022:002,Groder Medicine Company,,22,20,2
+ME:1897-EX:022:003,Globe Dry Goods Company,,22,20,3
+ME:1897-EX:022:004,Gilbert Childs Company,,22,20,4
+ME:1897-EX:022:005,Hub Drug Company,,22,20,5
+ME:1897-EX:022:006,Haverhill Pharmacal Company,,22,20,6
+ME:1897-EX:022:007,Harold Weston Company,,22,20,7
+ME:1897-EX:022:008,Hancock Point Wharf Company,,22,20,8
+ME:1897-EX:022:009,Harvey Manufacturing and Improvement Company,,22,20,9
+ME:1897-EX:022:010,International Fastener Company,,22,20,10
+ME:1897-EX:022:011,Jones Special Machine Company,,22,20,11
+ME:1897-EX:022:012,John L. Puringtons' Sons,,22,20,12
+ME:1897-EX:022:013,Kennebunk Driving Park Company,,22,20,13
+ME:1897-EX:022:014,L'Observateur Publishing Company,,22,20,14
+ME:1897-EX:022:015,Land and Sea Safety Ladder Company,,22,20,15
+ME:1897-EX:022:016,L. J. Wheelden Company,,22,20,16
+ME:1897-EX:022:017,Ligniform Tubing Company,,22,20,17
+ME:1897-EX:022:018,Lothrop Car Fender Company,,22,20,18
+ME:1897-EX:022:019,Lynn Dredging Company,,22,20,19
+ME:1897-EX:022:020,Maine Tin Mining Company,,22,20,20
+ME:1897-EX:022:021,Middlesex Gold Mining Company,,22,20,21
+ME:1897-EX:022:022,McKay Electric Reciprocating Tool Company,,22,20,22
+ME:1897-EX:022:023,Middlesex Publishing Company,,22,20,23
+ME:1897-EX:022:024,Metropolitan Furniture Company,,22,20,24
+ME:1897-EX:022:025,Malden Machine Company,,22,20,25
+ME:1897-EX:022:026,Morgan Air System Company,,22,20,26
+ME:1897-EX:022:027,Mathison Button Company,,22,20,27
+ME:1897-EX:022:028,Miller Safety Shackle Company,,22,20,28
+ME:1897-EX:022:029,Massachusetts Sanitarium Company,,22,20,29
+ME:1897-EX:022:030,Malthar Rubber Company,,22,20,30
+ME:1897-EX:022:031,Marden Car Brake Company,,22,20,31
+ME:1897-EX:022:032,McKenney 20th Century Pin Company,,22,20,32
