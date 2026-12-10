@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1899v2/PD1899v2_08.pdf",
+  "source_sha256": "c06664a89777c424d8178c940b66bafd49cc60cdc1250426c0d17a04124b9841",
+  "scope": "1899 report covering January 1898 to January 1899. Special-statute certificate filing index; dates are not necessarily organization dates. Printed page 17 is inferred from adjacent pagination.",
+  "csv": "pages-019-019.csv",
+  "csv_sha256": "54b863c4b012aea02e9fd945e277b67ec7b48228421f52cad85e77a7c3f137da",
+  "rows": 9,
+  "pages": [
+    {
+      "pdf_page": 19,
+      "printed_page": 17,
+      "rows": 9,
+      "review_render_sha256": "9f03daae6dd35a7fa35a1b697e070a88e284f004aad29497c1d61dd363fd6930"
+    }
+  ]
+}
