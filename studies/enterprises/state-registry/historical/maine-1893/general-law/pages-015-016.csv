@@ -1,0 +1,81 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1893-GL:015:001,Rockland Building Syndicate,"August 30, 1892",15,13,1
+ME:1893-GL:015:002,Richards Real Estate Company,"September 5, 1892",15,13,2
+ME:1893-GL:015:003,Rumford Falls Sulphite Company,"October 24, 1892",15,13,3
+ME:1893-GL:015:004,Rumford Falls Publishing Company,"October 29, 1892",15,13,4
+ME:1893-GL:015:005,Rodolph Medicine Company,"November 5, 1892",15,13,5
+ME:1893-GL:015:006,Richards Balanced Engine Company,"November 22, 1892",15,13,6
+ME:1893-GL:015:007,Reynolds Manufacturing Company,"December 2, 1892",15,13,7
+ME:1893-GL:015:008,Ranger McLeary Company,"December 9, 1892",15,13,8
+ME:1893-GL:015:009,Royal Crib Company,"December 10, 1892",15,13,9
+ME:1893-GL:015:010,Street Cable Engineering Company,"January 23, 1892",15,13,10
+ME:1893-GL:015:011,Sawyer Boot and Shoe Company,"February 5, 1892",15,13,11
+ME:1893-GL:015:012,State of Maine Lime Company,"February 15, 1892",15,13,12
+ME:1893-GL:015:013,Snowflake Canning Company,"February 17, 1892",15,13,13
+ME:1893-GL:015:014,Safety Brake Shoe and Construction Company,"February 18, 1892; Change of capital stock July 9, 1892.",15,13,14
+ME:1893-GL:015:015,Safety Oil Stove Company,"February 18, 1892",15,13,15
+ME:1893-GL:015:016,Schlotterbeck and Foss Company,"February 27, 1892",15,13,16
+ME:1893-GL:015:017,Small's Dentine Obtunder Company,"March 15, 1892",15,13,17
+ME:1893-GL:015:018,"South West, North East, Seal and Bar Harbor Steamboat Company","March 23, 1892",15,13,18
+ME:1893-GL:015:019,Saco Valley Lumber Company,"March 24, 1892",15,13,19
+ME:1893-GL:015:020,Syndicate Investment Company,"March 31, 1892",15,13,20
+ME:1893-GL:015:021,Saccarappa Hosiery Company,"April 27, 1892",15,13,21
+ME:1893-GL:015:022,"Standard Electric Heat, Light and Power Company","May 11, 1892; Capital stock increased December 16, 1892.",15,13,22
+ME:1893-GL:015:023,Scanlon Company,"May 12, 1892",15,13,23
+ME:1893-GL:015:024,Sprague Shoe Company,"May 14, 1892",15,13,24
+ME:1893-GL:015:025,Suffolk Electric Company,"June 2, 1892; Directors changed August 2, 1892.",15,13,25
+ME:1893-GL:015:026,Specialty Manufacturing Company,"June 8, 1892",15,13,26
+ME:1893-GL:015:027,Souvenir Publishing Company,"June 25, 1892",15,13,27
+ME:1893-GL:015:028,Schoodoc Pond Packing Company,"July 7, 1892",15,13,28
+ME:1893-GL:015:029,Swift Live Stock Transportation Company,"July 22, 1892",15,13,29
+ME:1893-GL:015:030,St. Croix Mining Company,"August 3, 1892; Capital stock increased November 19, 1892.",15,13,30
+ME:1893-GL:015:031,Smith Friction Drill and Tool Company,"August 6, 1892",15,13,31
+ME:1893-GL:015:032,Stenotype Company,"August 6, 1892",15,13,32
+ME:1893-GL:015:033,Sinclair Plaster Wall and Ceiling Company,"August 31, 1892",15,13,33
+ME:1893-GL:015:034,Shaw and Morse Lumber Company,"September 8, 1892",15,13,34
+ME:1893-GL:015:035,Steam Heated Horn Company,"September 10, 1892",15,13,35
+ME:1893-GL:015:036,Standard Lubricant Company,"October 3, 1892",15,13,36
+ME:1893-GL:015:037,Selma Photo Electric Manufacturing Company,"October 10, 1892",15,13,37
+ME:1893-GL:015:038,Solomon Drug Company,"October 14, 1892",15,13,38
+ME:1893-GL:015:039,Spring Shank and Heel Company,"October 24, 1892",15,13,39
+ME:1893-GL:015:040,Shawmut Fuse Wire Company,"November 1, 1892",15,13,40
+ME:1893-GL:015:041,Shirley Woolen Company,"November 2, 1892",15,13,41
+ME:1893-GL:016:001,Sanford Hotel Company,"November 10, 1892",16,14,1
+ME:1893-GL:016:002,Standard Glass Insulator Company,"November 15, 1892",16,14,2
+ME:1893-GL:016:003,Sevigue Specialty Company,"November 17, 1892",16,14,3
+ME:1893-GL:016:004,Standard Granite Company,"November 26, 1892",16,14,4
+ME:1893-GL:016:005,St. Croix Hall Company,"November 29, 1892",16,14,5
+ME:1893-GL:016:006,Sawyer Publishing Company,"November 29, 1892",16,14,6
+ME:1893-GL:016:007,Scott Machine Company,"December 30, 1892",16,14,7
+ME:1893-GL:016:008,Toilet Paper Supply Company,"February 5, 1892",16,14,8
+ME:1893-GL:016:009,Tokene Company,"April 22, 1892",16,14,9
+ME:1893-GL:016:010,Thomas H. Brackett Company,"May 13, 1892",16,14,10
+ME:1893-GL:016:011,Two Hundred Associates Real Estate Company,"June 21, 1892",16,14,11
+ME:1893-GL:016:012,Torrey Roller Bushing Works,"August 3, 1892",16,14,12
+ME:1893-GL:016:013,Tremont Stock Exchange,"September 24, 1892",16,14,13
+ME:1893-GL:016:014,Thaddeus S. Cobb Machinery Company,"December 2, 1892",16,14,14
+ME:1893-GL:016:015,Union Manufacturing Company,"January 1, 1892",16,14,15
+ME:1893-GL:016:016,United States Mailing Case Company,"April 25, 1892",16,14,16
+ME:1893-GL:016:017,U. S. Postage Stamp Delivery Company,"May 6, 1892; Number directors increased, May 26, 1892.",16,14,17
+ME:1893-GL:016:018,Unity Lake Land and Improvement Association,"July 5, 1892",16,14,18
+ME:1893-GL:016:019,Union Market Company,"August 15, 1892",16,14,19
+ME:1893-GL:016:020,United States Butter Company,"September 22, 1892",16,14,20
+ME:1893-GL:016:021,United States Linen Company,"September 28, 1892",16,14,21
+ME:1893-GL:016:022,Universal Street Sweeping Machine Company,"October 24, 1892",16,14,22
+ME:1893-GL:016:023,Union Sand Paper and Emery Wheel Company,"December 15, 1892",16,14,23
+ME:1893-GL:016:024,United States Whip Company,"December 31, 1892",16,14,24
+ME:1893-GL:016:025,Vanceboro Manufacturing Company,"January 23, 1892; Number of directors increased, March 19, 1892.",16,14,25
+ME:1893-GL:016:026,Vinalhaven and Rockland Steamboat Company,"February 16, 1892",16,14,26
+ME:1893-GL:016:027,Van Choate Electric Car and Light Company,"April 23, 1892; Number of directors increased, November 21, 1892.",16,14,27
+ME:1893-GL:016:028,Vegetal Company,"July 1, 1892",16,14,28
+ME:1893-GL:016:029,Vinalhaven Steamboat Company,"November 11, 1892",16,14,29
+ME:1893-GL:016:030,William R. Brown Company,"January 14, 1892",16,14,30
+ME:1893-GL:016:031,William H. Richardson Company,"January 16, 1892",16,14,31
+ME:1893-GL:016:032,W. H. Parsons and Company,"January 19, 1892",16,14,32
+ME:1893-GL:016:033,World's Fair Association Transportation Company,"January 25, 1892",16,14,33
+ME:1893-GL:016:034,Wood Harmon Company,"February 24, 1892",16,14,34
+ME:1893-GL:016:035,Williamson Bigelow Company,"February 27, 1892",16,14,35
+ME:1893-GL:016:036,Wright Machine Company,"March 19, 1892",16,14,36
+ME:1893-GL:016:037,Wood Harmon Land Company,"April 5, 1892",16,14,37
+ME:1893-GL:016:038,Waldron Electrical Company,"April 6, 1892",16,14,38
+ME:1893-GL:016:039,Waverly Woolen Company,"April 6, 1892; Capital stock increased, May 18, 1892.",16,14,39
