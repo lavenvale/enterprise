@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "Reported dissolution in separately titled list; the mode and date precision must not be inferred.",
+  "csv": "pages-228-229.csv",
+  "csv_sha256": "15740874b3e68ac711717a4da4cf412127979b8416f9e8f44bac144359206a62",
+  "rows": 46,
+  "pages": [
+    {
+      "pdf_page": 228,
+      "printed_page": 226,
+      "rows": 37,
+      "review_render_sha256": "f6e35aea545ab6bce22a10092c90bd0561255e48eabdbff0d9862dd4809b9c4c"
+    },
+    {
+      "pdf_page": 229,
+      "printed_page": 227,
+      "rows": 9,
+      "review_render_sha256": "299c6147020002ae715c25b1637b2d5a6269550038b0dd5bb27ef261e789cad4"
+    }
+  ]
+}
