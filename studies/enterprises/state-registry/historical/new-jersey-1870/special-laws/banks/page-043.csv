@@ -1,0 +1,52 @@
+source_row_id,company_name_as_indexed,heading_as_indexed,reference_date,locator_as_indexed,qualifier_as_indexed,pdf_page,printed_page,row
+NJ:1870-SL:043:001,Rahway Savings Institution,Banks,1851-02-19,P. L. p. 60,,43,35,1
+NJ:1870-SL:043:002,Rahway Savings Institution,Banks,1864-03-15,P. L. p. 288,,43,35,2
+NJ:1870-SL:043:003,Rahway Savings Institution,Banks,1865-03-29,P. L. p. 634,,43,35,3
+NJ:1870-SL:043:004,Rahway Savings Institution,Banks,1868-04-02,P. L. p. 731,,43,35,4
+NJ:1870-SL:043:005,Republic Life Assurance and Trust Company,Banks,1869-03-30,P. L. p. 901,,43,35,5
+NJ:1870-SL:043:006,Raritan Savings Bank,Banks,1869-03-30,P. L. p. 913,,43,35,6
+NJ:1870-SL:043:007,State Bank at Camden,Banks,1812-01-28,P. L. p. 3,,43,35,7
+NJ:1870-SL:043:008,State Bank at Camden,Banks,1813-02-15,P. L. p. 19,,43,35,8
+NJ:1870-SL:043:009,State Bank at Camden,Banks,1813-02-20,P. L. p. 42,,43,35,9
+NJ:1870-SL:043:010,State Bank at Camden,Banks,1813-11-01,P. L. p. 59,,43,35,10
+NJ:1870-SL:043:011,State Bank at Camden,Banks,1822-11-26,P. L. p. 91,,43,35,11
+NJ:1870-SL:043:012,State Bank at Camden,Banks,1829-02-19,P. L. p. 65,,43,35,12
+NJ:1870-SL:043:013,State Bank at Camden,Banks,1829-02-23,P. L. p. 86,,43,35,13
+NJ:1870-SL:043:014,State Bank at Camden,Banks,1838-02-09,P. L. p. 48,,43,35,14
+NJ:1870-SL:043:015,State Bank at Camden,Banks,1849-01-26,P. L. p. 3,,43,35,15
+NJ:1870-SL:043:016,State Bank at Trenton,Banks,1812-01-28,P. L. p. 3,,43,35,16
+NJ:1870-SL:043:017,State Bank at Trenton,Banks,1813-02-15,P. L. p. 19,,43,35,17
+NJ:1870-SL:043:018,State Bank at Trenton,Banks,1813-02-20,P. L. p. 42,,43,35,18
+NJ:1870-SL:043:019,State Bank at Trenton,Banks,1813-11-01,P. L. p. 59,,43,35,19
+NJ:1870-SL:043:020,State Bank at Trenton,Banks,1826-12-13,P. L. p. 103,J. R.,43,35,20
+NJ:1870-SL:043:021,State Bank at Trenton,Banks,1828-03-04,P. L. p. 183,,43,35,21
+NJ:1870-SL:043:022,State Bank at Trenton,Banks,1829-02-14,P. L. p. 53,,43,35,22
+NJ:1870-SL:043:023,State Bank at Trenton,Banks,1829-02-21,P. L. p. 85,,43,35,23
+NJ:1870-SL:043:024,State Bank at Trenton,Banks,1829-02-23,P. L. p. 86,,43,35,24
+NJ:1870-SL:043:025,State Bank at Trenton,Banks,1845-03-27,P. L. p. 181,,43,35,25
+NJ:1870-SL:043:026,State Bank at New Brunswick,Banks,1812-01-28,P. L. p. 3,,43,35,26
+NJ:1870-SL:043:027,State Bank at New Brunswick,Banks,1813-02-15,P. L. p. 19,,43,35,27
+NJ:1870-SL:043:028,State Bank at New Brunswick,Banks,1813-02-20,P. L. p. 42,,43,35,28
+NJ:1870-SL:043:029,State Bank at New Brunswick,Banks,1813-11-01,P. L. p. 59,,43,35,29
+NJ:1870-SL:043:030,State Bank at New Brunswick,Banks,1821-11-12,P. L. p. 21,,43,35,30
+NJ:1870-SL:043:031,State Bank at New Brunswick,Banks,1829-02-19,P. L. p. 65,,43,35,31
+NJ:1870-SL:043:032,State Bank at New Brunswick,Banks,1829-02-23,P. L. p. 86,,43,35,32
+NJ:1870-SL:043:033,State Bank at New Brunswick,Banks,1851-03-14,P. L. p. 275,,43,35,33
+NJ:1870-SL:043:034,State Bank at Elizabeth,Banks,1812-01-28,P. L. p. 3,,43,35,34
+NJ:1870-SL:043:035,State Bank at Elizabeth,Banks,1813-02-15,P. L. p. 19,,43,35,35
+NJ:1870-SL:043:036,State Bank at Elizabeth,Banks,1813-02-20,P. L. p. 42,,43,35,36
+NJ:1870-SL:043:037,State Bank at Elizabeth,Banks,1813-11-01,P. L. p. 59,,43,35,37
+NJ:1870-SL:043:038,State Bank at Elizabeth,Banks,1829-02-19,P. L. p. 65,,43,35,38
+NJ:1870-SL:043:039,State Bank at Elizabeth,Banks,1829-02-23,P. L. p. 86,,43,35,39
+NJ:1870-SL:043:040,State Bank at Elizabeth,Banks,1846-02-21,P. L. p. 48,,43,35,40
+NJ:1870-SL:043:041,State Bank at Elizabeth,Banks,1855-03-09,P. L. p. 210,,43,35,41
+NJ:1870-SL:043:042,State Bank at Elizabeth,Banks,1864-03-24,P. L. p. 393,,43,35,42
+NJ:1870-SL:043:043,State Bank at Newark,Banks,1812-01-28,P. L. p. 3,,43,35,43
+NJ:1870-SL:043:044,State Bank at Newark,Banks,1813-02-15,P. L. p. 19,,43,35,44
+NJ:1870-SL:043:045,State Bank at Newark,Banks,1813-02-20,P. L. p. 42,,43,35,45
+NJ:1870-SL:043:046,State Bank at Newark,Banks,1813-11-01,P. L. p. 59,,43,35,46
+NJ:1870-SL:043:047,State Bank at Newark,Banks,1829-02-19,P. L. p. 65,,43,35,47
+NJ:1870-SL:043:048,State Bank at Newark,Banks,1829-02-23,P. L. p. 86,,43,35,48
+NJ:1870-SL:043:049,State Bank at Newark,Banks,1832-02-18,P. L. p. 55,,43,35,49
+NJ:1870-SL:043:050,State Bank at Newark,Banks,1836-03-09,P. L. p. 351,,43,35,50
+NJ:1870-SL:043:051,State Bank at Newark,Banks,1850-03-07,P. L. p. 291,,43,35,51
