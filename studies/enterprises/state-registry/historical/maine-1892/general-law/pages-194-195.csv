@@ -1,0 +1,57 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:194:001,Union Shuttle Manufacturing Company,"Portland, September 15, 1884",194,192,1
+ME:1892-GL:194:002,Union Hall Company,"Bangor, September 16, 1884",194,192,2
+ME:1892-GL:194:003,Underwood Hotel Company,"Portland, September 22, 1884; Name changed to Underwood Company, and capital stock increased, December 30, 1887",194,192,3
+ME:1892-GL:194:004,United States Car Coupler Company,"Portland, December 20, 1884; Increase of directors, September 1, 1886",194,192,4
+ME:1892-GL:194:005,United States Coffee Press Company,"Portland, January 26, 1885",194,192,5
+ME:1892-GL:194:006,Union Bearing and Lubricator Company,"Portland, February 25, 1885",194,192,6
+ME:1892-GL:194:007,United States Railway Supply Company,"Portland, March 17, 1885",194,192,7
+ME:1892-GL:194:008,United States Coal Elevator Company,"Portland, March 21, 1885; Dissolved, January 16, 1889",194,192,8
+ME:1892-GL:194:009,Union Manufacturing Company,"Lewiston, October 29, 1885",194,192,9
+ME:1892-GL:194:010,Union Malt Machine Company,"Portland, November 30, 1885",194,192,10
+ME:1892-GL:194:011,United States Fire Works Company,"Portland, March 3, 1886",194,192,11
+ME:1892-GL:194:012,United States Pump and Valve Company,"Kittery, March 18, 1886",194,192,12
+ME:1892-GL:194:013,Union Ice Company,"Bangor, April 22, 1886",194,192,13
+ME:1892-GL:194:014,United Gas Company of Maine,"Portland, June 7, 1886",194,192,14
+ME:1892-GL:194:015,Union Hall Company,"South Thomaston, July 21, 1886",194,192,15
+ME:1892-GL:194:016,Ute Mining Company,"Portland, November 5, 1886",194,192,16
+ME:1892-GL:194:017,Uncle Sam Electric Light and Battery Company,"Portland, December 10, 1886",194,192,17
+ME:1892-GL:194:018,Union Pottery Company,"Portland, December 27, 1886; Directors decreased, August 3, 1887",194,192,18
+ME:1892-GL:194:019,United States Bottle Packing Company,"Portland, March 12, 1887",194,192,19
+ME:1892-GL:194:020,Union Publishing Company,"Bangor, September 14, 1887; Capital stock increased, September 19, 1889",194,192,20
+ME:1892-GL:194:021,Union Inner Sole Company,"Kittery, November 28, 1887",194,192,21
+ME:1892-GL:194:022,United Copper Mining and Smelting Company,"Saco, March 2, 1888",194,192,22
+ME:1892-GL:194:023,"Union Grapple Company of Norway, Maine","March 17, 1888",194,192,23
+ME:1892-GL:194:024,United Manufacturing Company,"Portland, August 28, 1888",194,192,24
+ME:1892-GL:194:025,United Security Company of Maine,"Portland, September 5, 1888",194,192,25
+ME:1892-GL:194:026,United States Plating Company,"Kittery, September 8, 1888",194,192,26
+ME:1892-GL:194:027,United States Car Fire and Light Extinguisher Company,"Kittery, September 25, 1888",194,192,27
+ME:1892-GL:194:028,"United Gas, Fuel and Light Company","Gardiner, November 14, 1888",194,192,28
+ME:1892-GL:195:001,Union Mill Company,"Kennebunk, December 29, 1888",195,193,1
+ME:1892-GL:195:002,United Indurated Fibre Company,"Portland, January 5, 1889",195,193,2
+ME:1892-GL:195:003,Universal Ventilator Manufacturing Company,"January 15, 1889; Capital stock increased, February 5, 1889",195,193,3
+ME:1892-GL:195:004,Union Carpet Lining Company,"Name changed from Harvard Mills Company, March 9, 1889; Capital stock increased, December 30, 1891",195,193,4
+ME:1892-GL:195:005,United States Volta Electric Battery Company,"Portland, March 18, 1889; Directors increased, May 15, 1889",195,193,5
+ME:1892-GL:195:006,United States Motor Power Company,"Kittery, April 4, 1889",195,193,6
+ME:1892-GL:195:007,Union Electric Car Company,"Saco, April 11, 1889",195,193,7
+ME:1892-GL:195:008,Urtica Company,"Saco, April 11, 1889",195,193,8
+ME:1892-GL:195:009,United States Atomizer Company,"Portland, April 22, 1889",195,193,9
+ME:1892-GL:195:010,Union Manufacturing Company,"Portland, June 24, 1889",195,193,10
+ME:1892-GL:195:011,Union Electric Light and Power Company,"Norridgewock, August 15, 1889",195,193,11
+ME:1892-GL:195:012,United States Fiberine Company,"Portland, August 17, 1889",195,193,12
+ME:1892-GL:195:013,Union Fuel Company,"Saco, September 28, 1889",195,193,13
+ME:1892-GL:195:014,Unique Compound Manufacturing Company,"Kittery, November 11, 1889",195,193,14
+ME:1892-GL:195:015,United States Heating and Plumbing Company,"January 24, 1890; Change of directors, April 3, 1890",195,193,15
+ME:1892-GL:195:016,Universal Lasting Machine Company,"May 1, 1890",195,193,16
+ME:1892-GL:195:017,United Electric Securities Company,"May 23, 1890",195,193,17
+ME:1892-GL:195:018,Union Device Company,"May 24, 1890",195,193,18
+ME:1892-GL:195:019,Union Hall Corporation,"June 6, 1890",195,193,19
+ME:1892-GL:195:020,United States Storage Battery Company,"June 10, 1890",195,193,20
+ME:1892-GL:195:021,Upton Grove Land and Improvement Company,"July 8, 1890",195,193,21
+ME:1892-GL:195:022,Union Iron Works,"July 18, 1890; Capital stock increased, November 11, 1891",195,193,22
+ME:1892-GL:195:023,Union Tow Boat and Barge Company,"July 29, 1890",195,193,23
+ME:1892-GL:195:024,United States Napping Machine Company,"July 29, 1890",195,193,24
+ME:1892-GL:195:025,United States Electric Fire Signal Company,"July 30, 1890; Directors increased, September 13, 1890",195,193,25
+ME:1892-GL:195:026,Union Illuminating and Fuel Gas Company,"August 12, 1890; Preferred stock created, December 19, 1891",195,193,26
+ME:1892-GL:195:027,United States Phosphate Company,"September 6, 1890",195,193,27
+ME:1892-GL:195:028,Union Co-operative Company,"October 4, 1890",195,193,28
