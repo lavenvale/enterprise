@@ -1,0 +1,69 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1898-GL:007:001,Brunswick Hotel Company,"May 19, 1897",7,5,1
+ME:1898-GL:007:002,Berlin Water Company,"May 27, 1897",7,5,2
+ME:1898-GL:007:003,Bankruptcy Publishing Company,"June 5, 1897",7,5,3
+ME:1898-GL:007:004,Babcock Electric Lead and Deep Sea Sounder Company,"June 15, 1897",7,5,4
+ME:1898-GL:007:005,Boston Wood Rim Company of Toronto,"June 18, 1897",7,5,5
+ME:1898-GL:007:006,Bates and Guild Company,"June 26, 1897",7,5,6
+ME:1898-GL:007:007,Bangor Auditorium Association,"July 10, 1897",7,5,7
+ME:1898-GL:007:008,Boston Fire Dispatch Company,"July 24, 1897",7,5,8
+ME:1898-GL:007:009,Boyd and Corey Shoe Company of Augusta,"July 24, 1897",7,5,9
+ME:1898-GL:007:010,Blanchard Manufacturing and Canning Company,"August 4, 1897",7,5,10
+ME:1898-GL:007:011,Bellows Falls Electric Light Company,"August 6, 1897",7,5,11
+ME:1898-GL:007:012,Boston and Halifax Lumber Company,"August 13, 1897",7,5,12
+ME:1898-GL:007:013,Boston Zoological Society,"August 19, 1897",7,5,13
+ME:1898-GL:007:014,Barre Quarry Company,"August 25, 1897",7,5,14
+ME:1898-GL:007:015,Bay State Shoe Machine Company,"August 25, 1897",7,5,15
+ME:1898-GL:007:016,Boston and Alaska Transportation Company,"September 13, 1897",7,5,16
+ME:1898-GL:007:017,Boston Water and Light Company,"September 14, 1897",7,5,17
+ME:1898-GL:007:018,Boston and Northwestern Mining Company,"September 21, 1897",7,5,18
+ME:1898-GL:007:019,Boston and Yukon Transportation and Supply Company,"September 22, 1897",7,5,19
+ME:1898-GL:007:020,Boston General Manufacturing Company,"September 24, 1897",7,5,20
+ME:1898-GL:007:021,"Boston, Bar Harbor and Machias Steamship Company","September 30, 1897",7,5,21
+ME:1898-GL:007:022,Bemis Mills,"October 2, 1897",7,5,22
+ME:1898-GL:007:023,Bridgton Water Company,"October 2, 1897",7,5,23
+ME:1898-GL:007:024,Boston Lock Company,"October 16, 1897",7,5,24
+ME:1898-GL:007:025,Bangor Electric Clock Company,"October 19, 1897",7,5,25
+ME:1898-GL:007:026,Boston Checking Company,"October 25, 1897",7,5,26
+ME:1898-GL:007:027,Bromfield Spa,"October 25, 1897",7,5,27
+ME:1898-GL:007:028,Burr Bobbin Holder and Thread Catcher Company,"November 18, 1897",7,5,28
+ME:1898-GL:007:029,"Boston, Seattle Transportation and Trading Company","November 29, 1897",7,5,29
+ME:1898-GL:007:030,Boston Radiator Company,"November 30, 1897",7,5,30
+ME:1898-GL:007:031,Bay State Seam Face Granite Company,"November 30, 1897",7,5,31
+ME:1898-GL:008:001,C. Withington & Sons,"January 6, 1897",8,6,1
+ME:1898-GL:008:002,Celtic Publishing Company,"January 7, 1897",8,6,2
+ME:1898-GL:008:003,Cream Publishing Company,"January 8, 1897",8,6,3
+ME:1898-GL:008:004,College Athelete Publishing Company,"January 9, 1897",8,6,4
+ME:1898-GL:008:005,Cable Cycle Company,"January 20, 1897",8,6,5
+ME:1898-GL:008:006,Cecilian Harp Organ Company,"February 2, 1897",8,6,6
+ME:1898-GL:008:007,Collyer Inner Sole and Thread Lasting Machine Company,"February 25, 1897",8,6,7
+ME:1898-GL:008:008,Crawford Electric Company,"March 3, 1897",8,6,8
+ME:1898-GL:008:009,Century Hammock Company,"March 6, 1897",8,6,9
+ME:1898-GL:008:010,Cosmopolitan Manufacturing Company,"March 8, 1897",8,6,10
+ME:1898-GL:008:011,Creamery Real Estate Company,"March 10, 1897",8,6,11
+ME:1898-GL:008:012,C. W. Davis Paper Company,"March 26, 1897",8,6,12
+ME:1898-GL:008:013,Consolidated Rotary Rounder Company,"March 30, 1897",8,6,13
+ME:1898-GL:008:014,Cox and Ward Company,"April 15, 1897",8,6,14
+ME:1898-GL:008:015,Creamer-Wing Laundry Company,"April 16, 1897",8,6,15
+ME:1898-GL:008:016,Combination Toilet Stand Company,"May 8, 1897",8,6,16
+ME:1898-GL:008:017,Climax Cereal Coffee Company,"May 10, 1897",8,6,17
+ME:1898-GL:008:018,Crows Nest Mining Company,"May 12, 1897",8,6,18
+ME:1898-GL:008:019,Colonial Stamp Company,"May 13, 1897",8,6,19
+ME:1898-GL:008:020,Chicago Beef and Grocery Company,"May 19, 1897",8,6,20
+ME:1898-GL:008:021,Citizens Investment Company,"May 21, 1897",8,6,21
+ME:1898-GL:008:022,"Collins Type-Writer Attachment Company, (Limited.)","May 21, 1897",8,6,22
+ME:1898-GL:008:023,Coburn Boot and Shoe Manufacturing Company,"May 22, 1897",8,6,23
+ME:1898-GL:008:024,Chama Gold Mining Company,"May 24, 1897",8,6,24
+ME:1898-GL:008:025,Construction and Security Company,"May 29, 1897",8,6,25
+ME:1898-GL:008:026,Continental Electric Company,"May 31, 1897",8,6,26
+ME:1898-GL:008:027,Clarke Motor Company,"June 8, 1897",8,6,27
+ME:1898-GL:008:028,Cummings Safety Gas Burner Company,"June 16, 1897",8,6,28
+ME:1898-GL:008:029,Cornelius Dorr Company,"June 31, 1897 [as printed; impossible date]",8,6,29
+ME:1898-GL:008:030,Climax Street Sweeping Machine Company,"June 22, 1897",8,6,30
+ME:1898-GL:008:031,Cape Porpois Land Company,"June 28, 1897",8,6,31
+ME:1898-GL:008:032,Co-operative Mining and Investment Company,"July 7, 1897",8,6,32
+ME:1898-GL:008:033,Coaline Manufacturing Company,"July 22, 1897",8,6,33
+ME:1898-GL:008:034,Chrono-Cyclometer Company,"July 22, 1897",8,6,34
+ME:1898-GL:008:035,Corson Manufacturing Company,"August 6, 1897",8,6,35
+ME:1898-GL:008:036,Canadian Cable Cycle Company,"September 9, 1897",8,6,36
+ME:1898-GL:008:037,Chas. H. Crocker Company,"September 17, 1897",8,6,37
