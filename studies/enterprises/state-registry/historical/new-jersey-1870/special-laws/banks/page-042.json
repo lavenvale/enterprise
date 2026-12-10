@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Banks. Printed page 34. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Both Princeton Bank headings are retained without asserting their equivalence.",
+  "csv": "page-042.csv",
+  "csv_sha256": "bc3bc70d8462daba9c23361d0e283792571febd1d8d2b29593369050d75df0dc",
+  "rows": 24,
+  "pages": [
+    {
+      "pdf_page": 42,
+      "printed_page": 34,
+      "rows": 24,
+      "review_render_sha256": "a0bf1cbd6ed49de288b8ae542dcb2064eed1cd84071b4977c13a9494aa6f1125"
+    }
+  ]
+}
