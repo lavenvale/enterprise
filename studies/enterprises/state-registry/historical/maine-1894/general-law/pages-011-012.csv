@@ -1,0 +1,87 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1894-GL:011:001,Morse Rotary Engine Company,"February 14, 1893",11,9,1
+ME:1894-GL:011:002,McKay-Copeland Lasting Machine Company,"February 20, 1893",11,9,2
+ME:1894-GL:011:003,Mayhew Compo-Board Company,"March 6, 1893",11,9,3
+ME:1894-GL:011:004,Mountain Park Company,"March 11, 1893",11,9,4
+ME:1894-GL:011:005,Massachusetts Sanitarium Company,"March 18, 1893",11,9,5
+ME:1894-GL:011:006,Mackay Electric Reciprocating Tool Company,"April 8, 1893",11,9,6
+ME:1894-GL:011:007,Metropolitan Meter Company,"April 11, 1893",11,9,7
+ME:1894-GL:011:008,Maine Land and Building Company,"April 18, 1893; Name changed to Maine Investment Company, April 25, 1893.",11,9,8
+ME:1894-GL:011:009,Moxie Nerve Food Company of Illinois,"April 29, 1893",11,9,9
+ME:1894-GL:011:010,Mossberg Wrench Company,"May 9, 1893",11,9,10
+ME:1894-GL:011:011,"Morrell Liquor Cure Company of Providence, R. I.","May 11, 1893",11,9,11
+ME:1894-GL:011:012,Morse Manufacturing Company,"May 11, 1893",11,9,12
+ME:1894-GL:011:013,Maine Paper Company,"June 10, 1893",11,9,13
+ME:1894-GL:011:014,Maine Electrical Construction Company,"June 15, 1893",11,9,14
+ME:1894-GL:011:015,Maine Bureau of Exchange,"June 23, 1893",11,9,15
+ME:1894-GL:011:016,Maine Shore Steamboat Company,"July 7, 1893",11,9,16
+ME:1894-GL:011:017,McLoon Knife Company,"July 8, 1893",11,9,17
+ME:1894-GL:011:018,Marine and Life Saving Fog Signal Company,"July 18, 1893",11,9,18
+ME:1894-GL:011:019,Middlesex Ice Company,"July 27, 1893",11,9,19
+ME:1894-GL:011:020,Martin Tubular Carrier Company,"September 7, 1893",11,9,20
+ME:1894-GL:011:021,Monson Consolidated Slate Company,"September 30, 1893; Name changed to East Monson Slate Company, November 3, 1893.",11,9,21
+ME:1894-GL:011:022,Mica Specialty Manufacturing Company,"December 2, 1893",11,9,22
+ME:1894-GL:011:023,Morse Self-Leveling Berth and Sofa Company,"December 6, 1893",11,9,23
+ME:1894-GL:011:024,New England World's Fair Hotel Company,"January 7, 1893; Number of directors increased, March 20, 1893.",11,9,24
+ME:1894-GL:011:025,New England Ice Company,"January 19, 1893",11,9,25
+ME:1894-GL:011:026,New England Sulphite Digester Company,"January 25, 1893",11,9,26
+ME:1894-GL:011:027,National Flexible Wood-Work Company,"February 16, 1893",11,9,27
+ME:1894-GL:011:028,North Berwick Building Association,"February 25, 1893",11,9,28
+ME:1894-GL:011:029,N. A. and S. H. Burpee Furniture Company,"March 4, 1893",11,9,29
+ME:1894-GL:011:030,News Company,"April 7, 1893; Capital stock increased, May 19, 1893.",11,9,30
+ME:1894-GL:011:031,New England Advertising and Stamp Vending Company,"April 9, 1893",11,9,31
+ME:1894-GL:011:032,Nashua Machine Company,"April 24, 1893",11,9,32
+ME:1894-GL:011:033,New Multiple Press Company,"April 26, 1893",11,9,33
+ME:1894-GL:011:034,National Gas Lighting Company,"May 4, 1893",11,9,34
+ME:1894-GL:011:035,Nitro-Alkaline Fibre Company,"May 6, 1893",11,9,35
+ME:1894-GL:011:036,New England Automatic Gas Company,"May 10, 1893",11,9,36
+ME:1894-GL:011:037,Newton Water Works,"June 26, 1893",11,9,37
+ME:1894-GL:011:038,Never Break Suspender End Company,"June 26, 1893",11,9,38
+ME:1894-GL:011:039,National Cycle Company,"July 4, 1893",11,9,39
+ME:1894-GL:011:040,Northport Mountain Spring Company,"July 25, 1893",11,9,40
+ME:1894-GL:011:041,Newell and Knowlton,"July 31, 1893",11,9,41
+ME:1894-GL:011:042,New England Ice Machine Company,"August 2, 1893",11,9,42
+ME:1894-GL:011:043,New England Advertising and Stamp Machine Company,"August 8, 1893",11,9,43
+ME:1894-GL:012:001,New England Gas Control Company,"October 6, 1893",12,10,1
+ME:1894-GL:012:002,New England Shoe Manufacturing Company,"October 24, 1893",12,10,2
+ME:1894-GL:012:003,New England Construction Company,"November 3, 1893",12,10,3
+ME:1894-GL:012:004,Oriental Hotel Company,"January 4, 1893",12,10,4
+ME:1894-GL:012:005,Oxford Building Association,"January 13, 1893",12,10,5
+ME:1894-GL:012:006,Odd Fellows Hall Company of Deering,"February 17, 1893",12,10,6
+ME:1894-GL:012:007,Odd Fellows Relief Association of Maine,"April 21, 1893",12,10,7
+ME:1894-GL:012:008,O. O. Electric Light Company,"June 17, 1893",12,10,8
+ME:1894-GL:012:009,Oakland Machine Company,"October 23, 1893",12,10,9
+ME:1894-GL:012:010,Oak Island Treasure Company,"December 1, 1893",12,10,10
+ME:1894-GL:012:011,Ossipee Valley Granite Company,"December 19, 1893",12,10,11
+ME:1894-GL:012:012,Otis S. Neale Company,"December 27, 1893",12,10,12
+ME:1894-GL:012:013,Penobscot Steamboat Company,"January 13, 1893",12,10,13
+ME:1894-GL:012:014,Phenix Nerve Tonic Company,"January 20, 1893",12,10,14
+ME:1894-GL:012:015,Portland Tinware Company,"January 24, 1893",12,10,15
+ME:1894-GL:012:016,Phillips Electric Light and Power Company,"January 27, 1893",12,10,16
+ME:1894-GL:012:017,Pejepscot Paper Company,"January 31, 1893",12,10,17
+ME:1894-GL:012:018,Portelectric Company,"February 3, 1893",12,10,18
+ME:1894-GL:012:019,Peabody Trading Company,"March 25, 1893; Capital stock increased November 1, 1893.",12,10,19
+ME:1894-GL:012:020,Pownal Spring Company,"March 31, 1893; Capital stock increased August 7, 1893.",12,10,20
+ME:1894-GL:012:021,Popham Beach Real Estate and Hotel Company,"April 12, 1893",12,10,21
+ME:1894-GL:012:022,Pawtucket Cabinet Company,"April 29, 1893",12,10,22
+ME:1894-GL:012:023,Penobscot Machine Company,"May 4, 1893",12,10,23
+ME:1894-GL:012:024,Portland Dry Plate Company,"May 8, 1893",12,10,24
+ME:1894-GL:012:025,Perfection Cleanout Company,"June 1, 1893",12,10,25
+ME:1894-GL:012:026,Pine Lake Water Company,"June 8, 1893",12,10,26
+ME:1894-GL:012:027,Patten Water Company,"June 14, 1893",12,10,27
+ME:1894-GL:012:028,Pasteur Drug Company,"July 5, 1893",12,10,28
+ME:1894-GL:012:029,Portland Ammoniate Company,"August 2, 1893",12,10,29
+ME:1894-GL:012:030,Professor Gardner Soap Company,"August 7, 1893",12,10,30
+ME:1894-GL:012:031,Penobscot Pulp and Paper Company,"August 19, 1893",12,10,31
+ME:1894-GL:012:032,Pownal Company,"September 9, 1893",12,10,32
+ME:1894-GL:012:033,Palmer Grocery Company,"September 19, 1893",12,10,33
+ME:1894-GL:012:034,Pythian Herald Company,"September 21, 1893",12,10,34
+ME:1894-GL:012:035,Portland Automatic Scale Company,"September 25, 1893; Number of directors increased, November 16, 1893.",12,10,35
+ME:1894-GL:012:036,Pliable Shoe Company,"November 4, 1893",12,10,36
+ME:1894-GL:012:037,Pearl Square-Auger Manufacturing Company,"November 9, 1893",12,10,37
+ME:1894-GL:012:038,Penobscot and Kennebec Land Company,"November 23, 1893",12,10,38
+ME:1894-GL:012:039,P. H. and J. M. Brown Company,"November 28, 1893",12,10,39
+ME:1894-GL:012:040,Peoples' Cause Publishing Company,"November 29, 1893",12,10,40
+ME:1894-GL:012:041,Puritan Publishing Company,"December 20, 1893",12,10,41
+ME:1894-GL:012:042,Providence Tire Company,"December 21, 1893",12,10,42
+ME:1894-GL:012:043,Park Remedy Company,"December 27, 1893",12,10,43
