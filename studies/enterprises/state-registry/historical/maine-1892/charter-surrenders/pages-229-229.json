@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "Separately titled charter-surrender list; observations are not new incorporations.",
+  "csv": "pages-229-229.csv",
+  "csv_sha256": "37fb2e7e7754e55cac7902c2f48feb33cb4651edcef028bb9952debc89e64271",
+  "rows": 5,
+  "pages": [
+    {
+      "pdf_page": 229,
+      "printed_page": 227,
+      "rows": 5,
+      "review_render_sha256": "299c6147020002ae715c25b1637b2d5a6269550038b0dd5bb27ef261e789cad4"
+    }
+  ]
+}
