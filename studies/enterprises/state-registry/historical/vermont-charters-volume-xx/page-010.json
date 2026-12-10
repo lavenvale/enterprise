@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 6 of Vermont State Papers Volume XX. References describe legislation or formation-record entries as indexed, not actual operating dates or an exhaustive modern register. A consolidation authorization does not establish that a transaction closed.",
+  "csv": "page-010.csv",
+  "csv_sha256": "5625f313169e9563e29a802c780de11aaee782cf08024bfec215d7997ff1561f",
+  "rows": 25,
+  "name_headings": 15,
+  "pages": [
+    {
+      "pdf_page": 10,
+      "printed_page": 6,
+      "rows": 25,
+      "review_render_sha256": "133453749678bc4d1c9ed2583abbd3cc052bf4752b524a77df7ef3a9b7edc007"
+    }
+  ]
+}
