@@ -1,0 +1,18 @@
+{
+  "authority": "Nebraska Secretary of State; digitized by Nebraska Library Commission",
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1902.pdf",
+  "source_sha256": "e7959bf89b91743880d5c38b13844e0ac07cc0e3acce017eb07567531adc83de",
+  "source_size_bytes": 36180912,
+  "scope": "Miscellaneous incorporations section in the biennium ending November 30, 1902. Rows are instrument observations, not unique corporations. Place is place of business as printed, not incorporation jurisdiction. Capital not transcribed.",
+  "csv": "page-022.csv",
+  "csv_sha256": "501c58ee4986c1071545b40be09fa714e64605a457ca5f1d7366f77652b8298c",
+  "rows": 24,
+  "pages": [
+    {
+      "pdf_page": 22,
+      "printed_page": 24,
+      "rows": 24,
+      "review_render_sha256": "48a5672d5a73916a4f57cbf4a6fe2bb053e84b0e70610881228cfb1cbc3077d7"
+    }
+  ]
+}
