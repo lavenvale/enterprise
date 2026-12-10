@@ -1,0 +1,90 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1893-GL:011:001,Industrial Trustee Company,"March 8, 1892",11,9,1
+ME:1893-GL:011:002,Iona Manufacturing Company,"March 31, 1892",11,9,2
+ME:1893-GL:011:003,Illinois Automatic Salesman Company,"April 4, 1892",11,9,3
+ME:1893-GL:011:004,Invisible Eyelet Company,"April 23, 1892",11,9,4
+ME:1893-GL:011:005,International Novelty Machine and Automaton Company,"May 4, 1892",11,9,5
+ME:1893-GL:011:006,International Loom Attachment Company,"August 10, 1892",11,9,6
+ME:1893-GL:011:007,Isles of Shoals Company,"September 22, 1892",11,9,7
+ME:1893-GL:011:008,Imperial Chemical Company,"November 22, 1892",11,9,8
+ME:1893-GL:011:009,John P. Hunt Company,"February 11, 1892",11,9,9
+ME:1893-GL:011:010,James Bailey Company,"March 2, 1892",11,9,10
+ME:1893-GL:011:011,J. B. Lewis Company,"March 8, 1892",11,9,11
+ME:1893-GL:011:012,Joseph Knight Company,"March 29, 1892",11,9,12
+ME:1893-GL:011:013,Johnson Gas Radiator Company of New England,"April 16, 1892",11,9,13
+ME:1893-GL:011:014,Jordan Electric Train Signal Company,"May 7, 1892",11,9,14
+ME:1893-GL:011:015,J. F. Parkhurst and Son Company,"May 13, 1892",11,9,15
+ME:1893-GL:011:016,J. C. Budd Company,"May 26, 1892",11,9,16
+ME:1893-GL:011:017,Johnston Motor and Electric Company,"May 26, 1892",11,9,17
+ME:1893-GL:011:018,Jonesport Red Granite Company,"May 27, 1892",11,9,18
+ME:1893-GL:011:019,J. Grant Manufacturing Company,"June 1, 1892",11,9,19
+ME:1893-GL:011:020,J. B. Simas Pharmacal Company,"June 25, 1892",11,9,20
+ME:1893-GL:011:021,John D. Wayne Manufacturing Company,"July 8, 1892",11,9,21
+ME:1893-GL:011:022,Joseph M. Wales Manufacturing Company,"August 3, 1892",11,9,22
+ME:1893-GL:011:023,J. F. Carter Company,"August 9, 1892",11,9,23
+ME:1893-GL:011:024,J. A. W. Seabury Company,"September 16, 1892",11,9,24
+ME:1893-GL:011:025,Joseph M. Wales Iron Manufacturing Company,"October 20, 1892",11,9,25
+ME:1893-GL:011:026,Journal Printing Company,"December 28, 1892",11,9,26
+ME:1893-GL:011:027,Kittson Brown Process Company,"January 19, 1892",11,9,27
+ME:1893-GL:011:028,King Manufacturing Company,"January 30, 1892",11,9,28
+ME:1893-GL:011:029,Keeley Institute Association,"April 14, 1892",11,9,29
+ME:1893-GL:011:030,Knowles Manufacturing Company,"April 30, 1892",11,9,30
+ME:1893-GL:011:031,King Brick Manufacturing Company,"June 1, 1892",11,9,31
+ME:1893-GL:011:032,Knox Broom Company,"June 28, 1892",11,9,32
+ME:1893-GL:011:033,Knox Cooperage Company,"July 27, 1892",11,9,33
+ME:1893-GL:011:034,Knox Fish Protective Association,"October 20, 1892",11,9,34
+ME:1893-GL:011:035,Linenoid Casket Company,"January 14, 1892",11,9,35
+ME:1893-GL:011:036,Lawson Manufacturing Company,"January 20, 1892",11,9,36
+ME:1893-GL:011:037,Latona Mineral Spring Company,"March 16, 1892",11,9,37
+ME:1893-GL:011:038,Lawrence Company,"April 16, 1892",11,9,38
+ME:1893-GL:011:039,Long Island Parlor Car and Sleeping Coach Company,"May 3, 1892",11,9,39
+ME:1893-GL:011:040,Livermore Falls Creamery Association,"May 10, 1892",11,9,40
+ME:1893-GL:011:041,Lubec Wharf Company,"August 20, 1892",11,9,41
+ME:1893-GL:011:042,Lookout Mountain Consolidated Company,"September 16, 1892",11,9,42
+ME:1893-GL:011:043,Long Island Coal Supply Company,"September 17, 1892",11,9,43
+ME:1893-GL:011:044,Lynn Steamboat Company,"October 6, 1892",11,9,44
+ME:1893-GL:011:045,Leather Lock Machine Company,"October 8, 1892",11,9,45
+ME:1893-GL:012:001,Leverette Specific Company,"October 14, 1892",12,10,1
+ME:1893-GL:012:002,Lynn Cycle Company,"November 3, 1892",12,10,2
+ME:1893-GL:012:003,London Tailoring Company,"November 12, 1892",12,10,3
+ME:1893-GL:012:004,Leons Sarsaparilla Company,"November 24, 1892",12,10,4
+ME:1893-GL:012:005,Lewhi Prospecting and Developing Company,"December 5, 1892",12,10,5
+ME:1893-GL:012:006,Lord Brothers Manufacturing Company,"December 15, 1892",12,10,6
+ME:1893-GL:012:007,Mt. Monadnock Mineral Spring and Land Company,"January 11, 1892",12,10,7
+ME:1893-GL:012:008,Monitor Company,"January 14, 1892",12,10,8
+ME:1893-GL:012:009,Massachusetts and California Raisin Company,"January 15, 1892",12,10,9
+ME:1893-GL:012:010,Maine Associates,"January 16, 1892",12,10,10
+ME:1893-GL:012:011,Maine Mile Track Association,"January 18, 1892",12,10,11
+ME:1893-GL:012:012,Machiasport Granite Company,"January 19, 1892",12,10,12
+ME:1893-GL:012:013,"Mountain, Farm and Seashore Company","February 2, 1892",12,10,13
+ME:1893-GL:012:014,Mathison Button Company,"February 8, 1892",12,10,14
+ME:1893-GL:012:015,Massachusetts Chemical Company,"February 12, 1892",12,10,15
+ME:1893-GL:012:016,Maddox Wire Belt Company,"February 16, 1892",12,10,16
+ME:1893-GL:012:017,M. B. Faxon Company,"March 5, 1892",12,10,17
+ME:1893-GL:012:018,Metropolitan Duplex Fire and Police Signal Company,"March 19, 1892",12,10,18
+ME:1893-GL:012:019,Mercantile Manufacturing Company,"March 23, 1892",12,10,19
+ME:1893-GL:012:020,Maplewood Improvement Company,"March 24, 1892",12,10,20
+ME:1893-GL:012:021,McAlpine Fire and Water Proof Paint Company,"April 6, 1892",12,10,21
+ME:1893-GL:012:022,Mt. Battis Manufacturing Company,"April 13, 1892",12,10,22
+ME:1893-GL:012:023,Morrison Medical Company,"May 20, 1892",12,10,23
+ME:1893-GL:012:024,Middlesex Marble Company,"May 20, 1892",12,10,24
+ME:1893-GL:012:025,McCune Cycle Company,"June 10, 1892",12,10,25
+ME:1893-GL:012:026,Moore Air-tight Barrel Closer Company,"June 25, 1892; Name changed to Moore Manufacturing Company and capital increased and par value of stock changed, August 19, 1892",12,10,26
+ME:1893-GL:012:027,Metropolitan Furniture Company,"June 27, 1892",12,10,27
+ME:1893-GL:012:028,Morning Star Mining Company,"July 15, 1892",12,10,28
+ME:1893-GL:012:029,Metallic Window Screen Manufacturing Company,"July 18, 1892",12,10,29
+ME:1893-GL:012:030,Maine and Wisconsin Real Estate Company,"July 21, 1892",12,10,30
+ME:1893-GL:012:031,Mattison Drug Company,"August 6, 1892",12,10,31
+ME:1893-GL:012:032,Morley Express Copying Machine and Paper Company,"August 6, 1892",12,10,32
+ME:1893-GL:012:033,Marsh Manufacturing Company,"August 6, 1892",12,10,33
+ME:1893-GL:012:034,Miller Safety Shackle Company,"August 10, 1892",12,10,34
+ME:1893-GL:012:035,Metallic Setting Company,"September 14, 1892",12,10,35
+ME:1893-GL:012:036,Maine Manufacturing and Real Estate Company,"September 15, 1892",12,10,36
+ME:1893-GL:012:037,Maine Automatic Lighting Company,"September 28, 1892",12,10,37
+ME:1893-GL:012:038,Massachusetts Postage Stamp Delivery Company,"November 1, 1892",12,10,38
+ME:1893-GL:012:039,Monson Hillside Slate Company,"November 10, 1892",12,10,39
+ME:1893-GL:012:040,Metropolitan Hotel Supply Company,"November 12, 1892",12,10,40
+ME:1893-GL:012:041,Marden Smokeless Boiler Company,"November 17, 1892",12,10,41
+ME:1893-GL:012:042,Morell Liquor Cure Company,"November 30, 1892",12,10,42
+ME:1893-GL:012:043,Mt. Monadnock Hotel Company,"November 30, 1892",12,10,43
+ME:1893-GL:012:044,Massachusetts Gas Improving Company,"December 10, 1892",12,10,44
