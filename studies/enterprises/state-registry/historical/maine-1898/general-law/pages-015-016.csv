@@ -1,0 +1,71 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1898-GL:015:001,New England Machine Company,"May 12, 1897",15,13,1
+ME:1898-GL:015:002,New Specific Company,"May 19, 1897",15,13,2
+ME:1898-GL:015:003,National Telephone Index Company,"May 22, 1897",15,13,3
+ME:1898-GL:015:004,New England Tent Club Company,"May 24, 1897",15,13,4
+ME:1898-GL:015:005,National Fast Color Eyelet Company,"May 25, 1897",15,13,5
+ME:1898-GL:015:006,New England Express,"May 26, 1897",15,13,6
+ME:1898-GL:015:007,New England Match Company,"June 4, 1897",15,13,7
+ME:1898-GL:015:008,New England Construction Company,"June 5, 1897",15,13,8
+ME:1898-GL:015:009,Noone-Minchin Company,"June 8, 1897; Name changed to Minchin Manufacturing Company, November 22, 1897.",15,13,9
+ME:1898-GL:015:010,Nu-Broom Company,"June 8, 1897",15,13,10
+ME:1898-GL:015:011,Newton High Speed Cycle Company,"June 12, 1897",15,13,11
+ME:1898-GL:015:012,Nash Telephone Company,"June 21, 1897",15,13,12
+ME:1898-GL:015:013,New England Bolting Company,"August 6, 1897",15,13,13
+ME:1898-GL:015:014,North American Gold Dredging Company,"September 1, 1897",15,13,14
+ME:1898-GL:015:015,Niben Club Construction Company,"September 1, 1897",15,13,15
+ME:1898-GL:015:016,Northern Belle Gold Mining Company,"September 13, 1897",15,13,16
+ME:1898-GL:015:017,Northwestern Realty Company,"September 18, 1897",15,13,17
+ME:1898-GL:015:018,North Carolina Mining and Milling Company,"November 4, 1897",15,13,18
+ME:1898-GL:015:019,New England Realty Company,"November 9, 1897",15,13,19
+ME:1898-GL:015:020,Needlewoman's Guild,"November 16, 1897",15,13,20
+ME:1898-GL:015:021,Nantasket Steamboat Company,"November 20, 1897",15,13,21
+ME:1898-GL:015:022,National Rolling Screen Company,"November 20, 1897",15,13,22
+ME:1898-GL:015:023,Niagara Sprinkling Company,"November 27, 1897",15,13,23
+ME:1898-GL:015:024,New England Preservative Food Corporation,"December 3, 1897",15,13,24
+ME:1898-GL:015:025,"New England and Alaska Mining, Transportation and Trading Company","December 23, 1897",15,13,25
+ME:1898-GL:015:026,New England Carbonating and Filtering Company,"December 28, 1897",15,13,26
+ME:1898-GL:015:027,Outer Heron Island Company,"January 2, 1897",15,13,27
+ME:1898-GL:015:028,Oxford Light Company,"February 27, 1897",15,13,28
+ME:1898-GL:015:029,Odorless Oil Stove and Lamp Company,"March 25, 1897",15,13,29
+ME:1898-GL:015:030,Oxford Renting Company,"June 11, 1897",15,13,30
+ME:1898-GL:015:031,Orin Douglass Company,"September 1, 1897",15,13,31
+ME:1898-GL:015:032,Oilless Axle Bearing Company,"September 9, 1897",15,13,32
+ME:1898-GL:015:033,Ophir Gold Mining Company,"September 13, 1897",15,13,33
+ME:1898-GL:015:034,Oval Brake Beam Company,"September 28, 1897",15,13,34
+ME:1898-GL:016:001,Portage City Water Company,"January 16, 1897",16,14,1
+ME:1898-GL:016:002,Phillips Lumber Company,"February 4, 1897",16,14,2
+ME:1898-GL:016:003,Plaindealer Company,"February 12, 1897",16,14,3
+ME:1898-GL:016:004,Piller Cigar Company,"March 31, 1897",16,14,4
+ME:1898-GL:016:005,Pedryoid Case Company,"April 5, 1897",16,14,5
+ME:1898-GL:016:006,Portland Stay Company,"May 19, 1897",16,14,6
+ME:1898-GL:016:007,Princeton Telegraph and Telephone Company,"May 20, 1897",16,14,7
+ME:1898-GL:016:008,Pond Electric Company,"May 26, 1897",16,14,8
+ME:1898-GL:016:009,Pneumatic Piano Player Company,"May 31, 1897",16,14,9
+ME:1898-GL:016:010,Purisima Mining Company,"June 10, 1897",16,14,10
+ME:1898-GL:016:011,Phenix Manufacturing Company,"August 4, 1897",16,14,11
+ME:1898-GL:016:012,Persiana Company,"August 30, 1897",16,14,12
+ME:1898-GL:016:013,Preble and Worth Cushion Sole Shoe Company,"September 1, 1897",16,14,13
+ME:1898-GL:016:014,Pilekuro Medical Company,"October 26, 1897",16,14,14
+ME:1898-GL:016:015,Peerless Power Eyeletting Machine Company,"November 4, 1897",16,14,15
+ME:1898-GL:016:016,Plumber's Metallic Joint Company,"November 13, 1897",16,14,16
+ME:1898-GL:016:017,Poultry and Farm Supply Company,"November 23, 1897",16,14,17
+ME:1898-GL:016:018,Prentiss and Stiling Company,"December 4, 1897",16,14,18
+ME:1898-GL:016:019,Point Breeze Hotel and Steamboat Company,"December 6, 1897",16,14,19
+ME:1898-GL:016:020,Paragon Arc Lamp Company,"December 13, 1897",16,14,20
+ME:1898-GL:016:021,Perfection Labeling Machine Company,"December 13, 1897",16,14,21
+ME:1898-GL:016:022,Quinnell Manufacturing Company,"February 13, 1897",16,14,22
+ME:1898-GL:016:023,R. B. Dunning & Company,"January 4, 1897",16,14,23
+ME:1898-GL:016:024,Royal Supply Company,"January 8, 1897",16,14,24
+ME:1898-GL:016:025,Rodolf Medical Company,"January 9, 1897",16,14,25
+ME:1898-GL:016:026,Rockwood Gold Mining Company,"April 2, 1897",16,14,26
+ME:1898-GL:016:027,Rochester Water Company,"April 8, 1897",16,14,27
+ME:1898-GL:016:028,Red Warrior Gold Mining and Milling Company,"May 6, 1897",16,14,28
+ME:1898-GL:016:029,R. Marriner Floyd Watch and Clock Company,"May 19, 1897",16,14,29
+ME:1898-GL:016:030,R. Herndon Company,"May 28, 1897",16,14,30
+ME:1898-GL:016:031,"Ricker, Foss & Despins Company","June 2, 1897",16,14,31
+ME:1898-GL:016:032,Rangeley Real Estate Company,"June 21, 1897",16,14,32
+ME:1898-GL:016:033,Reynolds Car Company,"July 21, 1897",16,14,33
+ME:1898-GL:016:034,Ready Reminder Corporation,"July 22, 1897",16,14,34
+ME:1898-GL:016:035,Russell Cure,"August 19, 1897",16,14,35
+ME:1898-GL:016:036,Robinson Company,"October 7, 1897",16,14,36
