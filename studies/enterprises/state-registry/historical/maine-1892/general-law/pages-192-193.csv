@@ -1,0 +1,59 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:192:001,Taber Food Company,"April 14, 1890",192,190,1
+ME:1892-GL:192:002,Thermal Electric Company,"April 26, 1890",192,190,2
+ME:1892-GL:192:003,Toppan Howland Company,"May 3, 1890",192,190,3
+ME:1892-GL:192:004,Thomas B. Adams Worsted Apron and Leather Company,"May 10, 1890; Name changed to Thomas B. Adams Manufacturing Company, September 1, 1890",192,190,4
+ME:1892-GL:192:005,Tripp Giant Leveller Company,"June 3, 1890",192,190,5
+ME:1892-GL:192:006,Thomson Phelps Button Hole and Machine Company,"June 18, 1890",192,190,6
+ME:1892-GL:192:007,Twitchell Champlin Company,"June 30, 1890",192,190,7
+ME:1892-GL:192:008,Thayer Heater Company,"July 17, 1890",192,190,8
+ME:1892-GL:192:009,Thomas Strahan and Company,"July 24, 1890",192,190,9
+ME:1892-GL:192:010,Theobroma Manufacturing Company,"October 14, 1890",192,190,10
+ME:1892-GL:192:011,Transcript Company,"November 4, 1890",192,190,11
+ME:1892-GL:192:012,Thomas Laughlin Company,"November 13, 1890",192,190,12
+ME:1892-GL:192:013,Thompson Van Depoele Electric Mining Company,"November 26, 1890",192,190,13
+ME:1892-GL:192:014,Ticonic Gas and Ventilating Company,"December 22, 1890",192,190,14
+ME:1892-GL:192:015,Telecone Company,"February 3, 1891",192,190,15
+ME:1892-GL:192:016,Tampico Harbor Company,"March 7, 1891",192,190,16
+ME:1892-GL:192:017,Tecumseh Mining Company,"April 3, 1891; Number of directors increased, June 29, 1891; Name changed to Sievra Mining Company, October 16, 1891",192,190,17
+ME:1892-GL:192:018,Theodore Metcalf Company,"July 22, 1891",192,190,18
+ME:1892-GL:192:019,Tennessee Timber and Iron Company,"September 3, 1891",192,190,19
+ME:1892-GL:192:020,True Worth Relish Company,"September 18, 1891",192,190,20
+ME:1892-GL:192:021,T and B Tool Company,"October 23, 1891",192,190,21
+ME:1892-GL:192:022,Thorndike Clothing Company,"December 10, 1891",192,190,22
+ME:1892-GL:192:023,Tally-ho Company,"December 14, 1891",192,190,23
+ME:1892-GL:192:024,Union Cheese Manufacturing Company,"Northport, October 1, 1872",192,190,24
+ME:1892-GL:192:025,Upper Stillwater Boot and Shoe Manufacturing Company,"August 13, 1873",192,190,25
+ME:1892-GL:192:026,Union Lubricator Manufacturing Company,"December 11, 1877",192,190,26
+ME:1892-GL:192:027,Union Water Power Company,"Lewiston, January 1, 1879; Powers fixed by act of Legislature, February 10, 1879; Increase of capital stock, March 2, 1886",192,190,27
+ME:1892-GL:192:028,Union Dairying Association,"Union, January 9, 1879",192,190,28
+ME:1892-GL:192:029,Union Baled Fertilizer Company,"Portland, February 25, 1880",192,190,29
+ME:1892-GL:192:030,Union River Gold and Silver Mining Company,"Ellsworth, April 19, 1880",192,190,30
+ME:1892-GL:192:031,Union Mining Company,"Woodstock, April 29, 1880",192,190,31
+ME:1892-GL:193:001,Union Carpet Lining Company,"Portland, August 27, 1880; Reduction of capital stock, January 22, 1883",193,191,1
+ME:1892-GL:193:002,United States Steam Cooker Company,"Portland, January 24, 1881",193,191,2
+ME:1892-GL:193:003,Uniacke Gold Mining Company,"Portland, February 8, 1881",193,191,3
+ME:1892-GL:193:004,United States Lumber Slicer Company,"Portland, March 18, 1881",193,191,4
+ME:1892-GL:193:005,Union Improvement and Construction Company,"Portland, April 11, 1881; Capital stock increased, September 19, 1881",193,191,5
+ME:1892-GL:193:006,Universal Heel Burnishing Machine Company,"Biddeford, May 10, 1881",193,191,6
+ME:1892-GL:193:007,Union Publishing Company,"Portland, November 12, 1881",193,191,7
+ME:1892-GL:193:008,Utah Ozokerite (Mineral Wax) Development Company,"Kittery, November 21, 1881",193,191,8
+ME:1892-GL:193:009,United States Bullion Company,"Portland, December 1, 1881",193,191,9
+ME:1892-GL:193:010,Union Compound Company,"Portland, December 19, 1881",193,191,10
+ME:1892-GL:193:011,Union Slate Company,"Monson, April 20, 1882",193,191,11
+ME:1892-GL:193:012,Umbagog Pulp Company,"Portland, January 1, 1883; Capital stock increased, February 7, 1887; Further increased, July 3, 1889",193,191,12
+ME:1892-GL:193:013,Union Cabinet and Paper Company,"Portland, February 8, 1883; Increase of capital stock, February 27, 1884",193,191,13
+ME:1892-GL:193:014,Union Twist Drill Company,"Saco, March 26, 1883",193,191,14
+ME:1892-GL:193:015,Union Steamboat Company,"Portland, March 29, 1883",193,191,15
+ME:1892-GL:193:016,Union Carburetter Company,"Portland, May 18, 1883",193,191,16
+ME:1892-GL:193:017,United States Metal Saving Company,"Portland, June 26, 1883",193,191,17
+ME:1892-GL:193:018,Union Shuttle Company,"Portland, July 10, 1883",193,191,18
+ME:1892-GL:193:019,Union Electric Light and Power Company,"Portland, July 18, 1882; Capital increased, January 7, 1884; Dissolved, November 3, 1890",193,191,19
+ME:1892-GL:193:020,Union Car Coupler Company,"Saco, January 11, 1884",193,191,20
+ME:1892-GL:193:021,Union Sewing Machine Company of New England,"Kittery, January 30, 1884; Capital stock increased, August 25, 1884",193,191,21
+ME:1892-GL:193:022,United States Automatic Car Coupler Company,"Kittery, March 14, 1884",193,191,22
+ME:1892-GL:193:023,Universal Faucet Company,"Gardiner, April 7, 1884",193,191,23
+ME:1892-GL:193:024,Union Mica Mining Company,"Portland, May 15, 1884",193,191,24
+ME:1892-GL:193:025,Union Seam Finisher Company,"Saco, August 13, 1884; Name changed to Seam Machine Company and capital stock increased, October 13, 1888",193,191,25
+ME:1892-GL:193:026,Union Packing Company,"Portland, August 18, 1884",193,191,26
+ME:1892-GL:193:027,Universal Self-Leveling Ship's Berth Company,"Kittery, September 9, 1884",193,191,27
