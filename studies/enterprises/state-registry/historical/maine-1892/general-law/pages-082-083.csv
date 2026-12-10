@@ -1,0 +1,69 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:082:001,American Fuel Company,"August 31, 1889",82,80,1
+ME:1892-GL:082:002,American Circular Loom Company,"September 10, 1889",82,80,2
+ME:1892-GL:082:003,Aldine Art Publishing Company,"September 10, 1889",82,80,3
+ME:1892-GL:082:004,Arena Publishing Company,"September 21, 1889",82,80,4
+ME:1892-GL:082:005,American Heading Manufacturing Company,"September 27, 1889",82,80,5
+ME:1892-GL:082:006,Acadia Landing,"October 5, 1889",82,80,6
+ME:1892-GL:082:007,Appleton Shoe Company,"October 29, 1889",82,80,7
+ME:1892-GL:082:008,A. H. Berry Shoe Company,"November 16, 1889",82,80,8
+ME:1892-GL:082:009,Algonquin Manufacturing Company,"November 18, 1889",82,80,9
+ME:1892-GL:082:010,American Boot and Shoe Company,"December 30, 1889",82,80,10
+ME:1892-GL:082:011,American Mica Fire Proof Roofing Company,"December 31, 1889",82,80,11
+ME:1892-GL:082:012,Abbot Village Manufacturing Company,"January 2, 1890",82,80,12
+ME:1892-GL:082:013,Atalanta Gold Mining Company,"February 1, 1890",82,80,13
+ME:1892-GL:082:014,Alewive Creamery Association,"February 11, 1890",82,80,14
+ME:1892-GL:082:015,American Investment Company,"February 22, 1890",82,80,15
+ME:1892-GL:082:016,Anti Friction Axle Bearing Company,"March 8, 1890",82,80,16
+ME:1892-GL:082:017,Amazon Woven Cordage Company,"March 18, 1890",82,80,17
+ME:1892-GL:082:018,Alameda Company,"March 19, 1890",82,80,18
+ME:1892-GL:082:019,American Railway Tricycle Company,"April 3, 1890",82,80,19
+ME:1892-GL:082:020,American Gas and Ventilating Machine Company,"April 26, 1890",82,80,20
+ME:1892-GL:082:021,American Zinc Lead Company,"May 26, 1890",82,80,21
+ME:1892-GL:082:022,Auburn Stove Foundry Company,"June 23, 1890",82,80,22
+ME:1892-GL:082:023,Astor Tyler Medical Company,"June 23, 1890",82,80,23
+ME:1892-GL:082:024,A. F. Noble Improved Hot Water Heater Company,"June 28, 1890",82,80,24
+ME:1892-GL:082:025,Automatic Store Service Company,"June 28, 1890",82,80,25
+ME:1892-GL:082:026,American Improved Wrench Company,"July 2, 1890",82,80,26
+ME:1892-GL:082:027,American Nut Lock Company,"July 8, 1890",82,80,27
+ME:1892-GL:082:028,American Water Purifying Company,"July 9, 1890",82,80,28
+ME:1892-GL:082:029,Aroostook Democratic Publishing Company,"July 18, 1890",82,80,29
+ME:1892-GL:082:030,Anchor Necktie Fastener Company,"July 28, 1890",82,80,30
+ME:1892-GL:082:031,American Laundry Company,"August 2, 1890",82,80,31
+ME:1892-GL:082:032,American Stock Keeper Publishing Company,"August 9, 1890",82,80,32
+ME:1892-GL:082:033,American Brass and Rivet Company,"August 15, 1890",82,80,33
+ME:1892-GL:082:034,American Scale Manufacturing Company,"August 27, 1890",82,80,34
+ME:1892-GL:082:035,Automatic Staple Nailing Machine Company,"August 28, 1890",82,80,35
+ME:1892-GL:083:001,Automatic Safety Gas Lamp Company,"September 3, 1890",83,81,1
+ME:1892-GL:083:002,American Shoe Thread Company,"September 5, 1890",83,81,2
+ME:1892-GL:083:003,American Foot Rest and Castor Company,"September 6, 1890",83,81,3
+ME:1892-GL:083:004,Adjustable Window Improvement Company,"September 30, 1890",83,81,4
+ME:1892-GL:083:005,American Ramie Company,"September 30, 1890",83,81,5
+ME:1892-GL:083:006,Alexite Company,"October 2, 1890",83,81,6
+ME:1892-GL:083:007,Acme Thermometer Manufacturing Company,"November 28, 1890",83,81,7
+ME:1892-GL:083:008,American Reservoir Wash Stand Company,"December 1, 1890",83,81,8
+ME:1892-GL:083:009,American Improved Gas Fuel Company,"December 16, 1890",83,81,9
+ME:1892-GL:083:010,American Electric Machinery Company,"December 18, 1890",83,81,10
+ME:1892-GL:083:011,American Water Works and Guarantee Company,"January 7, 1891",83,81,11
+ME:1892-GL:083:012,Atlantic Vidette Publishing Company,"January 10, 1891",83,81,12
+ME:1892-GL:083:013,Art Publishing Company,"January 17, 1891",83,81,13
+ME:1892-GL:083:014,"American Bobbin, Spool and Shuttle Company","January 19, 1891",83,81,14
+ME:1892-GL:083:015,American Atomizing Aerator Company,"January 29, 1891",83,81,15
+ME:1892-GL:083:016,Automatic Time Stamp and Register Company,"January 30, 1891",83,81,16
+ME:1892-GL:083:017,American Photographic Paper Company,"February 2, 1891",83,81,17
+ME:1892-GL:083:018,American Steam and Air Engine Company,"February 2, 1891",83,81,18
+ME:1892-GL:083:019,American Projectile Company,"February 9, 1891",83,81,19
+ME:1892-GL:083:020,Atlas Real Estate and Building Company,"February 11, 1891",83,81,20
+ME:1892-GL:083:021,Avery Lactart Company,"February 11, 1891",83,81,21
+ME:1892-GL:083:022,American Electric Clock Company,"February 12, 1891",83,81,22
+ME:1892-GL:083:023,American Wall-Plaster Company,"March 4, 1891",83,81,23
+ME:1892-GL:083:024,American Oyster Company,"March 6, 1891",83,81,24
+ME:1892-GL:083:025,Abbott Lock Hinge Company,"March 9, 1891",83,81,25
+ME:1892-GL:083:026,Auburn Novelty Company,"March 17, 1891",83,81,26
+ME:1892-GL:083:027,American Installment Company,"March 19, 1891",83,81,27
+ME:1892-GL:083:028,Altham Motor Company,"March 21, 1891",83,81,28
+ME:1892-GL:083:029,Aroostook Condensed Milk Company,"March 28, 1891",83,81,29
+ME:1892-GL:083:030,American Braider Manufacturing Company,"April 11, 1891",83,81,30
+ME:1892-GL:083:031,American Rand Turning Machine Company,"April 18, 1891",83,81,31
+ME:1892-GL:083:032,A. F. Cox and Son,"May 14, 1891",83,81,32
+ME:1892-GL:083:033,American Carbon and Insulating Company,"May 18, 1891",83,81,33
