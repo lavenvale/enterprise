@@ -1,0 +1,64 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1895-GL:005:001,Augusta Ice Company,"January 17, 1894",5,3,1
+ME:1895-GL:005:002,Aberthaw Construction Company,"January 20, 1894",5,3,2
+ME:1895-GL:005:003,Armstrong Manufacturing Company,"February 1, 1894",5,3,3
+ME:1895-GL:005:004,Andover Steam Mill Company,"March 16, 1894",5,3,4
+ME:1895-GL:005:005,Automatic Machinery Company,"March 30, 1894; Increase Directors, September 14, 1894.",5,3,5
+ME:1895-GL:005:006,A. D. Stetson & Son,"April 4, 1894",5,3,6
+ME:1895-GL:005:007,American Viscose Company,"April 28, 1894",5,3,7
+ME:1895-GL:005:008,Augusta Masonic Building Company,"May 23, 1894",5,3,8
+ME:1895-GL:005:009,Atlantic Advertising Company,"June 5, 1894",5,3,9
+ME:1895-GL:005:010,American Basket Company,"June 11, 1894",5,3,10
+ME:1895-GL:005:011,American Sole Laying Company,"June 19, 1894",5,3,11
+ME:1895-GL:005:012,American Action Company,"June 21, 1894",5,3,12
+ME:1895-GL:005:013,American Corundum Company,"June 26, 1894",5,3,13
+ME:1895-GL:005:014,American Wood Pulp Company,"June 30, 1894",5,3,14
+ME:1895-GL:005:015,Auburn Paper Box Company,"July 13, 1894",5,3,15
+ME:1895-GL:005:016,Altham International Motor Company,"August 14, 1894",5,3,16
+ME:1895-GL:005:017,American House Heater Company,"August 22, 1894",5,3,17
+ME:1895-GL:005:018,American Lourdes Company,"September 14, 1894",5,3,18
+ME:1895-GL:005:019,Asbury Remedy Company,"October 9, 1894",5,3,19
+ME:1895-GL:005:020,Atlantic Improvement Company,"October 17, 1894",5,3,20
+ME:1895-GL:005:021,Anchor Electric Company,"October 24, 1894",5,3,21
+ME:1895-GL:005:022,Atlantic Medical Publishing Company,"October 30, 1894",5,3,22
+ME:1895-GL:005:023,"Atlantic Land, Lumber and Coal Company","November 16, 1894",5,3,23
+ME:1895-GL:005:024,American Copper Company,"November 28, 1894",5,3,24
+ME:1895-GL:005:025,Ammonoosuc Lumber Company,"December 14, 1894",5,3,25
+ME:1895-GL:006:001,Boston Lunch Company,"January 1, 1894",6,4,1
+ME:1895-GL:006:002,Brunswick Machine Company,"January 11, 1894",6,4,2
+ME:1895-GL:006:003,Bellenger German Remedy Company of Maine,"February 9, 1894",6,4,3
+ME:1895-GL:006:004,Bradley Pulverizer Company,"February 17, 1894",6,4,4
+ME:1895-GL:006:005,Boston Cotton Compress Company,"February 27, 1894",6,4,5
+ME:1895-GL:006:006,Brooklyn Safety Lock Lamp Chimney Company,"March 5, 1894",6,4,6
+ME:1895-GL:006:007,Beebe Tire Manufacturing Company,"March 15, 1894",6,4,7
+ME:1895-GL:006:008,Bruce and Lewis Stove Polish Company,"March 21, 1894",6,4,8
+ME:1895-GL:006:009,Brooklyn Packing Company,"March 21, 1894",6,4,9
+ME:1895-GL:006:010,Bay State Company,"March 22, 1894",6,4,10
+ME:1895-GL:006:011,Boston Manifold Book Company,"April 4, 1894",6,4,11
+ME:1895-GL:006:012,Baxter Brothers Company,"April 13, 1894",6,4,12
+ME:1895-GL:006:013,Barrett Hyde Company,"April 16, 1894",6,4,13
+ME:1895-GL:006:014,Burton Electric Heating and Forging Company,"April 17, 1894",6,4,14
+ME:1895-GL:006:015,Barker Shoe Company,"April 24, 1894",6,4,15
+ME:1895-GL:006:016,Bangor Base Ball Association,"April 25, 1894",6,4,16
+ME:1895-GL:006:017,Brunswick Wooden Ware Company,"April 27, 1894",6,4,17
+ME:1895-GL:006:018,Bucksport Light and Power Company,"May 19, 1894",6,4,18
+ME:1895-GL:006:019,Burnett Paint Company,"May 21, 1894",6,4,19
+ME:1895-GL:006:020,Ball Bearing Company,"May 28, 1894",6,4,20
+ME:1895-GL:006:021,Belfast and Castine Steamboat Company,"June 15, 1894",6,4,21
+ME:1895-GL:006:022,Bay Point Company,"June 19, 1894",6,4,22
+ME:1895-GL:006:023,Brunel Higgins Shoe Company,"July 6, 1894",6,4,23
+ME:1895-GL:006:024,Boston Tile and Fireplace Company,"July 6, 1894",6,4,24
+ME:1895-GL:006:025,Boiler Capsule and Gasket Company,"July 11, 1894",6,4,25
+ME:1895-GL:006:026,Boston Bakers Supply Company,"July 20, 1894",6,4,26
+ME:1895-GL:006:027,Ballardvale Standardized Lithia Spring Water Company,"July 25, 1894",6,4,27
+ME:1895-GL:006:028,Bowdoin Square Theater Company,"August 6, 1894",6,4,28
+ME:1895-GL:006:029,Boston Automatic Fire Alarm Company,"August 7, 1894",6,4,29
+ME:1895-GL:006:030,Bagnall-Loud Block Company,"August 8, 1894",6,4,30
+ME:1895-GL:006:031,Brunswick Manufacturing Company,"August 15, 1894",6,4,31
+ME:1895-GL:006:032,Boston Narcotic Cure Company,"September 14, 1894",6,4,32
+ME:1895-GL:006:033,Buffum Nailing Machine Company,"September 15, 1894",6,4,33
+ME:1895-GL:006:034,Bay State Subway Conduit Company,"September 18, 1894",6,4,34
+ME:1895-GL:006:035,Bean Thread Lock Sewing Machine Company,"September 25, 1894",6,4,35
+ME:1895-GL:006:036,Browne Mill Company,"October 3, 1894",6,4,36
+ME:1895-GL:006:037,Boston Manufacturing Company,"October 4, 1894",6,4,37
+ME:1895-GL:006:038,Bay State Provision Company,"October 5, 1894",6,4,38
