@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1897v2/PD1897v2_08.pdf",
+  "source_sha256": "2b4f8ecc3f6db944972d21fa94d8740928415f5c35ac73f3149159db3254aea8",
+  "scope": "1897 report covering January 1896 to January 1897. Dissolved by decree of court; these are index observations rather than adjudicated ownership, formation or M&A. The last printed page number is inferred; the two former names are recorded as printed references.",
+  "csv": "pages-025-025.csv",
+  "csv_sha256": "2debbff9559aba9192bdfb2ba6bbdfeccd4cc179343b210766ed6fca86a9f54b",
+  "rows": 20,
+  "pages": [
+    {
+      "pdf_page": 25,
+      "printed_page": 23,
+      "rows": 20,
+      "review_render_sha256": "e6fa69acb56bb810d004dfa81f2593fb02b71714d3fa1fbf2e1916e23ed4cca1"
+    }
+  ]
+}

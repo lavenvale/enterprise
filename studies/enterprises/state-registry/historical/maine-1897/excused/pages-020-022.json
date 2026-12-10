@@ -1,0 +1,28 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1897v2/PD1897v2_08.pdf",
+  "source_sha256": "2b4f8ecc3f6db944972d21fa94d8740928415f5c35ac73f3149159db3254aea8",
+  "scope": "1897 report covering January 1896 to January 1897. Excused-corporation index; these names are distinct from registrations and dissolution decrees. The first printed page number is inferred.",
+  "csv": "pages-020-022.csv",
+  "csv_sha256": "283c2d6e62ece3974a54b42020b0ff56188e2d21298d0c648e07296076a4d116",
+  "rows": 93,
+  "pages": [
+    {
+      "pdf_page": 20,
+      "printed_page": 18,
+      "rows": 28,
+      "review_render_sha256": "e0f0ceb3b9a739a19ec812b6d7c24bb21ba46e2ba216de9e58e31066d31aab57"
+    },
+    {
+      "pdf_page": 21,
+      "printed_page": 19,
+      "rows": 33,
+      "review_render_sha256": "3e552f96e25b907a97679742f752af5eae05b4854afe178c0d9faf5a90517b55"
+    },
+    {
+      "pdf_page": 22,
+      "printed_page": 20,
+      "rows": 32,
+      "review_render_sha256": "76a33b4bdb642f350619ec3e886a817e95754003a9d3fdfc2129584fa365237e"
+    }
+  ]
+}
