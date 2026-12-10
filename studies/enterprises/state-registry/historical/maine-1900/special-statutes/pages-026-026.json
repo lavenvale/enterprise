@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1900v2/PD1900v2_08.pdf",
+  "source_sha256": "42969607c251c4f0c251b526c7b8fc4e199b77fb3425fed9c3a68fbca5bfa914",
+  "scope": "1900 report covering January 1899 to January 1900. Separate special-statute charter section. Unnumbered PDF page 26 follows printed page 23; page designation 24 is inferred. Charter date is not a general-law filing or proof of operations.",
+  "csv": "pages-026-026.csv",
+  "csv_sha256": "6b878f1d3c49dc1df40a061230639e797c57d9b10f288bf6d4a9fbf74d3d0391",
+  "rows": 7,
+  "pages": [
+    {
+      "pdf_page": 26,
+      "printed_page": 24,
+      "rows": 7,
+      "review_render_sha256": "3adb8d25c17f055d00e26f87c403a8c952a814bebb393c5c225ddc245224aac4"
+    }
+  ]
+}

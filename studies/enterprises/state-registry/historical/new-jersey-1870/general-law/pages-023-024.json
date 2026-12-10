@@ -1,0 +1,22 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, corporations under general laws. As-printed proposed commencement and filing are distinct; later dates preserved as notes.",
+  "csv": "pages-023-024.csv",
+  "csv_sha256": "948622303df0f85d0f5219f1c967ee17b2a64e9825a443488721e571bee3cb28",
+  "rows": 23,
+  "pages": [
+    {
+      "pdf_page": 23,
+      "printed_page": 15,
+      "rows": 12,
+      "review_render_sha256": "a206d7e66c2b4025f41ffbb200995d5bc08648273082d09e7aa7a001d1a33adf"
+    },
+    {
+      "pdf_page": 24,
+      "printed_page": 16,
+      "rows": 11,
+      "review_render_sha256": "21310f668b4fdc5bc51c7ebbeb0ce9a979a7ac19dfb3a96b1fa81dbd8306f20d"
+    }
+  ]
+}
