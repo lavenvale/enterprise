@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1899v2/PD1899v2_08.pdf",
+  "source_sha256": "c06664a89777c424d8178c940b66bafd49cc60cdc1250426c0d17a04124b9841",
+  "scope": "Court decree dissolution index. Missing or partial dates retained as printed; no claim of an antitrust action. Printed page 22 inferred.",
+  "csv": "pages-024-024.csv",
+  "csv_sha256": "8317c466658fbe58c297f1e4a5ad059e4658fa714718d1c61fcba7d27d548aca",
+  "rows": 20,
+  "pages": [
+    {
+      "pdf_page": 24,
+      "printed_page": 22,
+      "rows": 20,
+      "review_render_sha256": "e44f8e57775c2b4637d4fe118a9e38e6543074b60fb93f1708ca068a3e58f4b7"
+    }
+  ]
+}
