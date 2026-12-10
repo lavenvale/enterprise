@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1894v1/PD1894v1_04.pdf",
+  "source_sha256": "6888d984e1184718e841b7fce9d7bd841ef1aa9d16ba978f4e25a3c1ae638311",
+  "scope": "Dissolved by Decree of Court list in the Maine Secretary of State's 1894 report. Dates are as printed; a dash in January denotes an unreported day, and the original decrees were not independently examined.",
+  "csv": "pages-018-018.csv",
+  "csv_sha256": "3de42035b8d5a24b43200315e961addcb728e83236530bf5509f0e3adb018b20",
+  "rows": 23,
+  "pages": [
+    {
+      "pdf_page": 18,
+      "printed_page": 16,
+      "rows": 23,
+      "review_render_sha256": "5729dbb09bf77bd6b9b531ec826157f755a89ef7f9a96f0f6d96f02bca5557e9"
+    }
+  ]
+}
