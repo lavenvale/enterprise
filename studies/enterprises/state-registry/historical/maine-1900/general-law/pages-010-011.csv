@@ -1,0 +1,68 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1900-GL:010:001,Colonial Silver Company,"March 17, 1899",10,8,1
+ME:1900-GL:010:002,C. W. Hull Company,"March 17, 1899",10,8,2
+ME:1900-GL:010:003,Cambridge Press Company,"March 20, 1899",10,8,3
+ME:1900-GL:010:004,Chase-Shawmut Company,"April 3, 1899",10,8,4
+ME:1900-GL:010:005,C. H. McKenzie Company,"April 4, 1899",10,8,5
+ME:1900-GL:010:006,C. C. Porter Fish Company,"April 7, 1899",10,8,6
+ME:1900-GL:010:007,Central Oil Company,"April 14, 1899. (Directors increased May 15.)",10,8,7
+ME:1900-GL:010:008,Concord Rubber Company,"April 15, 1899",10,8,8
+ME:1900-GL:010:009,C. P. Merrill Fish and Lobster Company,"April 26, 1899",10,8,9
+ME:1900-GL:010:010,Colonial Pen Company,"April 26, 1899",10,8,10
+ME:1900-GL:010:011,Consolidated Manufacturing Company,"April 29, 1899",10,8,11
+ME:1900-GL:010:012,Canton Co-operative Creamery Association,"April 29, 1899",10,8,12
+ME:1900-GL:010:013,Construction Information Company,"April 29, 1899",10,8,13
+ME:1900-GL:010:014,C. and N. Remedy Company,"May 3, 1899. (Name changed to C. N. Remedy Company May 11.)",10,8,14
+ME:1900-GL:010:015,Crown Point Zinc and Lead Mining Company,"May 5, 1899. (Capital stock increased November 21.)",10,8,15
+ME:1900-GL:010:016,Champion Vending Machine Company,"May 6, 1899",10,8,16
+ME:1900-GL:010:017,Casco Supply Company,"May 10, 1899",10,8,17
+ME:1900-GL:010:018,City Water Company of Maryville,"May 22, 1899",10,8,18
+ME:1900-GL:010:019,Continental Paper Bag Company,"May 27, 1899",10,8,19
+ME:1900-GL:010:020,Chipola Land and Lumber Company,"May 27, 1899",10,8,20
+ME:1900-GL:010:021,Continental Gold Mining and Leasing Company,"May 29, 1899",10,8,21
+ME:1900-GL:010:022,Continental Storage Warehouse Company,"May 30, 1899",10,8,22
+ME:1900-GL:010:023,Contractors Plant Company,"June 1, 1899",10,8,23
+ME:1900-GL:010:024,Cowles Furnishing Company,"June 6, 1899. (Name changed to Noyes Brothers Company December 16.)",10,8,24
+ME:1900-GL:010:025,Congdon Zinc Mines Company,"June 12, 1899",10,8,25
+ME:1900-GL:010:026,Chippewa Copper Mining Company of Lake Superior,"June 17, 1899",10,8,26
+ME:1900-GL:010:027,Chesire Glass Manufacturing Company,"June 17, 1899. (Name changed to Cheshire Glass Manufacturing Company July 3.)",10,8,27
+ME:1900-GL:010:028,Cash Brothers Company,"June 22, 1899",10,8,28
+ME:1900-GL:010:029,Columbia Spring Cushion Company,"June 24, 1899. (Name changed to Phelps-Vogler Company September 15.)",10,8,29
+ME:1900-GL:010:030,Calvin Putnam Lumber Company,"June 24, 1899",10,8,30
+ME:1900-GL:010:031,Collinsville Rubber Company,"June 29, 1899",10,8,31
+ME:1900-GL:010:032,Centennial Gold Mining Company,"June 29, 1899",10,8,32
+ME:1900-GL:011:001,Chapman and Sons Manufacturing Company,"July 15, 1899",11,9,1
+ME:1900-GL:011:002,Consolidated Zinc and Lead Company,"July 27, 1899. (Directors increased August 17.)",11,9,2
+ME:1900-GL:011:003,Crockertown Lumber Company,"August 14, 1899",11,9,3
+ME:1900-GL:011:004,Cloverdale Zinc Mining Company,"August 23, 1899",11,9,4
+ME:1900-GL:011:005,Clinton Electrical Company,"August 26, 1899",11,9,5
+ME:1900-GL:011:006,Centennial-Eureka Mining Company,"September 2, 1899",11,9,6
+ME:1900-GL:011:007,Capucine Company,"September 7, 1899",11,9,7
+ME:1900-GL:011:008,Clover Mine and Lumber Company,"September 23, 1899",11,9,8
+ME:1900-GL:011:009,Chesuncook Club,"September 29, 1899",11,9,9
+ME:1900-GL:011:010,Coumerilh Gold Mining and Milling Company,"October 2, 1899",11,9,10
+ME:1900-GL:011:011,Chandler and Company,"October 24, 1899",11,9,11
+ME:1900-GL:011:012,Columbian Drug Company,"November 1, 1899",11,9,12
+ME:1900-GL:011:013,Chester Zinc Mining Company,"November 10, 1899",11,9,13
+ME:1900-GL:011:014,Colonial Automobile Company,"November 14, 1899",11,9,14
+ME:1900-GL:011:015,Colonial Commission Company,"November 15, 1899",11,9,15
+ME:1900-GL:011:016,Colman Supply Company,"November 22, 1899",11,9,16
+ME:1900-GL:011:017,Colson Furniture Company,"November 27, 1899",11,9,17
+ME:1900-GL:011:018,Columbia Medicine Company,"December 2, 1899",11,9,18
+ME:1900-GL:011:019,Carrabassett Creamery Company,"December 12, 1899",11,9,19
+ME:1900-GL:011:020,Daggett and Clap Company,"January 28, 1899",11,9,20
+ME:1900-GL:011:021,Dow Chemical Company,"February 17, 1899",11,9,21
+ME:1900-GL:011:022,Dorchester Britannia Company,"February 25, 1899",11,9,22
+ME:1900-GL:011:023,Delmar Gold Mining Company,"April 27, 1899",11,9,23
+ME:1900-GL:011:024,Dermic Emollient Company,"May 2, 1899",11,9,24
+ME:1900-GL:011:025,Draper Gold Mining Company,"May 20, 1899",11,9,25
+ME:1900-GL:011:026,Douglass Consolidated Copper Company,"May 20, 1899",11,9,26
+ME:1900-GL:011:027,Dole Medicine Company,"July 28, 1899",11,9,27
+ME:1900-GL:011:028,Dexter Shoe Company,"September 16, 1899",11,9,28
+ME:1900-GL:011:029,Dunkin Mining Company,"October 7, 1899",11,9,29
+ME:1900-GL:011:030,Davis Bar Harbor Buckboard Company,"October 21, 1899",11,9,30
+ME:1900-GL:011:031,Domestic Publishing Company,"October 26, 1899",11,9,31
+ME:1900-GL:011:032,Debsconeag Fish and Game Club,"November 27, 1899",11,9,32
+ME:1900-GL:011:033,E. Swasey and Company,"January 7, 1899",11,9,33
+ME:1900-GL:011:034,E. and D. Manufacturing Company,"January 7, 1899. (Name changed to Dontslip Heel and Sole Company, and capital stock increased November 21.)",11,9,34
+ME:1900-GL:011:035,Eaton Motor Carriage Company,"January 13, 1899",11,9,35
