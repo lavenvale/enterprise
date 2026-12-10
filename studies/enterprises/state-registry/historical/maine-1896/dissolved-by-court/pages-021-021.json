@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1896v2/PD1896v2_08.pdf",
+  "source_sha256": "f73fb201e1813e073d1a6df06a18e1839b88fe50a812078da7e8c45188128437",
+  "scope": "Corporations Dissolved by Decree of Court. Retain dates as printed, including incomplete and blank dates. Printed page 19 is inferred from preceding printed page 18; underlying orders not independently inspected.",
+  "csv": "pages-021-021.csv",
+  "csv_sha256": "5d783b449709e1e27e61e4706357ab2a0327e7089b1400c2b965a4eca1a8c207",
+  "rows": 34,
+  "pages": [
+    {
+      "pdf_page": 21,
+      "printed_page": 19,
+      "rows": 34,
+      "review_render_sha256": "8d28aa1681f640a6acca6bb10787845c0fede0616c45c484aa3bfd8f63594f7a"
+    }
+  ]
+}
