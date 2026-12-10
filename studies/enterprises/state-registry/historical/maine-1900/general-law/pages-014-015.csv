@@ -1,0 +1,71 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1900-GL:014:001,George E. Skinner Company,"June 14, 1899",14,12,1
+ME:1900-GL:014:002,George W. Hilton Specific Company,"June 17, 1899",14,12,2
+ME:1900-GL:014:003,Goodyear Rubber Carriage Tire Company,"June 17, 1899",14,12,3
+ME:1900-GL:014:004,Guatemala Investment and Improvement Company,"June 30, 1899",14,12,4
+ME:1900-GL:014:005,Green and Barnard Shoe Company,"July 4, 1899",14,12,5
+ME:1900-GL:014:006,G. A. Peabody Company,"August 23, 1899",14,12,6
+ME:1900-GL:014:007,Great Eastern Gold Mining Company,"August 29, 1899",14,12,7
+ME:1900-GL:014:008,Gold Hill Tunnel Mining and Milling Company of Colorado,"September 11, 1899",14,12,8
+ME:1900-GL:014:009,Great Pond Telephone Company,"November 3, 1899",14,12,9
+ME:1900-GL:014:010,Gifford Pipe Wrench Company,"November 10, 1899",14,12,10
+ME:1900-GL:014:011,Gray Telephone Company,"November 11, 1899",14,12,11
+ME:1900-GL:014:012,Glenwood Spring Company,"December 2, 1899",14,12,12
+ME:1900-GL:014:013,Hancock Equipment Company,"January 21, 1899",14,12,13
+ME:1900-GL:014:014,Hawkes Brick Works,"March 9, 1899",14,12,14
+ME:1900-GL:014:015,Humane Bridle Company,"March 14, 1899",14,12,15
+ME:1900-GL:014:016,Harding Institute,"March 15, 1899",14,12,16
+ME:1900-GL:014:017,H. K. Newbert Shoe Company,"March 31, 1899",14,12,17
+ME:1900-GL:014:018,Highlands Company,"April 6, 1899",14,12,18
+ME:1900-GL:014:019,Homestead Park Corporation,"April 20, 1899",14,12,19
+ME:1900-GL:014:020,Henry Thayer and Company,"May 3, 1899",14,12,20
+ME:1900-GL:014:021,Hathorn Farm Company,"May 18, 1899",14,12,21
+ME:1900-GL:014:022,"Howard, Crosby and Company","July 21, 1899",14,12,22
+ME:1900-GL:014:023,Hatch Accumulator Company,"July 28, 1899",14,12,23
+ME:1900-GL:014:024,Harmaday Zinc Company,"July 29, 1899",14,12,24
+ME:1900-GL:014:025,Harding and Jordan Shoe Company,"August 11, 1899",14,12,25
+ME:1900-GL:014:026,Hallett and Davis Company,"August 26, 1899",14,12,26
+ME:1900-GL:014:027,H. A. Edwards and Company,"August 28, 1899",14,12,27
+ME:1900-GL:014:028,Hotel Bellevue Company,"September 6, 1899",14,12,28
+ME:1900-GL:014:029,Hill Drug Company,"September 8, 1899",14,12,29
+ME:1900-GL:014:030,Herbaczek and Leonard Fur Manufacturing Company,"September 30, 1899",14,12,30
+ME:1900-GL:014:031,Highland Co-operative Ice Company,"October 10, 1899",14,12,31
+ME:1900-GL:014:032,History Publishing Company,"October 24, 1899",14,12,32
+ME:1900-GL:014:033,Hermit Lake Copper Company,"October 27, 1899",14,12,33
+ME:1900-GL:014:034,Henry R. Butterfield D Handle Company,"November 10, 1899",14,12,34
+ME:1900-GL:014:035,Holyoke Plush Company,"December 11, 1899",14,12,35
+ME:1900-GL:015:001,"International Indies Syndicate, Incorporated","January 16, 1899",15,13,1
+ME:1900-GL:015:002,International Mining and Development Company of Alaska,"March 27, 1899",15,13,2
+ME:1900-GL:015:003,Income Reduction Company,"April 11, 1899",15,13,3
+ME:1900-GL:015:004,Ideal Flexible Insole Company,"April 11, 1899",15,13,4
+ME:1900-GL:015:005,Intervale Park Land Company,"April 28, 1899",15,13,5
+ME:1900-GL:015:006,Imperial Gold Mining Company,"May 5, 1899",15,13,6
+ME:1900-GL:015:007,International Pneumatic Service Company,"May 11, 1899",15,13,7
+ME:1900-GL:015:008,Ideal Buckle Manufacturing Company,"May 17, 1899",15,13,8
+ME:1900-GL:015:009,International Electric Mining Company,"June 7, 1899",15,13,9
+ME:1900-GL:015:010,International Library Company,"June 20, 1899",15,13,10
+ME:1900-GL:015:011,Idaho Opal Mining Company,"July 22, 1899",15,13,11
+ME:1900-GL:015:012,International Exploration Company,"August 4, 1899",15,13,12
+ME:1900-GL:015:013,International Wood Company,"August 8, 1899",15,13,13
+ME:1900-GL:015:014,Index Directory Company,"October 28, 1899",15,13,14
+ME:1900-GL:015:015,Ideal Manufacturing Company,"November 22, 1899",15,13,15
+ME:1900-GL:015:016,International Publishing Company,"December 25, 1899",15,13,16
+ME:1900-GL:015:017,John H. Lakin Company,"March 15, 1899",15,13,17
+ME:1900-GL:015:018,Jay Wood Turning Company,"April 4, 1899",15,13,18
+ME:1900-GL:015:019,James M. Hamilton Company,"April 25, 1899",15,13,19
+ME:1900-GL:015:020,Jackson Gas Burner and Supply Company,"July 15, 1899",15,13,20
+ME:1900-GL:015:021,J. F. Jameson Company,"July 17, 1899",15,13,21
+ME:1900-GL:015:022,J. H. Melavin Fire and Mill Supply Company,"August 4, 1899",15,13,22
+ME:1900-GL:015:023,Jenkins Brothers Company,"October 3, 1899",15,13,23
+ME:1900-GL:015:024,Johnston Combination Rubber and Wool Oil Company,"November 21, 1899",15,13,24
+ME:1900-GL:015:025,John A. Hayes Foundry Company,"December 5, 1899",15,13,25
+ME:1900-GL:015:026,John H. Pray and Sons Company,"December 9, 1899",15,13,26
+ME:1900-GL:015:027,Johnston-Bailey Company,"December 18, 1899",15,13,27
+ME:1900-GL:015:028,James H. Smith Hotel Company,"December 19, 1899",15,13,28
+ME:1900-GL:015:029,K. and C. Manufacturing Company,"February 4, 1899",15,13,29
+ME:1900-GL:015:030,Kilbourn Manufacturing Company,"March 21, 1899",15,13,30
+ME:1900-GL:015:031,Knox Clothing Manufacturing Company,"June 30, 1899",15,13,31
+ME:1900-GL:015:032,Koster Paper Company,"August 25, 1899",15,13,32
+ME:1900-GL:015:033,Knox and Lincoln Fidelity Rupture Cure Company,"December 2, 1899",15,13,33
+ME:1900-GL:015:034,Kelton-Bruce Manufacturing Company,"December 6, 1899",15,13,34
+ME:1900-GL:015:035,Kineo and North East Carry Telephone and Telegraph Company,"December 7, 1899",15,13,35
