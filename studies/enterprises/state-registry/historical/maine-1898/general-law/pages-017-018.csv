@@ -1,0 +1,69 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1898-GL:017:001,Rhode Island and Alaska Gold Mining Company,"October 21, 1897",17,15,1
+ME:1898-GL:017:002,Robinson Press,"November 15, 1897",17,15,2
+ME:1898-GL:017:003,Recorder Publishing Company,"November 18, 1897",17,15,3
+ME:1898-GL:017:004,Rangeley Mercantile Company,"November 24, 1897",17,15,4
+ME:1898-GL:017:005,Redstone General Store Company,"December 29, 1897",17,15,5
+ME:1898-GL:017:006,Somerset Novelty Manufacturing Company,"January 13, 1897",17,15,6
+ME:1898-GL:017:007,South Western Briquett Coal Company,"January 19, 1897",17,15,7
+ME:1898-GL:017:008,"Sevigne Bread Company, (Co-operative,)","January 21, 1897",17,15,8
+ME:1898-GL:017:009,Springvale Shoe Shop Company,"January 30, 1897; Charter amended March 3, 1897, see Vol. 1 of Changes.",17,15,9
+ME:1898-GL:017:010,Safety Portable Fire Alarm Company,"February 10, 1897",17,15,10
+ME:1898-GL:017:011,Specific Exhalant Company,"February 13, 1897",17,15,11
+ME:1898-GL:017:012,Surface Condenser Cleaning Company,"February 17, 1897",17,15,12
+ME:1898-GL:017:013,Smooth Point Pen Company,"February 17, 1897",17,15,13
+ME:1898-GL:017:014,Standard Dry Plate Company of Lewiston,"March 4, 1897",17,15,14
+ME:1898-GL:017:015,Security Gas Attachment Company,"March 6, 1897",17,15,15
+ME:1898-GL:017:016,St. Leon Mineral Water Company,"March 12, 1897",17,15,16
+ME:1898-GL:017:017,Subway Sparham Roofing Company,"March 16, 1897",17,15,17
+ME:1898-GL:017:018,Seaside Water Chute and Amusement Company,"March 17, 1897",17,15,18
+ME:1898-GL:017:019,"South Paris Light, Heat and Power Company","March 18, 1897",17,15,19
+ME:1898-GL:017:020,Sutherland Safety Brake Company,"March 25, 1897",17,15,20
+ME:1898-GL:017:021,Sanitary Car Grip Company,"March 31, 1897",17,15,21
+ME:1898-GL:017:022,Swan Granite Company,"April 2, 1897",17,15,22
+ME:1898-GL:017:023,Standard American Publishing Company,"April 3, 1897",17,15,23
+ME:1898-GL:017:024,Shackford's Head Hotel Company,"April 10, 1897",17,15,24
+ME:1898-GL:017:025,Saco Improvement Company,"April 14, 1897",17,15,25
+ME:1898-GL:017:026,San Diego Land and Town Company,"April 27, 1897",17,15,26
+ME:1898-GL:017:027,Savoy Hotel Company,"May 1, 1897",17,15,27
+ME:1898-GL:017:028,Sanitary Milk Supply Company,"May 12, 1897",17,15,28
+ME:1898-GL:017:029,Schlicht Combustion Company of Maine,"May 13, 1897",17,15,29
+ME:1898-GL:017:030,Shawmut Spring Water Company,"May 13, 1897",17,15,30
+ME:1898-GL:017:031,Surety Fastener Company,"May 15, 1897",17,15,31
+ME:1898-GL:017:032,Shea Pink Granite Company,"May 20, 1897",17,15,32
+ME:1898-GL:017:033,Sullivan County Mica Mining Company,"May 28, 1897",17,15,33
+ME:1898-GL:017:034,Standard Manufacturing Company,"June 30, 1897",17,15,34
+ME:1898-GL:017:035,Somerset Blind Opener Company,"July 19, 1897",17,15,35
+ME:1898-GL:017:036,Superior Toe Calk Company,"July 26, 1897",17,15,36
+ME:1898-GL:018:001,St. Regis Tannery Company,"July 30, 1897",18,16,1
+ME:1898-GL:018:002,Standard Crayon Company,"August 4, 1897",18,16,2
+ME:1898-GL:018:003,Sevigne Bread Company,"August 9, 1897",18,16,3
+ME:1898-GL:018:004,Sebago Power Company,"August 13, 1897",18,16,4
+ME:1898-GL:018:005,Speed Meter Manufacturing Company,"August 20, 1897",18,16,5
+ME:1898-GL:018:006,Standard Electric Manufacturing Company,"September 1, 1897",18,16,6
+ME:1898-GL:018:007,Seward Gold Mining Company,"September 13, 1897",18,16,7
+ME:1898-GL:018:008,Sawyer Dental Company,"September 21, 1897",18,16,8
+ME:1898-GL:018:009,Sanborn Shoe Shop Company,"November 24, 1897",18,16,9
+ME:1898-GL:018:010,Shipton Electric Light and Power Company,"December 20, 1897",18,16,10
+ME:1898-GL:018:011,Scientific Prospecting and Mining Company,"21, 1897 [month absent in print]",18,16,11
+ME:1898-GL:018:012,Taylor Co-operative Manufacturing Company,"April 30, 1897",18,16,12
+ME:1898-GL:018:013,Taber-Prang Art Company,"June 10, 1897",18,16,13
+ME:1898-GL:018:014,Thomas Shoe Manufacturing Company,"July 31, 1897",18,16,14
+ME:1898-GL:018:015,Todd's Head Canning Company,"August 13, 1897",18,16,15
+ME:1898-GL:018:016,Tracadie Lumber Company,"August 19, 1897",18,16,16
+ME:1898-GL:018:017,Turbine Motor and Carriage Company,"September 9, 1897",18,16,17
+ME:1898-GL:018:018,T. H. Buckley Lunch Wagon Manufacturing and Catering Company,"December 3, 1897",18,16,18
+ME:1898-GL:018:019,Time and the Hour Company,"December 14, 1897",18,16,19
+ME:1898-GL:018:020,Tremont Shoe Company,"December 17, 1897",18,16,20
+ME:1898-GL:018:021,United States Signal Company,"March 8, 1897",18,16,21
+ME:1898-GL:018:022,United States Building Laws Publishing Company,"March 12, 1897",18,16,22
+ME:1898-GL:018:023,United States and International Bureau of Information,"March 26, 1897",18,16,23
+ME:1898-GL:018:024,United Smoke and Vapor Condensing Company of Massachusetts,"March 30, 1897",18,16,24
+ME:1898-GL:018:025,United States Conduit Company,"April 20, 1897",18,16,25
+ME:1898-GL:018:026,Updike Hotel Company,"June 4, 1897",18,16,26
+ME:1898-GL:018:027,Union Electric Heating and Manufacturing Company,"June 21, 1897",18,16,27
+ME:1898-GL:018:028,Union Linen Company,"July 31, 1897",18,16,28
+ME:1898-GL:018:029,Union Coal Company,"September 13, 1897",18,16,29
+ME:1898-GL:018:030,United Railway Supply Company,"December 3, 1897",18,16,30
+ME:1898-GL:018:031,Victoria Company,"January 15, 1897",18,16,31
+ME:1898-GL:018:032,Victor Toe Calk Company,"January 22, 1897",18,16,32
