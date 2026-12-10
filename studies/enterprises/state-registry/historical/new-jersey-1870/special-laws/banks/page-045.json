@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Banks. Printed page 37. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Only the terminal Banks portion is included; the Bridge Companies section is a distinct scope beginning on this same page.",
+  "csv": "page-045.csv",
+  "csv_sha256": "82c95f00a81ad5993f1cf4f3c69a0ef93f82d4052605c1ea799bfd27ca0512c8",
+  "rows": 13,
+  "pages": [
+    {
+      "pdf_page": 45,
+      "printed_page": 37,
+      "rows": 13,
+      "review_render_sha256": "485cda53a876a8d707fd86402b072a0e88b7111421e9c6c4fa79256899339cd0"
+    }
+  ]
+}
