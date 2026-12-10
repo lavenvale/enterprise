@@ -1,0 +1,24 @@
+{
+  "publisher": "New Jersey State Revenue Department, 1870; Rutgers University Libraries digitization",
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "catalog": "https://libguides.njstatelib.org/businessresearch/historicalcompany",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "General-law index printed pp. 7–8 (7 inferred from printed 8). Proposed commencement dates are not observed formation dates. The additional 1866 dates on one row are retained as printed, not inferred to be a merger. Filing date may be earlier than proposed commencement. The full index excludes categories per the preface.",
+  "csv": "pages-015-016.csv",
+  "csv_sha256": "ef26ce9d28ae96d53ea63628c7c779b4d7aa3425b76aca8205f6b503c53dd1d9",
+  "rows": 20,
+  "pages": [
+    {
+      "pdf_page": 15,
+      "printed_page": 7,
+      "rows": 8,
+      "render_sha256": "741318c3d59b30250646de1aab4f2c52a1c57c3a9a622e5036fdce0b4ee615a0"
+    },
+    {
+      "pdf_page": 16,
+      "printed_page": 8,
+      "rows": 12,
+      "render_sha256": "58495512e1e2380ee92a05b81ba4ecb930668ef8a0e46418ad5dfc6969599765"
+    }
+  ]
+}
