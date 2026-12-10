@@ -1,0 +1,61 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:200:001,Waters' Wrapping and Mailing Machine Company,"Portland, November 3, 1885",200,198,1
+ME:1892-GL:200:002,Wesserrunsett Woolen Mill Company,"Madison, November 4, 1885; Name changed to Somerset Woolen Mill Company, March 31, 1888",200,198,2
+ME:1892-GL:200:003,Wilmington Granite Company,"Portland, November 18, 1885",200,198,3
+ME:1892-GL:200:004,Wendall Manufacturing Company,"Portland, December 9, 1885",200,198,4
+ME:1892-GL:200:005,Worcester Water Gas Company,"Portland, April 7, 1886",200,198,5
+ME:1892-GL:200:006,W. C. Huntley Kindling Wood Company,"Gardiner, April 10, 1886; Name changed to Huntley Kindling Wood Company, April 15, 1887",200,198,6
+ME:1892-GL:200:007,Woolwich Brick Company,"Bath, May 18, 1886",200,198,7
+ME:1892-GL:200:008,Western Moxie Nerve Food Company,"Portland, May 28, 1886",200,198,8
+ME:1892-GL:200:009,West Spring Hill Gold Mining Company,"Kittery, July 21, 1886",200,198,9
+ME:1892-GL:200:010,West Paris Chair Factory Company,"West Paris, July 26, 1886",200,198,10
+ME:1892-GL:200:011,Worcester Gas Iron Company,"Portland, August 16, 1886",200,198,11
+ME:1892-GL:200:012,World Type-Writer Company,"Portland, August 19, 1886",200,198,12
+ME:1892-GL:200:013,West End Land Company,"Portland, September 10, 1886",200,198,13
+ME:1892-GL:200:014,White Star Shirt Company,"Portland, October 6, 1886; Name changed to Bay State Shirt Company, November 11, 1886",200,198,14
+ME:1892-GL:200:015,Wyman Machine Company,"Kennebunk, October 8, 1886",200,198,15
+ME:1892-GL:200:016,Westboro Electric Light and Power Company,"Portland, November 2, 1886",200,198,16
+ME:1892-GL:200:017,Wildman Gold Mining Company,"Portland, December 17, 1886",200,198,17
+ME:1892-GL:200:018,White Cycle Company,"Portland, February 22, 1887; Directors increased, December 8, 1887",200,198,18
+ME:1892-GL:200:019,Waterville Loan and Building Association,"Waterville, April 15, 1887",200,198,19
+ME:1892-GL:200:020,Whitney Safety Fire Arms Company,"Portland, June 9, 1887",200,198,20
+ME:1892-GL:200:021,Winchester Latch and Lock Company,"Portland, July 19, 1887",200,198,21
+ME:1892-GL:200:022,Worcester County Automatic Gas Company,"Portland, September 2, 1887",200,198,22
+ME:1892-GL:200:023,Wright Seam-Pressing Machine Company,"Portland, September 5, 1887",200,198,23
+ME:1892-GL:200:024,Woodbury Loom Company,"Biddeford, November 5, 1887",200,198,24
+ME:1892-GL:200:025,Winter Harbor Hotel Company,"Portland, November 11, 1887",200,198,25
+ME:1892-GL:200:026,Waterproof Collar and Cuff Company,"Portland, December 22, 1887",200,198,26
+ME:1892-GL:200:027,Western Union Mortgage Company,"Portland, January 2, 1888; Dissolved by decree of court",200,198,27
+ME:1892-GL:201:001,Wellman Sole Cutting Machine Company,"Portland, February 29, 1888; Capital stock increased, December 16, 1891",201,199,1
+ME:1892-GL:201:002,Winter Harbor Land Company,"Portland, February 29, 1888",201,199,2
+ME:1892-GL:201:003,Warwick Cycle Manufacturing Company,"Saco, March 22, 1888",201,199,3
+ME:1892-GL:201:004,Williams Wire Machine Company,"Portland, April 6, 1888",201,199,4
+ME:1892-GL:201:005,Weymouth Lock Company,"Gardiner, April 26, 1888",201,199,5
+ME:1892-GL:201:006,Whidden Tanning Company,"Portland, May 2, 1888; Name changed to Standard Tanning Company, December 15, 1888",201,199,6
+ME:1892-GL:201:007,Winterport Packing Company,"Winterport, May 12, 1888",201,199,7
+ME:1892-GL:201:008,Weston Lumber Company,"Portland, May 15, 1888",201,199,8
+ME:1892-GL:201:009,Wiscasset Loan and Building Association,"June 13, 1888",201,199,9
+ME:1892-GL:201:010,Waldoboro Packing Company,"Waldoboro, June 25, 1888",201,199,10
+ME:1892-GL:201:011,William Haaker Company,"Kittery, September 10, 1888",201,199,11
+ME:1892-GL:201:012,Wilton Water Power Company,"September 19, 1888",201,199,12
+ME:1892-GL:201:013,W. C. James Manufacturing Company,"Portland, November 21, 1888",201,199,13
+ME:1892-GL:201:014,White Star Mining Company,"Portland, December 4, 1888",201,199,14
+ME:1892-GL:201:015,Watertown Indurated Fibre Company,"Portland, December 11, 1888",201,199,15
+ME:1892-GL:201:016,Wilcox Pen Company,"Portland, December 12, 1888",201,199,16
+ME:1892-GL:201:017,Wright Electrical Engineering Company,"Saco, December 29, 1888",201,199,17
+ME:1892-GL:201:018,Webster Heeling Machine Company,"Portland, January 14, 1889",201,199,18
+ME:1892-GL:201:019,Woodward Manufacturing Company,"Portland, January 16, 1889",201,199,19
+ME:1892-GL:201:020,Waldo Company,"Portland, February 1, 1889",201,199,20
+ME:1892-GL:201:021,West Paris Manufacturing Company,"West Paris, February 9, 1889",201,199,21
+ME:1892-GL:201:022,Wheeler Manufacturing Company,"Portland, March 9, 1889",201,199,22
+ME:1892-GL:201:023,Winter Harbor Investment and Improvement Company,"Gouldsboro, March 28, 1889",201,199,23
+ME:1892-GL:201:024,Wescustogo Spring and Park Company,"Portland, March 28, 1889",201,199,24
+ME:1892-GL:201:025,Walker and Wright Manufacturing Company,"Portland, April 3, 1889",201,199,25
+ME:1892-GL:201:026,Wade Button Company,"Portland, April 19, 1889",201,199,26
+ME:1892-GL:201:027,William H. Wood Bank Note Company,"Portland, April 20, 1889",201,199,27
+ME:1892-GL:201:028,Williames Car Heating Company,"Portland, May 4, 1889",201,199,28
+ME:1892-GL:201:029,Woodward Underground Electric Light and Cable Company,"Portland, June 6, 1889",201,199,29
+ME:1892-GL:201:030,Webster Woolen Company,"Sabattus, July 5, 1889",201,199,30
+ME:1892-GL:201:031,West Waldo Agricultural Society,"Name changed from Georges River Trotting Park Association, August 12, 1889",201,199,31
+ME:1892-GL:201:032,Wilson Incandescent Lamp Company,"Portland, August 14, 1889",201,199,32
+ME:1892-GL:201:033,Wyner Koch Electric Company,"August 22, 1889",201,199,33
