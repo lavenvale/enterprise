@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 21 of Vermont State Papers Volume XX. The 1898 Bennington Electric entry is the reciprocal index locator for the same Hoosick consolidation. Dated references represent indexed legal instruments only.",
+  "csv": "page-025.csv",
+  "csv_sha256": "4abb545fab6bda0368a4578c6e80f3e0c1225e534bc8dd26d5822ee7fa3a2d1f",
+  "rows": 22,
+  "name_headings": 17,
+  "pages": [
+    {
+      "pdf_page": 25,
+      "printed_page": 21,
+      "rows": 22,
+      "review_render_sha256": "93f62238b6b024fb499c4b953027ee4223efc4de6d531a457cf78577e9e62594"
+    }
+  ]
+}
