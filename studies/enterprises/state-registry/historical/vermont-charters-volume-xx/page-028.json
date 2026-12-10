@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 24 of Vermont State Papers Volume XX. Two Bethel Telephone entries reference the same 1912 name change, not a merger. Dated references represent indexed legal instruments only.",
+  "csv": "page-028.csv",
+  "csv_sha256": "8cbb972741a7bcf34eedd88c7838a4814361276fb74109a756b9345ebcc57d79",
+  "rows": 23,
+  "name_headings": 16,
+  "pages": [
+    {
+      "pdf_page": 28,
+      "printed_page": 24,
+      "rows": 23,
+      "review_render_sha256": "935efc39b70939da2c8c09a42b90ec9582032f28680fafcd3fd0b90c6afdab45"
+    }
+  ]
+}
