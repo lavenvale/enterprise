@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1895v1/PD1895v1_12.pdf",
+  "source_sha256": "87c593ddae795d8230696b7ead6efdbbaecc8b99ce455a79eaef57d5264f7c99",
+  "scope": "1895 report covering January 1894 to January 1895. General-law certificate filing index; dates are not necessarily organization dates; later changes remain attached as printed. Printed page 3 is inferred from adjacent page 4.",
+  "csv": "pages-011-012.csv",
+  "csv_sha256": "5eb09092b9198390ed90e47e673a6971f08f50fa7cf80655e78dc2b7c95e1728",
+  "rows": 68,
+  "pages": [
+    {
+      "pdf_page": 11,
+      "printed_page": 9,
+      "rows": 37,
+      "review_render_sha256": "5ac10054129c859a24b74731c5cfbf8f250f97d2d5b2b205cab500c0da226095"
+    },
+    {
+      "pdf_page": 12,
+      "printed_page": 10,
+      "rows": 31,
+      "review_render_sha256": "f021672fb737c9d18c3f4a98ba4c9be59339981fdfb152e89fdee887396027fc"
+    }
+  ]
+}
