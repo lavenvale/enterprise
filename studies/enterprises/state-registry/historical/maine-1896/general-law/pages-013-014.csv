@@ -1,0 +1,89 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1896-GL:013:001,Orland Creamery Company,"May 28, 1895",13,11,1
+ME:1896-GL:013:002,O. Sheldon Company,"July 19, 1895",13,11,2
+ME:1896-GL:013:003,Osborn Benzine Soap Company,"August 2, 1895",13,11,3
+ME:1896-GL:013:004,Osgood Car Company,"November 18, 1895",13,11,4
+ME:1896-GL:013:005,Old Colony Kiosk-News Company,"November 18, 1895",13,11,5
+ME:1896-GL:013:006,Old Orchard Ocean Pier Company,"November 29, 1895",13,11,6
+ME:1896-GL:013:007,P. J. Hession Company,"January 17, 1895",13,11,7
+ME:1896-GL:013:008,Portland Creamery,"January 19, 1895",13,11,8
+ME:1896-GL:013:009,Penobscot Ice Company,"January 19, 1895",13,11,9
+ME:1896-GL:013:010,Prince's Express Company,"January 22, 1895",13,11,10
+ME:1896-GL:013:011,Portland Rubber Company,"February 1, 1895",13,11,11
+ME:1896-GL:013:012,Portland Lumber Company,"February 25, 1895",13,11,12
+ME:1896-GL:013:013,Peoples Free Advertising Company,"February 26, 1895",13,11,13
+ME:1896-GL:013:014,Peoples Electric Light and Power Company,"March 9, 1895",13,11,14
+ME:1896-GL:013:015,Preston Lasting Company,"March 13, 1895",13,11,15
+ME:1896-GL:013:016,Providence Electric Thermostat Company,"March 19, 1895",13,11,16
+ME:1896-GL:013:017,Perfected Rail Joint Company,"April 17, 1895",13,11,17
+ME:1896-GL:013:018,Page Obesity and Blood Remedy Company,"April 18, 1895; Capital stock increased September 24, 1895.",13,11,18
+ME:1896-GL:013:019,Paola Water Company,"April 30, 1895",13,11,19
+ME:1896-GL:013:020,Puritan Cycle Manufacturing Company,"July 11, 1895",13,11,20
+ME:1896-GL:013:021,Pine Spring Water Company,"July 19, 1895",13,11,21
+ME:1896-GL:013:022,Patten Shoe Company,"July 19, 1895",13,11,22
+ME:1896-GL:013:023,Phenix Toy Manufacturing Company,"August 6, 1895",13,11,23
+ME:1896-GL:013:024,Parmenter Car Fender Company,"September 23, 1895",13,11,24
+ME:1896-GL:013:025,Petit Manan Land and Industrial Company,"October 5, 1895",13,11,25
+ME:1896-GL:013:026,Peek Ranch Mining Company,"October 30, 1895",13,11,26
+ME:1896-GL:013:027,Power Eyeletting Machine Company,"November 11, 1895",13,11,27
+ME:1896-GL:013:028,Portland Steamship Company,"November 14, 1895",13,11,28
+ME:1896-GL:013:029,Pemaquid Harbor Hotel Company,"November 15, 1895",13,11,29
+ME:1896-GL:013:030,Rowell Syndicate and Trading Company,"March 9, 1895",13,11,30
+ME:1896-GL:013:031,Rumford Falls Brick Company,"March 15, 1895",13,11,31
+ME:1896-GL:013:032,Royal Cross Chemical and Odorless Cabinet Company,"March 18, 1895",13,11,32
+ME:1896-GL:013:033,Roux Anti-Diphtheric Serum Company,"May 13, 1895",13,11,33
+ME:1896-GL:013:034,Riverton Live Stock Company,"May 18, 1895",13,11,34
+ME:1896-GL:013:035,River and Harbor Transportation Company,"May 28, 1895",13,11,35
+ME:1896-GL:013:036,Readfield Telephone and Telegraph Company,"June 4, 1895",13,11,36
+ME:1896-GL:013:037,Revere Times Printing and Publishing Company,"July 29, 1895",13,11,37
+ME:1896-GL:013:038,Rapid Dredging and Excavating Company,"August 14, 1895",13,11,38
+ME:1896-GL:013:039,Rival Brass Company,"August 15, 1895",13,11,39
+ME:1896-GL:013:040,Royal Carpet Lining Company,"September 2, 1895",13,11,40
+ME:1896-GL:013:041,Ralph Shoe Company,"September 18, 1895",13,11,41
+ME:1896-GL:013:042,Record Publishing Company,"November 4, 1895",13,11,42
+ME:1896-GL:013:043,Royal Powdered Soap Company,"November 9, 1895",13,11,43
+ME:1896-GL:013:044,Roseland Improvement Company,"December 5, 1895",13,11,44
+ME:1896-GL:013:045,Rangeley Lakes Hotel Company,"December 23, 1895",13,11,45
+ME:1896-GL:014:001,Rimouski Lumber Company,"December 24, 1895",14,12,1
+ME:1896-GL:014:002,Rotary Counter Machine Company,"December 28, 1895",14,12,2
+ME:1896-GL:014:003,Spiral Wire Company,"January 11, 1895; Capital stock increased October 12, 1895.",14,12,3
+ME:1896-GL:014:004,S. J. Nason Company,"January 12, 1895",14,12,4
+ME:1896-GL:014:005,Salmon Gold Mining Company,"January 14, 1895; Capital stock increased October 7, 1895.",14,12,5
+ME:1896-GL:014:006,Ship Pond Company,"January 24, 1895",14,12,6
+ME:1896-GL:014:007,Simplex Slugging Machine Company,"February 11, 1895",14,12,7
+ME:1896-GL:014:008,Standard Dry Plate Company,"February 18, 1895",14,12,8
+ME:1896-GL:014:009,South Gardiner Lumber Company,"February 20, 1895",14,12,9
+ME:1896-GL:014:010,Stanley Toe Calk Company,"April 2, 1895",14,12,10
+ME:1896-GL:014:011,Southard Mills,"April 6, 1895",14,12,11
+ME:1896-GL:014:012,Special Stitch Machine Company,"April 8, 1895; Number of Directors reduced May 9, 1895.",14,12,12
+ME:1896-GL:014:013,Springfield Box and Novelty Company,"April 26, 1895",14,12,13
+ME:1896-GL:014:014,Stedman Automatic Street Railway Switch Company,"April 27, 1895",14,12,14
+ME:1896-GL:014:015,Shelbyville Water Company,"April 30, 1895",14,12,15
+ME:1896-GL:014:016,Shelbyville Water and Light Company,"April 30, 1895",14,12,16
+ME:1896-GL:014:017,Sawyer Spindle Company of Maine,"May 20, 1895",14,12,17
+ME:1896-GL:014:018,Standard Insulator Company,"May 25, 1895",14,12,18
+ME:1896-GL:014:019,Strong and Garfield Company,"May 28, 1895",14,12,19
+ME:1896-GL:014:020,Stickney and Babcock Coal Company,"June 1, 1895",14,12,20
+ME:1896-GL:014:021,Sheehy Automatic Railroad Signal Company,"June 7, 1895",14,12,21
+ME:1896-GL:014:022,South Side Plantation Company,"June 10, 1895",14,12,22
+ME:1896-GL:014:023,Severy Impression Process Company,"June 21, 1895",14,12,23
+ME:1896-GL:014:024,Self Loading Street Sweeper Company,"July 3, 1895",14,12,24
+ME:1896-GL:014:025,S. A. and J. H. True Company,"July 10, 1895",14,12,25
+ME:1896-GL:014:026,Standard Printing Company,"August 20, 1895",14,12,26
+ME:1896-GL:014:027,Swain Manufacturing Company,"August 20, 1895",14,12,27
+ME:1896-GL:014:028,Springfield Engine Stop Company,"August 24, 1895",14,12,28
+ME:1896-GL:014:029,Smith and Thayer Company,"August 31, 1895",14,12,29
+ME:1896-GL:014:030,Sunrise Mining and Milling Company,"September 4, 1895",14,12,30
+ME:1896-GL:014:031,Shippers Refrigerator Car Company,"September 19, 1895",14,12,31
+ME:1896-GL:014:032,Suffolk Manufacturing Company,"October 17, 1895",14,12,32
+ME:1896-GL:014:033,Safety Bottle Company,"October 24, 1895",14,12,33
+ME:1896-GL:014:034,Star Clothing Company,"October 24, 1895",14,12,34
+ME:1896-GL:014:035,Standard Electric Car and Power Company,"November 18, 1895",14,12,35
+ME:1896-GL:014:036,Snowdrift Footwear Company,"December 23, 1895",14,12,36
+ME:1896-GL:014:037,Thurston Print,"January 19, 1895",14,12,37
+ME:1896-GL:014:038,T. H. Baker Company,"April 23, 1895",14,12,38
+ME:1896-GL:014:039,Tela Company,"May 2, 1895",14,12,39
+ME:1896-GL:014:040,T. H. Kingston Company,"June 6, 1895",14,12,40
+ME:1896-GL:014:041,Thompson Cigar Manufacturing Company,"June 28, 1895",14,12,41
+ME:1896-GL:014:042,United States Coal Drug Company,"February 25, 1895",14,12,42
+ME:1896-GL:014:043,"Universal Match, Toothpick and Advertising Company","April 11, 1895",14,12,43
