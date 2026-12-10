@@ -1,0 +1,88 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1894-GL:007:001,C. H. Robinson Company,"January 14, 1893",7,5,1
+ME:1894-GL:007:002,Carson Trench Machine Company,"January 21, 1893",7,5,2
+ME:1894-GL:007:003,Charles R. White Publishing Company,"January 27, 1893",7,5,3
+ME:1894-GL:007:004,Carter Brothers Company,"February 16, 1893",7,5,4
+ME:1894-GL:007:005,Canadian Whitney-Hoyt Electric Company,"February 18, 1893",7,5,5
+ME:1894-GL:007:006,Cutts and Scates Furniture Company,"February 22, 1893",7,5,6
+ME:1894-GL:007:007,Crystal Spring Creamery,"February 27, 1893",7,5,7
+ME:1894-GL:007:008,Cuticlene Manufacturing Company,"March 3, 1893",7,5,8
+ME:1894-GL:007:009,Cocoa-Coffee Company,"March 15, 1893",7,5,9
+ME:1894-GL:007:010,Camden Masonic Temple Association,"April 12, 1893",7,5,10
+ME:1894-GL:007:011,Central Club Association,"May 6, 1893",7,5,11
+ME:1894-GL:007:012,Citizens Mutual Fire Insurance Company,"May 9, 1893",7,5,12
+ME:1894-GL:007:013,"Chicago, New York and Boston Refrigerator Company","May 11, 1893",7,5,13
+ME:1894-GL:007:014,Crawford Laundry Machinery Company,"May 23, 1893",7,5,14
+ME:1894-GL:007:015,Chard and Davis Cigar Company,"May 27, 1893",7,5,15
+ME:1894-GL:007:016,Columbia Cash Register Company,"June 20, 1893",7,5,16
+ME:1894-GL:007:017,Chandler's River Granite Company,"June 23, 1893",7,5,17
+ME:1894-GL:007:018,Cheney Flexible Loom Reed Company,"June 27, 1893",7,5,18
+ME:1894-GL:007:019,Copeland Boot and Shoe Treeing Company,"July 15, 1893",7,5,19
+ME:1894-GL:007:020,Century Clock Company,"July 18, 1893",7,5,20
+ME:1894-GL:007:021,Cape Ann Granite Company,"August 30, 1893",7,5,21
+ME:1894-GL:007:022,Columbia Can Machine Company,"September 1, 1893",7,5,22
+ME:1894-GL:007:023,Columbian Clock Company,"September 18, 1893",7,5,23
+ME:1894-GL:007:024,Cleveland Granite Company,"September 20, 1893",7,5,24
+ME:1894-GL:007:025,Chemical Refrigerating Company,"October 10, 1893",7,5,25
+ME:1894-GL:007:026,Children's Specific Company,"October 31, 1893",7,5,26
+ME:1894-GL:007:027,Commercial Identification Company,"November 9, 1893",7,5,27
+ME:1894-GL:007:028,Cedar Shingle and Lumber Company,"November 28, 1893",7,5,28
+ME:1894-GL:007:029,Clover Medicine Company,"December 15, 1893",7,5,29
+ME:1894-GL:007:030,Cypress Lumber Company,"December 18, 1893",7,5,30
+ME:1894-GL:007:031,Combination Counter Company,"December 27, 1893",7,5,31
+ME:1894-GL:007:032,Doucet Lock Stitch Machine Company,"January 12, 1893",7,5,32
+ME:1894-GL:007:033,Dalton's Sarsaparilla Company,"January 12, 1893",7,5,33
+ME:1894-GL:007:034,Day Improved Spring Bed Manufacturing Company,"January 13, 1893",7,5,34
+ME:1894-GL:007:035,D. W. Clark Ice Company,"January 27, 1893",7,5,35
+ME:1894-GL:007:036,Dailey Endoscopic Company,"February 13, 1893",7,5,36
+ME:1894-GL:007:037,Davis Car Shade Company,"February 14, 1893",7,5,37
+ME:1894-GL:007:038,Dr. S. Lemon Chemical Company,"February 24, 1893",7,5,38
+ME:1894-GL:007:039,Davis Electrical Works,"March 11, 1893",7,5,39
+ME:1894-GL:007:040,Delaware Keeley Institute Company,"April 11, 1893",7,5,40
+ME:1894-GL:007:041,Dr. Nyce Medical Company,"April 11, 1893",7,5,41
+ME:1894-GL:007:042,Diamond Medicine Company,"April 13, 1893",7,5,42
+ME:1894-GL:007:043,Diamond Publishing Company,"May 27, 1893",7,5,43
+ME:1894-GL:007:044,Druggists' Supply Company,"May 27, 1893",7,5,44
+ME:1894-GL:007:045,Dole Brothers Company,"July 8, 1893",7,5,45
+ME:1894-GL:008:001,Doctor Thomson Medicine Company,"September 8, 1893; Capital stock increased, November 17, 1893.",8,6,1
+ME:1894-GL:008:002,Daniel Lumber Company,"September 12, 1893",8,6,2
+ME:1894-GL:008:003,Drew-Allis Company,"November 1, 1893",8,6,3
+ME:1894-GL:008:004,Dr. Earl S. Sloan Company,"December 19, 1893",8,6,4
+ME:1894-GL:008:005,Excelsior Bottle Wrapper Company,"January 14, 1893",8,6,5
+ME:1894-GL:008:006,Electric Railway Switch Company,"January 20, 1893",8,6,6
+ME:1894-GL:008:007,Eastman Ventilated Shoe and Shank Company,"January 21, 1893",8,6,7
+ME:1894-GL:008:008,Electric Appliance Company,"January 24, 1893",8,6,8
+ME:1894-GL:008:009,Elevated Tramway Company,"January 24, 1893",8,6,9
+ME:1894-GL:008:010,Electric Corporation,"January 25, 1893; Capital increased, March 7, 1893.",8,6,10
+ME:1894-GL:008:011,Eliot Falls Electric Light Company,"February 2, 1893",8,6,11
+ME:1894-GL:008:012,E. C. Morris Safe Company,"February 21, 1893",8,6,12
+ME:1894-GL:008:013,Eastern Lignoid Casket Company,"February 23, 1893",8,6,13
+ME:1894-GL:008:014,Eastern Lighting and Heating Company,"March 2, 1893",8,6,14
+ME:1894-GL:008:015,Everett O Fisk and Company,"(Incorporated) March 8, 1893",8,6,15
+ME:1894-GL:008:016,Electrical Association,"(Incorporated) March 21, 1893",8,6,16
+ME:1894-GL:008:017,E. J. Hickey Company,"April 12, 1893",8,6,17
+ME:1894-GL:008:018,Essex County Houston Cure Company,"April 15, 1893",8,6,18
+ME:1894-GL:008:019,Eastern Clock Company,"April 17, 1893",8,6,19
+ME:1894-GL:008:020,Edingburg Land Company,"May 15, 1893",8,6,20
+ME:1894-GL:008:021,Eastern Water Company,"June 8, 1893",8,6,21
+ME:1894-GL:008:022,E. T. Burrowes Company,"July 18, 1893",8,6,22
+ME:1894-GL:008:023,E. R. Talcott Company,"July 21, 1893",8,6,23
+ME:1894-GL:008:024,E. C. Nichols Company,"August 17, 1893",8,6,24
+ME:1894-GL:008:025,Eastern Frontier Masonic Hall Association,"August 22, 1893",8,6,25
+ME:1894-GL:008:026,Edwards and Walker Company,"September 7, 1893",8,6,26
+ME:1894-GL:008:027,Electric Rheumatic Oil Company,"October 13, 1893",8,6,27
+ME:1894-GL:008:028,Elmira Coal Company,"October 18, 1893",8,6,28
+ME:1894-GL:008:029,Electric Car Ventilating Company,"October 18, 1893",8,6,29
+ME:1894-GL:008:030,Eagle Gold Mining Company,"November 24, 1893",8,6,30
+ME:1894-GL:008:031,E. J. Hoadley Company,"December 27, 1893",8,6,31
+ME:1894-GL:008:032,Freeman-Rice Wafer Company,"January 14, 1893",8,6,32
+ME:1894-GL:008:033,Fletcher's German Vegetable Compound Company,"February 4, 1893",8,6,33
+ME:1894-GL:008:034,Fruit Producers' Association,"February 24, 1893",8,6,34
+ME:1894-GL:008:035,F. W. Foster Manufacturing Company,"March 1, 1893",8,6,35
+ME:1894-GL:008:036,Frank Shoe Company,"March 7, 1893",8,6,36
+ME:1894-GL:008:037,Fryeburg Manufacturing Company,"March 25, 1893",8,6,37
+ME:1894-GL:008:038,Freeport and Yarmouth Mutual Fire Insurance Company,"April 8, 1893",8,6,38
+ME:1894-GL:008:039,Franklin Typewriter Manufacturing Company,"April 28, 1893",8,6,39
+ME:1894-GL:008:040,Fort Fairfield Clothing Company,"May 6, 1893; Capital stock increased December 26, 1893.",8,6,40
+ME:1894-GL:008:041,Fast Black Company,"May 13, 1893",8,6,41
+ME:1894-GL:008:042,"Fogg ""G. M."" Remedy Company","May 23, 1893",8,6,42
