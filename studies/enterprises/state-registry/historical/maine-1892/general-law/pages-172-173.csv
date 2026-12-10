@@ -1,0 +1,61 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:172:001,Phœnix Packing Company,"January 5, 1891",172,170,1
+ME:1892-GL:172:002,Portland Screen Company,"January 7, 1891; Number of directors increased, October 8, 1891",172,170,2
+ME:1892-GL:172:003,Pilot Publishing Company,"January 15, 1891",172,170,3
+ME:1892-GL:172:004,Putnam Patent Water Chute Fire Escape Company,"January 21, 1891",172,170,4
+ME:1892-GL:172:005,Piscataqua Navigation Company,"January 21, 1891",172,170,5
+ME:1892-GL:172:006,Penobscot Kindling Wood Company,"January 24, 1891",172,170,6
+ME:1892-GL:172:007,Portland Shipbuilding Company,"February 18, 1891",172,170,7
+ME:1892-GL:172:008,Pioneer Chair Company,"March 21, 1891",172,170,8
+ME:1892-GL:172:009,Portland Base Ball and Athletic Association,"April 4, 1891",172,170,9
+ME:1892-GL:172:010,Penobscot Real Estate and Manufacturing Company,"May 4, 1891",172,170,10
+ME:1892-GL:172:011,Post Engineering Company,"May 19, 1891",172,170,11
+ME:1892-GL:172:012,People's Fuel Company,"May 21, 1891",172,170,12
+ME:1892-GL:172:013,Palmer Motor Company,"May 23, 1891",172,170,13
+ME:1892-GL:172:014,Pearson Tobacco Company,"May 27, 1891",172,170,14
+ME:1892-GL:172:015,Perfect Pencil Pointer Company,"June 9, 1891",172,170,15
+ME:1892-GL:172:016,Phœnix Construction Company,"July 1, 1891",172,170,16
+ME:1892-GL:172:017,Phillips Sewing Machine Company,"July 27, 1891",172,170,17
+ME:1892-GL:172:018,Pray Small Company,"August 4, 1891",172,170,18
+ME:1892-GL:172:019,Prager Clothing Company,"August 25, 1891",172,170,19
+ME:1892-GL:172:020,Prout's Neck Beach Company,"September 12, 1891",172,170,20
+ME:1892-GL:172:021,Press News Association of New England,"September 12, 1891",172,170,21
+ME:1892-GL:172:022,"Political Publishing Company of Portland, Maine","November 7, 1891",172,170,22
+ME:1892-GL:172:023,Plastic Mould Manufacturing Company,"November 10, 1891",172,170,23
+ME:1892-GL:172:024,Poker Works Decoration Company,"December 12, 1891",172,170,24
+ME:1892-GL:172:025,Portland Sewer Pipe and Artificial Stone Company,"December 23, 1891",172,170,25
+ME:1892-GL:172:026,Queen City Silver Mining Company,"Bangor, December 25, 1879",172,170,26
+ME:1892-GL:172:027,Queen of Brooksville Mining Company,"Portland, July 7, 1881",172,170,27
+ME:1892-GL:172:028,Quartette Mining Company,"Portland, April 19, 1884",172,170,28
+ME:1892-GL:172:029,Quinn Pump Company,"Portland, June 22, 1886",172,170,29
+ME:1892-GL:172:030,Quoddy Packing Company,"Eastport, October 5, 1886",172,170,30
+ME:1892-GL:172:031,Quaker Medicine Company,"Portland, May 24, 1887",172,170,31
+ME:1892-GL:172:032,Queen's County Mining Company,"August 9, 1890; Number of directors increased, November 7, 1890",172,170,32
+ME:1892-GL:172:033,Q. and C. Company,"Name changed from Dunham Manufacturing Company, February 15, 1891",172,170,33
+ME:1892-GL:173:001,Rockland Shoe Company,"February 2, 1872",173,171,1
+ME:1892-GL:173:002,Rockland Brass and Iron Foundry,"February 14, 1872",173,171,2
+ME:1892-GL:173:003,Rockland Steam Mill Company,"Rockland, October 30, 1872",173,171,3
+ME:1892-GL:173:004,Roak Block Steam Power Company,"Auburn, June 18, 1873",173,171,4
+ME:1892-GL:173:005,Relay Pump Company,"Portland, December 8, 1873",173,171,5
+ME:1892-GL:173:006,Richmond Ferry Ice Company,"Richmond, February 12, 1878",173,171,6
+ME:1892-GL:173:007,Readfield Co-operative Company of Grangers,"Readfield, June 28, 1878",173,171,7
+ME:1892-GL:173:008,Readfield Woolen Manufacturing Company,"Readfield, July 9, 1878",173,171,8
+ME:1892-GL:173:009,"Rockland, Mt. Desert and Sullivan Steamboat Company","March 29, 1879",173,171,9
+ME:1892-GL:173:010,Riverside Corporation,"Vassalboro', May 17, 1879",173,171,10
+ME:1892-GL:173:011,Robert Emmet Silver Mining Company,"Ellsworth, August 19, 1879",173,171,11
+ME:1892-GL:173:012,Revere Silver Mining Company,"Bangor, March 17, 1880; Charter surrendered, December 1881",173,171,12
+ME:1892-GL:173:013,Richmond Silver Mining Company,"Sullivan, May 10, 1880",173,171,13
+ME:1892-GL:173:014,Richmond Manufacturing Association,"May 11, 1880",173,171,14
+ME:1892-GL:173:015,Richmond Mineral Spring Company,"Richmond, June 30, 1880",173,171,15
+ME:1892-GL:173:016,Rosicrucian Spring Company,"Portland, August 16, 1880; Dissolved by decree of court, March 2, 1885",173,171,16
+ME:1892-GL:173:017,Roberts Horse Shoe Company,"Portland, September 3, 1880",173,171,17
+ME:1892-GL:173:018,Railway Press and Seal Company,"Portland, October 14, 1880",173,171,18
+ME:1892-GL:173:019,Rockland City Silver Mining Company,"Rockland, November 12, 1880",173,171,19
+ME:1892-GL:173:020,Republican Journal Publishing Company,"Belfast, November 20, 1880",173,171,20
+ME:1892-GL:173:021,Richardson Fire Escape and Elevator Company,"Portland, December 2, 1880",173,171,21
+ME:1892-GL:173:022,Richardson and Rangeley Lakes Transportation Company,"February 12, 1881; Increase of capital stock and name changed to Androscoggin Lakes Transportation Company, February 15, 1885",173,171,22
+ME:1892-GL:173:023,Robinson Reflector Company,"Portland, April 2, 1881",173,171,23
+ME:1892-GL:173:024,Reece Button-hole Machine Company,"Portland, April 9, 1881; Increase of directors, April 8, 1885; Capital stock increased, April 3, 1890",173,171,24
+ME:1892-GL:173:025,Richmond Mining Company,"Sullivan, April 18, 1881",173,171,25
+ME:1892-GL:173:026,Rose Silver Mining Company,"Portland, June 23, 1881",173,171,26
+ME:1892-GL:173:027,Renfrew Consolidated Gold Mining Company,"Portland, October 31, 1881",173,171,27
