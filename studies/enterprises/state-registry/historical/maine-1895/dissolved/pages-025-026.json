@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1895v1/PD1895v1_12.pdf",
+  "source_sha256": "87c593ddae795d8230696b7ead6efdbbaecc8b99ce455a79eaef57d5264f7c99",
+  "scope": "List of Dissolved Corporations. No per-row dissolution mechanism given. Preserve partial dates and the two impossible April 31 dates as printed. Printed page 23 is inferred from adjacent page 24.",
+  "csv": "pages-025-026.csv",
+  "csv_sha256": "8d1f2faef9410e5bfa3ca8cf5901d2b588c37fd761222b3fb303286428c17303",
+  "rows": 56,
+  "pages": [
+    {
+      "pdf_page": 25,
+      "printed_page": 23,
+      "rows": 26,
+      "review_render_sha256": "243875f46cdfd95e3500936ec3375b9bcf022132a8d91bc4315f8fbed7516b64"
+    },
+    {
+      "pdf_page": 26,
+      "printed_page": 24,
+      "rows": 30,
+      "review_render_sha256": "e1c9b480f2c85a6a3b13198878a59e3cfb07368ef56e2fd6ac7a55c72e4af248"
+    }
+  ]
+}

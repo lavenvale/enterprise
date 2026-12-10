@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1895v1/PD1895v1_12.pdf",
+  "source_sha256": "87c593ddae795d8230696b7ead6efdbbaecc8b99ce455a79eaef57d5264f7c99",
+  "scope": "Special Charters list in Maine's 1895 report. Dates are retained as printed; underlying enactments and their effective dates were not independently inspected.",
+  "csv": "pages-016-016.csv",
+  "csv_sha256": "94d764ca97fc285b3d6ed7d6226768ddcd43ddcbbf2a0158ceda8a7bff0a541e",
+  "rows": 7,
+  "pages": [
+    {
+      "pdf_page": 16,
+      "printed_page": 14,
+      "rows": 7,
+      "review_render_sha256": "99b99f3289e9e456b5fa2b9befaa18f68dc4ef50a4b686b0d51514b2990b75b5"
+    }
+  ]
+}
