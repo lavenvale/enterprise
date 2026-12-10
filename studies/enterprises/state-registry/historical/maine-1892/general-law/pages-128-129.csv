@@ -1,0 +1,60 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:128:001,Harpswell Steamboat Company,"June 23, 1882; capital stock increased June 11, 1888",128,126,1
+ME:1892-GL:128:002,Heyl Automatic Switch Company,"October 21, 1882",128,126,2
+ME:1892-GL:128:003,Honerine Mining Company,"November 16, 1882",128,126,3
+ME:1892-GL:128:004,Hand Implement Company,"December 15, 1882",128,126,4
+ME:1892-GL:128:005,Haynes Safety Hitch and Release Company,"December 15, 1882",128,126,5
+ME:1892-GL:128:006,Hanson Edge Trimmer Company,"February 5, 1883",128,126,6
+ME:1892-GL:128:007,Hooper's Double Acting Force Pump Company,"February 17, 1883",128,126,7
+ME:1892-GL:128:008,Harwood Cattle Company,"February 18, 1883",128,126,8
+ME:1892-GL:128:009,Hartford Cold Spring Company,"March 23, 1883; increase of capital stock August 30, 1884; vote increasing capital stock and directors ratified August 20, 1885",128,126,9
+ME:1892-GL:128:010,Hawkes Lasting Machine Company,"April 9, 1883",128,126,10
+ME:1892-GL:128:011,Hereford Live Stock Company,"April 12, 1883; increase of capital stock May 10 and December 13, 1884; increase of directors May 7, 1885",128,126,11
+ME:1892-GL:128:012,Herbert and Rapp Company,"April 30, 1883",128,126,12
+ME:1892-GL:128:013,Helios Electric Light Company,"May 12, 1883",128,126,13
+ME:1892-GL:128:014,Hygrometer Company,"June 5, 1883",128,126,14
+ME:1892-GL:128:015,Holland Preservation Company,"June 23, 1883",128,126,15
+ME:1892-GL:128:016,Hanlon Electric Signal Company,"August 25, 1883",128,126,16
+ME:1892-GL:128:017,Hudson Mining Company,"March 13, 1884; capital stock increased May 10, 1884",128,126,17
+ME:1892-GL:128:018,Henry Clay Mining Company,"January 22, 1884",128,126,18
+ME:1892-GL:128:019,Hodge Water Power Company,"February 23, 1884",128,126,19
+ME:1892-GL:128:020,Harlow Lubricator Company,"April 4, 1884",128,126,20
+ME:1892-GL:128:021,Hill and Way Gate Company,"June 3, 1884",128,126,21
+ME:1892-GL:128:022,Howard Roller Skate Company,"June 18, 1884",128,126,22
+ME:1892-GL:128:023,Highland Roller Skating Rink Company,"June 19, 1884",128,126,23
+ME:1892-GL:128:024,Home Laundry Machine Company,"September 8, 1884",128,126,24
+ME:1892-GL:128:025,Homœopathic Manufacturing Company,"November 22, 1884",128,126,25
+ME:1892-GL:128:026,Household Electric Light Company,"May 2, 1885",128,126,26
+ME:1892-GL:128:027,Hollis Woolen Mill,"May 9, 1885",128,126,27
+ME:1892-GL:128:028,Hollis Dressed Meat and Wool Company,"June 30, 1885",128,126,28
+ME:1892-GL:128:029,Haverhill Electric Power Company,"July 24, 1885",128,126,29
+ME:1892-GL:128:030,Henderson Gold Mining Company,"October 26, 1885",128,126,30
+ME:1892-GL:129:001,Hersey Meter Company,"December 9, 1885; capital stock increased June 13, 1888; renamed Hersey Manufacturing Company and capital stock and directors increased July 30, 1890",129,127,1
+ME:1892-GL:129:002,Hallowell Granite Works,"December 31, 1885",129,127,2
+ME:1892-GL:129:003,Higham Electric Motor Company,"January 15, 1886",129,127,3
+ME:1892-GL:129:004,Hiram Blaisdell Manufacturing Company,"July 26, 1886",129,127,4
+ME:1892-GL:129:005,Harvard Mills Company,"August 10, 1886; capital stock increased February 21, 1889; renamed Union Carpet Lining Company March 9, 1889",129,127,5
+ME:1892-GL:129:006,Hebron Water Company,"September 18, 1886",129,127,6
+ME:1892-GL:129:007,Hoyt Manufacturing Company,"September 28, 1886; dissolved January 20, 1888",129,127,7
+ME:1892-GL:129:008,Hygeia Nerve Food Company,"November 10, 1886",129,127,8
+ME:1892-GL:129:009,Harmony and Wellington Railroad Company,"January 20, 1887",129,127,9
+ME:1892-GL:129:010,H. J. Dexter Wood Working Company,"February 8, 1887",129,127,10
+ME:1892-GL:129:011,Haskell Boiler Compound Company,"February 16, 1887",129,127,11
+ME:1892-GL:129:012,Hub Carbon Company,"March 9, 1887",129,127,12
+ME:1892-GL:129:013,Harding Manufacturing Company,"March 14, 1887",129,127,13
+ME:1892-GL:129:014,Hallowell Light and Power Company,"March 15, 1887",129,127,14
+ME:1892-GL:129:015,Hagerty Water Motor Company,"April 8, 1887; capital stock increased August 24, 1887",129,127,15
+ME:1892-GL:129:016,Hancock Land Company,"April 15, 1887",129,127,16
+ME:1892-GL:129:017,Huntley Kindling Wood Company,"Renamed from W. C. Huntley Kindling Wood Company and capital stock increased April 15, 1887",129,127,17
+ME:1892-GL:129:018,Hiram Holt Company,"April 16, 1887",129,127,18
+ME:1892-GL:129:019,Haverhill Chemical Gas Company,"April 16, 1887",129,127,19
+ME:1892-GL:129:020,Hotel and Railroad News Company,"April 21, 1887; number of directors increased October 8, 1889",129,127,20
+ME:1892-GL:129:021,Haskell and Post Company,"May 24, 1887",129,127,21
+ME:1892-GL:129:022,Hallowell Brass Company,"May 31, 1887",129,127,22
+ME:1892-GL:129:023,Hanson Elevator Safety Lock Company,"August 20, 1887",129,127,23
+ME:1892-GL:129:024,Hix Automatic Car Coupler Company,"September 12, 1887",129,127,24
+ME:1892-GL:129:025,Hotel Willows Association,"November 19, 1887",129,127,25
+ME:1892-GL:129:026,Hight Illuminated Sign Company,"November 26, 1887",129,127,26
+ME:1892-GL:129:027,Highland Slate Manufacturing Company,"January 20, 1888",129,127,27
+ME:1892-GL:129:028,Hudson Electric Light Company,"March 19, 1888",129,127,28
+ME:1892-GL:129:029,Hotel Lakenwild Company,"March 22, 1888",129,127,29

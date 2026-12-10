@@ -1,0 +1,58 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:130:001,Haskell Post Company,"April 4, 1888; renamed Haskell Publishing Company November 4, 1889; capital stock increased December 27, 1889",130,128,1
+ME:1892-GL:130:002,Hoosick Falls Electric Light and Power Company,"June 1, 1888; renamed Hoosick Falls Water Power and Light Company and capital stock increased October 31, 1889",130,128,2
+ME:1892-GL:130:003,Higham Electric Light Company,"July 14, 1888; capital stock increased July 12, 1889",130,128,3
+ME:1892-GL:130:004,Highley Sawing and Drilling Machine Company,"July 18, 1888",130,128,4
+ME:1892-GL:130:005,"Health, Water and Ice Filter Company","July 24, 1888",130,128,5
+ME:1892-GL:130:006,Harvard Land Company,"September 29, 1888; capital stock increased January 31, 1890",130,128,6
+ME:1892-GL:130:007,Home Gas Machine Company,"October 15, 1888",130,128,7
+ME:1892-GL:130:008,Hartford Antimony Mining Company,"November 5, 1888",130,128,8
+ME:1892-GL:130:009,Hancock Point Wharf Company,"November 10, 1888",130,128,9
+ME:1892-GL:130:010,Halma Company,"January 15, 1889",130,128,10
+ME:1892-GL:130:011,Holmes Electric Protective Company of Boston,"March 1, 1889",130,128,11
+ME:1892-GL:130:012,Hall and Knight Hardware Company,"March 27, 1889; capital stock increased March 30, 1891",130,128,12
+ME:1892-GL:130:013,Howard and Son Express Company,"March 30, 1889",130,128,13
+ME:1892-GL:130:014,Hall Mowing Machine Company,"April 5, 1889",130,128,14
+ME:1892-GL:130:015,Hallowell Loan and Building Association,"May 3, 1889",130,128,15
+ME:1892-GL:130:016,Hub Blank Book Company,"May 3, 1889; number of directors increased July 11, 1890",130,128,16
+ME:1892-GL:130:017,Hanford Stanford Company,"June 18, 1889",130,128,17
+ME:1892-GL:130:018,Higham Patent Right Company,"July 18, 1889",130,128,18
+ME:1892-GL:130:019,H. W. Bigelow Company,"July 27, 1889",130,128,19
+ME:1892-GL:130:020,Hawes Live Stock Company,"July 29, 1889; dissolved February 16, 1891",130,128,20
+ME:1892-GL:130:021,Harris Palatial Car Company,"August 17, 1889; directors increased July 3, 1891",130,128,21
+ME:1892-GL:130:022,Hudson Real Estate Company,"September 7, 1889",130,128,22
+ME:1892-GL:130:023,Home Land and Investment Company,"September 14, 1889",130,128,23
+ME:1892-GL:130:024,Hull's Cove and Bar Harbor Land and Improvement Company,"September 25, 1889",130,128,24
+ME:1892-GL:130:025,Hanford Safety Company,"September 30, 1889",130,128,25
+ME:1892-GL:131:001,Horse and Stable Publishing Company,"October 17, 1889",131,129,1
+ME:1892-GL:131:002,Hall Signal Company,"October 29, 1889; change of purposes February 11, 1890",131,129,2
+ME:1892-GL:131:003,Hydro Carbon Gas Light Company,"Renamed from Rising Sun Street Light Company November 20, 1889",131,129,3
+ME:1892-GL:131:004,H. G. and H. W. Stevens Company,"January 7, 1890",131,129,4
+ME:1892-GL:131:005,Hincks Patent Vulcan Compound New England Manufacturing Company,"January 14, 1890",131,129,5
+ME:1892-GL:131:006,H. A. White Manufacturing Company,"January 27, 1890",131,129,6
+ME:1892-GL:131:007,Hobson Lumber Company,"March 14, 1890",131,129,7
+ME:1892-GL:131:008,Home Real Estate Investment Company,"March 18, 1890",131,129,8
+ME:1892-GL:131:009,Hartford Real Estate Improvement Company,"May 27, 1890",131,129,9
+ME:1892-GL:131:010,Hickey Cooperage Company,"June 4, 1890",131,129,10
+ME:1892-GL:131:011,Howland Falls Pulp Company,"June 5, 1890; capital stock increased February 26 and October 17, 1891",131,129,11
+ME:1892-GL:131:012,Hydrogen Company of Pennsylvania,"July 1, 1890",131,129,12
+ME:1892-GL:131:013,Hydrogen Company of New England,"July 1, 1890; capital stock reduced September 6, 1890",131,129,13
+ME:1892-GL:131:014,Herald Publishing Company,"July 5, 1890",131,129,14
+ME:1892-GL:131:015,Hobbs Manufacturing Company,"July 8, 1890; capital stock increased and par value changed July 8, 1890",131,129,15
+ME:1892-GL:131:016,Hopedale Electric Car Company,"July 11, 1890",131,129,16
+ME:1892-GL:131:017,Home Safety Razor Company,"July 12, 1890",131,129,17
+ME:1892-GL:131:018,Henrici and Sibley Manufacturing Company,"July 25, 1890",131,129,18
+ME:1892-GL:131:019,Hershfield Improvement Company,"August 9, 1890",131,129,19
+ME:1892-GL:131:020,H. E. Swift Manufacturing Company,"September 20, 1890",131,129,20
+ME:1892-GL:131:021,Huntington Thread Company,"October 4, 1890",131,129,21
+ME:1892-GL:131:022,Heywood Foundry Company,"October 14, 1890",131,129,22
+ME:1892-GL:131:023,Hiwassee Development Company,"November 12, 1890; renamed Hiwassee Company December 29, 1890",131,129,23
+ME:1892-GL:131:024,Home Cheer Company,"December 4, 1890",131,129,24
+ME:1892-GL:131:025,Henderson Mining Company,"December 23, 1890",131,129,25
+ME:1892-GL:131:026,Hamilton Brokerage Company,"December 25, 1890",131,129,26
+ME:1892-GL:131:027,Home Gold Mining Company,"December 30, 1890",131,129,27
+ME:1892-GL:131:028,Hollis Cold Storage Company,"January 12, 1891",131,129,28
+ME:1892-GL:131:029,H. W. Hakes Manufacturing Company,"January 17, 1891",131,129,29
+ME:1892-GL:131:030,Harlow Lubricator Manufacturing Company,"February 18, 1891",131,129,30
+ME:1892-GL:131:031,Harrison Granite Company,"March 12, 1891",131,129,31
+ME:1892-GL:131:032,Harvey Manufacturing and Improving Company,"April 25, 1891",131,129,32
