@@ -1,0 +1,65 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:106:001,Clark Coffee Company,"November 20, 1890",106,104,1
+ME:1892-GL:106:002,Cambridge Accumulator Company,"December 3, 1890",106,104,2
+ME:1892-GL:106:003,Clinch River Lumber Company,"December 3, 1890",106,104,3
+ME:1892-GL:106:004,Central Real Estate Company,"December 20, 1890",106,104,4
+ME:1892-GL:106:005,Commercial Stock Company,"January 1, 1891",106,104,5
+ME:1892-GL:106:006,Co-operative Land and Mortgage Company,"January 17, 1891",106,104,6
+ME:1892-GL:106:007,Combination Advertising and Manufacturing Company,"February 16, 1891; number of directors increased March 6, 1891",106,104,7
+ME:1892-GL:106:008,Columbia Safety Steamship Company,"February 27, 1891",106,104,8
+ME:1892-GL:106:009,Chicago Thermometer and Novelty Manufacturing Company,"March 14, 1891",106,104,9
+ME:1892-GL:106:010,Cuming Machine Company,"March 24, 1891",106,104,10
+ME:1892-GL:106:011,Clifford Company,"April 8, 1891",106,104,11
+ME:1892-GL:106:012,Consolidated Metallic Fastening Company,"April 21, 1891",106,104,12
+ME:1892-GL:106:013,Carr Kindling Wood Company,"May 13, 1891",106,104,13
+ME:1892-GL:106:014,Chester Manufacturing Company,"May 27, 1891",106,104,14
+ME:1892-GL:106:015,Chase Refrigerating Company,"May 30, 1891",106,104,15
+ME:1892-GL:106:016,Cereal Compound Manufacturing Company,"June 8, 1891; capital increased August 19, 1891",106,104,16
+ME:1892-GL:106:017,Commercial Credit Company,"June 18, 1891",106,104,17
+ME:1892-GL:106:018,C. W. Kopf Company,"June 19, 1891",106,104,18
+ME:1892-GL:106:019,Chelsea Dye House and Laundry Company,"June 30, 1891",106,104,19
+ME:1892-GL:106:020,Carpenter's Lumber Company,"July 3, 1891",106,104,20
+ME:1892-GL:106:021,Cook's Pipe Wrench and Tool Company,"July 17, 1891",106,104,21
+ME:1892-GL:106:022,Clark's Cove Fertilizer Company,"July 17, 1891",106,104,22
+ME:1892-GL:106:023,Compound Rheumatic Oil Company,"July 25, 1891",106,104,23
+ME:1892-GL:106:024,Commercial Manufacturing Company,"August 1, 1891",106,104,24
+ME:1892-GL:106:025,Combination Car Company,"August 12, 1891",106,104,25
+ME:1892-GL:106:026,Cumberland Bone Phosphate Company,"August 20, 1891",106,104,26
+ME:1892-GL:106:027,C. A. Cushing Shoe Company,"August 20, 1891",106,104,27
+ME:1892-GL:106:028,Cash Safety Car Company,"September 9, 1891",106,104,28
+ME:1892-GL:106:029,Crown Wax Heel Machine Company,"September 9, 1891",106,104,29
+ME:1892-GL:106:030,Copeland European Lasting Machine Company,"September 11, 1891",106,104,30
+ME:1892-GL:106:031,Copeland Rapid Laster Manufacturing Company,"September 11, 1891",106,104,31
+ME:1892-GL:106:032,Commercial Enterprise Company,"September 15, 1891",106,104,32
+ME:1892-GL:106:033,Church Hathaway Company,"September 17, 1891",106,104,33
+ME:1892-GL:106:034,Challenger Mining Company,"September 24, 1891",106,104,34
+ME:1892-GL:106:035,Canadian Development Company,"September 26, 1891",106,104,35
+ME:1892-GL:106:036,Columbia Coal Company,"October 9, 1891",106,104,36
+ME:1892-GL:107:001,Consolidated Fibre Board and Leatheroid Company,"October 21, 1891",107,105,1
+ME:1892-GL:107:002,Crescent Manufacturing Company,"November 4, 1891",107,105,2
+ME:1892-GL:107:003,Capital Drug Company,"November 4, 1891",107,105,3
+ME:1892-GL:107:004,Compressed Fibre Company,"November 13, 1891",107,105,4
+ME:1892-GL:107:005,C. C. Brooks Arms and Tool Company,"December 1, 1891",107,105,5
+ME:1892-GL:107:006,Cumberland County Shoe Company,"December 3, 1891",107,105,6
+ME:1892-GL:107:007,Coyle Stationery Company,"December 16, 1891",107,105,7
+ME:1892-GL:107:008,Chase and Son and Company,"December 21, 1891",107,105,8
+ME:1892-GL:107:009,Clinton Wall Trunk Manufacturing Company,"Name changed from Burrows Manufacturing Company and capital stock increased December 23, 1891",107,105,9
+ME:1892-GL:107:010,C. M. Rice Paper Company,"December 24, 1891",107,105,10
+ME:1892-GL:107:011,Cushing's Island Hotel Company,"December 30, 1891",107,105,11
+ME:1892-GL:107:012,Dirigo Slate Quarry Company,"August 21, 1872; capital stock increased by act February 16, 1875",107,105,12
+ME:1892-GL:107:013,Dirigo Shovel Handle Company,"May 4, 1876",107,105,13
+ME:1892-GL:107:014,Dirigo Mining Company,"October 14, 1876",107,105,14
+ME:1892-GL:107:015,Dirigo Mining Company,January 1879,107,105,15
+ME:1892-GL:107:016,Douglass Copper Mining Company,"May 20, 1879",107,105,16
+ME:1892-GL:107:017,Damariscotta Trotting Park Association,"June 4, 1879",107,105,17
+ME:1892-GL:107:018,Deer Isle Silver Mining Company,"September 13, 1879; capital stock increased June 7, 1880",107,105,18
+ME:1892-GL:107:019,Darling Silver Mining Company,"December 9, 1879",107,105,19
+ME:1892-GL:107:020,Dunton Silver Mining Company,"January 15, 1880; consolidated with Hampden Silver Mining Company by act February 13, 1880",107,105,20
+ME:1892-GL:107:021,Deering Acton Silver Mining Company,"March 3, 1880",107,105,21
+ME:1892-GL:107:022,Deer Isle Junior Silver Mining Company,"March 8, 1880",107,105,22
+ME:1892-GL:107:023,Dirigo Copper Mining Company,"April 22, 1880",107,105,23
+ME:1892-GL:107:024,Dexter Woolen Mills,"June 7, 1880; capital stock reduced December 7, 1881",107,105,24
+ME:1892-GL:107:025,Downs and Adams Silk Manufacturing Company,"November 4, 1880; renamed Athol Silk Company July 11, 1883",107,105,25
+ME:1892-GL:107:026,Dexter Co-operative Store,"January 4, 1881",107,105,26
+ME:1892-GL:107:027,Dr. Rhodes' Electric Transfusing Battery Company,"January 17, 1881",107,105,27
+ME:1892-GL:107:028,Doten Rotary Grate Company,"January 26, 1881",107,105,28
