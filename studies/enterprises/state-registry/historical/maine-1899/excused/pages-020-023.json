@@ -1,0 +1,34 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1899v2/PD1899v2_08.pdf",
+  "source_sha256": "c06664a89777c424d8178c940b66bafd49cc60cdc1250426c0d17a04124b9841",
+  "scope": "Index of excused corporations. No row-level dates given. Parenthetical aliases are not mergers. Printed page 18 inferred.",
+  "csv": "pages-020-023.csv",
+  "csv_sha256": "85bd7cd6bf5669095f9636999d7b2255f36e379a4b04662c5da5ddacc4d42655",
+  "rows": 110,
+  "pages": [
+    {
+      "pdf_page": 20,
+      "printed_page": 18,
+      "rows": 28,
+      "review_render_sha256": "dbfd6ddbd07a5de19788e9ea072877aea0b8f83edf49c20f8145d4b3f9348f71"
+    },
+    {
+      "pdf_page": 21,
+      "printed_page": 19,
+      "rows": 35,
+      "review_render_sha256": "58fa7b655f01e5e97989f2716e3af7982983e1281a3977824d546e865420d113"
+    },
+    {
+      "pdf_page": 22,
+      "printed_page": 20,
+      "rows": 36,
+      "review_render_sha256": "12b58ae167c1d496714ba74b94662a9b543fa4fbe0cc1c17eb92da1502c48389"
+    },
+    {
+      "pdf_page": 23,
+      "printed_page": 21,
+      "rows": 11,
+      "review_render_sha256": "a1a2531c29c272aacd58c2a60e59489b3fb4dd14b4ef1e161cc6e4c082f00547"
+    }
+  ]
+}
