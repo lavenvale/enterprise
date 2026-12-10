@@ -1,0 +1,57 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:112:001,Eagle Shade Roller Company,"October 19, 1880",112,110,1
+ME:1892-GL:112:002,Exeter Mining Company,"November 10, 1880",112,110,2
+ME:1892-GL:112:003,Empire Mining and Milling Company,"November 17, 1880",112,110,3
+ME:1892-GL:112:004,Edgemoggin Mining Company,"March 21, 1881",112,110,4
+ME:1892-GL:112:005,East Orleans Gold Mining Company,"February 15, 1881",112,110,5
+ME:1892-GL:112:006,Ellis Grove Land Company,"February 19, 1881",112,110,6
+ME:1892-GL:112:007,Empress Relief Manufacturing Company,"February 21, 1881",112,110,7
+ME:1892-GL:112:008,Electric Gas and Purifying Machine Company,"March 26, 1881",112,110,8
+ME:1892-GL:112:009,El Gachi Mining Company,"May 7, 1881",112,110,9
+ME:1892-GL:112:010,Eastern Dredging Company,"May 21, 1881; capital stock increased March 11, 1882",112,110,10
+ME:1892-GL:112:011,Ellsworth Woolen Manufacturing Company,"July 30, 1881",112,110,11
+ME:1892-GL:112:012,Edgecomb Mica Company,"October 4, 1881",112,110,12
+ME:1892-GL:112:013,Eureka Ventilation Company,"October 13, 1881",112,110,13
+ME:1892-GL:112:014,Eclipse Copper Mining Company,"October 28, 1881",112,110,14
+ME:1892-GL:112:015,Empire Mining and Milling Company,"October 29, 1881",112,110,15
+ME:1892-GL:112:016,Eastern Electric Light Company,"February 14, 1882",112,110,16
+ME:1892-GL:112:017,Eastern Rolling Stock Company,"February 16, 1882",112,110,17
+ME:1892-GL:112:018,Echo Lake Ice Company,"March 17, 1882",112,110,18
+ME:1892-GL:112:019,Ellsworth Foundry and Machine Company,"April 1, 1882",112,110,19
+ME:1892-GL:112:020,Empress Gold Mining Company,"April 22, 1882; dissolved by decree of court January 11, 1886",112,110,20
+ME:1892-GL:112:021,Electric Gas-Lighting Company,"April 25, 1882; issue of preferred stock May 25, 1885",112,110,21
+ME:1892-GL:112:022,Ellis Spavin Cure Company,"May 11, 1882",112,110,22
+ME:1892-GL:112:023,Electric Art Work Company,"August 30, 1882",112,110,23
+ME:1892-GL:112:024,Eagle Preserved Fish Company,"September 6, 1882",112,110,24
+ME:1892-GL:112:025,Economic Electric Company,"September 15, 1882",112,110,25
+ME:1892-GL:112:026,Elliott Dash Stitching Machine Company,"September 20, 1882",112,110,26
+ME:1892-GL:112:027,Eclipse Mining and Milling Company,"September 29, 1882",112,110,27
+ME:1892-GL:112:028,Eppler Manufacturing Company,"October 21, 1882",112,110,28
+ME:1892-GL:112:029,Ethridge Heeling Machine Company,"October 31, 1882",112,110,29
+ME:1892-GL:112:030,Edwards Manufacturing Company,"November 2, 1882; capital stock increase authorized by act February 14, 1883",112,110,30
+ME:1892-GL:112:031,Elliott Machine Company,"December 15, 1882",112,110,31
+ME:1892-GL:113:001,East Lamoine Water Company,"January 26, 1883; increase of capital stock April 7, 1886",113,111,1
+ME:1892-GL:113:002,Eastman Freight Car Heater Company,"January 30, 1883; capital stock increased April 7, 1886",113,111,2
+ME:1892-GL:113:003,Eastern Electric Light and Power Company,"March 14, 1883",113,111,3
+ME:1892-GL:113:004,Eagle Manufacturing Company,"March 29, 1883",113,111,4
+ME:1892-GL:113:005,Electric Industrial Company,"April 4, 1883; dissolved August 1, 1889",113,111,5
+ME:1892-GL:113:006,Esperanza Company,"April 14, 1883; capital stock paid in June 4, 1883",113,111,6
+ME:1892-GL:113:007,Escritorio Mining Company,"May 17, 1883; dissolved August 9, 1886",113,111,7
+ME:1892-GL:113:008,Evans Fibre Manufacturing Company,"May 28, 1883",113,111,8
+ME:1892-GL:113:009,Ellsworth and East Bluehill Granite Company,"June 9, 1883",113,111,9
+ME:1892-GL:113:010,Excelsior Self Leveling Berth and Automatic Ladder Company,"August 6, 1883; dissolved November 29, 1887",113,111,10
+ME:1892-GL:113:011,Emerson Safety Guard Company,"August 27, 1883",113,111,11
+ME:1892-GL:113:012,European Paper Bag Machine Company,"October 23, 1883",113,111,12
+ME:1892-GL:113:013,E. P. Carpenter Organ Company,"October 23, 1883",113,111,13
+ME:1892-GL:113:014,Electrical Development and Manufacturing Company,"December 7, 1883",113,111,14
+ME:1892-GL:113:015,Electrical Agency Company,"January 11, 1884",113,111,15
+ME:1892-GL:113:016,E. Strain Needle Company,"January 15, 1884",113,111,16
+ME:1892-GL:113:017,Eastern Hydraulic Machine Company,"March 3, 1884; dissolved, date not given",113,111,17
+ME:1892-GL:113:018,Electrical Publishing Company,"March 22, 1884",113,111,18
+ME:1892-GL:113:019,Ethridge Lasting Machine Company,"April 1, 1884; increase of capital stock December 14, 1885",113,111,19
+ME:1892-GL:113:020,"Equity Pipe and Tube Company, (limited)","April 9, 1884",113,111,20
+ME:1892-GL:113:021,Eastern Fresh Meat Company,"May 22, 1884",113,111,21
+ME:1892-GL:113:022,Electric Amalgam Company,"June 16, 1884",113,111,22
+ME:1892-GL:113:023,Essex Electric Light and Power Company,"July 28, 1884; capital stock increased December 14 and December 29, 1886",113,111,23
+ME:1892-GL:113:024,Ellis Spavin Cure Company,"August 9, 1884; increase of directors and reduction in par value September 26, 1884",113,111,24
+ME:1892-GL:113:025,Eureka Axle Company,"September 5, 1884",113,111,25

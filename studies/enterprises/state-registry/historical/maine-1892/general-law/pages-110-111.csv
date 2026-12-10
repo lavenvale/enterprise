@@ -1,0 +1,63 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:110:001,Dustin and Hubbard Manufacturing Company,"April 14, 1887",110,108,1
+ME:1892-GL:110:002,Door Plate Letter and Receiver and Gong Company,"April 26, 1887",110,108,2
+ME:1892-GL:110:003,Dodlin Granite Company,"April 27, 1887; renamed Maine Granite and Improvement Company April 17, 1888 and Dodlin Granite Company December 20, 1889",110,108,3
+ME:1892-GL:110:004,Diamond Island Water Company,"May 16, 1887",110,108,4
+ME:1892-GL:110:005,Dexter Electric Light and Power Company,"May 18, 1887; capital stock increased November 26, 1888",110,108,5
+ME:1892-GL:110:006,Dexter Machine Company,"May 20, 1887",110,108,6
+ME:1892-GL:110:007,Dry Air Pump Manufacturing Company,"June 9, 1887",110,108,7
+ME:1892-GL:110:008,Dominican Refrigerator Company,"June 14, 1887",110,108,8
+ME:1892-GL:110:009,Dixie Mining Company,"June 27, 1887",110,108,9
+ME:1892-GL:110:010,Doran Wright Company,"September 13, 1887",110,108,10
+ME:1892-GL:110:011,Demby Manufacturing Company,"January 12, 1888",110,108,11
+ME:1892-GL:110:012,Dandeleen Company,"February 22, 1888",110,108,12
+ME:1892-GL:110:013,Dresden Mutual Fire Insurance Company,"February 27, 1888",110,108,13
+ME:1892-GL:110:014,Diamond Lustre Company,"March 20, 1888",110,108,14
+ME:1892-GL:110:015,Dr. Ham's Aromatic Invigorator Company,"April 23, 1888",110,108,15
+ME:1892-GL:110:016,Doliber Goodale Company,"May 9, 1888; directors increased August 15, 1890",110,108,16
+ME:1892-GL:110:017,Dexter and Piscataquis R. R. Company,"October 25, 1888",110,108,17
+ME:1892-GL:110:018,Davis Animal Oil Company,"February 26, 1889; capital stock and directors increased October 19, 1890",110,108,18
+ME:1892-GL:110:019,Durite Manufacturing Company,"March 8, 1889; renamed Lamina Fibre Goods Company May 7, 1890",110,108,19
+ME:1892-GL:110:020,Dexter Illuminating and Power Company,"May 24, 1889",110,108,20
+ME:1892-GL:110:021,Diamond Wrench and Tool Company,"July 4, 1889",110,108,21
+ME:1892-GL:110:022,Dolloff Basting Machine Company,"July 23, 1889",110,108,22
+ME:1892-GL:110:023,Dirigo Packing Company,"August 9, 1889",110,108,23
+ME:1892-GL:110:024,De Pere Land and Water Power Company,"August 22, 1889",110,108,24
+ME:1892-GL:110:025,Denio Automatic Alarm Push Button Company,"August 26, 1889",110,108,25
+ME:1892-GL:110:026,Dunn Cutlery Company,"September 26, 1889",110,108,26
+ME:1892-GL:110:027,Dreslyft Company,"November 18, 1889",110,108,27
+ME:1892-GL:111:001,Dana Sarsaparilla Company,"December 2, 1889",111,109,1
+ME:1892-GL:111:002,Duplex Roller Bushing Company,"February 26, 1890",111,109,2
+ME:1892-GL:111:003,Danforth Trotting Park Company,"February 28, 1890",111,109,3
+ME:1892-GL:111:004,Dartmouth Mills,"March 15, 1890",111,109,4
+ME:1892-GL:111:005,Dominion Reduction Company,"June 5, 1890",111,109,5
+ME:1892-GL:111:006,Donnell Cordage Company,"June 21, 1890",111,109,6
+ME:1892-GL:111:007,Deslauriers Slate Company,"June 21, 1890",111,109,7
+ME:1892-GL:111:008,Devonshire Manufacturing Company,"June 26, 1890",111,109,8
+ME:1892-GL:111:009,Domestic Hydro Carbon Heat Company,"August 9, 1890",111,109,9
+ME:1892-GL:111:010,Duval Automatic Switch Company,"September 6, 1890",111,109,10
+ME:1892-GL:111:011,Dr. Schmalz' Electro Voltaic Pad Company,"September 9, 1890",111,109,11
+ME:1892-GL:111:012,D. M. Crosby Company,"October 14, 1890",111,109,12
+ME:1892-GL:111:013,Delano Planing Mill Company,"January 31, 1891",111,109,13
+ME:1892-GL:111:014,Drewson French Cleansing and Dyeing Company,"March 17, 1891",111,109,14
+ME:1892-GL:111:015,Dingley Foss Shoe Company,"April 23, 1891",111,109,15
+ME:1892-GL:111:016,Davidson Ventilating Fan Company,"August 1, 1891",111,109,16
+ME:1892-GL:111:017,Damariscotta Mills Water Power Company,"November 3, 1891",111,109,17
+ME:1892-GL:111:018,Dorchester Press Company,"November 13, 1891",111,109,18
+ME:1892-GL:111:019,Emery and Cheny Chain Stopper Company,"May 1, 1871",111,109,19
+ME:1892-GL:111:020,East Jefferson Cheese Manufacturing Company,"July 17, 1873",111,109,20
+ME:1892-GL:111:021,East Orrington Cheese Manufacturing Association,"October 6, 1875",111,109,21
+ME:1892-GL:111:022,East Machias Tannin Extract Company,"May 4, 1877",111,109,22
+ME:1892-GL:111:023,Edgemoggin Silver Mining Company,"May 26, 1877",111,109,23
+ME:1892-GL:111:024,Emerson Company,"March 29, 1878",111,109,24
+ME:1892-GL:111:025,East Bluehill Gold and Silver Mining Company,"January 8, 1880",111,109,25
+ME:1892-GL:111:026,Eastern Star Silver Mining Company,"February 10, 1880",111,109,26
+ME:1892-GL:111:027,El Dorada Silver Mining Company,"February 24, 1880",111,109,27
+ME:1892-GL:111:028,Early Dawn Silver Mining Company,"February 26, 1880",111,109,28
+ME:1892-GL:111:029,Eureka Silver Mining Company,"March 15, 1880",111,109,29
+ME:1892-GL:111:030,East Surry Mining Company,"March 16, 1880",111,109,30
+ME:1892-GL:111:031,Excelsior Copper Mining Company,"April 24, 1880",111,109,31
+ME:1892-GL:111:032,Egypt Silver Mining Company,"April 26, 1880",111,109,32
+ME:1892-GL:111:033,Eagle Brook Silver Mining Company,"April 27, 1880",111,109,33
+ME:1892-GL:111:034,Electric Transfusing Battery Company,"August 6, 1880",111,109,34
+ME:1892-GL:111:035,Evening Star Corporation,"September 14, 1880; dissolved by decree of court January 4, 1884",111,109,35

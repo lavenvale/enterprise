@@ -1,0 +1,58 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:114:001,Educational Supply Company,"September 22, 1884",114,112,1
+ME:1892-GL:114:002,Eastern Ice Company,"January 16, 1885",114,112,2
+ME:1892-GL:114:003,Eno Rail-Joint Company,"January 23, 1885",114,112,3
+ME:1892-GL:114:004,Electric Novelty Manufacturing Company,"January 23, 1885",114,112,4
+ME:1892-GL:114:005,Electric Advertising Company,"January 24, 1885; directors increased February 11, 1885",114,112,5
+ME:1892-GL:114:006,Eastern Granite Company,"February 14, 1885; directors increased March 10, 1885",114,112,6
+ME:1892-GL:114:007,Eastern Electric Cable Company,"April 10, 1885; number of directors changed January 7, 1888; capital stock and directors increased June 15, 1889",114,112,7
+ME:1892-GL:114:008,E. R. Morse Safe Company,"April 16, 1885",114,112,8
+ME:1892-GL:114:009,Eastern Rolling Stock Company,"May 6, 1885",114,112,9
+ME:1892-GL:114:010,Electro-Polargraph Company,"June 12, 1885; capital stock increased February 22, 1890",114,112,10
+ME:1892-GL:114:011,Electric Piano Company,"June 27, 1885",114,112,11
+ME:1892-GL:114:012,Electric Fare Register Company,"July 1, 1885",114,112,12
+ME:1892-GL:114:013,Emerson Stevens Manufacturing Company,"July 24, 1885",114,112,13
+ME:1892-GL:114:014,Eppler and Adams Sewing Machine Company,"August 12, 1885; capital stock increased August 9, 1888",114,112,14
+ME:1892-GL:114:015,Eliot Mining Company,"August 14, 1885",114,112,15
+ME:1892-GL:114:016,Egyptian Chemical Company,"August 27, 1885; dissolved November 17, 1889",114,112,16
+ME:1892-GL:114:017,Electrical Safety Company,"September 9, 1885",114,112,17
+ME:1892-GL:114:018,Electric Automatic Instructor Company,"October 5, 1885",114,112,18
+ME:1892-GL:114:019,Eastern Gas-Light and Fuel Company,"October 9, 1885",114,112,19
+ME:1892-GL:114:020,Eastern Forge Company,"November 18, 1885; capital stock increased October 11, 1888, December 14, 1889 and November 7, 1890",114,112,20
+ME:1892-GL:114:021,Eastern Construction Company,"December 15, 1885",114,112,21
+ME:1892-GL:114:022,Enos Electric Railway Supply Company,"January 9, 1886",114,112,22
+ME:1892-GL:114:023,Excelsior Wringer Company,"March 6, 1886; increase of capital stock December 28, 1886",114,112,23
+ME:1892-GL:114:024,Eureka Pill Company,"April 9, 1886",114,112,24
+ME:1892-GL:114:025,Electric Underground Conduit Company,"July 17, 1886",114,112,25
+ME:1892-GL:114:026,Edison Polyform Company,"September 9, 1886",114,112,26
+ME:1892-GL:114:027,Ellsworth Electric Light Company,"September 22, 1886; capital stock increased February 6, 1889",114,112,27
+ME:1892-GL:114:028,Eastern Hotel Company,"September 24, 1886",114,112,28
+ME:1892-GL:115:001,Evening Express Publishing Company,"October 20, 1886; capital stock increased October 29, 1887; directors increased November 1890",115,113,1
+ME:1892-GL:115:002,Edna Mining Company,"November 5, 1886",115,113,2
+ME:1892-GL:115:003,Eden Water Company,"December 31, 1886",115,113,3
+ME:1892-GL:115:004,Enterprise Chemical Company,"February 3, 1887",115,113,4
+ME:1892-GL:115:005,Elm Iron and Brass Works,"February 16, 1887",115,113,5
+ME:1892-GL:115:006,Essex Embroidery Machine Company,"March 16, 1887",115,113,6
+ME:1892-GL:115:007,Enterprise Mining Company,"March 26, 1887",115,113,7
+ME:1892-GL:115:008,Eastman Manufacturing Company,"April 4, 1887",115,113,8
+ME:1892-GL:115:009,Exchange and Mart Company,"April 15, 1887; increase of capital stock and par value of shares, Vol. 8, p. 336",115,113,9
+ME:1892-GL:115:010,E. S. Hemmenway Company,"May 4, 1887",115,113,10
+ME:1892-GL:115:011,Eastern Educational Bureau,"May 10, 1887; number of directors changed August 21, 1888",115,113,11
+ME:1892-GL:115:012,Electric Compound Boiler and Power Company,"October 31, 1887",115,113,12
+ME:1892-GL:115:013,Edison Phonograph Toy Manufacturing Company,"November 2, 1887; capital stock increased July 4, 1889",115,113,13
+ME:1892-GL:115:014,Edward Randall Shoe Company,"November 7, 1887",115,113,14
+ME:1892-GL:115:015,Eagle Manufacturing Company,"January 9, 1888",115,113,15
+ME:1892-GL:115:016,Eureka Hosiery Company,"January 12, 1888",115,113,16
+ME:1892-GL:115:017,Eco Magneto Clock Company,"February 9, 1888",115,113,17
+ME:1892-GL:115:018,Egyptian Chemical Company,"April 18, 1888",115,113,18
+ME:1892-GL:115:019,Enos Electric Systems Company,"May 25, 1888",115,113,19
+ME:1892-GL:115:020,Eastern Gas Fuel Light Company,"June 29, 1888",115,113,20
+ME:1892-GL:115:021,Eastern Publishing Company,"August 3, 1888",115,113,21
+ME:1892-GL:115:022,Eastport Electric Company,"August 6, 1888",115,113,22
+ME:1892-GL:115:023,Ellsworth Marine Railway Company,"August 7, 1888",115,113,23
+ME:1892-GL:115:024,Elmsdale Gold Mining Company,"August 22, 1888",115,113,24
+ME:1892-GL:115:025,Electric Gold and Silver Chlorination Company,"September 13, 1888",115,113,25
+ME:1892-GL:115:026,East Pittston Dairying Association,"September 22, 1888",115,113,26
+ME:1892-GL:115:027,Eastern Electric Construction Company,"November 8, 1888; capital stock increased August 29, 1889",115,113,27
+ME:1892-GL:115:028,Eyelet Button-hole Attachment Company,"November 14, 1888; capital stock increased and par value changed October 11, 1890",115,113,28
+ME:1892-GL:115:029,Electric Auxiliary Fire Alarm Company,"December 4, 1888",115,113,29
