@@ -1,0 +1,70 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1896-GL:005:001,Automatic Heating Company,"January 10, 1895",5,3,1
+ME:1896-GL:005:002,Archambault Chemical Company,"January 12, 1895",5,3,2
+ME:1896-GL:005:003,American Zein Company,"January 17, 1895",5,3,3
+ME:1896-GL:005:004,Aroostook Lumber Company,"January 22, 1895; Number of Directors increased February 11, 1895.",5,3,4
+ME:1896-GL:005:005,American Slot Machine Company,"February 6, 1895",5,3,5
+ME:1896-GL:005:006,A. R. Wright Company,"February 12, 1895",5,3,6
+ME:1896-GL:005:007,Aroostook Manufacturing Company,"February 20, 1895",5,3,7
+ME:1896-GL:005:008,Androscoggin Ensor Remedy Company,"March 20, 1895",5,3,8
+ME:1896-GL:005:009,American Burner Company,"March 25, 1895",5,3,9
+ME:1896-GL:005:010,Asphalt Roof Coating Company,"April 3, 1895",5,3,10
+ME:1896-GL:005:011,Aroostook Produce Company,"April 23, 1895",5,3,11
+ME:1896-GL:005:012,Abilene Water Company,"April 30, 1895",5,3,12
+ME:1896-GL:005:013,Aroostook Campmeeting Association,"May 1, 1895",5,3,13
+ME:1896-GL:005:014,Alhambra Building Company,"May 11, 1895",5,3,14
+ME:1896-GL:005:015,Automatic Machine Company,"June 11, 1895",5,3,15
+ME:1896-GL:005:016,American Sponge Pipe Company,"June 26, 1895",5,3,16
+ME:1896-GL:005:017,A. H. Thaxter Company,"July 13, 1895",5,3,17
+ME:1896-GL:005:018,Argentine Water and Light Company,"August 8, 1895",5,3,18
+ME:1896-GL:005:019,Achorn and Deacon Manufacturing Company,"August 16, 1895",5,3,19
+ME:1896-GL:005:020,Alstoria Manufacturing Company,"August 21, 1895",5,3,20
+ME:1896-GL:005:021,Augusta City Building Company,"August 22, 1895",5,3,21
+ME:1896-GL:005:022,American Mason Safety Tread Company,"August 23, 1895",5,3,22
+ME:1896-GL:005:023,A. H. Roberts and Son,"August 28, 1895",5,3,23
+ME:1896-GL:005:024,American Fruit Packing Company,"September 3, 1895",5,3,24
+ME:1896-GL:005:025,American Waltham Manufacturing Company,"September 5, 1895",5,3,25
+ME:1896-GL:005:026,Adjustable Thread Lasting Company,"September 12, 1895",5,3,26
+ME:1896-GL:006:001,American Spring Bed Company,"September 13, 1895",6,4,1
+ME:1896-GL:006:002,American Mineral Releasing Company,"November 20, 1895",6,4,2
+ME:1896-GL:006:003,American Clay Refining Company,"November 26, 1895",6,4,3
+ME:1896-GL:006:004,Astor Manufacturing Company,"December 9, 1895",6,4,4
+ME:1896-GL:006:005,A. E. Farnsworth Canning Company,"December 18, 1895",6,4,5
+ME:1896-GL:006:006,American Street Car Advertising Company,"December 23, 1895",6,4,6
+ME:1896-GL:006:007,Auburn Cigar Company,"December 31, 1895",6,4,7
+ME:1896-GL:006:008,Blazer Manufacturing Company,"January 7, 1895",6,4,8
+ME:1896-GL:006:009,Business Improvement Company,"January 29, 1895",6,4,9
+ME:1896-GL:006:010,Boston Health Company,"March 5, 1895",6,4,10
+ME:1896-GL:006:011,Boston Distilled Water Company,"March 23, 1895",6,4,11
+ME:1896-GL:006:012,Boston Hoof Shield Company,"March 27, 1895",6,4,12
+ME:1896-GL:006:013,Bertrand Sewing Machine Company,"March 30, 1895; Name changed to Eppler Manufacturing Company, March 20, 1895.",6,4,13
+ME:1896-GL:006:014,Boston Fast Color Eyelet Company,"April 19, 1895; Capital stock increased June 10, 1895.",6,4,14
+ME:1896-GL:006:015,Berkshire Crystal Glass Company,"April 19, 1895; Capital stock increased September 6, 1895.",6,4,15
+ME:1896-GL:006:016,Bay State Supply Company,"April 20, 1895",6,4,16
+ME:1896-GL:006:017,Bobrick School Furniture Company,"April 27, 1895",6,4,17
+ME:1896-GL:006:018,Brown and Dean Company,"May 4, 1895",6,4,18
+ME:1896-GL:006:019,Boston Condensed Milk Company,"May 28, 1895",6,4,19
+ME:1896-GL:006:020,Bay State Pneumatic Delivery Company,"June 4, 1895",6,4,20
+ME:1896-GL:006:021,Bath Shoe Manufacturing Company,"June 6, 1895",6,4,21
+ME:1896-GL:006:022,Bridgton and Harrison Electric Company,"June 7, 1895",6,4,22
+ME:1896-GL:006:023,Bay State Aluminum Company,"June 20, 1895",6,4,23
+ME:1896-GL:006:024,Boston Wood Rim Company,"June 27, 1895",6,4,24
+ME:1896-GL:006:025,Beacon Lamp Company,"July 1, 1895",6,4,25
+ME:1896-GL:006:026,Banner of Light Publishing Company,"July 1, 1895",6,4,26
+ME:1896-GL:006:027,Boston and Kennesaw Mining Company,"July 18, 1895",6,4,27
+ME:1896-GL:006:028,Boston Public Park's Boat Service,"July 19, 1895",6,4,28
+ME:1896-GL:006:029,Big Four Gold and Silver Mining and Milling Company,"July 22, 1895",6,4,29
+ME:1896-GL:006:030,Biddeford Hotel Company,"July 25, 1895",6,4,30
+ME:1896-GL:006:031,Bucks Harbor Hotel Company,"July 26, 1895",6,4,31
+ME:1896-GL:006:032,Boston Foundry Supply and Grinding Company,"July 27, 1895",6,4,32
+ME:1896-GL:006:033,Barlow Manufacturing Company,"August 3, 1895",6,4,33
+ME:1896-GL:006:034,Boothbay Canning Company,"August 24, 1895",6,4,34
+ME:1896-GL:006:035,Bluehill Improvement Company,"August 24, 1895",6,4,35
+ME:1896-GL:006:036,Beacon Investment Company,"August 24, 1895",6,4,36
+ME:1896-GL:006:037,Bath Lighterage Company,"September 24, 1895",6,4,37
+ME:1896-GL:006:038,Bufford Sons Engraving and Lithographic Company,"September 28, 1895",6,4,38
+ME:1896-GL:006:039,Boston Petroleum Company,"September 28, 1895; Name changed to United States Oil Company, October 7, 1895.",6,4,39
+ME:1896-GL:006:040,Black Bear Mining Company,"September 30, 1895",6,4,40
+ME:1896-GL:006:041,Boston and Nantasket Steamboat Company,"October 1, 1895",6,4,41
+ME:1896-GL:006:042,Brockton Power Company,"October 5, 1895",6,4,42
+ME:1896-GL:006:043,Bone Hill Consolidated Phosphate Company,"October 17, 1895",6,4,43
