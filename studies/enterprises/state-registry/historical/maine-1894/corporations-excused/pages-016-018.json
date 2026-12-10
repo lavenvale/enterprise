@@ -1,0 +1,28 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1894v1/PD1894v1_04.pdf",
+  "source_sha256": "6888d984e1184718e841b7fce9d7bd841ef1aa9d16ba978f4e25a3c1ae638311",
+  "scope": "Corporations Excused list in the Maine Secretary of State's 1894 report. No individual dates supplied in this section. Excusal is not evidence of legal dissolution.",
+  "csv": "pages-016-018.csv",
+  "csv_sha256": "b0f9fe02e508a7076e0229dc57ccf0711484caafe83b82db996b7484f5328138",
+  "rows": 71,
+  "pages": [
+    {
+      "pdf_page": 16,
+      "printed_page": 14,
+      "rows": 19,
+      "review_render_sha256": "c505c6caef13bf65c4e710dc1896b30f6c4556425f7384e42a2bd4445d41027f"
+    },
+    {
+      "pdf_page": 17,
+      "printed_page": 15,
+      "rows": 41,
+      "review_render_sha256": "cea6c90bc0ce0008393e3ac22de91dff00eddbc96f4ef053284168604f0964a7"
+    },
+    {
+      "pdf_page": 18,
+      "printed_page": 16,
+      "rows": 11,
+      "review_render_sha256": "5729dbb09bf77bd6b9b531ec826157f755a89ef7f9a96f0f6d96f02bca5557e9"
+    }
+  ]
+}
