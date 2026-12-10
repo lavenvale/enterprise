@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Express Companies. Printed page 45. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Beginning of Express Companies in lower portion.",
+  "csv": "page-053.csv",
+  "csv_sha256": "24e98441eddae256c7c8c4bbf7ad649bd9e1fc8c071972aae086464fe79707f8",
+  "rows": 1,
+  "pages": [
+    {
+      "pdf_page": 53,
+      "printed_page": 45,
+      "rows": 1,
+      "review_render_sha256": "17948543b63d67abb397cab0faab3ad8e7d42d852d80fe5d7a39a5ebf6a01218"
+    }
+  ]
+}
