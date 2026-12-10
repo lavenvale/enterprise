@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 20 of Vermont State Papers Volume XX. Railroad consolidation, bond purchase and line-use permissions are not evidence of completed deals. Dated references represent indexed legal instruments only.",
+  "csv": "page-024.csv",
+  "csv_sha256": "6a0e7453eeb783d1d9a3354171830e4a381b7ac19cd0bcc8e1eaa7d9ade8dc86",
+  "rows": 30,
+  "name_headings": 8,
+  "pages": [
+    {
+      "pdf_page": 24,
+      "printed_page": 20,
+      "rows": 30,
+      "review_render_sha256": "614a701d511e0a8a8934256f3a5881d6a1c7e10f64e8bef3a97177f4b8a8b6da"
+    }
+  ]
+}
