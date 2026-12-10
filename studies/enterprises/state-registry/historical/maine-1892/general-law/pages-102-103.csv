@@ -1,0 +1,57 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:102:001,Chemical Electric Light and Power Company,"October 27, 1885; reduction and increase of capital stock December 17, 1886",102,100,1
+ME:1892-GL:102:002,Chase Gas Saving Company,"December 5, 1885; increase of capital stock and directors February 24, 1886; decrease in directors December 18, 1886; dissolved June 27, 1888",102,100,2
+ME:1892-GL:102:003,Columbia Conduit Company,"December 9, 1885",102,100,3
+ME:1892-GL:102:004,Chemical Hand Fire Pump Company,"December 24, 1885; increase of directors January 21, 1886; dissolved April 29, 1890",102,100,4
+ME:1892-GL:102:005,Car Track Friction Appliance Company,"January 30, 1886",102,100,5
+ME:1892-GL:102:006,Canton Driving Association,"February 10, 1886",102,100,6
+ME:1892-GL:102:007,Calais Water Company,"March 18, 1886",102,100,7
+ME:1892-GL:102:008,Concord Manufacturing Company,"May 19, 1886; dissolved April 19, 1890",102,100,8
+ME:1892-GL:102:009,Copeland Improved Lasting and Tacking Company,"May 26, 1886",102,100,9
+ME:1892-GL:102:010,Chicago Moxie Nerve Food Company,"May 28, 1886",102,100,10
+ME:1892-GL:102:011,Cutler Land Company,"June 7, 1886",102,100,11
+ME:1892-GL:102:012,Common Sense Flexible Inner Sole Company,"July 14, 1886; renamed Common Sense Flexible Insole Company August 10, 1886; dissolved May 13, 1890",102,100,12
+ME:1892-GL:102:013,C. H. Patch Company,"July 19, 1886; dissolved April 1887",102,100,13
+ME:1892-GL:102:014,Choco Hydraulic Mining Company,"September 1, 1886; increase of directors October 30, 1886",102,100,14
+ME:1892-GL:102:015,Contentment Mining and Milling Company,"October 4, 1886",102,100,15
+ME:1892-GL:102:016,Cliff Mining Company,"November 5, 1886",102,100,16
+ME:1892-GL:102:017,Chase House Association,"December 9, 1886",102,100,17
+ME:1892-GL:102:018,Canal Land and Wharf Company,"December 16, 1886",102,100,18
+ME:1892-GL:102:019,Citizen's Shoe Manufacturing Company,"January 7, 1887",102,100,19
+ME:1892-GL:102:020,Cyclist's and Sportsman's Gun and Rifle Company,"February 2, 1887",102,100,20
+ME:1892-GL:102:021,Columbus Gold Mining Company,"March 7, 1887; increase of directors March 16, 1887",102,100,21
+ME:1892-GL:102:022,Carsley Check Protecting Stamp Company,"March 14, 1887; dissolved May 12, 1891",102,100,22
+ME:1892-GL:103:001,Cosmopolitan Gold Mining Company,"March 18, 1887",103,101,1
+ME:1892-GL:103:002,Cutting Car Company,"April 29, 1887",103,101,2
+ME:1892-GL:103:003,Camden Woolen Company,"April 29, 1887",103,101,3
+ME:1892-GL:103:004,Coburn Water Power Company,"May 28, 1887",103,101,4
+ME:1892-GL:103:005,Cone Axle Company,"May 30, 1887",103,101,5
+ME:1892-GL:103:006,Cutler Land Company,"June 22, 1887",103,101,6
+ME:1892-GL:103:007,Consolidated Store Service Company,"July 11, 1887",103,101,7
+ME:1892-GL:103:008,Cowan Woolen Company,"August 13, 1887",103,101,8
+ME:1892-GL:103:009,Coupon Envelope Company,"September 27, 1887",103,101,9
+ME:1892-GL:103:010,Consolidated Adjustable Shoe Company,"October 5, 1887",103,101,10
+ME:1892-GL:103:011,Chase Last Company,"September 10, 1887",103,101,11
+ME:1892-GL:103:012,Carolina Mining and Development Company,"October 13, 1887",103,101,12
+ME:1892-GL:103:013,Citizens' Publishing Company,"October 28, 1887",103,101,13
+ME:1892-GL:103:014,Cushing's Island Hotel and Transportation Company,"November 9, 1887",103,101,14
+ME:1892-GL:103:015,Colchis Development Company,"November 22, 1887",103,101,15
+ME:1892-GL:103:016,Columbia Manufacturing Company,"December 6, 1887",103,101,16
+ME:1892-GL:103:017,Crosby Electric Hose Signal Company,"December 12, 1887",103,101,17
+ME:1892-GL:103:018,Cochran Gold and Silver Releasing and Steam Generating Company,"December 24, 1887",103,101,18
+ME:1892-GL:103:019,Casco Bay Steamboat Company,"December 31, 1887",103,101,19
+ME:1892-GL:103:020,Crown Liquid Coffee Company,"January 14, 1888",103,101,20
+ME:1892-GL:103:021,Casco Loan and Building Association,"February 1, 1888",103,101,21
+ME:1892-GL:103:022,Caribou Electric Light Company,"February 17, 1888",103,101,22
+ME:1892-GL:103:023,Canadian Shoe Manufacturing Company of Brunswick,"March 14, 1888",103,101,23
+ME:1892-GL:103:024,Carrabassett Pulp Company,"March 22, 1888",103,101,24
+ME:1892-GL:103:025,Climax Machine Company,"March 27, 1888",103,101,25
+ME:1892-GL:103:026,Clinton Dairying Association,"April 6, 1888",103,101,26
+ME:1892-GL:103:027,Champion Dry Plate Company,"April 21, 1888",103,101,27
+ME:1892-GL:103:028,Colchis Mining Company,"May 23, 1888",103,101,28
+ME:1892-GL:103:029,Clark Re-lasting and Shoe Treeing Company,"May 23, 1888",103,101,29
+ME:1892-GL:103:030,Copeland Manufacturing Company,"June 18, 1888",103,101,30
+ME:1892-GL:103:031,Consolidated Electrical Association,"June 29, 1888",103,101,31
+ME:1892-GL:103:032,Columbia Falls Brick Company,"July 13, 1888",103,101,32
+ME:1892-GL:103:033,Crucifixion Panorama Company,"July 14, 1888; dissolved September 9, 1889",103,101,33
+ME:1892-GL:103:034,Cumberland Manufacturing Company,"July 25, 1888",103,101,34
