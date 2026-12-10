@@ -1164,7 +1164,7 @@
           "title": "Vermont corporate registry",
           "access": "manual",
           "citation": "https://bizfilings.vermont.gov/business/businesssearch",
-          "coverage": "SOS's public records route refers researchers to the business registry or copies/certificates. No documented free statewide bulk file confirmed."
+          "coverage": "Vermont's Secretary of State documents a weekly no-charge bulk export. Current export control, profile requirement, file and coverage are unverified; see receipts/northeast-access.json. Manual source, not an API."
         }
       ]
     },
