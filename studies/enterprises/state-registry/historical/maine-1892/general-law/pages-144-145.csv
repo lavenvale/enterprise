@@ -1,0 +1,59 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:144:001,Middlesex Gold Mining Company,"March 15, 1880",144,142,1
+ME:1892-GL:144:002,Mount Waldo Granite Works,"March 25, 1880",144,142,2
+ME:1892-GL:144:003,Maine Acton Silver Mining Company,"April 8, 1880",144,142,3
+ME:1892-GL:144:004,Maine Tin Mining Company,"May 8, 1880",144,142,4
+ME:1892-GL:144:005,Munroe Manufacturing Company,"June 5, 1880",144,142,5
+ME:1892-GL:144:006,Mineral Oil Company of Bangor,"June 17, 1880",144,142,6
+ME:1892-GL:144:007,McDonald Boot and Shoe Ventilating Company,"June 22, 1880",144,142,7
+ME:1892-GL:144:008,Maine Radiant Company,"July 8, 1880",144,142,8
+ME:1892-GL:144:009,Maine Mica Mining Company,"July 10, 1880",144,142,9
+ME:1892-GL:144:010,Mutual Photographic Association,"July 26, 1880",144,142,10
+ME:1892-GL:144:011,Milford Lumbering and Manufacturing Company,"August 2, 1880",144,142,11
+ME:1892-GL:144:012,Masonic Hall Trust Association,"August 12, 1880",144,142,12
+ME:1892-GL:144:013,Maine Hydraulic Mining Company,"September 7, 1880; renamed from Mineral Company",144,142,13
+ME:1892-GL:144:014,McCabe Covering Company,"October 2, 1880",144,142,14
+ME:1892-GL:144:015,Maine Iron Company,"October 9, 1880",144,142,15
+ME:1892-GL:144:016,Milford Land and Lumber Company,"December 23, 1880; renamed from Milford Lumbering and Manufacturing Company",144,142,16
+ME:1892-GL:144:017,Massachusetts and New Mexico Consolidated Mining Company,"January 6, 1881; increase of capital stock January 4, 1882",144,142,17
+ME:1892-GL:144:018,Morley Button Sewing Machine Company,"February 5, 1881",144,142,18
+ME:1892-GL:144:019,Madison Woolen Company,"May 5, 1881; increase of capital stock February 9, 1886",144,142,19
+ME:1892-GL:144:020,"Mystic Grange No. 96 of the Order of Patrons of Husbandry of Belmont, Maine","July 2, 1881",144,142,20
+ME:1892-GL:144:021,Mammoth Copper Mining Company,"July 25, 1881",144,142,21
+ME:1892-GL:144:022,Mine Hill Mining Company,"September 10, 1881",144,142,22
+ME:1892-GL:144:023,Mascot Mining Company,"September 12, 1881",144,142,23
+ME:1892-GL:144:024,Mount Mica Tin and Mica Company,"September 19, 1881",144,142,24
+ME:1892-GL:144:025,Miller Coal Mining Company,"October 7, 1881",144,142,25
+ME:1892-GL:144:026,Merchants' Union Telegraph Machine Company,"November 8, 1881; capital stock reduced August 18, 1883",144,142,26
+ME:1892-GL:144:027,Morley Sewing Machine Company,"February 5, 1881",144,142,27
+ME:1892-GL:144:028,Maine Box Company,"November 28, 1881",144,142,28
+ME:1892-GL:144:029,Maine Electric Light and Power Company,"November 30, 1881",144,142,29
+ME:1892-GL:144:030,Maine Belting Company,"December 10, 1881; capital stock increased April 3, 1882",144,142,30
+ME:1892-GL:145:001,Maine Corn Husking Machine Company,"December 29, 1881",145,143,1
+ME:1892-GL:145:002,Mail Publishing Company,"January 31, 1882",145,143,2
+ME:1892-GL:145:003,McKay and Copeland Lasting Machine Company,"May 5, 1882",145,143,3
+ME:1892-GL:145:004,Monmouth Dairying Association,"May 18, 1882",145,143,4
+ME:1892-GL:145:005,Mirror Veneering Company,"July 6, 1882",145,143,5
+ME:1892-GL:145:006,Monson Hotel Company,"July 8, 1882",145,143,6
+ME:1892-GL:145:007,Mexican National Telephone Company,"August 5, 1882",145,143,7
+ME:1892-GL:145:008,Molded Spool and Bobbin Company,"August 21, 1882",145,143,8
+ME:1892-GL:145:009,Mascot Silver and Lead Mining Company,"September 13, 1882",145,143,9
+ME:1892-GL:145:010,Monson Railroad Company,"November 1, 1882",145,143,10
+ME:1892-GL:145:011,Mattanawcook Pulp and Paper Manufacturing Company,"November 17, 1882; renamed Lincoln Pulp and Paper Company November 17, 1882",145,143,11
+ME:1892-GL:145:012,Moses Crafts Shoe Company,"October 18, 1882",145,143,12
+ME:1892-GL:145:013,Massasoit Packing Company,"October 18, 1882",145,143,13
+ME:1892-GL:145:014,Monero Coal and Coke Company,"October 27, 1882",145,143,14
+ME:1892-GL:145:015,Mica Anti-Sunstroke Company,"November 1, 1882; renamed Mica Tip and Lining Company June 7, 1883",145,143,15
+ME:1892-GL:145:016,Metallic Spring Company,"November 6, 1882",145,143,16
+ME:1892-GL:145:017,Marine Danger Signal Company,"December 13, 1882; capital stock increased April 7, 1883",145,143,17
+ME:1892-GL:145:018,Mansell Heel Machine Company,"January 16, 1883",145,143,18
+ME:1892-GL:145:019,Mechanic Falls Manufacturing Company,"February 8, 1883",145,143,19
+ME:1892-GL:145:020,Maine Trust Company,"March 2, 1883",145,143,20
+ME:1892-GL:145:021,Mousam River Mills,"March 14, 1883",145,143,21
+ME:1892-GL:145:022,Middlesex Electric Light Company,"March 26, 1883; capital stock increased August 6, 1883",145,143,22
+ME:1892-GL:145:023,Mill Creek Mining Company,"March 28, 1883",145,143,23
+ME:1892-GL:145:024,Massachusetts Dunn Fire Escape Company,"April 21, 1883",145,143,24
+ME:1892-GL:145:025,Martin Automatic Fire Alarm Company,"April 27, 1883; capital stock increased October 2, 1883 and November 29, 1884; dissolved, date not given",145,143,25
+ME:1892-GL:145:026,Massasoit Electric Light Company,"May 14, 1883",145,143,26
+ME:1892-GL:145:027,Machias Park Association,"May 15, 1883",145,143,27
+ME:1892-GL:145:028,Monson Forest Slate Company,"May 22, 1883; increase of directors June 23, 1886; renamed Monson Maine Slate Company and capital stock increased November 1, 1886",145,143,28
