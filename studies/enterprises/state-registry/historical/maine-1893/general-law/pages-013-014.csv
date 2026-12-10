@@ -1,0 +1,87 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1893-GL:013:001,Milton Leather Board Company,"December 17, 1892",13,11,1
+ME:1893-GL:013:002,Morrell Liquor Cure Company,"December 30, 1892",13,11,2
+ME:1893-GL:013:003,Montville Steam Mill Company,"December 30, 1892",13,11,3
+ME:1893-GL:013:004,Nashoba Manufacturing Company,"January 14, 1892",13,11,4
+ME:1893-GL:013:005,National Hoop Company,"January 16, 1892",13,11,5
+ME:1893-GL:013:006,National U. S. Stamp Delivering Company,"January 20, 1892",13,11,6
+ME:1893-GL:013:007,"New York, New London and Norwich Transportation Company","January 27, 1892",13,11,7
+ME:1893-GL:013:008,New England U. S. Stamp Delivery Company,"February 2, 1892",13,11,8
+ME:1893-GL:013:009,New England Screw Company,"February 12, 1892",13,11,9
+ME:1893-GL:013:010,New England Creamery Company,"March 23, 1892",13,11,10
+ME:1893-GL:013:011,Norwood Ice and Coal Company,"March 29, 1892",13,11,11
+ME:1893-GL:013:012,National Building Company,"April 1, 1892",13,11,12
+ME:1893-GL:013:013,New England Clam Bake Company,"April 1, 1892",13,11,13
+ME:1893-GL:013:014,New York Automatic Salesman Company,"April 4, 1892",13,11,14
+ME:1893-GL:013:015,New England Land Improvement Company,"April 5, 1892",13,11,15
+ME:1893-GL:013:016,Nashua Butt and Hardware Company,"April 9, 1892",13,11,16
+ME:1893-GL:013:017,Norfolk Rubber Company,"April 14, 1892",13,11,17
+ME:1893-GL:013:018,National Manufacturing and Developing Company,"April 14, 1892",13,11,18
+ME:1893-GL:013:019,New England Electro Therapeutis and Alarm Company,"April 21, 1892",13,11,19
+ME:1893-GL:013:020,New England Carriage Wheel Company,"April 26, 1892",13,11,20
+ME:1893-GL:013:021,New England Accurate Time Stamp Company,"May 14, 1892",13,11,21
+ME:1893-GL:013:022,Norway Water Power and Electric Light Company,"May 24, 1892",13,11,22
+ME:1893-GL:013:023,New England Electric Heating Company,"June 4, 1892",13,11,23
+ME:1893-GL:013:024,National Ferule Company,"June 10, 1892",13,11,24
+ME:1893-GL:013:025,New England Water Pipe Company,"June 11, 1892",13,11,25
+ME:1893-GL:013:026,Non-Refillable Bottle Company,"June 21, 1892",13,11,26
+ME:1893-GL:013:027,New York Electric Incandescent Lamp Company,"July 29, 1892",13,11,27
+ME:1893-GL:013:028,Neponset Steel Casting Company,"September 5, 1892",13,11,28
+ME:1893-GL:013:029,New England Engineering Company,"September 14, 1892",13,11,29
+ME:1893-GL:013:030,New England Chemical and Manufacturing Company,"October 8, 1892",13,11,30
+ME:1893-GL:013:031,New Brunswick Red Granite Company of Maine,"October 8, 1892",13,11,31
+ME:1893-GL:013:032,Norton Clasp Shoe Company,"October 14, 1892",13,11,32
+ME:1893-GL:013:033,National Chain Gear Company,"October 26, 1892",13,11,33
+ME:1893-GL:013:034,New England Agency Company,"November 16, 1892; Capital stock increased, December 23, 1892.",13,11,34
+ME:1893-GL:013:035,Northrup Loom Company,"November 30, 1892",13,11,35
+ME:1893-GL:013:036,New England Slate Company,"December 3, 1892",13,11,36
+ME:1893-GL:013:037,Nevens Flanger Company,"December 3, 1892",13,11,37
+ME:1893-GL:013:038,North American Electric Storage Company,"December 12, 1892",13,11,38
+ME:1893-GL:013:039,New England Fruit Company,"December 25, 1892",13,11,39
+ME:1893-GL:013:040,"Owen, Moore and Company","January 27, 1892",13,11,40
+ME:1893-GL:013:041,Old Town City Hospital,"March 1, 1892",13,11,41
+ME:1893-GL:013:042,Old Colony Cotton Mills,"June 7, 1892",13,11,42
+ME:1893-GL:013:043,Oak Grove Farm Company,"June 23, 1892",13,11,43
+ME:1893-GL:014:001,Opinion Publishing Company,"August 30, 1892",14,12,1
+ME:1893-GL:014:002,Orapeniche Company,"December 2, 1892",14,12,2
+ME:1893-GL:014:003,Oxford Hotel and Land Company,"December 3, 1892",14,12,3
+ME:1893-GL:014:004,Preble Hotel Company,"February 10, 1892",14,12,4
+ME:1893-GL:014:005,Potter Publishing Company,"March 5, 1892",14,12,5
+ME:1893-GL:014:006,Pennock Battery Electric Light and Railway Company,"March 8, 1892",14,12,6
+ME:1893-GL:014:007,Parcels Post Company,"March 9, 1892",14,12,7
+ME:1893-GL:014:008,Portland Plush Mill Company,"March 12, 1892",14,12,8
+ME:1893-GL:014:009,Pine Point Fish Company,"April 5, 1892",14,12,9
+ME:1893-GL:014:010,Phillips Hardware Company,"April 5, 1892",14,12,10
+ME:1893-GL:014:011,Paris Manufacturing Company,"April 9, 1892",14,12,11
+ME:1893-GL:014:012,Puritan Navigation Company,"April 27, 1892",14,12,12
+ME:1893-GL:014:013,Phonoharp Company,"April 27, 1892",14,12,13
+ME:1893-GL:014:014,Palmer Shoe Company,"June 3, 1892",14,12,14
+ME:1893-GL:014:015,Portland Portrait Company,"June 22, 1892",14,12,15
+ME:1893-GL:014:016,Pemaquid Oil Company,"July 5, 1892",14,12,16
+ME:1893-GL:014:017,Pine Street Sweeping Company,"August 5, 1892",14,12,17
+ME:1893-GL:014:018,Pinkham Manufacturing Company,"August 16, 1892",14,12,18
+ME:1893-GL:014:019,Pacific Park Company,"August 27, 1892",14,12,19
+ME:1893-GL:014:020,Puritan Spring Bed Company,"September 19, 1892",14,12,20
+ME:1893-GL:014:021,Postal Shoe Company,"October 3, 1892",14,12,21
+ME:1893-GL:014:022,Portsmouth Grain Drying Company,"October 13, 1892",14,12,22
+ME:1893-GL:014:023,Perkins and Munday Company,"October 21, 1892",14,12,23
+ME:1893-GL:014:024,Port Clyde Maine Railway Company,"October 24, 1892",14,12,24
+ME:1893-GL:014:025,People's Co-operative Publishing Company,"October 29, 1892",14,12,25
+ME:1893-GL:014:026,Plummer Company,"November 11, 1892",14,12,26
+ME:1893-GL:014:027,Pawnee Medicine Company,"November 22, 1892",14,12,27
+ME:1893-GL:014:028,Portland Lawn Sprinkler Company,"December 3, 1892",14,12,28
+ME:1893-GL:014:029,Prize Winner Milling Company,"December 9, 1892",14,12,29
+ME:1893-GL:014:030,Quincy Paving and Edge Stone Company,"June 4, 1892; Number of directors changed August 18, 1892.",14,12,30
+ME:1893-GL:014:031,Real Estate Exchange and Purchasing Company,"February 9, 1892",14,12,31
+ME:1893-GL:014:032,Robinson Motor and Battery Company,"February 10, 1892",14,12,32
+ME:1893-GL:014:033,Rumford Falls Paper Company,"February 10, 1892",14,12,33
+ME:1893-GL:014:034,Rockingham Land Company,"March 5, 1892",14,12,34
+ME:1893-GL:014:035,Rock Bound Park Land Company,"March 10, 1892",14,12,35
+ME:1893-GL:014:036,Round Pond Packing Company,"March 18, 1892",14,12,36
+ME:1893-GL:014:037,Red Cloud Gold Mining and Milling Company,"April 16, 1892",14,12,37
+ME:1893-GL:014:038,Raymond Bicycle Company,"April 30, 1892; Capital stock increased August 4, 1892.",14,12,38
+ME:1893-GL:014:039,Rockland Construction Company,"June 4, 1892",14,12,39
+ME:1893-GL:014:040,Rotary Steam Joint Company,"June 29, 1892",14,12,40
+ME:1893-GL:014:041,Rumford Falls Light and Water Company,"July 26, 1892",14,12,41
+ME:1893-GL:014:042,Reflection Liquid Gauge Company,"July 27, 1892",14,12,42
+ME:1893-GL:014:043,Rumford Falls Construction and Supply Company,"July 30, 1892",14,12,43
