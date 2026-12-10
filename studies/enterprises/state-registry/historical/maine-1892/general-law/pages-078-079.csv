@@ -1,0 +1,60 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:078:001,Aurora Standard Oil Company,"March 26, 1884",78,76,1
+ME:1892-GL:078:002,Augusta Furniture Company,"April 19, 1884",78,76,2
+ME:1892-GL:078:003,American Spring Button Company,"May 29, 1884",78,76,3
+ME:1892-GL:078:004,American Railway Gate Company,"June 3, 1884",78,76,4
+ME:1892-GL:078:005,American Anaesthetic Gas Company,"June 27, 1884",78,76,5
+ME:1892-GL:078:006,Auburn Steam Power Company,"July 3, 1884",78,76,6
+ME:1892-GL:078:007,American Heeling Machine Company,"September 8, 1884",78,76,7
+ME:1892-GL:078:008,Ames Automatic Car Coupling Company,"September 12, 1884",78,76,8
+ME:1892-GL:078:009,Acme Silver Plate Company,"September 17, 1884",78,76,9
+ME:1892-GL:078:010,Androscoggin Ice Company,"September 29, 1884",78,76,10
+ME:1892-GL:078:011,Antelope Mining Company,"October 15, 1884",78,76,11
+ME:1892-GL:078:012,Acme Paper Box Company,"October 30, 1884",78,76,12
+ME:1892-GL:078:013,Axle Truss Company,"December 3, 1884",78,76,13
+ME:1892-GL:078:014,Atlantic Chemical Company,"December 23, 1884",78,76,14
+ME:1892-GL:078:015,American Marble Cutting Company,"December 29, 1884",78,76,15
+ME:1892-GL:078:016,Androscoggin Lakes Transportation Company,"February 15, 1885",78,76,16
+ME:1892-GL:078:017,Adjustable Cushioned Tire Company,"February 21, 1885",78,76,17
+ME:1892-GL:078:018,Auburn Mineral Spring Company,"February 28, 1885",78,76,18
+ME:1892-GL:078:019,Addax Basting Machine Company,"March 20, 1885",78,76,19
+ME:1892-GL:078:020,Akasa Mining Company,"May 9, 1885",78,76,20
+ME:1892-GL:078:021,Aldine Publishing Company,"May 28, 1885",78,76,21
+ME:1892-GL:078:022,Agriculture Improved Implement Company,"July 1, 1885",78,76,22
+ME:1892-GL:078:023,Automatic Check Register Company,"July 27, 1885",78,76,23
+ME:1892-GL:078:024,American Illustrated News Company,"July 30, 1885",78,76,24
+ME:1892-GL:078:025,American Sulphite Pulp Company,"August 5, 1885",78,76,25
+ME:1892-GL:078:026,Axial Type-Writer Company,"August 15, 1885",78,76,26
+ME:1892-GL:078:027,Atlantic Live Stock Company,"August 21, 1885",78,76,27
+ME:1892-GL:078:028,American Architect and Building News Company,"September 19, 1885",78,76,28
+ME:1892-GL:078:029,"American Sardine Exchange of Eastport, Maine","October 5, 1885",78,76,29
+ME:1892-GL:079:001,Automatic Heeling Machine Company,"October 10, 1885",79,77,1
+ME:1892-GL:079:002,American Spindle Company,"October 12, 1885",79,77,2
+ME:1892-GL:079:003,American Rubberoid Company,"December 9, 1885",79,77,3
+ME:1892-GL:079:004,American Postal Machines Company,"December 23, 1885",79,77,4
+ME:1892-GL:079:005,American Antimony Mining Company,"January 11, 1886",79,77,5
+ME:1892-GL:079:006,American Aluminum Company,"January 20, 1886",79,77,6
+ME:1892-GL:079:007,American Wire Loop Company,"February 1, 1886",79,77,7
+ME:1892-GL:079:008,Acme Incandescent Lamp Company,"February 6, 1886",79,77,8
+ME:1892-GL:079:009,Augusta Wrench Company,"April 6, 1886",79,77,9
+ME:1892-GL:079:010,Automatic Electric Signal Company,"June 3, 1886",79,77,10
+ME:1892-GL:079:011,Amazeen Machine Company,"June 3, 1886",79,77,11
+ME:1892-GL:079:012,American Acoustic Company,"August 10, 1886",79,77,12
+ME:1892-GL:079:013,Acme Railway Appliance Company,"August 19, 1886",79,77,13
+ME:1892-GL:079:014,A. W. Dearborn Grocery Company,"August 19, 1886",79,77,14
+ME:1892-GL:079:015,American Illuminating Company of Biddeford and Saco,"September 4, 1886",79,77,15
+ME:1892-GL:079:016,American Crystal Light Company,"September 16, 1886",79,77,16
+ME:1892-GL:079:017,Appollo Hall Association,"September 22, 1886",79,77,17
+ME:1892-GL:079:018,Architectural Publishing Company,"September 30, 1886",79,77,18
+ME:1892-GL:079:019,Alaska Consolidated Mining Company,"September 30, 1886",79,77,19
+ME:1892-GL:079:020,Alaska Union Mining Company,"October 12, 1886",79,77,20
+ME:1892-GL:079:021,American Carrier Rocket Company,"October 20, 1886",79,77,21
+ME:1892-GL:079:022,Alma Mining Company,"November 5, 1886",79,77,22
+ME:1892-GL:079:023,American Manufacturing Company,"December 2, 1886",79,77,23
+ME:1892-GL:079:024,American Type Setter Company,"December 18, 1886",79,77,24
+ME:1892-GL:079:025,Ayer and Spencer Drug Company,"January 21, 1887",79,77,25
+ME:1892-GL:079:026,American Conduit Company,"January 27, 1887",79,77,26
+ME:1892-GL:079:027,Abington Mining Company,"February 3, 1887",79,77,27
+ME:1892-GL:079:028,Automatic Can Machine Company,"February 5, 1887",79,77,28
+ME:1892-GL:079:029,American Decorative Company,"March 11, 1887",79,77,29
+ME:1892-GL:079:030,American Conduit Construction Company,"March 21, 1887",79,77,30
