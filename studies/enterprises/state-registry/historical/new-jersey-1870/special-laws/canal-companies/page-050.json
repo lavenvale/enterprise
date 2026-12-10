@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Canal Companies. Printed page 42. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Start of Canal Companies. Printed J. R. marks and repeated headings are retained.",
+  "csv": "page-050.csv",
+  "csv_sha256": "882b8164106a767054dbaaf355e2c2b341499fc65e7385485aa1c88ab321b280",
+  "rows": 31,
+  "pages": [
+    {
+      "pdf_page": 50,
+      "printed_page": 42,
+      "rows": 31,
+      "review_render_sha256": "24c50855d32a0dcbfbbfecea225f382b84fc77fd01a595ec5cd6ad655a8a37ff"
+    }
+  ]
+}
