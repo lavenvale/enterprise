@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1897v2/PD1897v2_08.pdf",
+  "source_sha256": "2b4f8ecc3f6db944972d21fa94d8740928415f5c35ac73f3149159db3254aea8",
+  "scope": "1897 report covering January 1896 to January 1897. General-law certificate filing index; dates are not necessarily organization dates; later changes remain attached as printed. Printed page 3 is inferred from adjacent page 4.",
+  "csv": "pages-015-016.csv",
+  "csv_sha256": "c51ece7df541ec435220e173217ff1e1fca91ec8bea6f170cd6914b693355aa6",
+  "rows": 63,
+  "pages": [
+    {
+      "pdf_page": 15,
+      "printed_page": 13,
+      "rows": 29,
+      "review_render_sha256": "a65e8aa5dc2311877f8a65ea888ba1925c9cbcff789aafd8654dcd85eb5370fd"
+    },
+    {
+      "pdf_page": 16,
+      "printed_page": 14,
+      "rows": 34,
+      "review_render_sha256": "c52f5a3a922414c3a0ef58a21b43b241fc4686b742ae3c1b138c350b141eae12"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1897-GL:015:001,National Heat and Power Company,"September 9, 1896",15,13,1
+ME:1897-GL:015:002,North Weymouth Sand and Gravel Company,"October 7, 1896",15,13,2
+ME:1897-GL:015:003,New England Machine Company,"October 14, 1896",15,13,3
+ME:1897-GL:015:004,New York Hydraulic Brake Company,"October 16, 1896",15,13,4
+ME:1897-GL:015:005,Nathaniel Tufts Meter Company,"December 7, 1896",15,13,5
+ME:1897-GL:015:006,New England Burglar Alarm Company,"December 7, 1896",15,13,6
+ME:1897-GL:015:007,New York and Pennsylvania Briquette Coal Company,"December 18, 1896",15,13,7
+ME:1897-GL:015:008,New England Fidelity Rupture Cure Company,"December 22, 1896",15,13,8
+ME:1897-GL:015:009,Never Break Shoe String Company,"December 22, 1896",15,13,9
+ME:1897-GL:015:010,Ocean Power Propeller Company,"January 31, 1896; Directors increased February 24, 1896.",15,13,10
+ME:1897-GL:015:011,Oxford Electric Light Company,"June 17, 1896",15,13,11
+ME:1897-GL:015:012,Omaha Water Company,"July 15, 1896; Number of directors changed July 16, 1896.",15,13,12
+ME:1897-GL:015:013,Oakes Carriage Top Form Company,"August 21, 1896",15,13,13
+ME:1897-GL:015:014,Oak Grove Artificial Ice Company,"September 14, 1896",15,13,14
+ME:1897-GL:015:015,Peruvian Oxide and Ochre Mining and Manufacturing Company,"January 11, 1896",15,13,15
+ME:1897-GL:015:016,Prior Cotton Gin and Wood Burrer Company,"January 11, 1896",15,13,16
+ME:1897-GL:015:017,Palmer Corporation,"January 15, 1896",15,13,17
+ME:1897-GL:015:018,Pittsburgh Coffee Company,"January 29, 1896",15,13,18
+ME:1897-GL:015:019,Pant Button Fastener Company,"January 25, 1896",15,13,19
+ME:1897-GL:015:020,Putnam Pump Company,"January 31, 1896",15,13,20
+ME:1897-GL:015:021,Poland Packing and Manufacturing Company,"February 4, 1896",15,13,21
+ME:1897-GL:015:022,Piper Manufacturing Company,"March 13, 1896",15,13,22
+ME:1897-GL:015:023,Peoples Cooperative Gold Reserve Association,"May 1, 1896",15,13,23
+ME:1897-GL:015:024,Palatable Water Still Company,"May 2, 1896",15,13,24
+ME:1897-GL:015:025,Police News Publishing Company,"May 30, 1896",15,13,25
+ME:1897-GL:015:026,Portland Architectural and Building Company,"June 17, 1896",15,13,26
+ME:1897-GL:015:027,Pleasant River Granite Company,"June 30, 1896",15,13,27
+ME:1897-GL:015:028,Portland Elevator Company,"July 22, 1896",15,13,28
+ME:1897-GL:015:029,Pembroke Packing Company,"August 21, 1896",15,13,29
+ME:1897-GL:016:001,Pike Manufacturing Company,"September 29, 1896",16,14,1
+ME:1897-GL:016:002,Portland Sanitary Company,"October 1, 1896",16,14,2
+ME:1897-GL:016:003,Purity Dried Fruit Cleansing Company,"October 7, 1896",16,14,3
+ME:1897-GL:016:004,Portage Lake Lumber Company,"November 19, 1896",16,14,4
+ME:1897-GL:016:005,Phoenix Gold Mining Company,"December 15, 1896",16,14,5
+ME:1897-GL:016:006,Ribbed Tire Manufacturing Company,"January 29, 1896",16,14,6
+ME:1897-GL:016:007,Robert F. Somers & Company,"February 3, 1896",16,14,7
+ME:1897-GL:016:008,"Rogers Iron Works, Incorporated","February 12, 1896",16,14,8
+ME:1897-GL:016:009,Rines Brothers Company,"April 13, 1896",16,14,9
+ME:1897-GL:016:010,Real Estate Company,"May 9, 1896",16,14,10
+ME:1897-GL:016:011,Ross Coal Company,"August 11, 1896",16,14,11
+ME:1897-GL:016:012,Riverside Campmeeting Association,"August 14, 1896",16,14,12
+ME:1897-GL:016:013,Rotary Woodworking Tool Company,"September 12, 1896",16,14,13
+ME:1897-GL:016:014,Ridge Rasp Company,"October 30, 1896",16,14,14
+ME:1897-GL:016:015,Register Company,"November 4, 1896; Capital stock and directors increased December 7, 1896.",16,14,15
+ME:1897-GL:016:016,Rollins-Harlowe Company,"November 21, 1896",16,14,16
+ME:1897-GL:016:017,Rivo Company,"December 7, 1896",16,14,17
+ME:1897-GL:016:018,Standard Thermometer and Electric Company,"January 7, 1896",16,14,18
+ME:1897-GL:016:019,Standard Wire Mattress Company,"January 16, 1896",16,14,19
+ME:1897-GL:016:020,Sierra Water and Power Company,"January 20, 1896",16,14,20
+ME:1897-GL:016:021,Sulpho Napthol Company,"January 22, 1896",16,14,21
+ME:1897-GL:016:022,Snow & Nealley Company,"January 28, 1896",16,14,22
+ME:1897-GL:016:023,Serra Acary Gold Mining Company,"February 3, 1896",16,14,23
+ME:1897-GL:016:024,Stickney Machine Company,"February 4, 1896",16,14,24
+ME:1897-GL:016:025,Spiral Tool and Machine Company,"February 17, 1896",16,14,25
+ME:1897-GL:016:026,Star Wood Filler Company,"February 29, 1896",16,14,26
+ME:1897-GL:016:027,Steamboat Express Company,"March 10, 1896",16,14,27
+ME:1897-GL:016:028,Solar Oxygen Company,"March 16, 1896",16,14,28
+ME:1897-GL:016:029,Self Contained Equipment Company,"April 11, 1896",16,14,29
+ME:1897-GL:016:030,Sullivan Granite Company,"April 11, 1896",16,14,30
+ME:1897-GL:016:031,S. E. King Company,"April 22, 1896",16,14,31
+ME:1897-GL:016:032,Stevens Electric Company,"April 24, 1896",16,14,32
+ME:1897-GL:016:033,"Sargent, Dennison Company","April 30, 1896",16,14,33
+ME:1897-GL:016:034,Shoe Publishing Company,"April 30, 1896",16,14,34

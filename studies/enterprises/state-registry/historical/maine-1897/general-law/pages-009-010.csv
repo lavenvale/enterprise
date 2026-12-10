@@ -1,0 +1,66 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1897-GL:009:001,County Supply Company,"August 5, 1896",9,7,1
+ME:1897-GL:009:002,Convertible Chair Company,"August 17, 1896",9,7,2
+ME:1897-GL:009:003,Coombs-Fogg Company,"August 20, 1896",9,7,3
+ME:1897-GL:009:004,Continuous Gas Process Company,"August 24, 1896",9,7,4
+ME:1897-GL:009:005,C. H. Bangs Druggists Fixture Company,"September 10, 1896",9,7,5
+ME:1897-GL:009:006,Canton Mica Mining Company,"September 20, 1896",9,7,6
+ME:1897-GL:009:007,Columbia Hall Association,"October 7, 1896",9,7,7
+ME:1897-GL:009:008,C. D. Everett Manufacturing Company,"October 16, 1896",9,7,8
+ME:1897-GL:009:009,Chandler W. Smith Company,"October 16, 1896",9,7,9
+ME:1897-GL:009:010,Chicago Hydraulic Brake Company,"October 16, 1896",9,7,10
+ME:1897-GL:009:011,Caswell Electric Company,"November 2, 1896",9,7,11
+ME:1897-GL:009:012,Cushnoc Creamery Company,"November 5, 1896",9,7,12
+ME:1897-GL:009:013,Commonwealth Gold Mining and Milling Company,"November 13, 1896",9,7,13
+ME:1897-GL:009:014,C. H. Guild & Company,"December 22, 1896",9,7,14
+ME:1897-GL:009:015,Condon Manufacturing Company,"December 31, 1896",9,7,15
+ME:1897-GL:009:016,Dominion Mica Company,"May 1, 1896",9,7,16
+ME:1897-GL:009:017,Daley Safety Money Drawer Company,"May 2, 1896",9,7,17
+ME:1897-GL:009:018,Doten Grain Company,"May 20, 1896",9,7,18
+ME:1897-GL:009:019,Deering Hall Company,"June 12, 1896",9,7,19
+ME:1897-GL:009:020,Danforth Chemical Company,"June 29, 1896",9,7,20
+ME:1897-GL:009:021,Dow Portable Electric Assistant Company,"August 6, 1896",9,7,21
+ME:1897-GL:009:022,Dynamotor Electric Company,"August 18, 1896",9,7,22
+ME:1897-GL:009:023,Dunklee Heating and Ventilating Company,"September 9, 1896",9,7,23
+ME:1897-GL:009:024,Dodge Car Switch Company,"October 16, 1896",9,7,24
+ME:1897-GL:009:025,Draper Company,"December 26, 1896",9,7,25
+ME:1897-GL:009:026,Enterprise Publishing Company,"January 25, 1896",9,7,26
+ME:1897-GL:009:027,Edgar Lewis Drug Company,"January 25, 1896",9,7,27
+ME:1897-GL:009:028,Electric Equipment Company,"January 30, 1896",9,7,28
+ME:1897-GL:009:029,Ecuador General Electric Company,"February 3, 1896",9,7,29
+ME:1897-GL:009:030,Excelsior Match Company,"February 3, 1896",9,7,30
+ME:1897-GL:009:031,Eastern Steamship Company,"February 5, 1896",9,7,31
+ME:1897-GL:009:032,Electric Steam Heating Company of New England,"March 18, 1896",9,7,32
+ME:1897-GL:009:033,E. D. Somers Company,"March 19, 1896",9,7,33
+ME:1897-GL:010:001,Ellingwood Furnishing Company,"March 20, 1896",10,8,1
+ME:1897-GL:010:002,Everett Herald Company,"April 7, 1896",10,8,2
+ME:1897-GL:010:003,Electrical Textile Machinery Company,"April 7, 1896",10,8,3
+ME:1897-GL:010:004,Eastern Cold Storage Company,"May 1, 1896",10,8,4
+ME:1897-GL:010:005,Ebonine Manufacturing Company,"May 4, 1896",10,8,5
+ME:1897-GL:010:006,Eureka Tire Company,"June 16, 1896; Directors increased December 19, 1896.",10,8,6
+ME:1897-GL:010:007,Eastondale Improvement Company,"June 29, 1896",10,8,7
+ME:1897-GL:010:008,Electric Spinning Mule Company,"July 2, 1896",10,8,8
+ME:1897-GL:010:009,European Universal Fastener Company,"July 4, 1896",10,8,9
+ME:1897-GL:010:010,Electric Sponge and Fish Producing Company,"August 12, 1896",10,8,10
+ME:1897-GL:010:011,Eastman Seed Company,"September 17, 1896",10,8,11
+ME:1897-GL:010:012,Ellis Manufacturing Company,"October 15, 1896",10,8,12
+ME:1897-GL:010:013,Eureka Consolidated Gold Mining Company,"October 16, 1896",10,8,13
+ME:1897-GL:010:014,Everybody's Pianist Company,"October 21, 1896",10,8,14
+ME:1897-GL:010:015,E. Corey & Company,"November 11, 1896",10,8,15
+ME:1897-GL:010:016,Eastern Land Company,"December 1, 1896",10,8,16
+ME:1897-GL:010:017,Falconer Manufacturing Company,"January 11, 1896",10,8,17
+ME:1897-GL:010:018,F. A. Vinal Company,"January 28, 1896",10,8,18
+ME:1897-GL:010:019,Front Brick Works,"February 11, 1896",10,8,19
+ME:1897-GL:010:020,Financial Information Company,"February 12, 1896",10,8,20
+ME:1897-GL:010:021,Frontenac Oil Company,"February 13, 1896",10,8,21
+ME:1897-GL:010:022,Fox & Company,"February 22, 1896",10,8,22
+ME:1897-GL:010:023,Fiber-Buckskin Manufacturing Company,"March 7, 1896",10,8,23
+ME:1897-GL:010:024,Fisher Company,"March 10, 1896",10,8,24
+ME:1897-GL:010:025,Fairbanks Electric Bell Buoy Company,"April 30, 1896",10,8,25
+ME:1897-GL:010:026,F. E. Reed Binding Company,"May 1, 1896",10,8,26
+ME:1897-GL:010:027,Fenwick Collar and Cuff Machine Company,"May 14, 1896",10,8,27
+ME:1897-GL:010:028,Fast Color Nail and Tack Company,"June 12, 1896",10,8,28
+ME:1897-GL:010:029,Farmington Electric Light Company,"July 14, 1896",10,8,29
+ME:1897-GL:010:030,F. P. Norton Automatic Coupler Company,"July 25, 1896",10,8,30
+ME:1897-GL:010:031,Fergus Falls Water Works Company,"September 30, 1896; Capital stock increased October 31, 1896.",10,8,31
+ME:1897-GL:010:032,Fortune Gold Mining and Milling Company,"December 3, 1896",10,8,32
