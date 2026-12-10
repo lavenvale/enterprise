@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1893v1/PD1893v1_12.pdf",
+  "source_sha256": "a05e743d36c9d10ce1264f5a38ca63c4dd28a72e6e86235f3bb94d7e2ea0ba80",
+  "scope": "1893 report covering January 1892 to January 1893; index dates generally refer to filed certificates, not necessarily organization day; preserve separately described changes.",
+  "csv": "pages-011-012.csv",
+  "csv_sha256": "d3bf05edd7cbb006ed6d8088c2ecb229accbdbf4b5f0d4c3166559851e94c04b",
+  "rows": 89,
+  "pages": [
+    {
+      "pdf_page": 11,
+      "printed_page": 9,
+      "rows": 45,
+      "review_render_sha256": "345504e02aeea6378070c569dbe89dbe3708489ff86966dbacb755f900b044a0"
+    },
+    {
+      "pdf_page": 12,
+      "printed_page": 10,
+      "rows": 44,
+      "review_render_sha256": "703ad30cb0476a5ee8729d48c20d43237656e8daee4d7c7358cccb2374c5ed00"
+    }
+  ]
+}
