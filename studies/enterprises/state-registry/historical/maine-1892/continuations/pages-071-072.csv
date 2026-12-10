@@ -1,0 +1,72 @@
+source_row_id,charter_name_as_indexed,act_dates_as_indexed,pdf_page,printed_page,row
+ME:1892-SA:071:001,Winterport Savings Bank,1869,71,69,1
+ME:1892-SA:071:002,Winslow Mills Company,1869,71,69,2
+ME:1892-SA:071:003,Waterville Mills,1869,71,69,3
+ME:1892-SA:071:004,Wiscasset Manufacturing Company,1869,71,69,4
+ME:1892-SA:071:005,Warren Savings Bank,1869,71,69,5
+ME:1892-SA:071:006,Waterville Savings Bank,1869,71,69,6
+ME:1892-SA:071:007,Whitman Car Stove Manufacturing Company,1869,71,69,7
+ME:1892-SA:071:008,Whiton Carriage Manufacturing Company,1870,71,69,8
+ME:1892-SA:071:009,Weld Mutual Fire Insurance Company,1870,71,69,9
+ME:1892-SA:071:010,Wassataquoik Dam Company,"1870, 1879, 1881",71,69,10
+ME:1892-SA:071:011,Waldoborough Woolen and Cotton Manufacturing Company,1870,71,69,11
+ME:1892-SA:071:012,West Branch Dam and Improvement Company,1871,71,69,12
+ME:1892-SA:071:013,Warren Farmers' Mutual Fire Insurance Company,1871,71,69,13
+ME:1892-SA:071:014,Winthrop Savings Bank,1872,71,69,14
+ME:1892-SA:071:015,Winterport and Bucksport Ferry Company,1873,71,69,15
+ME:1892-SA:071:016,Williams Slate Quarry Company,1873,71,69,16
+ME:1892-SA:071:017,West Branch Mattawamkeag Canal Company,1873,71,69,17
+ME:1892-SA:071:018,Weld Corner Cheese Company,1873,71,69,18
+ME:1892-SA:071:019,Waterford Hotel Company,1873,71,69,19
+ME:1892-SA:071:020,West Hampden Dairy Association,1873,71,69,20
+ME:1892-SA:071:021,Wilton Cheese Company,1873,71,69,21
+ME:1892-SA:071:022,Waterford Cheese Factory Association,1874,71,69,22
+ME:1892-SA:071:023,West Tremont Brick Company,1874,71,69,23
+ME:1892-SA:071:024,Waldo Dairy Manufacturing Association,1874,71,69,24
+ME:1892-SA:071:025,Winthrop Cheese Factory Association,1874,71,69,25
+ME:1892-SA:071:026,Waldo County Dairymen's Association,1874,71,69,26
+ME:1892-SA:071:027,West New Portland Dairy Association,1874,71,69,27
+ME:1892-SA:071:028,Warren Cheese Factory Company,1874,71,69,28
+ME:1892-SA:071:029,Waterville Slate Company,1875,71,69,29
+ME:1892-SA:071:030,Winterport Cheese and Butter Factory,1875,71,69,30
+ME:1892-SA:071:031,Winterport Savings Bank,1875,71,69,31
+ME:1892-SA:071:032,Wytopitlock Lake Dam Company,1875,71,69,32
+ME:1892-SA:071:033,Wood and Bishop Foundry Company,1875,71,69,33
+ME:1892-SA:071:034,Waldoborough Savings Bank,1875,71,69,34
+ME:1892-SA:071:035,Wayne Cheese Factory Company,1875,71,69,35
+ME:1892-SA:071:036,Waldoborough Insurance Company,1875,71,69,36
+ME:1892-SA:071:037,Waterville Telegraph Company,1880,71,69,37
+ME:1892-SA:071:038,West End Railroad Company,1881,71,69,38
+ME:1892-SA:071:039,Waterville Water Company,"1881, 1887",71,69,39
+ME:1892-SA:072:001,White Mountain Telephone Company,"March 3, 1885",72,70,1
+ME:1892-SA:072:002,Waterville Electric Light and Power Company,"February 1, 1887",72,70,2
+ME:1892-SA:072:003,Waterville and Fairfield Railroad Company,"February 4, 1887",72,70,3
+ME:1892-SA:072:004,Winterport Ferry Company,"February 4, 1887",72,70,4
+ME:1892-SA:072:005,Winter Harbor Water Supply Company,"February 7, 1887",72,70,5
+ME:1892-SA:072:006,Western Northeast Harbor Steamboat Wharf Company,"February 23, 1887",72,70,6
+ME:1892-SA:072:007,Waldoboro' Water Company,"March 3, 1887",72,70,7
+ME:1892-SA:072:008,Westbrook Trust Company,"March 4, 1887",72,70,8
+ME:1892-SA:072:009,Winthrop Water Company,"March 16, 1887",72,70,9
+ME:1892-SA:072:010,Waldo and Somerset Railway Company,"March 17, 1887",72,70,10
+ME:1892-SA:072:011,Winterport Savings Bank,"February 8, 1889",72,70,11
+ME:1892-SA:072:012,Winterport Water Company,"February 19, 1889",72,70,12
+ME:1892-SA:072:013,"Waterville Loan, Trust and Safe Deposit Company","February 19, 1889",72,70,13
+ME:1892-SA:072:014,Weld Telephone and Telegraph Company,"February 23, 1889",72,70,14
+ME:1892-SA:072:015,West Branch Railroad Company,"March 13, 1889",72,70,15
+ME:1892-SA:072:016,Waterville and Fairfield Railway and Light Company,"February 12, 1891",72,70,16
+ME:1892-SA:072:017,Webb's River Improvement Company,"February 19, 1891",72,70,17
+ME:1892-SA:072:018,Waldoboro' Savings Bank,"March 4, 1891",72,70,18
+ME:1892-SA:072:019,Winn Water and Power Company,"March 25, 1891",72,70,19
+ME:1892-SA:072:020,West Waldo Agricultural Society,"March 31, 1891",72,70,20
+ME:1892-SA:072:021,York Manufacturing Company,"1831, 1848, 1877",72,70,21
+ME:1892-SA:072:022,York County Granite Company,1836,72,70,22
+ME:1892-SA:072:023,York Iron Company,1839,72,70,23
+ME:1892-SA:072:024,York and Cumberland Railroad Company,"1846, 1848, 1850, 1851, 1852, 1853, 1857, 1858, 1863",72,70,24
+ME:1892-SA:072:025,York County Mutual Fire Insurance Company,"1852, 1855",72,70,25
+ME:1892-SA:072:026,York Steam and Caloric Navigation Company,1853,72,70,26
+ME:1892-SA:072:027,York County Five Cents Savings Institution,1860,72,70,27
+ME:1892-SA:072:028,York and Cumberland Mutual Fire Insurance Company,1860,72,70,28
+ME:1892-SA:072:029,Young's Patent Boot Stretcher Company,1863,72,70,29
+ME:1892-SA:072:030,Yarmouth Paper Company,1865,72,70,30
+ME:1892-SA:072:031,York Brick Company,1871,72,70,31
+ME:1892-SA:072:032,Yarmouth Savings Bank,1872,72,70,32
