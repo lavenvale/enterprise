@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Bridge Companies. Printed page 39. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Keep both Carpentersville headings without identity resolution.",
+  "csv": "page-047.csv",
+  "csv_sha256": "6ed2045b4796d40afbc8db820550c2c088aa4fb2c0da7844951b64b71ccb6024",
+  "rows": 23,
+  "pages": [
+    {
+      "pdf_page": 47,
+      "printed_page": 39,
+      "rows": 23,
+      "review_render_sha256": "86ed1c4d89676c7b0f1e8cf0c21d334e9054f79787953233b1865647a852a61f"
+    }
+  ]
+}
