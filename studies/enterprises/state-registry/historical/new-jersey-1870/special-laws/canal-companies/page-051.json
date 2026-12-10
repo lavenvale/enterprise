@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Canal Companies. Printed page 43. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Continues the second Delaware and Raritan heading on the previous page. The duplicate March 10, 1853 citation and the March 4 versus March 14, 1867 conflict with the Banks index are both kept as printed; rows do not count unique instruments.",
+  "csv": "page-051.csv",
+  "csv_sha256": "c20e333a064a755e96ad1fabab89103f96fdf2d4f3906ebcd0f928bd1c191d70",
+  "rows": 59,
+  "pages": [
+    {
+      "pdf_page": 51,
+      "printed_page": 43,
+      "rows": 59,
+      "review_render_sha256": "af0d69267a42174c850a1281208f0e641a2bbfc0cdff266157ca2b31c3b61eef"
+    }
+  ]
+}
