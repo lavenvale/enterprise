@@ -1,0 +1,16 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1897v2/PD1897v2_08.pdf#page=19",
+  "source_sha256": "2b4f8ecc3f6db944972d21fa94d8740928415f5c35ac73f3149159db3254aea8",
+  "scope": "Complete special-statute heading in 1897 report. Printed page number inferred; page 20 starts excused corporations. The entries are index observations, not independently verified formation dates or ownership links.",
+  "csv": "pages-019-019.csv",
+  "csv_sha256": "d79f15f1208be9b269efa4aac8244e00f2913b21b240613ff43c893564f11d6b",
+  "rows": 11,
+  "pages": [
+    {
+      "pdf_page": 19,
+      "printed_page": 17,
+      "rows": 11,
+      "review_render_sha256": "b01ee405f0b766515d6b88ab099da589cbc91d702ce7d8d985891432dc123438"
+    }
+  ]
+}
