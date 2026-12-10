@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "Separate electric and gas light listings. Locality is as printed; no corporate status or date is inferred.",
+  "csv": "pages-230-231.csv",
+  "csv_sha256": "9a0b613c6b6017379d3168b6666a9dab4dc976c03baec2fd8bf47e1e489473d2",
+  "rows": 45,
+  "pages": [
+    {
+      "pdf_page": 230,
+      "printed_page": 228,
+      "rows": 37,
+      "review_render_sha256": "6a9d7835a9de893fad75e474ec4a47a9d107881c0d371bed5b84435f623f3485"
+    },
+    {
+      "pdf_page": 231,
+      "printed_page": 229,
+      "rows": 8,
+      "review_render_sha256": "15ea373e1a5c250b1e9e1e719bfa72f0d1a96d30b9c8b8fa1eb66e425a852b86"
+    }
+  ]
+}
