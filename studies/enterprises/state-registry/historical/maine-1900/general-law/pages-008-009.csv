@@ -1,0 +1,67 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1900-GL:008:001,Bay State Drug and Chemical Company,"April 10, 1899",8,6,1
+ME:1900-GL:008:002,Belfort Company,"April 11, 1899",8,6,2
+ME:1900-GL:008:003,Bangor Sanitary and Trucking Company,"April 14, 1899",8,6,3
+ME:1900-GL:008:004,Byfield Snuff Company,"April 27, 1899",8,6,4
+ME:1900-GL:008:005,Bettinson Laundry Company,"May 2, 1899",8,6,5
+ME:1900-GL:008:006,Boston Aurora Zinc Company,"May 11, 1899",8,6,6
+ME:1900-GL:008:007,Boston Beer Pump Company,"May 12, 1899. (Name changed to Boston Pump Company September 26.)",8,6,7
+ME:1900-GL:008:008,Bridgton Furniture Company,"May 13, 1899",8,6,8
+ME:1900-GL:008:009,Boston Woven Hose and Rubber Company,"May 13, 1899. (Directors increased June 2.)",8,6,9
+ME:1900-GL:008:010,Bresnahan Shoe Machinery Company,"May 20, 1899",8,6,10
+ME:1900-GL:008:011,Boston Get There Zinc Company,"June 8, 1899",8,6,11
+ME:1900-GL:008:012,Biddeford and Natick Manufacturing Company,"June 13, 1899",8,6,12
+ME:1900-GL:008:013,Boston and Columbia Gold Dredging Company,"June 13, 1899",8,6,13
+ME:1900-GL:008:014,Boston Electric Switch Company,"June 22, 1899",8,6,14
+ME:1900-GL:008:015,Boston and Idaho Gold Mining Company,"June 27, 1899",8,6,15
+ME:1900-GL:008:016,Boston & Sinaloa Mining Company,"June 27, 1899",8,6,16
+ME:1900-GL:008:017,Boston-Springfield Zinc Company,"July 1, 1899. (Par value of shares decreased, capital stock increased, October 2. Directors increased December 25.)",8,6,17
+ME:1900-GL:008:018,Boston Hygienic Institute,"July 7, 1899",8,6,18
+ME:1900-GL:008:019,Boston Produce Company,"July 8, 1899",8,6,19
+ME:1900-GL:008:020,Boston and Maine Steamship Company,"July 13, 1899. (Capital stock increased July 19.)",8,6,20
+ME:1900-GL:008:021,Boston Tile and Mantel Company,"July 18, 1899",8,6,21
+ME:1900-GL:008:022,Brown and Josselyn,"July 22, 1899",8,6,22
+ME:1900-GL:008:023,Box Stay Company,"July 28, 1899",8,6,23
+ME:1900-GL:008:024,Bald Mountain Sporting Lodge,"August 4, 1899",8,6,24
+ME:1900-GL:008:025,Brooklyn Lighterage Company,"August 8, 1899",8,6,25
+ME:1900-GL:008:026,Baldwin and Sebago Telephone Company,"August 8, 1899",8,6,26
+ME:1900-GL:008:027,Beaver Brook Broiler Company,"August 10, 1899",8,6,27
+ME:1900-GL:008:028,Boston Placer Mining Company,"August 12, 1899. (Change in division of capital September 22.)",8,6,28
+ME:1900-GL:008:029,Boston Tape and Rubber Company,"August 16, 1899",8,6,29
+ME:1900-GL:008:030,Beacon Park Company,"August 22, 1899",8,6,30
+ME:1900-GL:008:031,Boston and Canon City Mining and Trading Company,"August 22, 1899",8,6,31
+ME:1900-GL:008:032,Boston and Missouri Mining Company,"August 24, 1899",8,6,32
+ME:1900-GL:009:001,Buffalo and Missouri Mining and Milling Company,"August 26, 1899",9,7,1
+ME:1900-GL:009:002,Boston Terrace Copper Mining Company,"August 29, 1899",9,7,2
+ME:1900-GL:009:003,Boston and Joplin Zinc Mining Company,"September 2, 1899. (Name changed to Boston-Loy Zinc Mines Company October 14.)",9,7,3
+ME:1900-GL:009:004,Burke and Company,"September 6, 1899",9,7,4
+ME:1900-GL:009:005,Berkshire Mining and Milling Company,"September 19, 1899",9,7,5
+ME:1900-GL:009:006,Belgrade Hotel Company,"September 23, 1899",9,7,6
+ME:1900-GL:009:007,Bangor Spring Bed Company,"September 27, 1899",9,7,7
+ME:1900-GL:009:008,Boston and Marietta Oil Company,"October 6, 1899",9,7,8
+ME:1900-GL:009:009,B. O. and C. C. Wilson Company,"October 7, 1899",9,7,9
+ME:1900-GL:009:010,Boston Philadelphia Zinc and Lead Company,"October 17, 1899",9,7,10
+ME:1900-GL:009:011,Baldwin Automobile Company,"October 21, 1899",9,7,11
+ME:1900-GL:009:012,Bay State Supply Company,"October 21, 1899",9,7,12
+ME:1900-GL:009:013,Berkshire Co-operative Glass Company,"October 28, 1899",9,7,13
+ME:1900-GL:009:014,Big Six Gold Mining and Milling Company,"October 30, 1899",9,7,14
+ME:1900-GL:009:015,Bethel Light Company,"November 3, 1899",9,7,15
+ME:1900-GL:009:016,Bernard-Richards Company. (Limited.),"November 22, 1899",9,7,16
+ME:1900-GL:009:017,Byfield Tobacco and Snuff Company,"November 23, 1899",9,7,17
+ME:1900-GL:009:018,Boston Amusement Company,"November 27, 1899",9,7,18
+ME:1900-GL:009:019,Big Cottonwood Copper and Gold Mining Company,"December 5, 1899",9,7,19
+ME:1900-GL:009:020,Boland Glove Company,"December 5, 1899",9,7,20
+ME:1900-GL:009:021,Boston Steam Specialty Company,"December 8, 1899",9,7,21
+ME:1900-GL:009:022,Bates Ice Company,"December 19, 1899",9,7,22
+ME:1900-GL:009:023,Boston Baking Powder Company,"December 29, 1899",9,7,23
+ME:1900-GL:009:024,"Chauncey, Thomas & Company, Incorporated","January 3, 1899",9,7,24
+ME:1900-GL:009:025,Current History Company,"January 18, 1899",9,7,25
+ME:1900-GL:009:026,Cur-I-Can Remedy Company,"January 19, 1899",9,7,26
+ME:1900-GL:009:027,Carton Belting Company,"January 25, 1899",9,7,27
+ME:1900-GL:009:028,Charles Vaughan Company,"January 27, 1899",9,7,28
+ME:1900-GL:009:029,Cooper-Adams Company,"February 2, 1899",9,7,29
+ME:1900-GL:009:030,Corinna Telegraph and Telephone Company,"February 21, 1899",9,7,30
+ME:1900-GL:009:031,Cuban-American Association,"February 25, 1899",9,7,31
+ME:1900-GL:009:032,Copper Exploration Company,"February 27, 1899",9,7,32
+ME:1900-GL:009:033,"Chester Gold Mining and Milling Company, (Limited,)","February 28, 1899",9,7,33
+ME:1900-GL:009:034,Cook Nail Company,"March 4, 1899",9,7,34
