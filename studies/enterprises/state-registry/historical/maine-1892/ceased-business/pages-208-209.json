@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "Listed in the ceased-business/excused-returns section as of 1892-01-01; no individual cessation date or dissolution is established.",
+  "csv": "pages-208-209.csv",
+  "csv_sha256": "221cbb29828df118337029c852d666d99ae23d306963221ee773dbfd60f75e7b",
+  "rows": 80,
+  "pages": [
+    {
+      "pdf_page": 208,
+      "printed_page": 206,
+      "rows": 40,
+      "review_render_sha256": "d08ff2c0110a237c2b8166b39cd69c519308f74f0205e7a464283af042bca4a2"
+    },
+    {
+      "pdf_page": 209,
+      "printed_page": 207,
+      "rows": 40,
+      "review_render_sha256": "02b835be2d54e532d7572be1d38d455d3645b27285d216843d780e7b8f396e71"
+    }
+  ]
+}
