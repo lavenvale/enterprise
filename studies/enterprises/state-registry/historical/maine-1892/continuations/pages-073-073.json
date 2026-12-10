@@ -1,0 +1,21 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "Final page of historical special-acts index, not entire report or statewide registry.",
+  "csv": "pages-073-073.csv",
+  "csv_sha256": "dd681d35d7a94aed38560f9386e270150cd10686eedace928f8732b6ab9f6087",
+  "rows": 8,
+  "pages": [
+    {
+      "pdf_page": 73,
+      "printed_page": 71,
+      "rows": 8,
+      "review_render_sha256": "cf6e675b12c4bba885b655c23a18aaa2e4815fa328607eb17c89b79160aed9d9"
+    }
+  ],
+  "source_section_boundary": {
+    "next_pdf_page": 74,
+    "heading": "Corporations Organized Under General Law",
+    "review_render_sha256": "7dac3bd0b64a2028b7d7508f1eaa1073e714b2170dec15eaeab887c9b3e035c8"
+  }
+}
