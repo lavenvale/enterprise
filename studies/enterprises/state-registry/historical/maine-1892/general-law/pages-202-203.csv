@@ -1,0 +1,68 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1892-GL:202:001,Warren Fire Bucket Company,"Portland, October 4, 1889",202,200,1
+ME:1892-GL:202:002,Whitman Agricultural Works,"Auburn, November 7, 1889",202,200,2
+ME:1892-GL:202:003,Wilson Lace Clasp Company,"Portland, December 18, 1889",202,200,3
+ME:1892-GL:202:004,World's Air Mattress and Cushion Company,"January 1, 1890",202,200,4
+ME:1892-GL:202:005,Wauken Hose Company,"January 14, 1890",202,200,5
+ME:1892-GL:202:006,W. L. Douglass Shoe Company,"January 24, 1890",202,200,6
+ME:1892-GL:202:007,Waterville Merchants Steamboat Company,"January 27, 1890",202,200,7
+ME:1892-GL:202:008,Wemple Horse Shoe Company,"February 18, 1890",202,200,8
+ME:1892-GL:202:009,Western Realty Company,"March 7, 1890",202,200,9
+ME:1892-GL:202:010,Washburn Credit House,"March 7, 1890",202,200,10
+ME:1892-GL:202:011,Wood Robinson Company,"April 7, 1890",202,200,11
+ME:1892-GL:202:012,Woman's Publishing Company,"April 12, 1890",202,200,12
+ME:1892-GL:202:013,Washburn Chair Company,"April 26, 1890",202,200,13
+ME:1892-GL:202:014,Wayne Woolen Mills Company,"May 7, 1890",202,200,14
+ME:1892-GL:202:015,West Buxton Mill Company,"May 23, 1890",202,200,15
+ME:1892-GL:202:016,Wilmarth Howard and Company,"June 25, 1890",202,200,16
+ME:1892-GL:202:017,Walter Corey Company,"June 28, 1890",202,200,17
+ME:1892-GL:202:018,Webster Paper Company,"July 3, 1890",202,200,18
+ME:1892-GL:202:019,Winthrop Co-operative Association,"July 7, 1890",202,200,19
+ME:1892-GL:202:020,Winter Harbor Steamboat Company,"July 21, 1890",202,200,20
+ME:1892-GL:202:021,"White, Peavey and Dexter Company","July 22, 1890",202,200,21
+ME:1892-GL:202:022,Washington Boot and Shoe Manufacturing Company,"July 23, 1890",202,200,22
+ME:1892-GL:202:023,Winchester Land Associates,"September 9, 1890",202,200,23
+ME:1892-GL:202:024,Wilson Hotel and Spring Company,"September 27, 1890",202,200,24
+ME:1892-GL:202:025,Wyman Manufacturing Company,"October 6, 1890",202,200,25
+ME:1892-GL:202:026,Winter Harbor Spring Water Company,"October 10, 1890",202,200,26
+ME:1892-GL:202:027,Waterville City Hospital,"October 28, 1890",202,200,27
+ME:1892-GL:202:028,W. S. Hill Electric Company,"November 3, 1890",202,200,28
+ME:1892-GL:202:029,Waldo County Fish Protective Association,"November 19, 1890",202,200,29
+ME:1892-GL:202:030,Western Rubber and Belting Company,"December 9, 1890",202,200,30
+ME:1892-GL:202:031,West Cove Grain Company,"December 12, 1890",202,200,31
+ME:1892-GL:202:032,Weweantit Cranberry Company,"December 19, 1890",202,200,32
+ME:1892-GL:202:033,Waldoboro Granite Company,"February 10, 1891",202,200,33
+ME:1892-GL:202:034,William G. Bell Company,"February 12, 1891",202,200,34
+ME:1892-GL:202:035,Waltham Screw Company,"February 17, 1891",202,200,35
+ME:1892-GL:202:036,Willard Manufacturing Company,"March 6, 1891; Capital stock increased, March 17, 1891",202,200,36
+ME:1892-GL:202:037,Wiscasset Company,"March 13, 1891",202,200,37
+ME:1892-GL:202:038,Waldoboro Loan and Building Association,"March 16, 1891",202,200,38
+ME:1892-GL:202:039,Waters Electric Company,"March 28, 1891",202,200,39
+ME:1892-GL:203:001,Work Chemical and Pharmaceutical Company,"April 14, 1891",203,201,1
+ME:1892-GL:203:002,Wiscasset Company,"May 2, 1891; Corrected certificate",203,201,2
+ME:1892-GL:203:003,Whitten Godding Cycle Company,"May 16, 1891",203,201,3
+ME:1892-GL:203:004,Whitney Electrical Instrumental Company,"May 21, 1891",203,201,4
+ME:1892-GL:203:005,Worthen Hosiery Company,"May 29, 1891",203,201,5
+ME:1892-GL:203:006,Wild River Lumber Company,"June 26, 1891; Capital stock increased, July 6, 1891",203,201,6
+ME:1892-GL:203:007,Warren Mica Company,"July 3, 1891",203,201,7
+ME:1892-GL:203:008,Wilton L. Farnham Company,"July 11, 1891",203,201,8
+ME:1892-GL:203:009,W. H. Moore Mattress Company,"July 16, 1891",203,201,9
+ME:1892-GL:203:010,W. W. Reid Manufacturing Company,"July 18, 1891",203,201,10
+ME:1892-GL:203:011,Wilson Mining Company,"July 28, 1891",203,201,11
+ME:1892-GL:203:012,Westbrook Paper Company,"August 21, 1891",203,201,12
+ME:1892-GL:203:013,York County Patrons' Mutual Fire Insurance Company,"Saco, May 15, 1877",203,201,13
+ME:1892-GL:203:014,Young Hecla Copper Mining Company,"Bangor, February 17, 1880",203,201,14
+ME:1892-GL:203:015,Young Hecla Mining and Smelting Company,"Bluehill, March 10, 1881",203,201,15
+ME:1892-GL:203:016,Yacht Club Sofa Berth Company,"Portland, May 1, 1882",203,201,16
+ME:1892-GL:203:017,York County Stone Ware Company,"Biddeford, March 2, 1885",203,201,17
+ME:1892-GL:203:018,Yellow Mountain Mining Company,"Portland, May 23, 1888",203,201,18
+ME:1892-GL:203:019,Yavapai Mining and Irrigation Company,"Portland, July 17, 1888",203,201,19
+ME:1892-GL:203:020,York Loan and Building Association,"Biddeford, January 25, 1889",203,201,20
+ME:1892-GL:203:021,Yarrington Fire Proof Gas Machine Company,"Portland, March 8, 1889; Capital stock increased, July 23, 1889",203,201,21
+ME:1892-GL:203:022,Yachtsman's Publishing Company,"Portland, March 4, 1889",203,201,22
+ME:1892-GL:203:023,York Beach Sewer Company,"York Beach, May 31, 1889",203,201,23
+ME:1892-GL:203:024,Yankee Boy Mining Company,"March 21, 1890",203,201,24
+ME:1892-GL:203:025,York Marine Car Company,"April 23, 1890",203,201,25
+ME:1892-GL:203:026,Young Coloring Company,"January 16, 1891; Capital stock increased, July 11, 1891",203,201,26
+ME:1892-GL:203:027,Zylonite Printing Company,"Portland, March 15, 1888",203,201,27
+ME:1892-GL:203:028,Ziz Zag Railroad Company,"January 22, 1891; Capital stock increased, April 29, 1891",203,201,28

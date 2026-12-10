@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1892v1/PD1892v1_09.pdf",
+  "source_sha256": "04d376dc4b515f86e2b62bf9e934b8c4959ad6f5797ed99c905e9343b9a9ae77",
+  "scope": "Partial historical general-law index; date references are not all filings.",
+  "csv": "pages-192-193.csv",
+  "csv_sha256": "3aed25eae560fe467daef42c94595c0a41c4f268ab24b8d407d3c7fbd17d8598",
+  "rows": 58,
+  "pages": [
+    {
+      "pdf_page": 192,
+      "printed_page": 190,
+      "rows": 31,
+      "review_render_sha256": "0cfd4237d179df4a4b2f175633cd5a815bba644bedbbfa0a8045f80b0623a374"
+    },
+    {
+      "pdf_page": 193,
+      "printed_page": 191,
+      "rows": 27,
+      "review_render_sha256": "1b67e9128b94ea3fb8d5d9aeffb82a062182726a6776c4fcef1be59ba7595bbd"
+    }
+  ]
+}
