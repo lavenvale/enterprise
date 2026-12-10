@@ -1,0 +1,237 @@
+{
+  "authority": "South Dakota State Archives",
+  "source_directory": "https://history.sd.gov/archives/AI.aspx",
+  "source": "https://history.sd.gov/archives/docs/ArticlesofIncorporation_byName.pdf",
+  "source_sha256": "1f3b4e049e3ca23848abedb28653425c212914784438d13eefab140921e28eb5",
+  "source_total_pdf_pages": 147,
+  "source_index_rows": 3166,
+  "pilot_rows": 43,
+  "rows": 3123,
+  "scope": "Index observations, not a count of unique entities or a modern state registry. No present-day states assigned. Town and county as indexed with whitespace normalized. Directors and stated capital excluded. Blank normalized dates remain unknown; no guessed years.",
+  "verification": "The first 43 rows match the pilot across all published fields; independent Poppler text extraction exactly matches all 3,166 archive volume/page locators by PDF page, including multiplicities. Coordinates were used to join wrapped fields.",
+  "review_render_sha256": {
+    "75": "05ccdedcfcdbf7fb853b546ab94525715f34930b17d08268d5699f24502a19ba",
+    "100": "966230ab71dacf5e2c8d6513436d87d315b317a5751ac2e5dec301c2ba9411ac",
+    "142": "bcc81f9ccacfd0145a46eab92c1f68121df59358e900588b431f0dfa7a928216"
+  },
+  "date_exceptions": [
+    {
+      "source_row_id": "DT:1878-1889:100:021",
+      "printed": [
+        "-",
+        "08/06/1888"
+      ],
+      "reason": "Separate date-column lines; normalized date left blank."
+    },
+    {
+      "source_row_id": "DT:1878-1889:142:001",
+      "printed": [
+        "12/01/885"
+      ],
+      "reason": "Malformed year left blank rather than inferred."
+    }
+  ],
+  "chunks": [
+    {
+      "csv": "pages-003-022.csv",
+      "csv_sha256": "e2b0c2f6a70274ca2d09eb22cab574d372a55d3df228589b79d3b62eac27ba0c",
+      "rows": 444,
+      "pages": {
+        "3": 23,
+        "4": 22,
+        "5": 23,
+        "6": 23,
+        "7": 22,
+        "8": 23,
+        "9": 22,
+        "10": 23,
+        "11": 21,
+        "12": 23,
+        "13": 22,
+        "14": 23,
+        "15": 20,
+        "16": 22,
+        "17": 22,
+        "18": 21,
+        "19": 23,
+        "20": 22,
+        "21": 22,
+        "22": 22
+      }
+    },
+    {
+      "csv": "pages-023-042.csv",
+      "csv_sha256": "f7cc5857ca28866e3ca9e88e085ae68b6c9a4d236c8597dd84674a686c62158a",
+      "rows": 449,
+      "pages": {
+        "23": 23,
+        "24": 22,
+        "25": 23,
+        "26": 22,
+        "27": 23,
+        "28": 22,
+        "29": 23,
+        "30": 23,
+        "31": 23,
+        "32": 22,
+        "33": 20,
+        "34": 23,
+        "35": 22,
+        "36": 23,
+        "37": 23,
+        "38": 23,
+        "39": 22,
+        "40": 22,
+        "41": 23,
+        "42": 22
+      }
+    },
+    {
+      "csv": "pages-043-062.csv",
+      "csv_sha256": "5458928187b66a8ecca66129ab7b0c746d0cbc951ac0c4be2ea4c7a7c65a8afc",
+      "rows": 423,
+      "pages": {
+        "43": 22,
+        "44": 19,
+        "45": 17,
+        "46": 23,
+        "47": 22,
+        "48": 23,
+        "49": 23,
+        "50": 23,
+        "51": 22,
+        "52": 23,
+        "53": 22,
+        "54": 21,
+        "55": 22,
+        "56": 23,
+        "57": 18,
+        "58": 21,
+        "59": 19,
+        "60": 20,
+        "61": 20,
+        "62": 20
+      }
+    },
+    {
+      "csv": "pages-063-082.csv",
+      "csv_sha256": "afee88bf0090e1ad3eca59773b8cbfb8eb548fb4eb01808940604451110279cd",
+      "rows": 415,
+      "pages": {
+        "63": 20,
+        "64": 21,
+        "65": 22,
+        "66": 22,
+        "67": 20,
+        "68": 22,
+        "69": 22,
+        "70": 22,
+        "71": 20,
+        "72": 18,
+        "73": 22,
+        "74": 22,
+        "75": 14,
+        "76": 15,
+        "77": 23,
+        "78": 22,
+        "79": 23,
+        "80": 22,
+        "81": 20,
+        "82": 23
+      }
+    },
+    {
+      "csv": "pages-083-102.csv",
+      "csv_sha256": "bb9af6550639adb3746479e2f331406d3a51c878209765540c53cc553bad6ee4",
+      "rows": 433,
+      "pages": {
+        "83": 20,
+        "84": 22,
+        "85": 21,
+        "86": 23,
+        "87": 22,
+        "88": 22,
+        "89": 22,
+        "90": 22,
+        "91": 22,
+        "92": 22,
+        "93": 23,
+        "94": 21,
+        "95": 20,
+        "96": 22,
+        "97": 22,
+        "98": 22,
+        "99": 22,
+        "100": 21,
+        "101": 20,
+        "102": 22
+      }
+    },
+    {
+      "csv": "pages-103-122.csv",
+      "csv_sha256": "1f95e69ddae2c03e3c074db58fc37cd628aefb687cf0f78e8ef869f516f40f71",
+      "rows": 433,
+      "pages": {
+        "103": 22,
+        "104": 21,
+        "105": 22,
+        "106": 20,
+        "107": 21,
+        "108": 22,
+        "109": 23,
+        "110": 22,
+        "111": 21,
+        "112": 22,
+        "113": 21,
+        "114": 22,
+        "115": 23,
+        "116": 22,
+        "117": 21,
+        "118": 22,
+        "119": 22,
+        "120": 21,
+        "121": 22,
+        "122": 21
+      }
+    },
+    {
+      "csv": "pages-123-142.csv",
+      "csv_sha256": "2dba6fe82cdbf260bb1cb7cd69d5a419e8e38f9277b389863240da0dbfb724f9",
+      "rows": 429,
+      "pages": {
+        "123": 22,
+        "124": 22,
+        "125": 23,
+        "126": 23,
+        "127": 22,
+        "128": 23,
+        "129": 22,
+        "130": 19,
+        "131": 20,
+        "132": 20,
+        "133": 21,
+        "134": 20,
+        "135": 21,
+        "136": 22,
+        "137": 20,
+        "138": 21,
+        "139": 22,
+        "140": 21,
+        "141": 23,
+        "142": 22
+      }
+    },
+    {
+      "csv": "pages-143-147.csv",
+      "csv_sha256": "8cdbf36dd1813fe1eaa784ee35a841f9910e6acc9be0c655398873d5cf5a08f9",
+      "rows": 97,
+      "pages": {
+        "143": 22,
+        "144": 22,
+        "145": 23,
+        "146": 21,
+        "147": 9
+      }
+    }
+  ]
+}
