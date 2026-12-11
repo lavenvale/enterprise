@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-022.csv",
+  "csv_sha256": "fbdd2bbcd5042a986c935d76290e5d875b03cc5ae4a105ed3c6572663df2c481",
+  "rows": 41,
+  "pages": [
+    {
+      "pdf_page": 22,
+      "printed_page": 20,
+      "rows": 41,
+      "review_render_sha256": "c6a8edcab4c84394d884c9beb53155ff098888d5f2e2ddad154a3484d712203a"
+    }
+  ],
+  "notes": [
+    "Modern Women, Incorporated changed to George Richards Livingstone Company; Mercer Smelting Company changed to Yampa Smelting Company; Minnehaha Mining Company changed to Minehaha Copper and Gold Mining Company as printed. These are annotations, not separate certificate rows."
+  ]
+}

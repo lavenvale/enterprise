@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-021.csv",
+  "csv_sha256": "817511acd6f772b014dace8985d86c65e9cf4948c2d994d99640b0c9cdc30c4d",
+  "rows": 44,
+  "pages": [
+    {
+      "pdf_page": 21,
+      "printed_page": 19,
+      "rows": 44,
+      "review_render_sha256": "859e55c15f38910a363440bd2d415caf0ad4fa526db9e8d0c8486950dba9abdd"
+    }
+  ],
+  "notes": [
+    "March and December capital-stock annotations are not counted as additional filings."
+  ]
+}
