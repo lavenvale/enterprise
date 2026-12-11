@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "Official 1903 report: corporations dissolved by decree of court. Historical dissolution index entries, not formations or a count of active entities.",
+  "csv": "page-043.csv",
+  "csv_sha256": "ee3bb0bd3159e43afdacf92a1e5d1598fd3b255192e93c6773b2daf8f891e3a2",
+  "rows": 19,
+  "pages": [
+    {
+      "pdf_page": 43,
+      "printed_page": 41,
+      "rows": 19,
+      "review_render_sha256": "8afd5c25034991a6ec77b8d017312afe816006b955c474d60a7a588a72de1180"
+    }
+  ],
+  "notes": [
+    "Continues the court-decree section on the preceding PDF page."
+  ]
+}
