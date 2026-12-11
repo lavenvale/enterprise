@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. special-statutes observations only.",
+  "csv": "page-033.csv",
+  "csv_sha256": "0b4121167b71343b10b7120714ccb9234e212ba98036c1303944f11f98999cf1",
+  "rows": 27,
+  "pages": [
+    {
+      "pdf_page": 33,
+      "printed_page": null,
+      "rows": 27,
+      "review_render_sha256": "740dae65b81627b3a9d7e13f1c3caff15c8fa9e6815d15122f8c3ed35acba547"
+    }
+  ],
+  "notes": [
+    "Unnumbered report page headed Corporations Organized Under Special Statutes. These are distinct from general-law certificates."
+  ]
+}

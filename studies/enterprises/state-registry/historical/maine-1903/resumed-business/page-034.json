@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. resumed-business observations only.",
+  "csv": "page-034.csv",
+  "csv_sha256": "ec8296411cf614d0e0df611cb33c87c39d57f45d2dfb6f89fb6c356a846419b8",
+  "rows": 4,
+  "pages": [
+    {
+      "pdf_page": 34,
+      "printed_page": null,
+      "rows": 4,
+      "review_render_sha256": "6684401bff9da86cbe7a022ba9cddcbd83437e64c94166ffdf97f408199234ef"
+    }
+  ],
+  "notes": [
+    "Unnumbered report page headed Resumed Business. A resumption is not a formation certificate."
+  ]
+}
