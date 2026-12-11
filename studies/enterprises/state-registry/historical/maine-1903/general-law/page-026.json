@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-026.csv",
+  "csv_sha256": "9b3b9527000ebba99308841d72270983639a9a4dd41b0cb82f568dac92033966",
+  "rows": 41,
+  "pages": [
+    {
+      "pdf_page": 26,
+      "printed_page": 24,
+      "rows": 41,
+      "review_render_sha256": "dbfa0ee841384d4799c02a0a7fbf22f19530b05b9fc5b4ce4e7f4d78c987c561"
+    }
+  ],
+  "notes": [
+    "Ohio Standard Oil Company is a name in this index, not evidence of an antitrust event. Similarly named Ocean Excursion firms are kept as distinct printed observations; no linkage asserted."
+  ]
+}

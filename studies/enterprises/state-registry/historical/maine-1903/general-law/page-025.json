@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-025.csv",
+  "csv_sha256": "2f030e452aa5fd01a460baa1e1b9159546e6ad1321b984b31f6125e66acd9713",
+  "rows": 43,
+  "pages": [
+    {
+      "pdf_page": 25,
+      "printed_page": 23,
+      "rows": 43,
+      "review_render_sha256": "f7b28f3bc7f11d2949f3b623e6076e3e5bdd92042fb4a896c12433ab4fad3fcf"
+    }
+  ],
+  "notes": [
+    "Two printed New England Brazing Company rows (July 1 and September 15) retained separately without resolving legal identity. The latter was annotated as renamed New Process Brazing Company January 4, 1904; corporate changes not counted as new certificates."
+  ]
+}
