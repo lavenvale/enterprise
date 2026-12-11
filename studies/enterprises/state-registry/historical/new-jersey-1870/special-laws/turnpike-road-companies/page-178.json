@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Turnpike Road Companies. Printed page 170. Dates and Public Laws locators are cited instruments, not formation dates or legal outcomes.",
+  "csv": "page-178.csv",
+  "csv_sha256": "6e3e06e39f555cc2d492df27782085bb76c6bf175141cfb713c4ffa90389b697",
+  "rows": 24,
+  "pages": [
+    {
+      "pdf_page": 178,
+      "printed_page": 170,
+      "rows": 24,
+      "review_render_sha256": "988bdcf6a7a483fe12fda12d4a2f3be4cd017c898561e1315914c3809942c3db"
+    }
+  ]
+}
