@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-010.csv",
+  "csv_sha256": "dd76ed82f89d2e034b6b36728bbc61dd4f20a37e882c7e5b789c0edb2937d982",
+  "rows": 37,
+  "pages": [
+    {
+      "pdf_page": 10,
+      "printed_page": 8,
+      "rows": 37,
+      "review_render_sha256": "eef36199b1d9d06f6e6b6ef25e1adb4dec8f79369ff1d2ec373b73eecf5270a4"
+    }
+  ],
+  "notes": [
+    "Boston and Mexican Mining Company increased directors December 17, 1902."
+  ]
+}
