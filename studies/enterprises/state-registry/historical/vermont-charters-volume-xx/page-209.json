@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 205 of Vermont State Papers Volume XX. Repeating headings and formal acts are retained as indexed, not deduplicated into entity IDs or closing events. Dated references represent indexed legal instruments only.",
+  "name_headings": 15,
+  "csv": "page-209.csv",
+  "csv_sha256": "a38262f6dfb8e45891639a81c03bc92094972132a8f2414cd14388122f8fa2ac",
+  "rows": 27,
+  "pages": [
+    {
+      "pdf_page": 209,
+      "printed_page": 205,
+      "rows": 27,
+      "review_render_sha256": "d91d7cf65f499888b4a0fbd24adf5c2c5b314567804a1b6dfb88efd00ef03c4f"
+    }
+  ]
+}
