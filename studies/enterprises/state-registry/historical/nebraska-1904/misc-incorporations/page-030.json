@@ -1,0 +1,20 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-030.csv",
+  "csv_sha256": "9b898024306d2dccd5235f4952c34037049e434943ef415d8b6525a7e535d84d",
+  "rows": 35,
+  "pages": [
+    {
+      "pdf_page": 30,
+      "printed_page": 32,
+      "rows": 35,
+      "review_render_sha256": "154b204b0087f25e1cc96e82b066f4432d00c57ba9fcfcc61cff71d20d72af44"
+    }
+  ],
+  "notes": [
+    "Dorchester Telephone articles and amendment retained as separate filings.",
+    "Elkhorn Valley Tel. Co. appears twice with separate dates; both source rows retained without asserting distinct companies."
+  ]
+}
