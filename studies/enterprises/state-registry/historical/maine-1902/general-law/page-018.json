@@ -1,0 +1,21 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-018.csv",
+  "csv_sha256": "acbdef5561c280444f103dcc649b740752ff446c63c1419363faf96be13c2a1e",
+  "rows": 36,
+  "pages": [
+    {
+      "pdf_page": 18,
+      "printed_page": 16,
+      "rows": 36,
+      "review_render_sha256": "da9c9c0fc9a15282d2573c6472e78583a510a42076a8da7cbd94ec5735672223"
+    }
+  ],
+  "notes": [
+    "Gordon Plenum Light Company of Massachusetts changed its name to Gordon Plenum Light Company of New England July 11, 1902.",
+    "Greenwood Mining and Milling Company increased capital stock May 19, 1902.",
+    "Gilmore Soap Manufacturing Company increased capital stock October 13, 1902."
+  ]
+}
