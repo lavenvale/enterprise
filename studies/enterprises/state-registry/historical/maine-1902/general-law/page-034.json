@@ -1,0 +1,21 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-034.csv",
+  "csv_sha256": "e24f901805830192dafee16e4c8d8bc1a529f4ab65ee0d8ecb7f879998ca141b",
+  "rows": 35,
+  "pages": [
+    {
+      "pdf_page": 34,
+      "printed_page": 32,
+      "rows": 35,
+      "review_render_sha256": "89c6cf894e8f1eadbcced8f8e294d0c56d74a134d86f4e65334f9c9ab41d7411"
+    }
+  ],
+  "notes": [
+    "S. Rosenberg Company increased directors April 14, 1902.",
+    "Standard Veneer Company increased directors December 12, 1902.",
+    "Smuggler Gold Mining Company increased capital stock July 16, 1902."
+  ]
+}
