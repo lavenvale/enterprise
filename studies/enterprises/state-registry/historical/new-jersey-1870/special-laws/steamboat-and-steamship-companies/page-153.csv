@@ -1,0 +1,14 @@
+source_row_id,company_name_as_indexed,heading_as_indexed,reference_date,locator_as_indexed,qualifier_as_indexed,pdf_page,printed_page,row
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:001,Atlantic Steamboat Company of New Jersey,Steamboat and Steamship Companies,1847-03-04,P. L. p. 162,,153,145,1
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:002,Atlantic Mail Steam Navigation Company,Steamboat and Steamship Companies,1867-03-07,P. L. p. 183,,153,145,2
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:003,Burlington Ferry,Steamboat and Steamship Companies,1713,P. L. p. 35,Year only; pre-1776 reference retained as source context,153,145,3
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:004,Bergen Point Ferry Company,Steamboat and Steamship Companies,1849-02-28,P. L. p. 230,,153,145,4
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:005,Beverly and Dunks Ferry Steamboat Ferry Company,Steamboat and Steamship Companies,1851-03-18,P. L. p. 348,,153,145,5
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:006,"Bridgeport, Thompson's Point, Billingsport and Philadelphia Steamboat Company",Steamboat and Steamship Companies,1856-03-14,P. L. p. 370,,153,145,6
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:007,"Bridgeport, Thompson's Point, Billingsport and Philadelphia Steamboat Company",Steamboat and Steamship Companies,1857-03-20,P. L. p. 541,,153,145,7
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:008,Belleville Steamboat Company,Steamboat and Steamship Companies,1857-02-19,P. L. p. 25,,153,145,8
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:009,Bergen Point and Staten Island Ferry Company,Steamboat and Steamship Companies,1857-03-20,P. L. p. 397,,153,145,9
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:010,Bergen Point and Staten Island Ferry Company,Steamboat and Steamship Companies,1858-03-11,P. L. p. 310,,153,145,10
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:011,Bergen Point and Staten Island Ferry Company,Steamboat and Steamship Companies,1859-03-23,P. L. p. 617,,153,145,11
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:012,"Bergen Point, Staten Island and New York Ferry Company",Steamboat and Steamship Companies,1859-03-23,P. L. p. 617,,153,145,12
+NJ:1870-SL-STEAMBOAT-STEAMSHIP:153:013,"Bergen Point, Staten Island and New York Ferry Company",Steamboat and Steamship Companies,1860-03-22,P. L. p. 547,,153,145,13
