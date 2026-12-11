@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-020.csv",
+  "csv_sha256": "3158245f43c353a24ffd00e3d0529263bdf57ce5fa7cc5e51aa03da1ac5b2af4",
+  "rows": 45,
+  "pages": [
+    {
+      "pdf_page": 20,
+      "printed_page": 18,
+      "rows": 45,
+      "review_render_sha256": "735bfef2bb7248f0ccb4d7ab7d94520f91b428e6f15c04f29a8de4ebb6c10243"
+    }
+  ],
+  "notes": [
+    "Krown Kura Specific Company changed its name to Bremner Extract Company November 16, 1903. This and the Knight and Thomas stock increase are not counted as separate certificates."
+  ]
+}
