@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. court-dissolutions observations only.",
+  "csv": "page-043.csv",
+  "csv_sha256": "2e3f56f08d4d4966d0aaf257092df88857a06bb1c5ee8faddd5c838d457e0f16",
+  "rows": 10,
+  "pages": [
+    {
+      "pdf_page": 43,
+      "printed_page": 41,
+      "rows": 10,
+      "review_render_sha256": "b2956293fd77df7ebd79ea0c0f9e3d18c00be78c10c4b799b112d63a1c647ef1"
+    }
+  ],
+  "notes": [
+    "Printed page 41 ends the source. Turner and Buckfield has a second competing year in the same report; keep both printed observations unresolved."
+  ]
+}
