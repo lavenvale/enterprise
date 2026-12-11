@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-017.csv",
+  "csv_sha256": "3b6d9043f92aa93f584f94b15f486bd4bd628f2d123c9081a76ed0f9e7f796f8",
+  "rows": 37,
+  "pages": [
+    {
+      "pdf_page": 17,
+      "printed_page": 15,
+      "rows": 37,
+      "review_render_sha256": "4d17a56399c45f1a8127c151e3ee5f40d4ed3943930dc4f03c7e81dd7ae383a3"
+    }
+  ],
+  "notes": [
+    "F. A. Pelton Piano Company increased capital stock August 23, 1902."
+  ]
+}
