@@ -1,0 +1,23 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-006.csv",
+  "csv_sha256": "924c37000c916b51bbe9ef30e6662a1d1bb55ae60741ec835b6bdfe43937a29e",
+  "rows": 44,
+  "pages": [
+    {
+      "pdf_page": 6,
+      "printed_page": 4,
+      "rows": 44,
+      "review_render_sha256": "54fc5df5104c14699ffaf045391d53f2a768b922cfc0e0c077939006aeafa1e0"
+    }
+  ],
+  "notes": [
+    "Automatic Fire Protection Company increased directors May 14, 1903.",
+    "American File Renewing Company increased directors May 21, 1903.",
+    "American-Mexican Asphalt & Petroleum Corporation increased directors June 27, 1903.",
+    "Auburn-Lynn Shoe Company changed its name to Lunn & Lynn Shoe Company September 22, 1903.",
+    "American Elevator Equipment Company changed its name to American Equipment Company October 28, 1903."
+  ]
+}
