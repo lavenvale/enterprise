@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-033.csv",
+  "csv_sha256": "df0fca2ca755ae308962c64fe08837edb7d6f6eaeb239594c0cd82f3a1feb93c",
+  "rows": 34,
+  "pages": [
+    {
+      "pdf_page": 33,
+      "printed_page": 31,
+      "rows": 34,
+      "review_render_sha256": "8fe5933bf8439046a3da2bad2a502b2d8f6282e559f3bdd2ee2d159b28c75ae7"
+    }
+  ],
+  "notes": [
+    "Stevens Copper Company increased directors January 27, 1902.",
+    "Surinam Hydraulic Company increased capital and directors June 6, 1902.",
+    "Sanger Mining and Milling Company increased directors May 3, 1902.",
+    "Sanitary Road Machine Company of America changed stock May 28, 1902."
+  ]
+}
