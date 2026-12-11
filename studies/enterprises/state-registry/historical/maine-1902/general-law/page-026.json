@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-026.csv",
+  "csv_sha256": "d5015252558f9e400a5856fa58c1c2fd165341de9bed2a22ff2c0e6447c512d5",
+  "rows": 35,
+  "pages": [
+    {
+      "pdf_page": 26,
+      "printed_page": 24,
+      "rows": 35,
+      "review_render_sha256": "141a4b681f7c17be0d6b4505346e6b1eeb9df1b23ebf651da3d0d9b42ad0ead7"
+    }
+  ],
+  "notes": [
+    "Middleton Paper Mills changed directors and amended by-laws December 6, 1902.",
+    "Mines Company of America increased directors December 19, 1902."
+  ]
+}
