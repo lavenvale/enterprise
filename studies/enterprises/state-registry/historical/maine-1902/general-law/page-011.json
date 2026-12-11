@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-011.csv",
+  "csv_sha256": "525d5b1e8b1371369df78cf302f959c77e249e3d0a81f691dfa0c8ee67f6d13c",
+  "rows": 38,
+  "pages": [
+    {
+      "pdf_page": 11,
+      "printed_page": 9,
+      "rows": 38,
+      "review_render_sha256": "4a8be5da67f6344e521d25080146cd27a480e0e29603467d7e06da938aec2cc9"
+    }
+  ],
+  "notes": [
+    "Charles P. Dow Company changed its name to Criterion Company April 29, 1902."
+  ]
+}
