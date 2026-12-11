@@ -1,0 +1,24 @@
+source_row_id,corporate_name_as_indexed,place_as_indexed,reference_year,locator_as_indexed,reference_type,pdf_page,printed_page,row
+VT:VOL20:101:001,Larrabee's Point Lumber and Manufacturing Co.,,1889,RFC I 531,charter,101,97,1
+VT:VOL20:101:002,Lasher Stocking Co.,Bennington,1891,RFC II 110,charter,101,97,2
+VT:VOL20:101:003,Laurel Glen Cemetery Assoc.,Shrewsbury,1880,162-164 (169),charter,101,97,3
+VT:VOL20:101:004,Laurel Glen Cemetery Assoc.,Shrewsbury,1888,207 (220),purchase or gift,101,97,4
+VT:VOL20:101:005,Laurel Glen Cemetery Assoc.,Shrewsbury,1892,340-341 (197),increase of powers,101,97,5
+VT:VOL20:101:006,Laurel Glen Cemetery Association of 1894,Shrewsbury,1894,377-382 (270),charter,101,97,6
+VT:VOL20:101:007,Lawrence Hotel Co.,Brattleboro,1860,115-116 (97),charter,101,97,7
+VT:VOL20:101:008,Lawrence House Co.,Brattleboro,1863,99-100 (78),charter,101,97,8
+VT:VOL20:101:009,Lebanon Springs Railroad Co.,NY,1852,103-104 (87),consolidation with NEW YORK AND BENNINGTON RAILROAD COMPANY authorized,101,97,9
+VT:VOL20:101:010,Lebanon Springs Railroad Co.,NY,1853,124 (113),time limit extended,101,97,10
+VT:VOL20:101:011,Lebanon Springs Railroad Co.,NY,1867,204-205 (155),may consolidate with BENNINGTON AND RUTLAND RAILROAD COMPANY,101,97,11
+VT:VOL20:101:012,Lebanon Springs Railroad Co.,NY,1867,339-340 (2)(spec. 1867),BENNINGTON AND RUTLAND RAILROAD COMPANY may purchase bonds of,101,97,12
+VT:VOL20:101:013,Leicester Marble Co.,,1866,163-164 (133),charter,101,97,13
+VT:VOL20:101:014,Leicester Mineral Paint Co.,,1869,97 (87),name changed from BRANDON MINERAL PAINT COMPANY,101,97,14
+VT:VOL20:101:015,Leland and Gray Seminary,,1862,120 (75),name changed from LELAND SEMINARY,101,97,15
+VT:VOL20:101:016,Leland and Gray Seminary,,1878,151-152 (170),estate holdings,101,97,16
+VT:VOL20:101:017,Leland Classical and English School,Townshend,1834,73-74 (42),charter,101,97,17
+VT:VOL20:101:018,Leland Classical and English School,Townshend,1848,90 (20),name changed to LELAND SEMINARY,101,97,18
+VT:VOL20:101:019,Leland Seminary,,1848,90 (20),name changed from LELAND CLASSICAL AND ENGLISH SCHOOL,101,97,19
+VT:VOL20:101:020,Leland Seminary,,1862,120 (75),name changed to LELAND AND GRAY SEMINARY,101,97,20
+VT:VOL20:101:021,Lewis College,Northfield,1880,195-196 (199),name changed from NORWICH UNIVERSITY,101,97,21
+VT:VOL20:101:022,Lewis College,Northfield,1884,263-264 (252),name changed back to NORWICH UNIVERSITY,101,97,22
+VT:VOL20:101:023,Lewis Creek Cheese and Butter Manufacturing Co.,,1872,209-210 (141),name changed from HINESBURGH CHEESE AND BUTTER MANUFACTURING COMPANY,101,97,23
