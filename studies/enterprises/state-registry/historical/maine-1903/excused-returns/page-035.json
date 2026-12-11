@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. excused-returns observations only.",
+  "csv": "page-035.csv",
+  "csv_sha256": "9abd66620df5dd8701f37137092d03202da5cfef4e0d94c97ee882bb00b6d518",
+  "rows": 34,
+  "pages": [
+    {
+      "pdf_page": 35,
+      "printed_page": null,
+      "rows": 34,
+      "review_render_sha256": "4b54d6de5fa98ff0b0ba5df45ab2c4507abee26ade324822dda81a9f85ed46f5"
+    }
+  ],
+  "notes": [
+    "Unnumbered section title page. The signature 3 is not the pagination. The two American Metal Casket entries carry different printed year references, not independent dates of exemption."
+  ]
+}
