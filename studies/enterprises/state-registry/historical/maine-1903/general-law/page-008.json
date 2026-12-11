@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-008.csv",
+  "csv_sha256": "fe6ad9d65b97ad99e07875f20d42eb8f8e648eeb28e7fe17f922d601ca4f6445",
+  "rows": 43,
+  "pages": [
+    {
+      "pdf_page": 8,
+      "printed_page": 6,
+      "rows": 43,
+      "review_render_sha256": "0a80aac7147d7845608a54f4ea32f569626ee360431200736f230c1f76271493"
+    }
+  ],
+  "notes": [
+    "Bonanza Mining and Milling Company is printed April 22, 1902, and is retained as printed rather than reconciled to this report year. The year is not printed for Bugbee and Barrett Company (May 14). Other parenthetical entries are separate amendments, stock or director changes, not additional certificate entries."
+  ]
+}
