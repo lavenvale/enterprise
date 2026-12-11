@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Improvement Companies. Printed page 60. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Statutory dates and locators checked against the printed scan; repeat headings retained.",
+  "csv": "page-068.csv",
+  "csv_sha256": "fc8854d21350316b8d392b109ce1bc42b70a1d7d90a030860f0f14156bf77dd3",
+  "rows": 24,
+  "pages": [
+    {
+      "pdf_page": 68,
+      "printed_page": 60,
+      "rows": 24,
+      "review_render_sha256": "09481b48e4165c34e163d86a9557661c6f5659419bbf53d4fb9b35bf86646b4e"
+    }
+  ]
+}
