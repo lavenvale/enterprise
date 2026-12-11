@@ -1,0 +1,10 @@
+source_row_id,company_name_as_indexed,heading_as_indexed,reference_date,locator_as_indexed,qualifier_as_indexed,pdf_page,printed_page,row
+NJ:1870-SL-MARKET:123:001,Camden Market Company,Market Companies,1855-03-03,P. L. p. 156,,123,115,1
+NJ:1870-SL-MARKET:123:002,Central Market Company of Trenton,Market Companies,1868-04-07,P. L. p. 796,,123,115,2
+NJ:1870-SL-MARKET:123:003,Hudson City Stock Yard and Market Company,Market Companies,1868-02-27,P. L. p. 145,,123,115,3
+NJ:1870-SL-MARKET:123:004,New Jersey Stock Yard and Market Company,Market Companies,1866-04-02,P. L. p. 900,,123,115,4
+NJ:1870-SL-MARKET:123:005,National Stock Yard Company,Market Companies,1869-03-16,P. L. p. 418,,123,115,5
+NJ:1870-SL-MARKET:123:006,Paterson Centre Market Association,Market Companies,1830-02-18,P. L. p. 105,,123,115,6
+NJ:1870-SL-MARKET:123:007,Paterson Market Company,Market Companies,1866-02-06,P. L. p. 22,,123,115,7
+NJ:1870-SL-MARKET:123:008,Stock Yard and Market Company of Camden and Gloucester Counties,Market Companies,1868-04-03,P. L. p. 747,,123,115,8
+NJ:1870-SL-MARKET:123:009,Washington Market House Company,Market Companies,1856-01-25,P. L. p. 5,,123,115,9
