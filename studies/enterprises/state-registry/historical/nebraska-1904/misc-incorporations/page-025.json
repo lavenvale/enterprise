@@ -1,0 +1,19 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-025.csv",
+  "csv_sha256": "63c5608c7cdfbd1d630a8d9ce2bb8a06eda43fd49713b7ca2214cd6859df8247",
+  "rows": 31,
+  "pages": [
+    {
+      "pdf_page": 25,
+      "printed_page": 27,
+      "rows": 31,
+      "review_render_sha256": "2c2a3833bcd0d05f8ee8da485f6d797a2d259661092c2a5498bc80aab1e45a3b"
+    }
+  ],
+  "notes": [
+    "Printed parenthetical name reference retained. Row 19 reads April 15, 1904 in the scan. Place spelling follows the printed report."
+  ]
+}
