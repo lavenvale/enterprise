@@ -1,0 +1,22 @@
+source_row_id,corporate_name_as_indexed,place_as_indexed,reference_year,locator_as_indexed,reference_type,pdf_page,printed_page,row
+VT:VOL20:123:001,Newbury Seminary and Ladies Institute,,1876,251-253 (157),charter,123,119,1
+VT:VOL20:123:002,Newbury Steam Manufacturing Co.,,1848,82-83 (11),charter,123,119,2
+VT:VOL20:123:003,Newbury Village Burying Grounds Assoc.,,1893,RFC III 176,charter,123,119,3
+VT:VOL20:123:004,Newbury Village Creamery Co.,,1892,RFC III 17,charter,123,119,4
+VT:VOL20:123:005,New Corona Marble Co.,,1892,RFC II 123,charter,123,119,5
+VT:VOL20:123:006,New England Car Co.,,1870,195-197 (142),charter,123,119,6
+VT:VOL20:123:007,New England Chemical Co.,,1867,129-131 (109),charter,123,119,7
+VT:VOL20:123:008,New England Chemical Co.,,,VERMONT COPPERAS COMPANY.,index cross-reference,123,119,8
+VT:VOL20:123:009,New England Chemical Manufacturing Co.,,1870,275-278 (176),charter,123,119,9
+VT:VOL20:123:010,New England Chemical Manufacturing Co.,,,VERMONT COPPERAS COMPANY.,index cross-reference,123,119,10
+VT:VOL20:123:011,New England Eclectic Medical Assoc.,,1896,418-419 (264),charter,123,119,11
+VT:VOL20:123:012,New England Ensor Remedy Co.,Bennington,1893,RFC III 144,charter,123,119,12
+VT:VOL20:123:013,New England Fire Insurance Co.,Rutland,1880,173-176 (176),charter,123,119,13
+VT:VOL20:123:014,New England Fire Insurance Co.,Rutland,1898,346-347 (243),general provisions,123,119,14
+VT:VOL20:123:015,New England Furniture Co.,Brattleboro,1872,RFC 0 225-226,charter,123,119,15
+VT:VOL20:123:016,New England Gold Mining Co.,,1856,140-142 (115),charter,123,119,16
+VT:VOL20:123:017,New England Homeopathic College of Physicians and Engineers,Montpelier,1860,101-102 (89),charter,123,119,17
+VT:VOL20:123:018,New England Machine Co.,Bennington,1892,RFC III 41,charter,123,119,18
+VT:VOL20:123:019,New England Milk Pail Co.,Springfield,1886,RFC I 398,charter,123,119,19
+VT:VOL20:123:020,New England Mining and Quarrying Co.,Brattleboro,1852,174-176 (128),charter,123,119,20
+VT:VOL20:123:021,New England Mutual Contract Co.,Brattleboro,1896,RFC III 391,charter,123,119,21
