@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-032.csv",
+  "csv_sha256": "3374ed3a3eae12bf26f8554fcc2aedd9e81091bab007aca8ac007a2a13aacff5",
+  "rows": 29,
+  "pages": [
+    {
+      "pdf_page": 32,
+      "printed_page": 30,
+      "rows": 29,
+      "review_render_sha256": "5eaf2c3123be9ce85d50454972c68d06bf62746590c1dfa88127b43fa26b1d90"
+    }
+  ],
+  "notes": [
+    "High-resolution review verifies Warner-Quinlan Asphalt Company October 5, 1903; OCR incorrectly read the final digit as 4. This is the end of the alphabetical general-law filing section; the next page begins separate special statutes."
+  ]
+}

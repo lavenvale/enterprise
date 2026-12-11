@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-031.csv",
+  "csv_sha256": "991c8dc0f7d59bedb383e47d3f3612e3edcc6cdff504a0bf959c1049eeaf54e0",
+  "rows": 44,
+  "pages": [
+    {
+      "pdf_page": 31,
+      "printed_page": 29,
+      "rows": 44,
+      "review_render_sha256": "8badf9d7716768ec5264f922ee91c4bece583ce7fdca9f2213f4b107c73fd916"
+    }
+  ],
+  "notes": [
+    "William P. Burt Manufacturing Company was annotated as renamed Hunt-Spiller Manufacturing Corporation, May 4, 1903. Corporate changes not counted as separate certificates."
+  ]
+}
