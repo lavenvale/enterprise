@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-011.csv",
+  "csv_sha256": "62e18bfd794e65b9288e85240f72ec606df5e9816995d49124306f4ba3d495ab",
+  "rows": 46,
+  "pages": [
+    {
+      "pdf_page": 11,
+      "printed_page": 9,
+      "rows": 46,
+      "review_render_sha256": "48fc559cf81037c4b68d1a80fe63cd8d311296c8f97f093c4144b9422f759951"
+    }
+  ],
+  "notes": [
+    "Concord Mining Company, Cyclone Pump Company, and Colbert Bros., Incorporated do not have filing years printed on their lines. Parenthetical corporate actions are not counted as certificates."
+  ]
+}
