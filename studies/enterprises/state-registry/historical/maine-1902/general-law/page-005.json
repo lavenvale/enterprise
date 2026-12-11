@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificate filings; filing dates are not necessarily organization dates.",
+  "csv": "page-005.csv",
+  "csv_sha256": "b935699153142c1f445cdf0e7f414cac4df117dcc7e3cee72f0b971c54709d68",
+  "rows": 19,
+  "pages": [
+    {
+      "pdf_page": 5,
+      "printed_page": 3,
+      "rows": 19,
+      "review_render_sha256": "f2526db13f7879ad4646085d98f158b1c5105865f24114bfc3f9c0e08e6282b2"
+    }
+  ],
+  "notes": [
+    "Printed page number inferred from next page numbered 4.",
+    "The indexed Auburn Clothing Company line records a name change to Lewis, Hall Clothing Company of Lewiston on October 23, 1902. The Agnew Auto Mailing Machine Company line notes an increase in capital stock on July 3, 1902. These annotations are not included in the certificate filing count."
+  ]
+}
