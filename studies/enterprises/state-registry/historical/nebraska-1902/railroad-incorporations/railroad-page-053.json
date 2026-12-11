@@ -1,0 +1,18 @@
+{
+  "authority": "Nebraska Secretary of State; digitized by Nebraska Library Commission",
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1902.pdf",
+  "source_sha256": "e7959bf89b91743880d5c38b13844e0ac07cc0e3acce017eb07567531adc83de",
+  "source_size_bytes": 36180912,
+  "scope": "Railroad Incorporations; filing observations, not unique companies. Same-date printed rows retained.",
+  "csv": "railroad-page-053.csv",
+  "csv_sha256": "c3e3ff1121901cdbea1940c0543691ebff39daf3bf2022c15b6a35ecd8fda980",
+  "rows": 22,
+  "pages": [
+    {
+      "pdf_page": 53,
+      "printed_page": 55,
+      "rows": 22,
+      "review_render_sha256": "15c0e814ed9ac3a503c3aa8931e27845a5c93462f77e148a0dee1d1c86fd8799"
+    }
+  ]
+}
