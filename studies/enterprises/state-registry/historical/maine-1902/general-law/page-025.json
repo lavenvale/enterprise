@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-025.csv",
+  "csv_sha256": "d364a3d7b8c719067bdf7be28bbbf840e6d114f1a3c1dd5942eb0023b0bb7571",
+  "rows": 36,
+  "pages": [
+    {
+      "pdf_page": 25,
+      "printed_page": 23,
+      "rows": 36,
+      "review_render_sha256": "833c02d1a6ac50de5e8f341787a9bef5b10e6991c2f3e375a9f5e322dc62674b"
+    }
+  ],
+  "notes": [
+    "Metropolitan Hygeia Ice Company changed par value June 19, 1902, and amended its certificate October 18, 1902.",
+    "Mocking Bird Lead Company increased capital stock October 10, 1902."
+  ]
+}
