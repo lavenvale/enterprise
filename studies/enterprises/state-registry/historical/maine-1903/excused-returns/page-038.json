@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. excused-returns observations only.",
+  "csv": "page-038.csv",
+  "csv_sha256": "ceb16062e9310fd2813b31e4c899a280331bad5ae6f6bba15a779f916317ca63",
+  "rows": 43,
+  "pages": [
+    {
+      "pdf_page": 38,
+      "printed_page": 36,
+      "rows": 43,
+      "review_render_sha256": "439d5e23541ccf7983caeec3a70c7af55ff51737a5dd046cd57157eee0f076f4"
+    }
+  ],
+  "notes": [
+    "Printed page 36. Former-name note for J. T. White Company and the unusual Hub, Harry D. Stewart entry are retained; neither implies an inferred relationship."
+  ]
+}
