@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. excused-returns observations only.",
+  "csv": "page-039.csv",
+  "csv_sha256": "3d2bb4ecb7319615899c25f86c4ea0d5acec6613ee387233ba9eefe01f6dbe79",
+  "rows": 44,
+  "pages": [
+    {
+      "pdf_page": 39,
+      "printed_page": 37,
+      "rows": 44,
+      "review_render_sha256": "e9a76d560652bca70742a6bfc343b4f85a70b501322bbb006bc926a458ad6ce4"
+    }
+  ],
+  "notes": [
+    "Printed page 37. The wrapped former-name note for Morse Berth Company is joined into one row. Oldham Gold Mining Company has no terminating period in the scan."
+  ]
+}
