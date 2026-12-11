@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-019.csv",
+  "csv_sha256": "b30edc59a0f49f6999f7eabaf949ed4f0620ad8c600bd1d66cc78f336f0b699f",
+  "rows": 35,
+  "pages": [
+    {
+      "pdf_page": 19,
+      "printed_page": 17,
+      "rows": 35,
+      "review_render_sha256": "9737a70fd31a83e6fa562406c27b317f749200bd9f2a41d0f4610f37cd2ad0fe"
+    }
+  ],
+  "notes": [
+    "Hartford Sugar and Rubber Company of Mexico increased directors September 18, 1902.",
+    "Hub Supply Company changed its name to W. F. Keyes Company May 16, 1902."
+  ]
+}
