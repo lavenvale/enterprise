@@ -1,0 +1,23 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-030.csv",
+  "csv_sha256": "57edef11360f9f7f8f2d6a50bf18419a5018f46391b915d215949608566451e6",
+  "rows": 33,
+  "pages": [
+    {
+      "pdf_page": 30,
+      "printed_page": 28,
+      "rows": 33,
+      "review_render_sha256": "566cbc38751f10f2c7c9c79c3a462ef6e8c720580ff89f56dc0ce1e413aeda6c"
+    }
+  ],
+  "notes": [
+    "Oronogo Zinc and Lead Company amended its certificate October 14, 1902.",
+    "Phoenix Oil & Fuel Company increased directors March 25, 1902.",
+    "Protective Thread Company increased directors February 25, 1902.",
+    "Preferred Stock Cigar Company increased capital stock March 27, 1902.",
+    "Portland Gold Mining and Milling Company of Nevada increased capital stock September 5, 1902."
+  ]
+}
