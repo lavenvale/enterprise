@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-028.csv",
+  "csv_sha256": "831c3dd406ea6affd527ee2a5621d03e532b9740d0e7daa53d7d853faf40960c",
+  "rows": 33,
+  "pages": [
+    {
+      "pdf_page": 28,
+      "printed_page": 26,
+      "rows": 33,
+      "review_render_sha256": "657de37d666a0c6e3083aca9fcd20ada34f0fe39d7d71b129f5e9d78317ae3cc"
+    }
+  ],
+  "notes": [
+    "National District Telegraph Company changed its name to American District Telegraph Company November 20, 1902.",
+    "New England Association increased directors September 15, 1902."
+  ]
+}
