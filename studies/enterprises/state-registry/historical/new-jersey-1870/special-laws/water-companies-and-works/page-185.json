@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Water Companies and Water Works. Printed page 177. Dates and Public Laws locators are cited instruments, not formation dates or legal outcomes.",
+  "csv": "page-185.csv",
+  "csv_sha256": "bd2b9062c35b35c1efcd1f306658bd77d398135189a126d0c8b2e45bb4edf254",
+  "rows": 30,
+  "pages": [
+    {
+      "pdf_page": 185,
+      "printed_page": 177,
+      "rows": 30,
+      "review_render_sha256": "87bfbcca64eeec3cfee7bfcd26b2b4bcf5fd717616e7fc0af203fb866b48c10b"
+    }
+  ]
+}
