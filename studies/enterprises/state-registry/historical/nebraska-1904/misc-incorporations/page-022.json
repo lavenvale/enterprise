@@ -1,0 +1,20 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-022.csv",
+  "csv_sha256": "b868f149b8f353344d71f643dedf9d960f7be30c5fde8f3ccc3f5d1bdec098a1",
+  "rows": 27,
+  "pages": [
+    {
+      "pdf_page": 22,
+      "printed_page": 24,
+      "rows": 27,
+      "review_render_sha256": "4e07d0ba7b31f599ff2fcb859439e68062f7e1c72c9cf5b3cf425e8d81747ea5"
+    }
+  ],
+  "notes": [
+    "The Anoka State Bank former/current-name wording is source index text, not a separately proven relationship or transaction.",
+    "Early filings appear in December 1902; printed report coverage ends November 1904."
+  ]
+}
