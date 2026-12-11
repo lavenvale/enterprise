@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Manufacturing Companies. Printed page 88. Dates and Public Laws locators are cited instruments, not formation dates or legal outcomes.",
+  "csv": "page-096.csv",
+  "csv_sha256": "8595dbd4c02a92d62cb6b0235688db4431bf304f6dcc229539792402a820fa66",
+  "rows": 17,
+  "pages": [
+    {
+      "pdf_page": 96,
+      "printed_page": 88,
+      "rows": 17,
+      "review_render_sha256": "892b2f43f460fb97362042111abdc611a09b44140c74a905b4698f98405c83c8"
+    }
+  ]
+}
