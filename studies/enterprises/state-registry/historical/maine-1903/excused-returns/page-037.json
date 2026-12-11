@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. excused-returns observations only.",
+  "csv": "page-037.csv",
+  "csv_sha256": "906678439fe197a3c480ffaaf8f2b2e671907286afea489d64912b3c14b65403",
+  "rows": 45,
+  "pages": [
+    {
+      "pdf_page": 37,
+      "printed_page": 35,
+      "rows": 45,
+      "review_render_sha256": "7304e42ce2d23221c29a41a08490a5a1d8a1dee1cfaae5a6c6efcb5e8767796d"
+    }
+  ],
+  "notes": [
+    "Printed page 35. Former-name note for Colonial Rubber Goods Company transcribed as a note, not dated or interpreted as a separate event."
+  ]
+}
