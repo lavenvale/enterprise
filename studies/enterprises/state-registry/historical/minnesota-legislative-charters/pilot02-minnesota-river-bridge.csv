@@ -1,0 +1,3 @@
+source_row_id,jurisdiction,approved_date,event_type,entity_name,prior_name,evidence_level,citation,printed_pages,pdf_pages,source_url,notes
+MN:TERR:1857:76,Minnesota Territory,1857-02-13,incorporation charter,Minnesota River Bridge Company,,original act,"1857 General Laws, printed ch. LXXVI",282-283,1-2,https://www.revisor.mn.gov/laws/1857/0/General%2BLaws/Chapter/76/pdf/#page=1,Authorizes bridge construction and tolls; not proof the bridge was built.
+MN:STATE:1860:62,Minnesota,1860-01-23,charter amendment,Minnesota River Bridge Company,,original act,"1860 Special Laws, printed ch. LXII",99,1,https://www.revisor.mn.gov/laws/1860/0/Special%2BLaws/Chapter/62/pdf/#page=1,"Extends completion deadline by two years from February 13, 1860; no completed bridge inferred."
