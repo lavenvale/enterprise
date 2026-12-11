@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-039.csv",
+  "csv_sha256": "07ad4ca688f2a43eb516d1cbb500e0141308f27ae4c9b23ae49ab2a597a0372b",
+  "rows": 39,
+  "pages": [
+    {
+      "pdf_page": 39,
+      "printed_page": 37,
+      "rows": 39,
+      "review_render_sha256": "84b83d9e0d5079d2bcc704579a4a8a64d5da50a0a525263751b00eddb609adcb"
+    }
+  ],
+  "notes": [
+    "Woodsville Veneer Company changed its name to American Veneer Company June 21, 1902."
+  ]
+}

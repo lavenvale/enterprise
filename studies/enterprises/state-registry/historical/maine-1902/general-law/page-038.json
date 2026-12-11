@@ -1,0 +1,21 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-038.csv",
+  "csv_sha256": "47ee4b42c87475949fdf46de6dd5c6edaf03746b0a22a96ba698b8a10474c6d8",
+  "rows": 32,
+  "pages": [
+    {
+      "pdf_page": 38,
+      "printed_page": 36,
+      "rows": 32,
+      "review_render_sha256": "b89dfc43132e64220a3165a1e16e67a8eea783f96cce26f24ae16044722cd489"
+    }
+  ],
+  "notes": [
+    "Ventura Oil Company increased directors May 6, 1902.",
+    "Veta Rica Copper Mining Company increased directors November 24, 1902.",
+    "Wisdom Publishing Company increased directors August 26, 1902."
+  ]
+}
