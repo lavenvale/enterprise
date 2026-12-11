@@ -1,0 +1,36 @@
+{
+  "source": "https://www.unioncountyohio.gov/media/Services/Records/Recorder/Incorporation_Record_1859-1891.pdf",
+  "source_sha256": "5ccad4be42d936fca1f381c51c91d862b3c67ec22b8234b46b2abcc3027d671a",
+  "scope": "Index-to-record crosswalk for previously transcribed organization-title leads; matches do not add filing observations. The Union Building and Loan entry pointing to pp37\u201338 instead points to a Marysville association certificate; the Richwood Methodist entry pointing to p44 has no corroborating record at that locator. No entity links are asserted for those two.",
+  "rows": 18,
+  "matched": 16,
+  "unresolved": 2,
+  "csv_sha256": "e293e56766d71ca6a4b7d42164af1e8ee1540d5b46c077eaf7eb8513002f1800",
+  "index_page_receipts": [
+    {
+      "source_pdf_page": 7,
+      "csv_sha256": "6a0f30f6dbb583a02180e850850625202ec6648643128ba7336e7636896466dd",
+      "review_render_sha256": "092160882919f6296e0bd377f450f6b37bb23c7dce36c6e0a8afc668f2a4c639"
+    },
+    {
+      "source_pdf_page": 9,
+      "csv_sha256": "2b825be7589bde5800e7c1da06d94e3bf5eeef0eeaab438bc7f7abe4c9cf4857",
+      "review_render_sha256": "85a8fbca455925bb3e773546e4f67300f88f4dbb0d030b7522d1f9c5ed6552f2"
+    },
+    {
+      "source_pdf_page": 10,
+      "csv_sha256": "7d143b6c97710b99552c40f91cdc7aa810a1cd6dbeb47f4b8b49ff28436d4960",
+      "review_render_sha256": "9fa9359d6a3d7f9a21b363a76a6ddcbfce25c4ae40512efa433be59cb763f242"
+    },
+    {
+      "source_pdf_page": 13,
+      "csv_sha256": "d04e0129aa6cc42f5ea53eedf7113757fc925359de2d1cfe9c95d8a0a16d66a2",
+      "review_render_sha256": "b1423a2e514dc2a8743845470a88bdc56d427116347785b84ac633b8f29f8fd5"
+    },
+    {
+      "source_pdf_page": 17,
+      "csv_sha256": "1dd3d029a7114710a15c8ddcfd11c9d5989bc90636ee560c6e403aa66fdf4839",
+      "review_render_sha256": "36d45e39344845672ae7e48e5944fa84406a3267b4b8fd7d6b6ebc197d45da41"
+    }
+  ]
+}
