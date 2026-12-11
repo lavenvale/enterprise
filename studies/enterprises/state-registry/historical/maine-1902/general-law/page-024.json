@@ -1,0 +1,23 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-024.csv",
+  "csv_sha256": "64e6d290e12d08b77d2da8c4478d7bc4136eb8cc19c96d884525a6ba95602a2b",
+  "rows": 29,
+  "pages": [
+    {
+      "pdf_page": 24,
+      "printed_page": 22,
+      "rows": 29,
+      "review_render_sha256": "56e5571b89cc1f57e963552569a2057a6dcf9db8d6daa65a33b3fa53842c17c7"
+    }
+  ],
+  "notes": [
+    "L. J. Richards Company increased directors December 8, 1902.",
+    "Methuen Rubber Company decreased capital stock October 14, 1902.",
+    "Mergenthaler-Horton Basket Machine Company increased capital stock February 5, 1902, and directors February 17, 1902.",
+    "Maine Investment Company changed its name to E. H. Rollins and Sons February 5, 1902, and increased directors February 8, 1902.",
+    "Morse Chemical Company changed its name to Powers Manufacturing Company December 24, 1902."
+  ]
+}
