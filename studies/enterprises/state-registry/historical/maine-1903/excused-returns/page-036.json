@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. excused-returns observations only.",
+  "csv": "page-036.csv",
+  "csv_sha256": "e2455d5b650ae4a89bfcc63e5e5bce15c5616e4160ac3d30db53ffd8cf9fcabe",
+  "rows": 47,
+  "pages": [
+    {
+      "pdf_page": 36,
+      "printed_page": 34,
+      "rows": 47,
+      "review_render_sha256": "9889100cef569e5501c3226a1a7ced039eb00ce9d42d7791aeabc26ed4890cb9"
+    }
+  ],
+  "notes": [
+    "Printed page 34 is a continuation of Corporations Excused from Making Returns; these rows have no individual date."
+  ]
+}
