@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-013.csv",
+  "csv_sha256": "423270b7f81d485bd7d5bc2dc36a9b5c9e7bb0844cd9689fec5220ecba33834a",
+  "rows": 41,
+  "pages": [
+    {
+      "pdf_page": 13,
+      "printed_page": 11,
+      "rows": 41,
+      "review_render_sha256": "e35078f7fadf58f570491d46f69cd4356bc315669f5171eacd88b326c48f5809"
+    }
+  ],
+  "notes": [
+    "Denver & Central City Railroad and Reduction Company changed its name September 14, 1903 by adding The; director and par-value annotations are not separate certificate rows."
+  ]
+}
