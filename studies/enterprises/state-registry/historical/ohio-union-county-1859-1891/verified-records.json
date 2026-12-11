@@ -1,0 +1,351 @@
+{
+  "source": "https://www.unioncountyohio.gov/media/Services/Records/Recorder/Incorporation_Record_1859-1891.pdf",
+  "source_sha256": "5ccad4be42d936fca1f381c51c91d862b3c67ec22b8234b46b2abcc3027d671a",
+  "scope": "Partial batch of original county record observations in Union County, Ohio volume cataloged 1859-1891. Verified 27 observations from body PDF pages 31-76; this is not a complete review of that span, a statewide register, or 27 companies or formations. The Camp & Randall copies document separate county recordings of the same state filing. Month-level and missing dates remain as such.",
+  "rows": 27,
+  "csv_sha256": "579a7526ad1603983323d543805fac4cff0eb78f1c4fa9631d614222bc5356ce",
+  "source_pdf_pages": 84,
+  "verified_body_pdf_pages": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+  ],
+  "review_receipts": [
+    {
+      "source_row_id": "OH:UNION:1859-1891:007:001",
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "review_render_sha256": {
+        "31": "1c367db7e66db621cd79a871ceaa3827f2c5ae2f5cb72c6ddc7fb3600d852ccd",
+        "32": "84cef0d114bfad9497bf581ea343183b5a8ade68d8935f8db7da6d451b608e66"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:DIRECT:032:002",
+      "pdf_pages": [
+        32
+      ],
+      "review_render_sha256": {
+        "32": "84cef0d114bfad9497bf581ea343183b5a8ade68d8935f8db7da6d451b608e66"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:009:001",
+      "pdf_pages": [
+        33,
+        34
+      ],
+      "review_render_sha256": {
+        "33": "f77794150294cbd793bd67830ed8085df502bb4d1b158b8c971c4f6b55cd0e67",
+        "34": "ac777b9aca162ff3751b6c523963411c3d0ccd822d2d75dec80d4aba3a46c7d2"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:029:001",
+      "pdf_pages": [
+        35
+      ],
+      "review_render_sha256": {
+        "35": "37b02e9ef3a885e76649b2aaf4ae60d04987ef558e07814a13c3990d7ad2c921"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:030:001",
+      "pdf_pages": [
+        36
+      ],
+      "review_render_sha256": {
+        "36": "1ec61597076ed608d08ca759a7bbe320a3e601a10960118a6a43f421a2a9c37a"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:031:001",
+      "pdf_pages": [
+        37
+      ],
+      "review_render_sha256": {
+        "37": "4416e2c2ebad3c196de0d47f780a697b07386f2f8412458510ec1c1c7b87aadf"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:032:001",
+      "pdf_pages": [
+        38,
+        39
+      ],
+      "review_render_sha256": {
+        "38": "85857d9947ef443b95cf33356f6267235edb63e34e490d718cd56302cec059d8",
+        "39": "c68e1e94b76299de993b863b61ce4b64850222326c37840bab3f232d945804ba"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:034:001",
+      "pdf_pages": [
+        40
+      ],
+      "review_render_sha256": {
+        "40": "c894f3b8fb4ed00a1e3931b063650c84853ee14b4f996d6e2d747c3e3623a292"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:035:001",
+      "pdf_pages": [
+        41,
+        42
+      ],
+      "review_render_sha256": {
+        "41": "6c51fdcc1a6391158d73b0008fb4459706353c744278376cee8f5c9f45af69a5",
+        "42": "f8868a272c969f2a3a7e69e06ecf9d9554947dd79be7dde3b53effce2e5dc636"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:037:001",
+      "pdf_pages": [
+        43,
+        44
+      ],
+      "review_render_sha256": {
+        "43": "9e42194326feb640d16b635c56270be42f165cdf0f6653cb8fbf60b7058b8134",
+        "44": "8863517430d9698768ad3986601d4f1090cc60b27c06ec88a738a3a2b474a15d"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:039:001",
+      "pdf_pages": [
+        45
+      ],
+      "review_render_sha256": {
+        "45": "06eac7acd014317f4c3638a0fe9769e14e3bb9526c5ad3e86c9bf0eb61a29e92"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:040:001",
+      "pdf_pages": [
+        46,
+        47
+      ],
+      "review_render_sha256": {
+        "46": "696e4b7e66d6af1cc89317012e242d847877d1f8b492d6d04abc6e599b99b101",
+        "47": "2a9b67e1114c7dc9c099019f435f54cca89dd18ab89ad1d1e7369898908481f9"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:042:001",
+      "pdf_pages": [
+        48,
+        49,
+        50
+      ],
+      "review_render_sha256": {
+        "48": "1dc00a0fb4ab7f8fe2ade001a2db9905f252cae696e0fe49966f396386709dd1",
+        "49": "0427fe2332492be5f1e42ba7b9f8963856d76d873fcc76cdce894d3667326aee",
+        "50": "52f31490148fd8c15ce04c011998ca03d66d1345a7a47c661c752a6e056c516f"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:045:001",
+      "pdf_pages": [
+        51
+      ],
+      "review_render_sha256": {
+        "51": "4b14bdad41b53d6807beea0b7dbd9cd22690ba6167c596701d8b76013ac96b9e"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:046:001",
+      "pdf_pages": [
+        52,
+        53,
+        54
+      ],
+      "review_render_sha256": {
+        "52": "037310838169a732dc0d859711d8b22ab5981c1356d3694b407d7e9420aa77d2",
+        "53": "82e07c126c2720171bf0864c6abcdd8639eba090f4fd1c99266d04107bb919f4",
+        "54": "ebee40f03226b1f8e74023905a05439152a03355c7945aee7487a9925d24039f"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:048:002",
+      "pdf_pages": [
+        54,
+        55
+      ],
+      "review_render_sha256": {
+        "54": "ebee40f03226b1f8e74023905a05439152a03355c7945aee7487a9925d24039f",
+        "55": "ec02ff7298b91ec21f67e6f74208ed18066f357dfa5d92a2cc6009182a633c84"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:050:001",
+      "pdf_pages": [
+        56
+      ],
+      "review_render_sha256": {
+        "56": "1ff81c3a6fbf7d7422d874d28071f67ed6081482b3485bc99c12d50131d137e0"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:051:001",
+      "pdf_pages": [
+        57,
+        58
+      ],
+      "review_render_sha256": {
+        "57": "3d718ed027f3b5bad6992c834864b2dd5b5314d317fe053bc5407c010aa139e9",
+        "58": "90e9ca5f8b27f86333f91c4660ee4fb6ebc84a05fbe78343d15a39a99ac1fdb8"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:053:001",
+      "pdf_pages": [
+        59
+      ],
+      "review_render_sha256": {
+        "59": "5a3651d0d85825098257e0b5c21c231bee121acbc2852c991cdf06115a11f7f1"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:054:001",
+      "pdf_pages": [
+        60,
+        61
+      ],
+      "review_render_sha256": {
+        "60": "d890f71a7fcec1bd023be8d2d85022a625abe67467b297dd3e8bbbc81c3d0971",
+        "61": "e1b1d426f84fd237a721eb772575b6551f6ab8d243778f950cc31e92c6dd2d08"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:056:001",
+      "pdf_pages": [
+        62,
+        63
+      ],
+      "review_render_sha256": {
+        "62": "19b7d6203a8cac67da6ffc22b6890f69a582436914f2414011040ccce110892c",
+        "63": "b2ac3942ea5a73a181149dd6808338d46419e193721c573ff771a1c41bf63445"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:058:001",
+      "pdf_pages": [
+        64,
+        65,
+        66
+      ],
+      "review_render_sha256": {
+        "64": "6aa2872fd8f757cbd7a5faf5b20bfd962128b668b0d3f47baa6cbd9617a38d55",
+        "65": "d0a86770ed148d5b9ba76c8594d299e5fee7983a6abdadaf1bd2f6b6afcf80a7",
+        "66": "24bc2ad39b9f2e0796dd6d2ac0d791cd941626cdbafe16fbbeefc61daac62cd4"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:060:002",
+      "pdf_pages": [
+        66,
+        67,
+        68
+      ],
+      "review_render_sha256": {
+        "66": "24bc2ad39b9f2e0796dd6d2ac0d791cd941626cdbafe16fbbeefc61daac62cd4",
+        "67": "c8cca275aff1cc5861c57344deb9b26b1023ff66f4e1c6c54ec27bf318fe149a",
+        "68": "09d7141c8fc648cac5daa18edc755ddb68be923b97378fc246f5dc3fd683c1ff"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:062:001",
+      "pdf_pages": [
+        68,
+        69,
+        70
+      ],
+      "review_render_sha256": {
+        "68": "09d7141c8fc648cac5daa18edc755ddb68be923b97378fc246f5dc3fd683c1ff",
+        "69": "d638f1c4908ad2a30bf87a2c5ff70c942784121a05c1568bc5817f02c7077d32",
+        "70": "9126f6800415760fd5e450f32fdf79891712b97eb7270f563d73ef1c8dc9f5b8"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:064:001",
+      "pdf_pages": [
+        70,
+        71
+      ],
+      "review_render_sha256": {
+        "70": "9126f6800415760fd5e450f32fdf79891712b97eb7270f563d73ef1c8dc9f5b8",
+        "71": "1bcb640b0522c3c71e82e2548e14bd1c2ae1465876affaa29dc9cd92753afbda"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:065:001",
+      "pdf_pages": [
+        71,
+        72,
+        73
+      ],
+      "review_render_sha256": {
+        "71": "1bcb640b0522c3c71e82e2548e14bd1c2ae1465876affaa29dc9cd92753afbda",
+        "72": "5559766362cbad8eea91b2478d69ca670b0024e022058e9a793fce343b68f60e",
+        "73": "b0ee21044c8aeb1e10e4a121cc99bc4abd67093e7a81770faf67393e6e333c52"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:068:001",
+      "pdf_pages": [
+        74,
+        75,
+        76
+      ],
+      "review_render_sha256": {
+        "74": "a4af7ccc600a91517d6c96d97619eb1c3fa2041ed06a2dbbaa782f724f8356eb",
+        "75": "b537b398eb3121bcac4a1794711b3fae0bc98cea6e393efc71e9acd329edc8d2",
+        "76": "b19835a064390941b36f7904cc1e2b75ae24bc8e92329aa205b29011b0db4aed"
+      }
+    }
+  ]
+}

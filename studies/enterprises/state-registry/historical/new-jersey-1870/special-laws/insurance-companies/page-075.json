@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Insurance Companies. Printed page 67. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Statutory dates and locators checked against the printed scan; repeat headings retained.",
+  "csv": "page-075.csv",
+  "csv_sha256": "6c11aaf9ad401705458957d5793103d269150fa3f2026cce1274c660bc30f6f0",
+  "rows": 22,
+  "pages": [
+    {
+      "pdf_page": 75,
+      "printed_page": 67,
+      "rows": 22,
+      "review_render_sha256": "2438e0f886db086270a76c0d80301d41697f57757964e0490d31d7dc8fbadaf6"
+    }
+  ]
+}

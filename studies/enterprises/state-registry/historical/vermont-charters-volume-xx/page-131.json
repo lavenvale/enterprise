@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 127 of Vermont State Papers Volume XX. Repeating headings and formal acts are retained as indexed, not deduplicated into entity IDs or closing events. Dated references represent indexed legal instruments only. The anomalous Norwich University 1880 page range 195-1996 is preserved as printed pending comparison to the original act.",
+  "csv": "page-131.csv",
+  "csv_sha256": "bab98f08612dc118a228dd0926bd3e5c11b2db851207896038c1abb6af558b22",
+  "rows": 34,
+  "name_headings": 11,
+  "pages": [
+    {
+      "pdf_page": 131,
+      "printed_page": 127,
+      "rows": 34,
+      "review_render_sha256": "ef6f68427edf3f97174030ab1b69f29aea61718be7ac5661974bac1875d58ca0"
+    }
+  ]
+}

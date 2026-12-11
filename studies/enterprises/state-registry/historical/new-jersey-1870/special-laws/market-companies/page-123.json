@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Market Companies. Printed page 115. Dates and Public Laws locators are cited instruments, not formation dates or legal outcomes.",
+  "csv": "page-123.csv",
+  "csv_sha256": "c200bcddb2f6a28e8bbdb8f8de85402034f135712b631d6ca1d5da86cfcdeb0d",
+  "rows": 9,
+  "pages": [
+    {
+      "pdf_page": 123,
+      "printed_page": 115,
+      "rows": 9,
+      "review_render_sha256": "dd6e8fce8b8834fd89c628df6521870a1501adbf71382ab2e3909922a896a0a1"
+    }
+  ]
+}

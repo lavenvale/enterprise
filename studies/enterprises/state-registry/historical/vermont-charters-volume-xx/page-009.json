@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Page 5 of State Papers of Vermont volume XX. References include special acts and selected filings from Records of the Formation of Corporations. A reference year is not necessarily a formation or operations date. Rows are source references, not unique corporations or a modern registry.",
+  "csv": "page-009.csv",
+  "csv_sha256": "7c22e7a20e65ea6c885f4d2d0944024ff60d8632d9f0dcfdf2e35ccc2c63e6aa",
+  "rows": 20,
+  "name_headings": 16,
+  "pages": [
+    {
+      "pdf_page": 9,
+      "printed_page": 5,
+      "rows": 20,
+      "review_render_sha256": "571d048ff269b8f62eb82225179a25a23e28eea5886e4eb26854e8d4e5218e33"
+    }
+  ]
+}

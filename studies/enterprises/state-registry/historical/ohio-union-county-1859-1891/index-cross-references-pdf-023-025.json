@@ -1,0 +1,18 @@
+{
+  "source": "https://www.unioncountyohio.gov/media/Services/Records/Recorder/Incorporation_Record_1859-1891.pdf",
+  "source_sha256": "5ccad4be42d936fca1f381c51c91d862b3c67ec22b8234b46b2abcc3027d671a",
+  "scope": "Index-to-record cross-references, not additional filings. A deed-book cross-reference (volume 47, page 227, PDF 11) is outside the scanned filing body and not counted here.",
+  "rows": 5,
+  "csv_sha256": "9ed985de799e8b8a03e0f7fd04d2a91cce49e5b97f289cccf116d49b1ac2571c",
+  "index_pages": [
+    23,
+    24,
+    25
+  ],
+  "review_render_sha256": {
+    "11": "a8c63868c013191bc56566276c03551af5788d0353a099649487d95ea9f9725c",
+    "23": "d321dda98288d59c82ed23c7fcc9771c44d9d303bb6472d8eb6e66d62a556fda",
+    "24": "827a0707c37877e3fed29578820736cfde7c1c0c17758d67d8f011f74df50d46",
+    "25": "71f4375499f4b8c65a970178cf2e4466d1cb0058ea07cee48f7fb3de5c912fea"
+  }
+}

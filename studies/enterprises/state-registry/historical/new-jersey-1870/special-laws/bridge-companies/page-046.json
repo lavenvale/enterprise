@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Bridge Companies. Printed page 38. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. The Passaic/Hackensack heading spans both pages and the June 20, 1794 locator starts on PDF 45 and finishes as p. 921 at the top of PDF 46.",
+  "csv": "page-046.csv",
+  "csv_sha256": "fc87821f6c8da119ca8119a0f50029d18d789c7b03aafe9ff4d2a23bd9680aa5",
+  "rows": 31,
+  "pages": [
+    {
+      "pdf_page": 46,
+      "printed_page": 38,
+      "rows": 31,
+      "review_render_sha256": "f9389d61dbd07af8aa02e5c4e4cbef2e8ad7bf2c939b1a5a3d72089cecc92387"
+    }
+  ]
+}

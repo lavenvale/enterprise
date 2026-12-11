@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Express Companies. Printed page 46. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. The West Jersey April 14 date was visually checked at higher magnification. Ends Express Companies.",
+  "csv": "page-054.csv",
+  "csv_sha256": "745aeb557df124dc56405af75e6948cc769bc9dd09830d9d799f160bf9f1dabb",
+  "rows": 11,
+  "pages": [
+    {
+      "pdf_page": 54,
+      "printed_page": 46,
+      "rows": 11,
+      "review_render_sha256": "3c874b9538cbbd0c73d85407e396eb1a355911812420747b1eb7018acc1ad880"
+    }
+  ]
+}

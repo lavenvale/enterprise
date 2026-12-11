@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Banks. Printed page 32. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. The two Morris Canal and Banking Company references sharing a date have distinct locators and are kept separately.",
+  "csv": "page-040.csv",
+  "csv_sha256": "dff0d7307d349e631eaefaa00f8a9cfc7fb4f733a090c4aab1ae5510c89cafe5",
+  "rows": 38,
+  "pages": [
+    {
+      "pdf_page": 40,
+      "printed_page": 32,
+      "rows": 38,
+      "review_render_sha256": "1462b19534a37f1335fafda639aef59a3eceac8849e43fe536098d41c75240cf"
+    }
+  ]
+}

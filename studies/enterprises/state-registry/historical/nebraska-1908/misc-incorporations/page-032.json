@@ -1,0 +1,17 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1908.pdf",
+  "source_sha256": "7dd9f455b300dc60d71651b5c8637a595b3af3f546ac3ca43d34b160d114687d",
+  "source_etag": "\"bab79889f6cd61:0\"",
+  "scope": "Miscellaneous incorporation index in the 1908 Secretary of State biennial report. Rows describe filed instruments; neither a unique company count nor a modern registry. Place of business does not indicate legal jurisdiction. Capital and personal identifiers omitted. Blank fields left as printed.",
+  "csv": "page-032.csv",
+  "csv_sha256": "bf81dc7acc874aa5ab81154f67893815240d1f9598c2ddccac6542ef47264336",
+  "rows": 29,
+  "pages": [
+    {
+      "pdf_page": 32,
+      "printed_page": 34,
+      "rows": 29,
+      "review_render_sha256": "5f81e85d57ae2de6cd19837cde062a243f9ba44626fa708e66987a82eba86d82"
+    }
+  ]
+}

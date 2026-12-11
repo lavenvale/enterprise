@@ -284,3 +284,29 @@ the same workspace after expiry. Existing
 source checkpoints, rate limits, pagination and the exclusive workspace lock are preserved.
 The private `latest-workers.json` receipt includes the chosen process count and each
 process's thread feedback; it is not a registry coverage receipt.
+
+### Virginia State Corporation Commission bulk snapshots
+
+The Virginia open-data catalog publishes standalone corporation, partnership,
+business trust, and amendment snapshots. The new sources are separate from the
+LLC extract and merger index. Its corporation/partnership/trust files are
+registration observations; amendment rows are dated filing-index observations,
+not current relationships, ownership, or a claim that document images are present.
+The event's CKAN row ID is provenance, not an invented filing number. Filing
+type preserves the unique nonempty types listed on that source row. The original
+files were added to the portal in November 2024; later catalog modification dates
+are metadata updates, not evidence of later filings.
+
+Only reviewed projected fields enter the canonical ledger; addresses, agent names,
+officer names, and stock-detail columns are not included. Use a per-dataset capture
+SQLite file with `records` and `metadata` tables and its publisher checkpoint:
+
+```sh
+poetry run python tools/virginia_scc.py amendment CAPTURE.sqlite REVIEWED_SHARDS
+poetry run gvmt-registry import-shards VA scc-amendment REGISTRY.sqlite REVIEWED_SHARDS/manifest.json
+```
+
+Available names are `corporation`, `general-partnership`, `limited-partnership`,
+`business-trusts`, and `amendment`. Re-export the same publisher revision as
+additional pages are captured and import against the same database to resume.
+Completeness is tracked per published snapshot, never for the statewide registry.

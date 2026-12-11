@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Banks. Printed page 36. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Shared citations preserve the headings in the original index.",
+  "csv": "page-044.csv",
+  "csv_sha256": "350af2cf862e68862ea8dccfa8ec83dc3313afd883f900142246e80719ea5748",
+  "rows": 37,
+  "pages": [
+    {
+      "pdf_page": 44,
+      "printed_page": 36,
+      "rows": 37,
+      "review_render_sha256": "2311b1671d3d5904c31b2d053c87e5dd9d41914d516dfaa568ed6b6ee1b339c9"
+    }
+  ]
+}

@@ -1207,6 +1207,97 @@
             "jurisdiction": "IncorpState"
           },
           "grouped": true
+        },
+        {
+          "key": "scc-corporation",
+          "title": "Virginia SCC Corporation",
+          "access": "csv",
+          "citation": "https://data.virginia.gov/dataset/corporation",
+          "coverage": "Corporation entity snapshot. Not all entities or dates; no filing images.",
+          "url": "https://data.virginia.gov/api/3/action/datastore_search?resource_id=9d79f14f-86cd-4ce2-b2da-2df005958e0d",
+          "kind": "registration",
+          "fields": {
+            "source_record_identifier": "_id",
+            "registry_identifier": "EntityID",
+            "legal_name": "Name",
+            "entity_type": "_entity_type",
+            "status": "Status",
+            "status_recorded_on": "Status Date",
+            "registry_filed_on": "IncorpDate",
+            "jurisdiction": "IncorpState"
+          }
+        },
+        {
+          "key": "scc-amendment",
+          "title": "Virginia SCC Amendment",
+          "access": "csv",
+          "citation": "https://data.virginia.gov/dataset/amendment",
+          "coverage": "Amendment index observations; as-reported event date and all listed types. No filing document numbers or ownership assertions.",
+          "url": "https://data.virginia.gov/api/3/action/datastore_search?resource_id=8b82f092-64c3-48c9-bc51-d6883a9f099e",
+          "kind": "filing_index_event",
+          "fields": {
+            "source_record_identifier": "_id",
+            "registry_identifier": "EntityID",
+            "effective_on": "AmenDate",
+            "filing_type": "_amendment_types"
+          }
+        },
+        {
+          "key": "scc-general-partnership",
+          "title": "Virginia SCC General partnership",
+          "access": "csv",
+          "citation": "https://data.virginia.gov/dataset/general-partnership",
+          "coverage": "General partnership entity snapshot. Not all entities or dates; no filing images.",
+          "url": "https://data.virginia.gov/api/3/action/datastore_search?resource_id=883ab241-c33f-40e4-892f-03d0c9dbac4a",
+          "kind": "registration",
+          "fields": {
+            "source_record_identifier": "_id",
+            "registry_identifier": "EntityID",
+            "legal_name": "Name",
+            "entity_type": "_entity_type",
+            "status": "Status",
+            "status_recorded_on": "Status Date",
+            "registry_filed_on": "IncorpDate",
+            "jurisdiction": "IncorpState"
+          }
+        },
+        {
+          "key": "scc-business-trusts",
+          "title": "Virginia SCC Business Trusts",
+          "access": "csv",
+          "citation": "https://data.virginia.gov/dataset/business-trusts",
+          "coverage": "Business trust entity snapshot. Not all entities or dates; no filing images.",
+          "url": "https://data.virginia.gov/api/3/action/datastore_search?resource_id=12e41bcc-f4aa-496e-bfd3-bc2329dad3c8",
+          "kind": "registration",
+          "fields": {
+            "source_record_identifier": "_id",
+            "registry_identifier": "EntityID",
+            "legal_name": "Name",
+            "entity_type": "_entity_type",
+            "status": "Status",
+            "status_recorded_on": "Status Date",
+            "registry_filed_on": "IncorpDate",
+            "jurisdiction": "IncorpState"
+          }
+        },
+        {
+          "key": "scc-limited-partnership",
+          "title": "Virginia SCC Limited Partnership - definition",
+          "access": "csv",
+          "citation": "https://data.virginia.gov/dataset/limited-partnership",
+          "coverage": "Limited partnership entity snapshot. Not all entities or dates; no filing images.",
+          "url": "https://data.virginia.gov/api/3/action/datastore_search?resource_id=77a2ff90-e9f8-401a-8a90-5970d48fdbd2",
+          "kind": "registration",
+          "fields": {
+            "source_record_identifier": "_id",
+            "registry_identifier": "EntityID",
+            "legal_name": "Name",
+            "entity_type": "_entity_type",
+            "status": "Status",
+            "status_recorded_on": "Status Date",
+            "registry_filed_on": "IncorpDate",
+            "jurisdiction": "IncorpState"
+          }
         }
       ]
     },
