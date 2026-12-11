@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-009.csv",
+  "csv_sha256": "2febddc7b62a2a264d5b0c72e8f89e802bc7f08976303e18db0dbb4c4cced1d7",
+  "rows": 46,
+  "pages": [
+    {
+      "pdf_page": 9,
+      "printed_page": 7,
+      "rows": 46,
+      "review_render_sha256": "7353a9b98fa2ddab3ba5d5019809a097b06c0587206e68d456f5623ded659064"
+    }
+  ],
+  "notes": [
+    "Boston and Arizona Mining Company also occurs on PDF page 7 with January 26, 1903. Both printed filing entries are retained, without an entity resolution.",
+    "Blue Blazes Heater Company renamed Blue Blazes Gas Heater Company June 29, 1903. Capital-stock and location changes are not counted as certificates."
+  ]
+}
