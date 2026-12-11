@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-023.csv",
+  "csv_sha256": "7d30d7db8ad37764d63ad6443032d00a9313a226f6146fd88b6b06c5570613e6",
+  "rows": 36,
+  "pages": [
+    {
+      "pdf_page": 23,
+      "printed_page": 21,
+      "rows": 36,
+      "review_render_sha256": "5493271cfea77d14e78c732ee426937b0f323f6c6ad7df8b3084c682afa18b96"
+    }
+  ],
+  "notes": [
+    "Lake Superior Contracting and Dredging Company increased capital stock May 19, 1902.",
+    "L. W. Pond Machine Foundry Company increased capital stock June 30, 1902."
+  ]
+}
