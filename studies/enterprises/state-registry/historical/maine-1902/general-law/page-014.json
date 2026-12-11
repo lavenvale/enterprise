@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-014.csv",
+  "csv_sha256": "6747050ffe8f85a5cfd407053160b5242f0f1bd13b6359e30db5a44b34a5fcb8",
+  "rows": 33,
+  "pages": [
+    {
+      "pdf_page": 14,
+      "printed_page": 12,
+      "rows": 33,
+      "review_render_sha256": "426165ee532dba89fc5785e8c3f06c80616fe2785c329b783cf5da7c69e4aa6b"
+    }
+  ],
+  "notes": [
+    "David S. Shearman and Company, Incorporated changed its name to Standard Advertising and Distributing Company September 27, 1902.",
+    "DeForest Wireless Telegraph Company changed par value March 21, 1902.",
+    "D. W. Lowell Shovel Handle Company changed its name to Lewiston Handle Company August 27, 1902.",
+    "Ducker Automatic Gas Cut-Off Company increased capital stock November 25, 1902."
+  ]
+}
