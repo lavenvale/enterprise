@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-024.csv",
+  "csv_sha256": "71e9eca2fa3e25c83f53e274fc92f3eef9f0c209cfd82356e1882e12b235db32",
+  "rows": 40,
+  "pages": [
+    {
+      "pdf_page": 24,
+      "printed_page": 22,
+      "rows": 40,
+      "review_render_sha256": "7932dd8377004ee6445b0b237eab95e43ca4de27f62d07cfb9934344a2a1ccb2"
+    }
+  ],
+  "notes": [
+    "New England Publishing Syndicate became New England Publication Syndicate on February 28, 1903; that and other parenthetical changes are not independent certificate rows."
+  ]
+}
