@@ -1,0 +1,21 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-029.csv",
+  "csv_sha256": "75e91bb64a194aa86ccc05cf2720c2ab957280077d295c0b8afd65b183e03a15",
+  "rows": 35,
+  "pages": [
+    {
+      "pdf_page": 29,
+      "printed_page": 27,
+      "rows": 35,
+      "review_render_sha256": "b49a2009cf83b6f7271b6789849b626371b2c78f7a56021a68268e79362c8d9f"
+    }
+  ],
+  "notes": [
+    "New York Coal Company increased capital stock November 12, 1902.",
+    "O. C. Company changed its name to United States Soap Corporation April 17, 1902.",
+    "Ocean House Beach Company changed its name to Shore Acres Company and increased capital stock October 1, 1902."
+  ]
+}
