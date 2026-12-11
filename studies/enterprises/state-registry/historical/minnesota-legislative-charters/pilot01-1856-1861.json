@@ -1,9 +1,9 @@
 {
   "state": "MN",
-  "scope": "Historical legislative evidence pilot only; three enacted instruments and one separately flagged original act cited by the later text. No modern registry coverage or verified completed merger.",
+  "scope": "Historical legislative evidence pilot: four directly verified enacted instruments. Original 1857 territorial railroad charter upgrades the existing observation; not a new row. No modern registry coverage or completed merger asserted.",
   "publisher": "Minnesota Office of the Revisor of Statutes",
   "csv": "pilot01-1856-1861.csv",
-  "csv_sha256": "1a8439c8a93a32b539b2930784f9ee7672e2e1a3c900dfc4b8389b4d33a7440d",
+  "csv_sha256": "1bcfcdc9451a7682ddc6ccae8bd018485baaa0499ab0f4874eadb571cb251cf8",
   "rows": 4,
   "sources": [
     {
@@ -41,6 +41,20 @@
         {
           "pdf_page": 13,
           "render_sha256": "b0b6f267d7c433e6c449b78c0e62d0152973acb04938b11ea0a38abc076c7562"
+        }
+      ]
+    },
+    {
+      "url": "https://www.revisor.mn.gov/laws/1857/1/General%2BLaws/Chapter/93/pdf/",
+      "pdf_sha256": "f76c1e5d43ebf41f5b59513844c758b18aee45a53f72ed6d160d85153be4462c",
+      "review_pages": [
+        {
+          "pdf_page": 1,
+          "render_sha256": "05ac39c70398a2860da289c4b4d4e712d1078be378a9206033da6cd61a7092cb"
+        },
+        {
+          "pdf_page": 10,
+          "render_sha256": "cda10f63317df5213b4980fae55591a6bc020804694c303078104ab08daa8427"
         }
       ]
     }
