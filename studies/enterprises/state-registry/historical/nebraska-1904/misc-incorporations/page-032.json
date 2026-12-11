@@ -1,0 +1,19 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-032.csv",
+  "csv_sha256": "bf18a8992a0a4fdf7448995ba0ab5d5ccfc10c876697fc818e18c647709d71af",
+  "rows": 29,
+  "pages": [
+    {
+      "pdf_page": 32,
+      "printed_page": 34,
+      "rows": 29,
+      "review_render_sha256": "db5ec979d09795d55ec942eaf7f33fc7ce7d421acc0dc1b19f2bf7e749e5301b"
+    }
+  ],
+  "notes": [
+    "Retained distinct same-name filings by their source row IDs and places. The scan verifies Tamora and July 8 for the Folsom filing."
+  ]
+}
