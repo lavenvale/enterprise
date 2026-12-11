@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-009.csv",
+  "csv_sha256": "02ac24648407da421388344d5352620299501e30cf0b25ad840c48a9a2343789",
+  "rows": 37,
+  "pages": [
+    {
+      "pdf_page": 9,
+      "printed_page": 7,
+      "rows": 37,
+      "review_render_sha256": "38042dd8b8adfadedc9e63e9db01bed0aaa79f63f604ecc8660a7fb1a9ffdeb4"
+    }
+  ],
+  "notes": [
+    "Boston Excelsior Company of Michigan increased directors May 17, 1902, and changed its name to Pemigewasset Power Company July 11, 1902."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-008.csv",
+  "csv_sha256": "02d66860b13e001583993f71544b8f356d96533fa9a4c9b257648ce2cb169fc2",
+  "rows": 34,
+  "pages": [
+    {
+      "pdf_page": 8,
+      "printed_page": 6,
+      "rows": 34,
+      "review_render_sha256": "f8038facb3b36c57dde7f71a19967f7c5ad12185ef704a4d92c05169f3cf1566"
+    }
+  ],
+  "notes": [
+    "B. & B. Storage Battery Company changed its name to Salem Storage Battery Company on July 26, 1902.",
+    "Bachajon Plantation Company increased directors October 25, 1902."
+  ]
+}
