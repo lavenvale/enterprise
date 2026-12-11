@@ -1,0 +1,22 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-006.csv",
+  "csv_sha256": "785d30472fc3e6c20bbd9d818da9738317452fc80b575eeeb0707a9c27059924",
+  "rows": 34,
+  "pages": [
+    {
+      "pdf_page": 6,
+      "printed_page": 4,
+      "rows": 34,
+      "review_render_sha256": "3e74de8353e3740abc62920fe48fbf0ded5c015a3d1577ef0e69ab9c50e1f787"
+    }
+  ],
+  "notes": [
+    "American Investment Company changed its name to American Bond and Investment Company on April 5, 1902.",
+    "American Electric Tape Company increased capital stock June 14, 1902.",
+    "American Black Marble Company: stock changed July 15, 1902; directors and capital stock increased October 18, 1902.",
+    "American Vending Machine Company changed directors July 16, 1902."
+  ]
+}
