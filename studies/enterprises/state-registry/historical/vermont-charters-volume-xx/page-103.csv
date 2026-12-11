@@ -1,0 +1,25 @@
+source_row_id,corporate_name_as_indexed,place_as_indexed,reference_year,locator_as_indexed,reference_type,pdf_page,printed_page,row
+VT:VOL20:103:001,Lucy Ruggles Teachers' Home,,1904,429-430 (278),charter,103,99,1
+VT:VOL20:103:002,Ludlow Aqueduct Co.,,1892,329-332 (190),charter,103,99,2
+VT:VOL20:103:003,Ludlow Manufacturing Co.,,1834,83-84 (49),charter,103,99,3
+VT:VOL20:103:004,Ludlow Savings Bank and Trust Co.,,1892,295-300 (174),charter,103,99,4
+VT:VOL20:103:005,Ludlow Savings Bank and Trust Co.,,1896,268 (185),capital stock; stockholders,103,99,5
+VT:VOL20:103:006,Ludlow Savings Bank and Trust Co.,,1902,432-433 (262),capital stock,103,99,6
+VT:VOL20:103:007,Ludlow Telephone Co.,,1896,367-368 (238),charter,103,99,7
+VT:VOL20:103:008,Ludlow Telephone Co.,,1902,444-445 (270),sale of real estate,103,99,8
+VT:VOL20:103:009,Ludlow Telephone Co.,,1951,351 (253),capital stock,103,99,9
+VT:VOL20:103:010,Ludlow Toy Manufacturing Co.,,1873,RFC 0 224-225,charter,103,99,10
+VT:VOL20:103:011,Lunenburg Cooperative Creamery Assoc.,,1896,RFC III 369,charter,103,99,11
+VT:VOL20:103:012,Lunenburg Manufacturing Co.,,1896,RFC III 333,charter,103,99,12
+VT:VOL20:103:013,Lunenburg Starch Co.,,1866,201-202 (160),charter,103,99,13
+VT:VOL20:103:014,Lydia Farm Beach Co.,Burlington,1896,RFC III 380,charter,103,99,14
+VT:VOL20:103:015,Lyndon Club,Lyndonville,1893,RFC III 174,charter,103,99,15
+VT:VOL20:103:016,Lyman Bridge Corp.,NH,1808,116-117 (81),may hold lands in VT,103,99,16
+VT:VOL20:103:017,Lyman Bridge Corp.,NH,1835,142 (83),may hold lands in VT,103,99,17
+VT:VOL20:103:018,Lyman Bridge Corp.,NH,1855,60-61 (46),may erect toll gate; may hold lands in VT,103,99,18
+VT:VOL20:103:019,Lyme Bridge Co.,NH,1864,140-141 (101),may build toll bridge across Connecticut River,103,99,19
+VT:VOL20:103:020,Lyndon and Island Pond Electric Railroad Co.,,1904,253-257 (199),charter,103,99,20
+VT:VOL20:103:021,"Lyndon, Bank of",,1854,136-140 (107),charter,103,99,21
+VT:VOL20:103:022,"Lyndon, Bank of",,1855,193-194 (115),capital stock enlarged,103,99,22
+VT:VOL20:103:023,"Lyndon, Bank of",,1862,126 (80),capital stock reduced,103,99,23
+VT:VOL20:103:024,Lyndon Carriage Co.,,1890,RFC II 57,charter,103,99,24
