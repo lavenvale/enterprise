@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-017.csv",
+  "csv_sha256": "051e889db3574028d103a34ec80a35c77ad08015bb17607251327f87543bb3d1",
+  "rows": 44,
+  "pages": [
+    {
+      "pdf_page": 17,
+      "printed_page": 15,
+      "rows": 44,
+      "review_render_sha256": "7c23aba359cceb34514ae74b84dcee3f443817cd5c2f854009f39d261c234208"
+    }
+  ],
+  "notes": [
+    "Capital changes annotated in parentheses are not extra certificates."
+  ]
+}

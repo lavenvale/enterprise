@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-018.csv",
+  "csv_sha256": "5aebda0b36eb5a94f33b8c136aec079401a1a3905bd591c6bf9f1fab69fce57f",
+  "rows": 44,
+  "pages": [
+    {
+      "pdf_page": 18,
+      "printed_page": 16,
+      "rows": 44,
+      "review_render_sha256": "aedb8200e92c39b36960b60e612d35e66201a3649b4fc0e0dd937c7385fc3927"
+    }
+  ],
+  "notes": [
+    "Hayes Manufacturing Company also appears on PDF17 with February 7, 1903; retain the two index entries without resolving company identity. Stock changes are not extra certificates."
+  ]
+}
