@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Railroad Companies. Printed page 128. Dates and Public Laws locators are cited instruments, not formation dates or legal outcomes.",
+  "csv": "page-136.csv",
+  "csv_sha256": "58b2f4f95034f722cc2916ea30e6364c65b1f1ed0917a7733d577cd323410d2a",
+  "rows": 26,
+  "pages": [
+    {
+      "pdf_page": 136,
+      "printed_page": 128,
+      "rows": 26,
+      "review_render_sha256": "24985d6ac79a60a2bdb888b7116cb8860fd646f0d3790f04ce1d6cf88617c2a1"
+    }
+  ]
+}
