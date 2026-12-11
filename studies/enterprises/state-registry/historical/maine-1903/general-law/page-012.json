@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-012.csv",
+  "csv_sha256": "fdd3d8c512360d0ee39140397fa656690f42f4cff05a7a947cf783707a5a8245",
+  "rows": 45,
+  "pages": [
+    {
+      "pdf_page": 12,
+      "printed_page": 10,
+      "rows": 45,
+      "review_render_sha256": "684fe4d16e0c0267425199db925255a782f58a2d8ec51224edbf24fb7509aa1c"
+    }
+  ],
+  "notes": [
+    "Parenthetical director and capital changes are not counted as certificates."
+  ]
+}
