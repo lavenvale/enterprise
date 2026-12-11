@@ -310,3 +310,20 @@ Available names are `corporation`, `general-partnership`, `limited-partnership`,
 `business-trusts`, and `amendment`. Re-export the same publisher revision as
 additional pages are captured and import against the same database to resume.
 Completeness is tracked per published snapshot, never for the statewide registry.
+
+### Iowa active and Rhode Island weekly receipts
+
+Iowa's December 8, 2026 active-only release contains 354,368 distinct registrations.
+The dated receipt replaces the older 351,617-row release in the site count without
+deleting the previous receipt. Neither release covers the full historical registry.
+
+Rhode Island's rolling official inventory provided 31 weekly new-entity files
+from May 10 through December 6, 2026. They include 11,699 verified observations
+across 8,213 distinct registry identifiers and one rejected row. Use the individual
+TSV links in the receipt, not the HTML index as a CSV endpoint. To preserve repeat
+observations, supply `source_record_identifier` as the file date plus physical row
+number when projecting each dated file through the Rhode Island adapter. Paper
+records, inactive entities, and complete statewide coverage are not implied.
+
+Only source-level metadata is published for these captures. No raw rows, agent
+names, officer details, or addresses are included in the site build.

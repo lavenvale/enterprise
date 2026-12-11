@@ -1,0 +1,264 @@
+{
+  "state": "RI",
+  "inventory": "https://business.sos.ri.gov/corp/WeeklyCorpExport/WeeklyCorpExportList.asp",
+  "retrieved_at": "2026-12-11T16:00:11.018525+00:00",
+  "scope": "Rolling weekly newly formed entities; not a statewide active or historical registry. Repeated IDs can appear in multiple observations.",
+  "published_week_start": "2026-05-10",
+  "published_week_end": "2026-12-06",
+  "listed_files": 31,
+  "captured_files": 31,
+  "source_rows": 11700,
+  "normalized_observations": 11699,
+  "distinct_registry_ids": 8213,
+  "rejected_rows": 1,
+  "files": [
+    {
+      "weekly_file": "2026-05-10",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/05102026.txt",
+      "sha256": "96f0edb12575f82208f90edf29c90de8aac3ba95ffb37f98beb8871e4d93bb81",
+      "accepted": 189,
+      "rejected": 0,
+      "last_modified": "Sun, 10 May 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-05-17",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/05172026.txt",
+      "sha256": "962e1a5628baaf079923e63b4dd7ccd663410344a3039e0298723d5bc57926a6",
+      "accepted": 415,
+      "rejected": 0,
+      "last_modified": "Sun, 17 May 2026 04:00:16 GMT"
+    },
+    {
+      "weekly_file": "2026-05-24",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/05242026.txt",
+      "sha256": "18b3f23dbf39b71b26630ad5e140df0039678ba660a0c5e55c55c9d7b2b959bf",
+      "accepted": 403,
+      "rejected": 0,
+      "last_modified": "Sun, 24 May 2026 04:00:15 GMT"
+    },
+    {
+      "weekly_file": "2026-05-31",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/05312026.txt",
+      "sha256": "cc15a3a6050202de28ff316ab51e42f1d37d0db6e0acf0d5ffb577c7027162c0",
+      "accepted": 419,
+      "rejected": 0,
+      "last_modified": "Sun, 31 May 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-06-07",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/06072026.txt",
+      "sha256": "5c4e3023b3ec5c10928ef23c2342b93a15f58e36bb22db329c3848d1808e1cce",
+      "accepted": 396,
+      "rejected": 0,
+      "last_modified": "Sun, 07 Jun 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-06-14",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/06142026.txt",
+      "sha256": "ddf656dcc947df9130c77659579b1a95248fd8902804447e20f19d7fdf84f2d7",
+      "accepted": 434,
+      "rejected": 0,
+      "last_modified": "Sun, 14 Jun 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-06-21",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/06212026.txt",
+      "sha256": "569c8971b929beecaf36519a1943f15816887d58ae4aa3d2dc2cae6c1a58e7f1",
+      "accepted": 333,
+      "rejected": 0,
+      "last_modified": "Sun, 21 Jun 2026 04:00:15 GMT"
+    },
+    {
+      "weekly_file": "2026-06-28",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/06282026.txt",
+      "sha256": "5b27d9e41eeee7c60f3a8456cf1a9c402b503fb8187f0f74d958e1bae0a7968e",
+      "accepted": 516,
+      "rejected": 0,
+      "last_modified": "Sun, 28 Jun 2026 04:00:15 GMT"
+    },
+    {
+      "weekly_file": "2026-07-05",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/07052026.txt",
+      "sha256": "d2efd14929b380a69e81025534a2e0883b962fb1a3a460d2666a80b23fbb571f",
+      "accepted": 337,
+      "rejected": 0,
+      "last_modified": "Sun, 05 Jul 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-07-12",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/07122026.txt",
+      "sha256": "9f22218353a49cca515bd099108002a56e872f5d152fc8e9f4b7f2b188915be7",
+      "accepted": 341,
+      "rejected": 0,
+      "last_modified": "Sun, 12 Jul 2026 04:00:12 GMT"
+    },
+    {
+      "weekly_file": "2026-07-19",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/07192026.txt",
+      "sha256": "e3330ee111ed69631b6e4e63ff8243891bc2e1152e366fbcb6104d7fb0d626a2",
+      "accepted": 206,
+      "rejected": 0,
+      "last_modified": "Sun, 19 Jul 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-07-26",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/07262026.txt",
+      "sha256": "bc90fa639b22bf62fbe768e1b78a8da60acc01160af26f4fb8f4c44b710ddf65",
+      "accepted": 404,
+      "rejected": 0,
+      "last_modified": "Sun, 26 Jul 2026 04:00:12 GMT"
+    },
+    {
+      "weekly_file": "2026-08-02",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/08022026.txt",
+      "sha256": "649dd4b7d35b57d2bdea468e22e391b86d114152aab900ccfa977ecf29864436",
+      "accepted": 408,
+      "rejected": 0,
+      "last_modified": "Sun, 02 Aug 2026 04:00:11 GMT"
+    },
+    {
+      "weekly_file": "2026-08-09",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/08092026.txt",
+      "sha256": "3038343d086ffeb45a2b393b3874ee8664b0a8ddccbbdbfe186fc7b6760f26c5",
+      "accepted": 429,
+      "rejected": 0,
+      "last_modified": "Sun, 09 Aug 2026 04:00:12 GMT"
+    },
+    {
+      "weekly_file": "2026-08-16",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/08162026.txt",
+      "sha256": "9115c39bf85256090fe775bf45a4b6fedad96f582efc72318df6d73088e7f945",
+      "accepted": 365,
+      "rejected": 0,
+      "last_modified": "Sun, 16 Aug 2026 04:00:12 GMT"
+    },
+    {
+      "weekly_file": "2026-08-23",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/08232026.txt",
+      "sha256": "058dc79d5612b83767f47ea0ebc69b2446724d95999adf256628a139d71cd758",
+      "accepted": 455,
+      "rejected": 0,
+      "last_modified": "Sun, 23 Aug 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-08-30",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/08302026.txt",
+      "sha256": "9f62319232eb14688f95f7d4f88dd6480daaff047f808d843fb2159f97e02c97",
+      "accepted": 366,
+      "rejected": 0,
+      "last_modified": "Sun, 30 Aug 2026 04:00:15 GMT"
+    },
+    {
+      "weekly_file": "2026-09-06",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/09062026.txt",
+      "sha256": "b4a638a57f830245a39c11863a237f392fa213817c65da1b68cc2cebb878700e",
+      "accepted": 422,
+      "rejected": 0,
+      "last_modified": "Sun, 06 Sep 2026 04:00:09 GMT"
+    },
+    {
+      "weekly_file": "2026-09-13",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/09132026.txt",
+      "sha256": "bba5177e6d575e3d840b79ca227eeb347d76ba21da3fe560ce6d3b43cefeab86",
+      "accepted": 351,
+      "rejected": 0,
+      "last_modified": "Sun, 13 Sep 2026 04:00:11 GMT"
+    },
+    {
+      "weekly_file": "2026-09-20",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/09202026.txt",
+      "sha256": "99f4376ddec57bada138ba32d2cdecd51beb04584ac34348cd6341970df1dd8c",
+      "accepted": 453,
+      "rejected": 0,
+      "last_modified": "Sun, 20 Sep 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-09-27",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/09272026.txt",
+      "sha256": "01f1ce9eea95050725b39940fcd34377f9eae718e6b5927cbd547fb21ba4383f",
+      "accepted": 459,
+      "rejected": 0,
+      "last_modified": "Sun, 27 Sep 2026 04:00:12 GMT"
+    },
+    {
+      "weekly_file": "2026-10-04",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/10042026.txt",
+      "sha256": "8ec71eeffd27cda1461be9909f16c93a3f31f6c6d731d231dcec9a8a23065288",
+      "accepted": 355,
+      "rejected": 0,
+      "last_modified": "Sun, 04 Oct 2026 04:00:11 GMT"
+    },
+    {
+      "weekly_file": "2026-10-11",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/10112026.txt",
+      "sha256": "cda1d617526765a887eb836609569b12ee72d840e09044dc61fcf68904a41218",
+      "accepted": 384,
+      "rejected": 0,
+      "last_modified": "Sun, 11 Oct 2026 04:00:11 GMT"
+    },
+    {
+      "weekly_file": "2026-10-18",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/10182026.txt",
+      "sha256": "30e8949a122a9910b0007469969d1c5f14350532b0a4b609576e38d71ad59ca2",
+      "accepted": 351,
+      "rejected": 0,
+      "last_modified": "Sun, 18 Oct 2026 04:00:12 GMT"
+    },
+    {
+      "weekly_file": "2026-10-25",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/10252026.txt",
+      "sha256": "0b8e15bf687086db99735aa2831bd6cfd4e85b0351a8f43f093c04689b48c764",
+      "accepted": 423,
+      "rejected": 0,
+      "last_modified": "Sun, 25 Oct 2026 04:00:13 GMT"
+    },
+    {
+      "weekly_file": "2026-11-01",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/11012026.txt",
+      "sha256": "c569fc035299e3e5539bc013d75a408535c22e904738339afe32a8763babcce4",
+      "accepted": 388,
+      "rejected": 0,
+      "last_modified": "Sun, 01 Nov 2026 04:00:11 GMT"
+    },
+    {
+      "weekly_file": "2026-11-08",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/11082026.txt",
+      "sha256": "f408d2febe16b05385d81ec0df3b0c66aa39ebf05e1654c35957d253e351b4c5",
+      "accepted": 359,
+      "rejected": 0,
+      "last_modified": "Sun, 08 Nov 2026 05:00:12 GMT"
+    },
+    {
+      "weekly_file": "2026-11-15",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/11152026.txt",
+      "sha256": "65a3264127a6b3b7edeade42ac834a4311aff604a8590e8653f567a0c33f5881",
+      "accepted": 443,
+      "rejected": 0,
+      "last_modified": "Sun, 15 Nov 2026 05:00:11 GMT"
+    },
+    {
+      "weekly_file": "2026-11-22",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/11222026.txt",
+      "sha256": "e5637101bb858df20b99615a7fb5ff6f407302b1996129ee796a41f06cdafebf",
+      "accepted": 333,
+      "rejected": 1,
+      "last_modified": "Sun, 22 Nov 2026 05:00:12 GMT"
+    },
+    {
+      "weekly_file": "2026-11-29",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/11292026.txt",
+      "sha256": "9ee392fb586e91df9d1845c21a59496e35748655a8289d8b4975a4142f5cd365",
+      "accepted": 317,
+      "rejected": 0,
+      "last_modified": "Sun, 29 Nov 2026 05:00:15 GMT"
+    },
+    {
+      "weekly_file": "2026-12-06",
+      "source": "https://business.sos.ri.gov/WeeklyCorpExportFiles/12062026.txt",
+      "sha256": "f6db18635fa01bcef85ce17b6cd94bb31744cd9552f619bfa32e8b8888544449",
+      "accepted": 245,
+      "rejected": 0,
+      "last_modified": "Sun, 06 Dec 2026 05:00:12 GMT"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "state": "IA",
+  "source": "https://data.iowa.gov/catalog/dataset/554",
+  "retrieval_url": "https://idh-be.iowa.gov/api/v1/datasets/554/rows.csv",
+  "license": "CC BY 4.0",
+  "official_revision": "2026-12-08",
+  "retrieved_at": "2026-12-11T15:57:32Z",
+  "complete_for_export": true,
+  "coverage": "Active entities only; not a complete historical statewide registry.",
+  "source_rows": 354368,
+  "normalized_rows": 354368,
+  "distinct_ids": 354368,
+  "rejected_rows": 0,
+  "duplicate_ids": 0,
+  "source_bytes": 106214968,
+  "source_sha256": "6fe2108ec3341372b72b26ae04c2d7e8d43a0436f5aefe3d1dfaf7bc57c4d6b2",
+  "normalized_sha256": "1c800b4599b9298456ad8d5c170925f2cc56511c1290c767cdcb5f516bcaad5a",
+  "columns": [
+    "corp_number",
+    "legal_name",
+    "corporation_type",
+    "effective_date",
+    "status"
+  ]
+}
