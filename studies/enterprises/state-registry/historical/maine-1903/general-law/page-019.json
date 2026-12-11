@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-019.csv",
+  "csv_sha256": "b42bdcdeff2469f733ad9ae47e5e0ca47cefbce5e1f160670c0439011286d9aa",
+  "rows": 43,
+  "pages": [
+    {
+      "pdf_page": 19,
+      "printed_page": 17,
+      "rows": 43,
+      "review_render_sha256": "f0537a8d442a72e4f44d5c63d8729821d026cbec56e75a9b0802837b9b26e429"
+    }
+  ],
+  "notes": [
+    "Capital and director changes in annotations are not extra certificate rows."
+  ]
+}
