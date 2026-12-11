@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Hotel Companies. Printed page 56. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Statutory dates and locators checked against the printed scan; repeat headings retained.",
+  "csv": "page-064.csv",
+  "csv_sha256": "62beb74a5a82b4dccd366d0df2140fd19c4848717fe6032c9b208f2369a4225c",
+  "rows": 16,
+  "pages": [
+    {
+      "pdf_page": 64,
+      "printed_page": 56,
+      "rows": 16,
+      "review_render_sha256": "5418b6beeca62474695339638dc532f5ae12537dddb9fc19c5b9d1f64e1a617e"
+    }
+  ]
+}
