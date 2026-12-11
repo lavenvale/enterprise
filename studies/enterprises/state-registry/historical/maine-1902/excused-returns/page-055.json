@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "Official 1903 report: Corporations excused from making returns. Historical index observations, not formations or a count of active entities.",
+  "csv": "page-055.csv",
+  "csv_sha256": "adf5d5be6cd113223ee0e7fab492b28e72fa7527ca4e5f8850057d5e1b9bcf2e",
+  "rows": 25,
+  "pages": [
+    {
+      "pdf_page": 55,
+      "printed_page": 53,
+      "rows": 25,
+      "review_render_sha256": "552999e447b0d8eebc97b55df725d40ae37c777ff6f9bdfa0b3a0efc6ff5dddd"
+    }
+  ],
+  "notes": [
+    "Section continuation. No per-entry dates are given. Former names are transcribed as historical evidence, not inferred transaction dates."
+  ]
+}
