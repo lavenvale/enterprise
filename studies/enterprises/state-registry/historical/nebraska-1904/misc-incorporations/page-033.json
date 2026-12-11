@@ -1,0 +1,20 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-033.csv",
+  "csv_sha256": "407c28114536db1c5af85b88ab7449b6be5a7121ca91ef51c3376348aee080a1",
+  "rows": 30,
+  "pages": [
+    {
+      "pdf_page": 33,
+      "printed_page": 35,
+      "rows": 30,
+      "review_render_sha256": "f9babc008b1e99715011c7cd9f201163f723e8ebbc6445fc3957b542aa7d4c6e"
+    }
+  ],
+  "notes": [
+    "Source instrument labels Arts. & Amd. and Res. & Arts. retained. Similar names with different places are separate source rows.",
+    "February 29, 1904 and the printed McCool Junction abbreviation verified visually."
+  ]
+}
