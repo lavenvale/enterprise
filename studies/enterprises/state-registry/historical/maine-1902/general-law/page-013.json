@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-013.csv",
+  "csv_sha256": "a381b744f9b686d3787a159f50680f6ab18f7dd1e8e6616e834ec6085fcba54b",
+  "rows": 34,
+  "pages": [
+    {
+      "pdf_page": 13,
+      "printed_page": 11,
+      "rows": 34,
+      "review_render_sha256": "e14d876fe71663235e6f75bde04ce0a1aaa2b8b9aa689adb036fdfb27a2c434d"
+    }
+  ],
+  "notes": [
+    "Commonwealth Peat Fuel Company changed par value December 13, 1902."
+  ]
+}
