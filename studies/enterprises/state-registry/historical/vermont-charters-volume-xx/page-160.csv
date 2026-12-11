@@ -1,0 +1,24 @@
+source_row_id,corporate_name_as_indexed,place_as_indexed,reference_year,locator_as_indexed,reference_type,pdf_page,printed_page,row
+VT:VOL20:160:001,St. Albans Hospital,,1882,150-151 (163),charter,160,156,1
+VT:VOL20:160:002,St. Albans Hotel Co.,,1852,165-166 (121),charter,160,156,2
+VT:VOL20:160:003,St. Albans Hotel Co.,,1863,106-107 (82),charter,160,156,3
+VT:VOL20:160:004,St. Albans Iron and Steel Works,,1872,264-267 (172),charter,160,156,4
+VT:VOL20:160:005,St. Albans Manufacturing Co.,,1815,104-106 (93),charter,160,156,5
+VT:VOL20:160:006,St. Albans Manufacturing Co.,,1865,140-141 (108),charter,160,156,6
+VT:VOL20:160:007,St. Albans Manufacturing Co.,,1880,177 (178),types of manufactured items,160,156,7
+VT:VOL20:160:008,St. Albans Marble Co.,,1866,170-171 (13 8),charter,160,156,8
+VT:VOL20:160:009,St. Albans Messenger Co.,,1891,RFC III 8,charter,160,156,9
+VT:VOL20:160:010,St. Albans Messenger and Advertiser Co.,,1880,RFC I 280,charter,160,156,10
+VT:VOL20:160:011,St. Albans Plattsburgh and Grand Isle Ferry Co.,,1868,139-140 (104),charter,160,156,11
+VT:VOL20:160:012,St. Albans Point Butter and Cheese Factory,,1881,RFC I 243,charter,160,156,12
+VT:VOL20:160:013,St. Albans Point Creamery,,1882,RFC I 245,charter,160,156,13
+VT:VOL20:160:014,"St. Albans Printing, Binding and Paper Manufacturing Co.",,1867,196-197 (151),charter,160,156,14
+VT:VOL20:160:015,"St. Albans Printing, Binding and Paper Manufacturing Co.",,1874,225 (141),name changed to ST. ALBANS ADVERTISER COMPANY,160,156,15
+VT:VOL20:160:016,St. Albans Safe Deposit Co.,,1896,281-282 (190),charter,160,156,16
+VT:VOL20:160:017,St. Albans Savings Bank,,1878,189 (194),charter,160,156,17
+VT:VOL20:160:018,St. Albans Steamboat Co.,,1826,81-83 (61),charter,160,156,18
+VT:VOL20:160:019,St. Albans Street Railway Co.,,1892,243-245 (140),charter,160,156,19
+VT:VOL20:160:020,St. Albans Street Railway Co.,,1898,164-168 (178),words added; rights; may use streets and highways; may take land; damages; capital stock,160,156,20
+VT:VOL20:160:021,St. Albans Street Railway Co.,,1900,129 (156),freight,160,156,21
+VT:VOL20:160:022,St. Albans Street Railway Co.,,1904,265-266 (206),capital stock,160,156,22
+VT:VOL20:160:023,St. Albans Telephone Exchange Co.,,1882,RFC I 224,charter,160,156,23
