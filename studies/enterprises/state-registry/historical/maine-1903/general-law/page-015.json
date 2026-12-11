@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-015.csv",
+  "csv_sha256": "d1ddb0bdbbb25d94e0b6ccf3c12298f83b085ecd6ed8a0f5ab367737e620ea3b",
+  "rows": 45,
+  "pages": [
+    {
+      "pdf_page": 15,
+      "printed_page": 13,
+      "rows": 45,
+      "review_render_sha256": "8d251bee823e967e0b7a02b16c3a86d164051d2d6f84491e34a7469fd0ed0263"
+    }
+  ],
+  "notes": [
+    "Falls Rivet and Machine Company and Falls Rivet and Machinery Company are separate same-day lines as printed, not resolved distinct entities."
+  ]
+}
