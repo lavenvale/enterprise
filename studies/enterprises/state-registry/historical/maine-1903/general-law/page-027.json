@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-027.csv",
+  "csv_sha256": "8355c24962fc93c69646663f3e6475cf680c291e7fc38682825b9df3f3976c6c",
+  "rows": 42,
+  "pages": [
+    {
+      "pdf_page": 27,
+      "printed_page": 25,
+      "rows": 42,
+      "review_render_sha256": "3f8d80d07c8b834b14a892bd065ebdd0afdcaa121d3a2980c515f1d312139af1"
+    }
+  ],
+  "notes": [
+    "Railway Dry Refrigerating & Ventilator Company became Continental Equipment Company on November 9, 1903; amendments and capital/director changes are not new certificate rows."
+  ]
+}

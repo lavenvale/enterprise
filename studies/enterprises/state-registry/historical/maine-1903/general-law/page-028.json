@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-028.csv",
+  "csv_sha256": "5228510af2df939f1ba57ca9aba027c82c950f2f1d7250008aaaff3e3b181572",
+  "rows": 46,
+  "pages": [
+    {
+      "pdf_page": 28,
+      "printed_page": 26,
+      "rows": 46,
+      "review_render_sha256": "a411f1765898a27fdc31ace91231a73df93b90c921bbd57eb656683d89efddea"
+    }
+  ],
+  "notes": [
+    "Skinner & Cole Organ Company became Cole Organ Company on September 9, 1903. Standard Petroleum is indexed as printed, without inferring an antitrust event."
+  ]
+}
