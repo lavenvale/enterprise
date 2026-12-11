@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-016.csv",
+  "csv_sha256": "5f9f84e1222055042216dcee41ffaf5ff4b2b07db4657dfa62fd15153282b76f",
+  "rows": 40,
+  "pages": [
+    {
+      "pdf_page": 16,
+      "printed_page": 14,
+      "rows": 40,
+      "review_render_sha256": "c32176a80830a9a45427b31d73d1167f485bb9292cbe948d8548808d51bfc0ca"
+    }
+  ],
+  "notes": [
+    "Four Gately/Brennan name variants are separate same-day lines as printed. Later name, director, stock and capitalization changes are not counted as separate certificates."
+  ]
+}
