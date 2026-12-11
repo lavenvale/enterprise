@@ -1059,6 +1059,24 @@
       "automation": "unreviewed",
       "sources": [
         {
+          "key": "weekly-new-entities",
+          "title": "Rhode Island weekly new-entity exports",
+          "access": "csv",
+          "citation": "https://business.sos.ri.gov/corp/WeeklyCorpExport/WeeklyCorpExportList.asp",
+          "coverage": "Rolling weekly newly formed entity observations; not a full active or historical registry. Use the individual official TSV downloads linked from the inventory.",
+          "fields": {
+            "registry_identifier": "corp_id",
+            "legal_name": "corp_name",
+            "registry_reported_formation_on": "incorp_dt",
+            "effective_on": "effect_dt",
+            "entity_type": "charter",
+            "domicile": "state_of_incorp",
+            "source_record_identifier": "source_record_identifier"
+          },
+          "delimiter": "\t",
+          "namespace": "registry"
+        },
+        {
           "key": "registry",
           "title": "Rhode Island corporate registry",
           "access": "order",
