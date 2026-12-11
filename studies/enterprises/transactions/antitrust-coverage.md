@@ -119,3 +119,16 @@ Three dockets in the [DOJ district index](https://www.justice.gov/atr/judgment-t
 | 45 C 620 | U. S. Machine Corporation | [1945-05-03](https://www.justice.gov/atr/page/file/1147271/dl?inline=#page=2) | Entered consent judgment restraining coordinated pricing and bid practices for stoker installation and requiring destruction of protected-inquiry files. No findings of fact entered. |
 
 **Receipt:** Three original entered judgments inspected across three dockets; each docket matched the termination order. A fourth original in the Rail Joint docket is indexed but not inspected. Zero graph identities admitted or plot markers added pending exact entity review. Next new district-table docket: White Cap Company, 46 C 861; retain the June 1946 Rail Joint original as an unresolved document.
+
+## Northern District of Illinois legacy dockets: fifth source tranche
+
+Four entered instruments across three dockets, in [DOJ district-table order](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district). The [docket list](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=5) and [operative termination](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) provide separate June 12, 2019 termination evidence. None of these consents is a factual merits finding.
+
+| Docket | Historic caption or covered party group | Original entry | Disposition and scope |
+| --- | --- | --- | --- |
+| 46 C 861 | White Cap Company | [1948-06-17](https://www.justice.gov/atr/page/file/1147276/dl?inline=#page=1) | Consent injunction against tying sealing machinery to closures and an order to offer nonexclusive patent licenses. The decree identifies the defendant as a Delaware corporation with its principal office in Chicago. |
+| 46 C 1332 | Bausch & Lomb Optical Company, et al. | [1951-05-16](https://www.justice.gov/atr/page/file/1150286/dl?inline=#page=8) | Final consent judgment covering corporate defendants, covered doctors, and defendant buyers with different operative terms. Addresses ophthalmic dispensing and rebates. Do not attach the decree to every name without matching the applicable clause. |
+| 46 C 1332 | Named doctors, same caption | [1948-07-26](https://www.justice.gov/atr/page/file/1150281/dl?inline=#page=2) | Separate consent injunction directed at the doctors and prescription-related rebates. Do not mark a corporate defendant with this earlier instrument. |
+| 46 C 1289 | Automatic Sprinkler Company of America, et al. | [1948-02-20, district index](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district) | [Entered consent text](https://www.justice.gov/atr/page/file/1149016/dl?inline=#page=3) cancels specified agreements, restrains covered exclusive dealing, and imposes nonexclusive patent-licensing obligations. Exact entry date is from the DOJ district index. |
+
+**Receipt:** Four original instruments inspected, three dockets located in the termination order, zero graph identities admitted and zero markers added. Next district-table docket: American Optical Company, 46 C 1333. The separate June 1946 Rail Joint document remains an open evidence lead.

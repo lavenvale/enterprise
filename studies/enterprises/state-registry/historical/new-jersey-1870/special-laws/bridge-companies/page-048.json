@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Bridge Companies. Printed page 40. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Proprietors of the New Brunswick Bridge: the June 1 citation at P. L. p. 528 is not counted because the final year digit is unclear in the scan; needs independent statute corroboration.",
+  "csv": "page-048.csv",
+  "csv_sha256": "b68dc074257fed68638dfb41ddea296988b65d45bc7c83875a2b9fadcee97061",
+  "rows": 24,
+  "pages": [
+    {
+      "pdf_page": 48,
+      "printed_page": 40,
+      "rows": 24,
+      "review_render_sha256": "f6e65ee901f28e34f1b265db385cb2ba96f3e04b7b5d86210bbe2d9e809f631f"
+    }
+  ]
+}

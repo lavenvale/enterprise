@@ -1,0 +1,18 @@
+{
+  "authority": "Nebraska Secretary of State; digitized by Nebraska Library Commission",
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1902.pdf",
+  "source_sha256": "e7959bf89b91743880d5c38b13844e0ac07cc0e3acce017eb07567531adc83de",
+  "source_size_bytes": 36180912,
+  "scope": "Railroad Incorporations; filing observations, not unique companies. Concluding page: one indexed filing. Both railroad pages contain 23 observations. The department-wide printed total of 881 instruments does not reconcile on its face to the two transcribed section totals (810 miscellaneous plus 23 railroad); scope and omissions remain unverified.",
+  "csv": "railroad-page-054.csv",
+  "csv_sha256": "c9f620427ae743bf1b21f94a91066be40fbe75dee260c3608b6f4436bf19ffea",
+  "rows": 1,
+  "pages": [
+    {
+      "pdf_page": 54,
+      "printed_page": 56,
+      "rows": 1,
+      "review_render_sha256": "7e25c7ba9a74af214f9339cdf46771e53e18675b6b22a8a972a63ef5c52d1b69"
+    }
+  ]
+}

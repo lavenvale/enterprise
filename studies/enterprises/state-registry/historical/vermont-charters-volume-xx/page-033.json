@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 29 of Vermont State Papers Volume XX. Includes name changes and 1878 permission to merge, not evidence that the merger closed. Dated references represent indexed legal instruments only.",
+  "csv": "page-033.csv",
+  "csv_sha256": "06192074146de9177ba8248696afa7a36c919b0d45093b7f281c204588e2acb6",
+  "rows": 26,
+  "name_headings": 15,
+  "pages": [
+    {
+      "pdf_page": 33,
+      "printed_page": 29,
+      "rows": 26,
+      "review_render_sha256": "ac156590d3e736993ef616ff565596f4be59b25e275b65a44e42a5bac71c40e5"
+    }
+  ]
+}

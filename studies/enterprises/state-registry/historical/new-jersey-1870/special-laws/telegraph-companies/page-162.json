@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Telegraph Companies. Printed page 154. Dates and Public Laws locators are cited instruments, not formation dates or legal outcomes.",
+  "csv": "page-162.csv",
+  "csv_sha256": "17b5e57eac3a1062d93607c501bc06bebf1950b36117bea4f4f09e2b2c3f1276",
+  "rows": 10,
+  "pages": [
+    {
+      "pdf_page": 162,
+      "printed_page": 154,
+      "rows": 10,
+      "review_render_sha256": "d418f715a5252aeed4874c01017db3751a1bc84207077b705a2e73e0534a0159"
+    }
+  ]
+}

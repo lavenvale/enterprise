@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Navigation Companies. Printed page 121. Dates and Public Laws locators are cited instruments, not formation dates or legal outcomes.",
+  "csv": "page-129.csv",
+  "csv_sha256": "a1221a624584144e263380c8c4bd55d8e56a950d99bf5775c1a1f59493c75e42",
+  "rows": 8,
+  "pages": [
+    {
+      "pdf_page": 129,
+      "printed_page": 121,
+      "rows": 8,
+      "review_render_sha256": "14232b56507d9d53c450103890e5d5075f7f29748fad4b1663d56860ae878055"
+    }
+  ]
+}

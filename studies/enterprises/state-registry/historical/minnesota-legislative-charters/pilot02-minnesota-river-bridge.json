@@ -1,0 +1,34 @@
+{
+  "state": "MN",
+  "scope": "Minnesota River Bridge Company territorial charter and state charter amendment. No verified construction completion or modern registry coverage.",
+  "publisher": "Minnesota Office of the Revisor of Statutes",
+  "csv": "pilot02-minnesota-river-bridge.csv",
+  "csv_sha256": "c8fb4f896b05408105daf4b4ca701143cce751b7a04c4651c63ec37d3e04fceb",
+  "rows": 2,
+  "sources": [
+    {
+      "url": "https://www.revisor.mn.gov/laws/1857/0/General%2BLaws/Chapter/76/pdf/",
+      "pdf_sha256": "2df49ff0f20815e72090683d6f49e19b3a45c52bdf27ed59360ba25e37e75fb3",
+      "review_pages": [
+        {
+          "pdf_page": 1,
+          "render_sha256": "da1f0db0553acbbfddea5741c69da88019bdfa829f671a4b7b9a4a7c59dd9317"
+        },
+        {
+          "pdf_page": 2,
+          "render_sha256": "ec19d68c7d06ac0c9ea6a682e6741d3d22ad9c6337c1dd5fb3a5dcd8f7380772"
+        }
+      ]
+    },
+    {
+      "url": "https://www.revisor.mn.gov/laws/1860/0/Special%2BLaws/Chapter/62/pdf/",
+      "pdf_sha256": "00b2571cfecfd359f62d12511c23ca7c3d59691820db7c617c5feba13bd2119d",
+      "review_pages": [
+        {
+          "pdf_page": 1,
+          "render_sha256": "0cb8d78d54eca709b713da00d1ab2c340c96b291b988d2fe1ea7a7d7b1286cf1"
+        }
+      ]
+    }
+  ]
+}

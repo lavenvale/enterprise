@@ -1,0 +1,430 @@
+source_row_id,corporation_name_as_indexed,town_as_indexed,county_as_indexed,filed_on,archive_volume,archive_page,pdf_page,index_row
+DT:1878-1889:123:001,Security Bank of Clark Dakota,Clark,Clark,1888-06-05,2117,222,123,1
+DT:1878-1889:123:002,Security Bank of Clark Dakota,Clark,Clark,1888-06-27,2117,306,123,2
+DT:1878-1889:123:003,Security Bank of Dakota,Howard,Miner,1885-02-06,2111,227,123,3
+DT:1878-1889:123:004,Security Bank of Tyndall,Tyndall,Bon Homme,1889-01-03,2118,242,123,4
+DT:1878-1889:123:005,Security Improvement Company,Grand Forks,Grand Forks,1889-07-27,2119,310,123,5
+DT:1878-1889:123:006,Security Investment Company of Yankton Dakota,Yankton,Yankton,1886-11-13,2114,443,123,6
+DT:1878-1889:123:007,Security Life and Accident Association,Plankinton,Aurora,1889-01-29,2118,326,123,7
+DT:1878-1889:123:008,Security Loan & Trust Company,Casselton,Cass,1884-06-18,2110,306,123,8
+DT:1878-1889:123:009,Security Loan and Investment Company,Casselton,Cass,1889-09-12,2119,432,123,9
+DT:1878-1889:123:010,Security Mortgage & Investment Co.,Pierre,Hughes,1883-08-22,2109,149,123,10
+DT:1878-1889:123:011,Security Mortgage and Investment Company (acceptance of amendments),Pierre,Hughes,1888-11-08,2118,102,123,11
+DT:1878-1889:123:012,Security Mortgage and Investment Company (increase of stock),Pierre,Hughes,1887-05-20,2115,359,123,12
+DT:1878-1889:123:013,Segregated Iron Hill Mining Co.,Deadwood,Lawrence,1885-04-21,2111,431,123,13
+DT:1878-1889:123:014,Seventh Day Adventist Church of Badus,Badus,Lake,1884-07-13,2110,361,123,14
+DT:1878-1889:123:015,Seventh Day Adventists Church of Sioux Falls,Sioux Falls,Minnehaha,1882-03-14,2106,235,123,15
+DT:1878-1889:123:016,Sheldon Creamery Company,Sheldon,Ransom,1888-02-24,2116,495,123,16
+DT:1878-1889:123:017,Sheridan Mining Company,Deadwood,Lawrence,1888-08-29,2118,1,123,17
+DT:1878-1889:123:018,Sherman Cemetery Association,Sherman,Minnehaha,1889-08-15,2119,375,123,18
+DT:1878-1889:123:019,Shiloh Lodge A.F.& A. M. of Fargo,Fargo,Cass,1885-01-09,2111,149,123,19
+DT:1878-1889:123:020,Shiloh Silver Mining Company,Deadwood,Lawrence,1886-05-22,2113,437,123,20
+DT:1878-1889:123:021,Signal Publishing Company,Pierre,Hughes,1883-07-06,2109,66,123,21
+DT:1878-1889:123:022,Silver Bar Mining and Milling Company,Rapid City,Pennington,1887-06-22,2115,507,123,22
+DT:1878-1889:124:001,Silver Bar Mining Company,Lead City,Lawrence,1886-05-19,2113,375,124,1
+DT:1878-1889:124:002,Silver Belt Mining Company,Rapid City,Pennington,1886-06-02,2113,577,124,2
+DT:1878-1889:124:003,Silver Brick Mining Company,Lead City,Lawrence,1886-05-22,2113,448,124,3
+DT:1878-1889:124:004,Silver Chief Mining Company,Deadwood,Lawrence,1886-05-13,2113,264,124,4
+DT:1878-1889:124:005,Silver Coin Mining Company,Deadwood,Lawrence,1887-07-14,2116,1,124,5
+DT:1878-1889:124:006,Silver Hill Mining Company,Deadwood,Lawrence,1884-12-11,2111,118,124,6
+DT:1878-1889:124:007,Silver King Mining Company,Deadwood,Lawrence,1886-05-03,2113,104,124,7
+DT:1878-1889:124:008,Silver Mint Mining Company,Deadwood,Lawrence,1887-06-18,2115,500,124,8
+DT:1878-1889:124:009,Silver Mountain Mining Company,Deadwood,Lawrence,1886-05-13,2113,276,124,9
+DT:1878-1889:124:010,Silver Queen Mining Company,Deadwood,Lawrence,1886-06-02,2113,566,124,10
+DT:1878-1889:124:011,Silver Reef Mining Company,Deadwood,Lawrence,1886-05-03,2113,106,124,11
+DT:1878-1889:124:012,Silver Ridge Mining Co.,Deadwood,Lawrence,1885-01-06,2111,141,124,12
+DT:1878-1889:124:013,Silver Sheen Mining Company,Sturgis,Lawrence,1887-07-26,2116,26,124,13
+DT:1878-1889:124:014,Silver Star gold and Silver Mining Company,Terraville,Lawrence,1886-04-24,2113,57,124,14
+DT:1878-1889:124:015,Silver Treasure Mining Co.,Central City,Lawrence,1885-03-24,2111,356,124,15
+DT:1878-1889:124:016,Simpson Methodist Episcopal Church,,Moody,1888-09-13,2117,511,124,16
+DT:1878-1889:124:017,Simpson Methodist Episcopal Church,Newark,Marshall,1889-06-01,2119,11,124,17
+DT:1878-1889:124:018,Simpson Methodist Episcopal Church of Milnor,Milnor,Sargent,1886-03-26,2112,466,124,18
+DT:1878-1889:124:019,Simpson Park Association of Big Stone Lake,Big Stone City,Grant,1885-05-07,2111,486,124,19
+DT:1878-1889:124:020,Sinda Silver Mining & Smelting Co.,Deadwood,Lawrence,1881-08-29,2105,349,124,20
+DT:1878-1889:124:021,Singapore Mining Company,Deadwood,Lawrence,1889-01-21,2118,303,124,21
+DT:1878-1889:124:022,Sioux Banking Company,Watertown,Codington,1888-03-15,2116,562,124,22
+DT:1878-1889:125:001,Sioux Falls Abstract Title Company,Sioux Falls,Minnehaha,1889-08-05,2119,327,125,1
+DT:1878-1889:125:002,Sioux Falls and Denver Railroad Company,Sioux Falls,Minnehaha,1889-09-19,2119,444,125,2
+DT:1878-1889:125:003,Sioux Falls and Pacific Short Line Railroad,Sioux Falls,Minnehaha,1889-05-04,2119,77,125,3
+DT:1878-1889:125:004,Sioux Falls Bottling Works,Sioux Falls,Minnehaha,1887-05-12,2115,337,125,4
+DT:1878-1889:125:005,Sioux Falls Brewing Company,Sioux Falls,Minnehaha,1881-12-27,2106,93,125,5
+DT:1878-1889:125:006,Sioux Falls Brick Company,Sioux Falls,Minnehaha,1883-09-27,2109,209,125,6
+DT:1878-1889:125:007,Sioux Falls Camp (??),Sioux Falls,Minnehaha,1883-05-05,2108,282,125,7
+DT:1878-1889:125:008,Sioux Falls City Street Railway Company,Sioux Falls,Minnehaha,1887-03-22,2115,179,125,8
+DT:1878-1889:125:009,Sioux Falls Club,Sioux Falls,Minnehaha,1889-06-08,2119,156,125,9
+DT:1878-1889:125:010,Sioux Falls Congregational Ladies Aid Society,Sioux Falls,Minnehaha,1888-09-04,2117,510,125,10
+DT:1878-1889:125:011,Sioux Falls DeSmet and Northern Railway Company,DeSmet,Kingsbury,1888-06-08,2117,250,125,11
+DT:1878-1889:125:012,Sioux Falls Driving Park Associati0on,Sioux Falls,Minnehaha,1884-02-26,2110,12,125,12
+DT:1878-1889:125:013,Sioux Falls Electric Light & Power Co.,Sioux Falls,Minnehaha,1884-02-06,2109,460,125,13
+DT:1878-1889:125:014,Sioux Falls Exposition,Sioux Falls,Minnehaha,1882-03-04,2106,216,125,14
+DT:1878-1889:125:015,Sioux Falls Fairbank & Western Railroad Co.,Sioux Falls,Minnehaha,1884-11-25,2111,83,125,15
+DT:1878-1889:125:016,Sioux Falls Fence Company,Sioux Falls,Minnehaha,1883-10-27,2109,270,125,16
+DT:1878-1889:125:017,Sioux Falls Foundry & Machine Co.,Sioux Falls,Minnehaha,1884-08-02,2110,403,125,17
+DT:1878-1889:125:018,Sioux Falls Gas Company,Sioux Falls,Minnehaha,1883-09-05,2109,177,125,18
+DT:1878-1889:125:019,Sioux Falls Gas Light Company,Sioux Falls,Minnehaha,1888-05-02,2117,137,125,19
+DT:1878-1889:125:020,Sioux Falls Granite Company,Sioux Falls,Minnehaha,1887-12-21,2116,376,125,20
+DT:1878-1889:125:021,Sioux Falls Granite Company Limited,Sioux Falls,Minnehaha,1889-08-26,2119,397,125,21
+DT:1878-1889:125:022,Sioux Falls Hail Insurance Co.,Sioux Falls,Minnehaha,1885-02-05,2111,245,125,22
+DT:1878-1889:125:023,Sioux Falls Insurance Company,Sioux Falls,Minnehaha,1885-01-28,2111,197,125,23
+DT:1878-1889:126:001,Sioux Falls Investment and Improvement,Sioux Falls,Minnehaha,1889-08-13,2119,365,126,1
+DT:1878-1889:126:002,Sioux Falls Investment Company,Sioux Falls,Minnehaha,1889-03-19,2118,455,126,2
+DT:1878-1889:126:003,Sioux Falls Jasper Stone Co.,Sioux Falls,Minnehaha,1882-03-02,2106,203,126,3
+DT:1878-1889:126:004,Sioux Falls Law Library Association,Sioux Falls,Minnehaha,1885-10-15,2112,217,126,4
+DT:1878-1889:126:005,Sioux Falls Leader Company,Sioux Falls,Minnehaha,1883-05-28,2108,332,126,5
+DT:1878-1889:126:006,Sioux Falls Leisure Hour Club,Sioux Falls,Minnehaha,1883-09-03,2109,173,126,6
+DT:1878-1889:126:007,Sioux Falls Mutual Aid Association,Sioux Falls,Minnehaha,1883-12-31,2109,376,126,7
+DT:1878-1889:126:008,Sioux Falls Mutual Aid Association (acceptance of provisions),Sioux Falls,Minnehaha,1887-12-17,2116,358,126,8
+DT:1878-1889:126:009,Sioux Falls Printing and Supply Company,Sioux Falls,Minnehaha,1887-02-21,2115,71,126,9
+DT:1878-1889:126:010,Sioux Falls Public Library,Sioux Falls,Minnehaha,1886-08-04,2114,253,126,10
+DT:1878-1889:126:011,Sioux Falls Public Library Association,Sioux Falls,Minnehaha,1882-02-08,2106,170,126,11
+DT:1878-1889:126:012,Sioux Falls Publishing Co.,Sioux Falls,Minnehaha,1882-03-02,2106,205,126,12
+DT:1878-1889:126:013,Sioux Falls Railroad Company,Sioux Falls,Minnehaha,1883-05-22,2108,309,126,13
+DT:1878-1889:126:014,Sioux Falls Real Estate and Improvement Company,Sioux Falls,Minnehaha,1889-02-05,2118,343,126,14
+DT:1878-1889:126:015,Sioux Falls Safe Deposit Company,Sioux Falls,Minnehaha,1886-11-22,2114,454,126,15
+DT:1878-1889:126:016,Sioux Falls Savings Bank,Sioux Falls,Minnehaha,1886-10-15,2114,387,126,16
+DT:1878-1889:126:017,Sioux Falls Savings Bank (amendment of articles),Sioux Falls,Minnehaha,1888-07-09,2117,305,126,17
+DT:1878-1889:126:018,Sioux Falls Stock Yard Company,Sioux Falls,Minnehaha,1889-06-08,2119,169,126,18
+DT:1878-1889:126:019,Sioux Falls University,Sioux Falls,Minnehaha,1885-06-25,2112,19,126,19
+DT:1878-1889:126:020,Sioux Falls Water Company,Sioux Falls,Minnehaha,1884-06-26,2110,315,126,20
+DT:1878-1889:126:021,Sioux Falls Water Power Co.,Sioux Falls,Minnehaha,1882-05-20,2107,3,126,21
+DT:1878-1889:126:022,Sioux Falls Water Power Co.,Sioux Falls,Minnehaha,1879-09-18,2104,148,126,22
+DT:1878-1889:126:023,Sioux Falls Water Power Company,Sioux Falls,Minnehaha,1882-06-01,2107,24,126,23
+DT:1878-1889:127:001,Sioux Falls Woolen Mill Company,South Sioux Falls,Minnehaha,1888-12-31,2118,212,127,1
+DT:1878-1889:127:002,Sioux Falls Yankton and Denver Railroad Company,Sioux Falls,Minnehaha,1889-06-18,2119,204,127,2
+DT:1878-1889:127:003,Sioux Falls Yankton and North Western Railway Company,Sioux Falls,Minnehaha,1889-07-23,2119,299,127,3
+DT:1878-1889:127:004,Sioux Valley Loan & Trust Company,Watertown,Codington,1885-01-23,2111,186,127,4
+DT:1878-1889:127:005,Sisters of Mercy,Yankton,Yankton,1878-12-02,2104,31,127,5
+DT:1878-1889:127:006,Sitting Bull Places Mining Co.,Sitting Bull,Pennington,1880-05-27,2104,302,127,6
+DT:1878-1889:127:007,Skandavian Baptist Church of Lodi,Twp. 94,Clay,1883-02-13,2108,106,127,7
+DT:1878-1889:127:008,Skandi-American Loan and Trust banking,Sioux Falls,Minnehaha,1888-07-11,2117,296,127,8
+DT:1878-1889:127:009,Skandinavia Evangelical Lutheran Church of Sims,Sims,Morton,1885-11-25,2112,250,127,9
+DT:1878-1889:127:010,Skandinavian Lutheran Church of Yankton Dakota,Yankton,Yankton,1886-04-30,2113,87,127,10
+DT:1878-1889:127:011,Small Hopes Mining Company,Deadwood,Lawrence,1889-01-12,2118,271,127,11
+DT:1878-1889:127:012,Society of the Town of Tabor,Tabor,Bon Homme,1888-12-17,2118,196,127,12
+DT:1878-1889:127:013,Socrates Mining Company,Lead City,Lawrence,1886-05-19,2113,368,127,13
+DT:1878-1889:127:014,Solberg Norwegian Evangelical Lutheran Congregation,Blair,Jerauld,1887-02-21,2115,65,127,14
+DT:1878-1889:127:015,South Dakota Farm Agency,White Lake,Aurora,1884-12-03,2111,93,127,15
+DT:1878-1889:127:016,South Dakota Farm Mortgage Company,Iroquois,Kingsbury,1888-04-25,2117,124,127,16
+DT:1878-1889:127:017,South Dakota Investment Company,Redfield,Spink,1889-02-20,2118,389,127,17
+DT:1878-1889:127:018,South Dakota Investment Company,Vermillion,Clay,1889-10-31,2119,565,127,18
+DT:1878-1889:127:019,South Dakota Land and Improvement Company,Redfield,Spink,1889-10-12,2119,517,127,19
+DT:1878-1889:127:020,South Dakota Livestock Association,Pierre,Hughes,1885-05-19,2111,530,127,20
+DT:1878-1889:127:021,South Dakota Livestock Association (increase of stock),Pierre,Hughes,1887-01-24,2115,7,127,21
+DT:1878-1889:127:022,South Dakota Livestock Company,Watertown,Codington,1889-03-18,2118,446,127,22
+DT:1878-1889:128:001,South Dakota Mission Conference of the Methodist Episcopal Church,Fargo,Cass,1887-02-21,2115,61,128,1
+DT:1878-1889:128:002,South Dakota Plaining Mill Company,Sioux Falls,Minnehaha,1889-06-08,2119,158,128,2
+DT:1878-1889:128:003,South Dakota Publishing Company,Aberdeen,Brown,1889-10-10,2119,522,128,3
+DT:1878-1889:128:004,South Dakota Rapid Transit and Railway Company,Sioux Falls,Minnehaha,1889-05-17,2119,94,128,4
+DT:1878-1889:128:005,South Dakota Real Estate Association,Woonsocket,Sanborn,1887-02-16,2115,56,128,5
+DT:1878-1889:128:006,South Dakota Scandinavian American Building and Loan Association,Brookings,Brookings,1889-10-14,2119,510,128,6
+DT:1878-1889:128:007,South Dakota State Bindery Company,Madison,Lake,1889-04-26,2119,44,128,7
+DT:1878-1889:128:008,South Dakota Telephone and Telegraph Company,Huron,Beadle,1889-09-18,2119,449,128,8
+DT:1878-1889:128:009,South Dakota Title Insurance and Trust Company,Sioux Falls,Minnehaha,1889-10-31,2119,556,128,9
+DT:1878-1889:128:010,South Deadwood Carbonate Mining Co.,Deadwood,Lawrence,1881-08-16,2105,303,128,10
+DT:1878-1889:128:011,South Deadwood Hose company,Deadwood,Lawrence,1883-09-05,2109,175,128,11
+DT:1878-1889:128:012,South Eastern Dakota Agricultural Fair,Mitchell,Davison,1880-09-30,2104,386,128,12
+DT:1878-1889:128:013,South Eastern Dakota Railroad Company,Jamestown,Stutsman,1886-12-02,2114,475,128,13
+DT:1878-1889:128:014,South Eastern Dakota Telephone & Telegraph Co.,Yankton,Yankton,1882-06-12,2107,40,128,14
+DT:1878-1889:128:015,South Pleasant Norwegian Lutheran Church or Congregation,Walcott,Richland,1886-07-22,2114,196,128,15
+DT:1878-1889:128:016,South Shore Town Lot and Improvement Company,Watertown,Codington,1887-08-08,2116,79,128,16
+DT:1878-1889:128:017,South Sioux Falls Railroad and Rapid Transit Company,Sioux Falls,Minnehaha,1888-12-17,2118,209,128,17
+DT:1878-1889:128:018,Southeastern Dakota Industrial Association,Yankton,Yankton,1883-07-13,2109,90,128,18
+DT:1878-1889:128:019,Southeastern Dakota Telephone & Telegraph Co.,Yankton,Yankton,1882-11-04,2107,291,128,19
+DT:1878-1889:128:020,Southern Black Hills Mining Company,Custer City,Custer,1888-01-26,2116,412,128,20
+DT:1878-1889:128:021,Southern Dakota Mining Co.,Yankton,Yankton,1884-10-04,2111,6,128,21
+DT:1878-1889:128:022,Southern District Pharmaceutical Association,Flandreau,Moody,1887-03-15,2115,164,128,22
+DT:1878-1889:128:023,Southwestern Dakota Agricultural Association,Sioux Falls,Minnehaha,1886-03-19,2112,452,128,23
+DT:1878-1889:129:001,Southwestern Lumber Company,Lisbon,Ramsey,1883-07-14,2109,88,129,1
+DT:1878-1889:129:002,Spanish R. Mining Company,Deadwood,Lawrence,1886-07-20,2114,188,129,2
+DT:1878-1889:129:003,Spearfish and Southern Railroad Company,Spearfish,Lawrence,1889-02-27,2118,430,129,3
+DT:1878-1889:129:004,Spearfish Bald Mountain and Lead City Railroad Company,Spearfish,Lawrence,1889-02-05,2118,344,129,4
+DT:1878-1889:129:005,Spearfish Creek Toll Road Co.,Carbonate,Lawrence,1885-08-18,2112,153,129,5
+DT:1878-1889:129:006,Spearfish Hose Company No. 1,Spearfish,Lawrence,1888-05-05,2117,153,129,6
+DT:1878-1889:129:007,Spearfish Hotel Company,Spearfish,Lawrence,1887-04-09,2115,243,129,7
+DT:1878-1889:129:008,Spearfish Land and Building Association,Spearfish,Lawrence,1886-09-24,2114,359,129,8
+DT:1878-1889:129:009,Spearfish Milling Company,Spearfish,Lawrence,1883-06-11,2109,20,129,9
+DT:1878-1889:129:010,Spearfish Mining Company,Spearfish,Lawrence,1884-02-15,2109,476,129,10
+DT:1878-1889:129:011,Spearfish Music & Rink Association,Spearfish,Lawrence,1885-04-20,2111,415,129,11
+DT:1878-1889:129:012,Special Payment Consolidated Gold Mining Co.,Springfield,Bon Homme,1883-02-24,2108,120,129,12
+DT:1878-1889:129:013,Specie Payment Consolidated Gold Mining Co.,Springfield,Bon Homme,1881-11-01,2106,37,129,13
+DT:1878-1889:129:014,Spencer Jaspar Stone Company,Spencer,McCook,1888-05-18,2117,186,129,14
+DT:1878-1889:129:015,Spink County Agricultural Association,Redfield,Spink,1882-05-25,2107,10,129,15
+DT:1878-1889:129:016,Spink County Bank,Redfield,Spink,1884-04-18,2110,162,129,16
+DT:1878-1889:129:017,Spink County Land Irrigation and Improvement Company,Redfield,Spink,1889-09-10,2119,426,129,17
+DT:1878-1889:129:018,Spink County Union Agricultural Society,Ashton,Spink,1885-06-19,2112,15,129,18
+DT:1878-1889:129:019,Spirit Mound Cemetery Association Clay county,,Clay,1884-11-11,2111,54,129,19
+DT:1878-1889:129:020,Spiritwood Grand Rapids & Devils Lake Railroad,,Stutsman,1883-04-04,2108,208,129,20
+DT:1878-1889:129:021,Spring Creek Hydraulic & Quartz Mining Company,Deadwood,Lawrence,1883-10-29,2109,273,129,21
+DT:1878-1889:129:022,Spring Hill Cemetery Association,Gann Valley,Buffalo,1888-12-13,2118,172,129,22
+DT:1878-1889:130:001,Spring Valley Shire Horse Association,Spring Valley,Turner,1888-08-22,2117,547,130,1
+DT:1878-1889:130:002,Springdale Stock Ranche,Springdale Ranche,Fall River,1889-04-06,2118,505,130,2
+DT:1878-1889:130:003,Springwells Townsite Mill Power Company,Springwells,McPherson,1882-11-24,2107,311,130,3
+DT:1878-1889:130:004,Spruce Gulch Mining Company,Deadwood,Lawrence,1886-06-02,2113,581,130,4
+DT:1878-1889:130:005,Squaw Creek Silver Mining Co.,Deadwood,Lawrence,1881-08-20,2105,317,130,5
+DT:1878-1889:130:006,St. Aloysius Catholic Church of Sturgis,Sturgis,Lawrence,1888-06-18,2117,269,130,6
+DT:1878-1889:130:007,St. Aloysius Church of Lisbon,Lisbon,Ransom,1886-08-18,2114,282,130,7
+DT:1878-1889:130:008,St. Ansgar Norwegian Evangelical Lutheran Congregation of Minnehaha County Dakota,Taopi (twp),Minnehaha,1889-01-08,2118,387,130,8
+DT:1878-1889:130:009,St. Benedict Church,Stanley,Cass,1889-04-11,2118,522,130,9
+DT:1878-1889:130:010,St. Bernard's Ursuline College & Convent,Grand Forks,Grand Forks,1885-12-31,2112,326,130,10
+DT:1878-1889:130:011,St. Bridget's Church,Walshtown,Yankton,1884-02-02,2110,115,130,11
+DT:1878-1889:130:012,St. Cyril and Methodius Roman Catholic Church of Vodnang Dakota,Vodnany,Bon Homme,1888-10-22,2118,79,130,12
+DT:1878-1889:130:013,St. Frederick Roman Catholic Church at Frederick,Frederick,Brown,1889-04-17,2118,479,130,13
+DT:1878-1889:130:014,St. Gertrude's Church,Menno,Hutchinson,1884-01-31,2109,445,130,14
+DT:1878-1889:130:015,St. Helena's Roman Catholic Church of Ellendale,Ellendale,Dickey,1889-05-09,2118,542,130,15
+DT:1878-1889:130:016,St. James Catholic Church of Jamestown,Jamestown,Stutsman,1884-07-23,2110,385,130,16
+DT:1878-1889:130:017,St. James Protestant Episcopal Church of Jamestown,Jamestown,Stutsman,1881-08-27,2105,344,130,17
+DT:1878-1889:130:018,"St. Johannes Mutual Aid and Benefit Association of Wahpeton, Dakota Territory",Wahpeton,Richland,1887-07-21,2116,18,130,18
+DT:1878-1889:130:019,St. John Baptist Roman Catholic Church,St. John,Rolette,1887-12-17,2116,364,130,19
+DT:1878-1889:131:001,St. Johns and Immanuel's Evangelical Lutheran Church,,McIntosh,1889-10-31,2119,567,131,1
+DT:1878-1889:131:002,St. John's Evangelical Lutheran Congregation of Concord,Concord (twp),Lake,1886-12-07,2114,484,131,2
+DT:1878-1889:131:003,St. Johns Norwegian Evangelical Lutheran Church,Ash Creek,Clay,1886-01-11,2112,366,131,3
+DT:1878-1889:131:004,"St. John's Norwegian Evangelical Lutheran Congregation at St. Thomas, Pembina County Dakota Territory",St. Thomas,Pembina,1887-06-25,2115,427,131,4
+DT:1878-1889:131:005,St. John's Roman Catholic Church of Ransom,Ransom,Sargent,1889-05-09,2118,538,131,5
+DT:1878-1889:131:006,St. Joseph Convent Presentation Order of Fargo,Fargo,Cass,1883-12-27,2109,370,131,6
+DT:1878-1889:131:007,St. Joseph's Church of Elk Point,Elk Point,Union,1880-03-02,2104,216,131,7
+DT:1878-1889:131:008,St. Joseph's Roman Catholic Church,Mandan,Morton,1885-03-07,2111,289,131,8
+DT:1878-1889:131:009,St. Lawrence and Miller Rail Road Company,Miller,Hand,1887-02-14,2115,54,131,9
+DT:1878-1889:131:010,St. Lawrence Building Co. Limited,St. Lawrence,Hand,1884-02-29,2110,19,131,10
+DT:1878-1889:131:011,St. Lawrence Investment Company,Kimball,Brule,1884-08-21,2110,464,131,11
+DT:1878-1889:131:012,St. Marks Evangelical Lutheran Church,Fargo,Cass,1887-06-11,2115,268,131,12
+DT:1878-1889:131:013,St. Mary's German Catholic Church of Salem Dakota,Salem,McCook,1887-01-25,2115,10,131,13
+DT:1878-1889:131:014,St. Mary's Parish of Mitchell,Mitchell,Davison,1883-02-27,2108,131,131,14
+DT:1878-1889:131:015,St. Michael's Roman Catholic Church of Grand Forks,Grand Forks,Grand Forks,1884-07-26,2110,377,131,15
+DT:1878-1889:131:016,St. Olaf Norwegian Evangelical Lutheran Congregation,Maple River (twp),Ransom,1889-03-19,2118,418,131,16
+DT:1878-1889:131:017,St. Olaf Norwegian Evangelical Lutheran Congregation of Devils Lake Dakota,Devils Lake,Ramsey,1887-05-12,2115,317,131,17
+DT:1878-1889:131:018,St. Olafs Norck Evangeliske Lutherske Meuighed,Eldorado,Traill,1888-02-15,2116,454,131,18
+DT:1878-1889:131:019,St. Patrick Roman Catholic Church in Cavour,Cavour,Beadle,1884-08-06,2110,433,131,19
+DT:1878-1889:131:020,St. Paul Black Hills and Pacific Railway Company,Aberdeen,Brown,1887-07-01,2115,555,131,20
+DT:1878-1889:132:001,St. Paul Black Hills and Pacific Railway Company (Change of Direction of Railroad),Aberdeen,Brown,1889-01-05,2118,250,132,1
+DT:1878-1889:132:002,St. Paul Mining Company,Lead City,Lawrence,1886-05-19,2113,365,132,2
+DT:1878-1889:132:003,St. Paul Scandinavian Evangelical Lutheran Church,Gilby,Grand Forks,1889-03-25,2118,426,132,3
+DT:1878-1889:132:004,"St. Paul's Norwegian Evangelical Lutheran Congregation of Ransom Dakota County, Dakota Territory",Big Bend/Casey,Ransom,1889-03-19,2118,415,132,4
+DT:1878-1889:132:005,St. Peters Congregation of Hanges Synod,Twp. 93,Clay,1884-04-22,2110,175,132,5
+DT:1878-1889:132:006,St. Peters German Evangelical Lutheran Church of Huron,Huron,Beadle,1883-02-12,2108,92,132,6
+DT:1878-1889:132:007,St. Petri Evangelical Luthersk Mennghed,,Kingsbury,1885-09-05,2112,176,132,7
+DT:1878-1889:132:008,St. Procopins Roman Catholic Church of Ola Dakota,Ola (twp),Brule,1889-04-20,2119,18,132,8
+DT:1878-1889:132:009,St. Theresa's Church,Swan Lake,Turner,1884-01-31,2109,440,132,9
+DT:1878-1889:132:010,St. Thomas Aguinas Roman Catholic Church of DeSmet,DeSmet,Kingsbury,1887-03-10,2115,100,132,10
+DT:1878-1889:132:011,Standing Rock Mining Company,Lisbon,Ransom,1884-03-12,2110,66,132,11
+DT:1878-1889:132:012,Star and Bullock Hardware Company,Deadwood,Lawrence,1886-09-27,2114,361,132,12
+DT:1878-1889:132:013,Star Lodge No. 9 Ancient Free and Accepted Masons,Lead City,Lawrence,1887-07-26,2116,20,132,13
+DT:1878-1889:132:014,State Bank of Dakota,Columbia,Brown,1884-03-12,2110,63,132,14
+DT:1878-1889:132:015,State Bank of Emerado,Emerado,Grand Forks,1889-11-04,2119,576,132,15
+DT:1878-1889:132:016,State Livestock Association,Plankinton,Aurora,1889-03-21,2118,463,132,16
+DT:1878-1889:132:017,Steard Mining Company,Deadwood,Lawrence,1886-07-06,2114,151,132,17
+DT:1878-1889:132:018,Sterling Mining Company,Deadwood,Lawrence,1886-05-13,2113,246,132,18
+DT:1878-1889:132:019,Stokes Jennison Co.,Watertown,Codington,1885-07-29,2112,119,132,19
+DT:1878-1889:132:020,Stordals Norwegian Evangelical Lutheran Church,Dell Rapids,Minnehaha,1886-11-08,2114,422,132,20
+DT:1878-1889:133:001,Sturgis City and Red Rock Wagon Toll Road Co.,Deadwood,Lawrence,1880-06-18,2104,315,133,1
+DT:1878-1889:133:002,Sturgis Fire Protective Association,Sturgis,Lawrence,1888-06-05,2117,232,133,2
+DT:1878-1889:133:003,Stutsman County Agricultural and Sporting Association,Jamestown,Stutsman,1887-08-06,2116,71,133,3
+DT:1878-1889:133:004,Stutsman County Elevator Company,Jamestown,Stutsman,1882-08-22,2107,192,133,4
+DT:1878-1889:133:005,Sugar Loaf Hill Mining Company,Deadwood,Lawrence,1886-04-16,2113,7,133,5
+DT:1878-1889:133:006,Suigsaas Norwegian Evangelical Lutheran Church of Prairie Farm,Prairie Farm,Brookings,1883-05-23,2108,311,133,6
+DT:1878-1889:133:007,Sully County Bank,Onida,Sully,1889-09-18,2119,440,133,7
+DT:1878-1889:133:008,Summit Mining Company,,Lawrence,1880-03-24,2104,248,133,8
+DT:1878-1889:133:009,Summit Silver Mining Company,Spearfish City,Lawrence,1886-05-19,2113,390,133,9
+DT:1878-1889:133:010,Sun Dance Mining Company,Deadwood,Lawrence,1881-12-30,2106,100,133,10
+DT:1878-1889:133:011,Sun Extension Mining Company,Deadwood,Lawrence,1885-12-10,2112,282,133,11
+DT:1878-1889:133:012,Sunny Side Gold and Silver Mining and Milling Company,Rapid City,Pennington,1889-01-21,2118,307,133,12
+DT:1878-1889:133:013,Sunset Mining Company,Lead City,Lawrence,1886-05-13,2113,213,133,13
+DT:1878-1889:133:014,Superior Mining Company,Lead City,Lawrence,1886-04-30,2113,93,133,14
+DT:1878-1889:133:015,Superior Mining Company,Spearfish,Lawrence,1886-07-26,2114,207,133,15
+DT:1878-1889:133:016,Swedish Evangelical Lutheran Augustana Congregation of Brown County,Riverside,Brown,1886-03-08,2112,417,133,16
+DT:1878-1889:133:017,Swedish Evangelical Lutheran Church,Spink Twp.,Union,1879-09-01,2104,139,133,17
+DT:1878-1889:133:018,Swedish Evangelical Lutheran Church of Bismarck,Bismarck,Burleigh,1883-10-19,2109,249,133,18
+DT:1878-1889:133:019,Swedish Evangelical Lutheran Church of White Stone Hill,White Stone Hill (twp),Sargent,1889-08-20,2119,385,133,19
+DT:1878-1889:133:020,Swedish Evangelical Lutheran Congregation of Benton,Benton,Minnehaha,1883-07-27,2109,95,133,20
+DT:1878-1889:133:021,Swedish Evangelical Lutheran Highlands,Sisseton,Marshall,1889-07-15,2119,288,133,21
+DT:1878-1889:134:001,"Swedish Evangelical Lutheran Jeutland's Congregation of the Scandinavian Evangelical Lutheran Augustana Synod in North America, of Byron Township, Hug",Byron (twp),Hughes,1888-06-20,2117,277,134,1
+DT:1878-1889:134:002,Swedish Evangelical Lutheran Salem's Congregation of Milbank,Milbank,Grant,1885-08-02,2112,143,134,2
+DT:1878-1889:134:003,Swedish Evangelical Lutheran Tabor Congregation,Georgia,Grant,1886-05-08,2113,173,134,3
+DT:1878-1889:134:004,Swedish Evangelical Lutheran Union Creek Church,Sioux Valley Twp.,Union,1880-02-20,2104,205,134,4
+DT:1878-1889:134:005,Swedonia Parish of the Swedish Evangelical Lutheran Mission Synod,Brandon Twp.,Minnehaha,1882-06-10,2107,37,134,5
+DT:1878-1889:134:006,Sykeston Cemetery Association,Sykeston,Wells,1889-04-11,2118,531,134,6
+DT:1878-1889:134:007,Syndicate Block Company,Redfield,Spink,1888-05-17,2117,182,134,7
+DT:1878-1889:134:008,Synod of Dakota,Pierre,Hughes,1884-11-11,2111,50,134,8
+DT:1878-1889:134:009,Syracuse Mining Company,Lead City,Lawrence,1886-04-30,2113,91,134,9
+DT:1878-1889:134:010,Tabor Church of the Evangelical Association of North America,Havanna,Deuel,1886-09-16,2114,288,134,10
+DT:1878-1889:134:011,Tabor Church Society of the Dakota Conference of the Evangelical Association of North America,Big Stone City,Grant,1888-12-17,2118,198,134,11
+DT:1878-1889:134:012,Tamarack Gold and Silver Mining Company,Terraville,Lawrence,1889-02-05,2118,338,134,12
+DT:1878-1889:134:013,Tecumseh Mining Company,Deadwood,Lawrence,1887-03-03,2115,137,134,13
+DT:1878-1889:134:014,Tennessee and Kentucky Mining Company,Lead City,Lawrence,1886-04-26,2113,59,134,14
+DT:1878-1889:134:015,Tenth Street Methodist Episcopal Church,Pierre,Hughes,1889-11-02,2119,575,134,15
+DT:1878-1889:134:016,Terisa Queen Mining Company,Ruby Basin,Lawrence,1886-07-17,2114,178,134,16
+DT:1878-1889:134:017,Territorial Normal School at Milnor Dakota,Milner,Sargent,1887-09-15,2116,174,134,17
+DT:1878-1889:134:018,Terry's Peak Mining Company,Deadwood,Lawrence,1887-10-11,2116,232,134,18
+DT:1878-1889:134:019,Thompson Farm Company,Fargo,Cass,1888-03-21,2117,9,134,19
+DT:1878-1889:134:020,Throudhjems Evangelical Lutherske Menighed of Hanges Synod,Twp. 93,Yankton,1882-12-27,2108,18,134,20
+DT:1878-1889:135:001,Tilford Milling Company,Tilford,Lawrence,1889-03-11,2118,441,135,1
+DT:1878-1889:135:002,Times Printing Company,Sioux Falls,Minnehaha,1881-09-28,2105,396,135,2
+DT:1878-1889:135:003,Tin City Mining and Milling Company,Custer City,Custer,1886-04-27,2113,69,135,3
+DT:1878-1889:135:004,Tongue River Regular Baptist Church of Pembina County,Twp. 162,Pembina,1885-12-30,2112,322,135,4
+DT:1878-1889:135:005,Tontine Trust and Investment Company of Dakota,Watertown,Codington,1889-04-10,2118,519,135,5
+DT:1878-1889:135:006,Tornado Consolidated Gold & Silver Mining & Milling co.,Lead City,Lawrence,1883-09-08,2109,181,135,6
+DT:1878-1889:135:007,Tornado Consolidated Gold and Silver Mining and Milling Company (increase of directors),Lead City,Lawrence,1889-07-05,2119,249,135,7
+DT:1878-1889:135:008,Toronto Farmers Alliance Elevator Company,Toronto,Deuel,1888-08-18,2117,525,135,8
+DT:1878-1889:135:009,Tower City Milling Company,Tower City,Cass,1882-12-02,2107,320,135,9
+DT:1878-1889:135:010,Tower County Roller Mill Company,Twp. 198,Tower,1884-05-20,2110,256,135,10
+DT:1878-1889:135:011,Tower University,Tower City,Cass,1884-02-25,2110,3,135,11
+DT:1878-1889:135:012,Towner County Bank,Towner,Grand Forks,1888-08-25,2117,550,135,12
+DT:1878-1889:135:013,Traders Banking Co.,Huron,Beadle,1885-01-20,2111,172,135,13
+DT:1878-1889:135:014,Traill County Livestock Association,Cummings,Traill,1889-06-17,2119,193,135,14
+DT:1878-1889:135:015,Traill County Mining and Improvement Company,Fargo,Cass,1886-06-18,2114,89,135,15
+DT:1878-1889:135:016,Transit Mining Company,Carbonate,Lawrence,1886-05-13,2113,237,135,16
+DT:1878-1889:135:017,Travare Cattle Co,Travare,Roberts,1884-11-10,2111,47,135,17
+DT:1878-1889:135:018,Treasure Coach Mining Company,Deadwood,Lawrence,1886-05-03,2113,114,135,18
+DT:1878-1889:135:019,Trent Mining Company,Deadwood,Lawrence,1886-05-13,2113,284,135,19
+DT:1878-1889:135:020,Trinity Methodist Episcopal Church of Leonard,Leonard,Cass,1887-05-31,2115,421,135,20
+DT:1878-1889:135:021,Troy Mining Company,Central City,Lawrence,1886-06-05,2114,1,135,21
+DT:1878-1889:136:001,True Grit Silver Mining Company,Buffalo Gap,Custer,1886-06-22,2114,113,136,1
+DT:1878-1889:136:002,True Williams and Company,Olivet,Hutchinson,1888-01-26,2116,414,136,2
+DT:1878-1889:136:003,Trustees of Funds & Property of the United Brethren Church in /Dakota,Milltown,Armstrong,1880-09-23,2104,379,136,3
+DT:1878-1889:136:004,Trustees of the Free Methodist Church of Olivet,Olivet,Hutchinson,1887-05-17,2115,357,136,4
+DT:1878-1889:136:005,Trustees of the Funds and Property of the Protestant Episcopal Church in Dakota,Yankton,Yankton,1878-10-05,2104,24,136,5
+DT:1878-1889:136:006,Tulare Farmers Alliance Stock Company,Tulare,Spink,1885-03-23,2111,344,136,6
+DT:1878-1889:136:007,Turner County Agricultural Society,Parker,Turner,1884-03-17,2110,82,136,7
+DT:1878-1889:136:008,Turner County Farmers Alliance Company,Parker,Turner,1888-05-10,2117,168,136,8
+DT:1878-1889:136:009,"Turn-vereiu Vorwaerts of Wahpeton, Dakota Territory",Wahpeton,Richland,1887-08-02,2116,51,136,9
+DT:1878-1889:136:010,Turtle Mountain Coal and Land Company,Dunseith,Rolette,1884-06-21,2110,312,136,10
+DT:1878-1889:136:011,Turtle Valley Lodge No. 61 Independent Order of Odd Fellows,St. Lawrence,Hand,1884-09-22,2110,513,136,11
+DT:1878-1889:136:012,Twin Brooks Cheese Manufacturing Company,Twin Brooks,Grant,1888-05-23,2117,193,136,12
+DT:1878-1889:136:013,Tyner Safety Spark Arrester and Manufacturing Company,Aberdeen,Brown,1887-05-31,2115,413,136,13
+DT:1878-1889:136:014,U. S. Grant Mining Company,Deadwood,Lawrence,1886-05-03,2113,110,136,14
+DT:1878-1889:136:015,U. S. Grant Oil Company of Wyoming,Central City,Lawrence,1886-06-10,2114,49,136,15
+DT:1878-1889:136:016,U.S. Soldiers & Sailors Mutual Benefit Association,Yankton,Yankton,1883-08-31,2109,171,136,16
+DT:1878-1889:136:017,Uncle Sam Gold Mining Company,Deadwood,Lawrence,1885-04-21,2111,433,136,17
+DT:1878-1889:136:018,Uncle Sam Mining Company,,Lawrence,1883-12-19,2109,355,136,18
+DT:1878-1889:136:019,Union Agricultural Association,Ashton,Spink,1882-07-28,2107,123,136,19
+DT:1878-1889:136:020,Union Banking Company (decrease of capital stock),Aberdeen,Brown,1889-03-06,2118,504,136,20
+DT:1878-1889:136:021,Union Banking Company of Aberdeen Dakota,Aberdeen,Brown,1888-03-28,2117,23,136,21
+DT:1878-1889:136:022,Union Cemetery,,Lincoln,1880-09-24,2104,383,136,22
+DT:1878-1889:137:001,Union Cemetery Association,Bethel,Clay,1882-03-29,2106,265,137,1
+DT:1878-1889:137:002,Union Cemetery Company,Rural,Jerauld,1886-01-19,2112,356,137,2
+DT:1878-1889:137:003,Union Congregational Church,New England City,Hettinger,1887-08-02,2116,53,137,3
+DT:1878-1889:137:004,Union Congregational Church,Spiritwood,Stutsman,1886-06-10,2114,32,137,4
+DT:1878-1889:137:005,Union Congregational Church of Kidder County,Dawson,Kidder,1883-04-06,2108,212,137,5
+DT:1878-1889:137:006,Union Congregational Church of Liberty Township County of Edmunds,Ipswich,Edmunds,1889-05-23,2119,110,137,6
+DT:1878-1889:137:007,Union County Bank,Elk Point,Union,1884-03-08,2110,56,137,7
+DT:1878-1889:137:008,Union County Bank of Elk Point (Certificate of Dimmution of Capitol Stock),,,1886-04-07,2112,509,137,8
+DT:1878-1889:137:009,Union Elevator Co. of Grand Forks,Grand Forks,Grand Forks,1882-06-14,2107,48,137,9
+DT:1878-1889:137:010,Union Elevator Company of Groton,Groton,Brown,1884-11-13,2111,61,137,10
+DT:1878-1889:137:011,Union Hill Gold and Silver Mining Company,Deadwood,Lawrence,1886-06-11,2114,59,137,11
+DT:1878-1889:137:012,Union League Club of Huron,Huron,Beadle,1883-11-23,2109,315,137,12
+DT:1878-1889:137:013,Union Mining Company,Deadwood,Lawrence,1888-07-10,2117,303,137,13
+DT:1878-1889:137:014,Union Oil Company,Central City,"Crook, Wyoming Territory",1886-05-13,2113,218,137,14
+DT:1878-1889:137:015,Union Town Presbyterian Society of Union,Union,Edmunds,1886-06-07,2114,13,137,15
+DT:1878-1889:137:016,Union Trust Company,Sioux Falls,Minnehaha,1887-03-07,2115,104,137,16
+DT:1878-1889:137:017,United Congregational Church of Columbia,Columbia,Brown,1885-08-03,2112,141,137,17
+DT:1878-1889:137:018,United Evangelical Lutheran Congregation of Scotland,Scotland,Bon Homme,1887-05-27,2115,394,137,18
+DT:1878-1889:137:019,United Presbyterian Church of Sterling,Sterling,Burleigh,1885-12-18,2112,296,137,19
+DT:1878-1889:137:020,University of Dakota,Vermillion,Clay,1881-05-19,2105,172,137,20
+DT:1878-1889:138:001,Upper Missouri Navigation Company,Mandan,Norton,1883-05-18,2108,300,138,1
+DT:1878-1889:138:002,Valley City & Tustle Mountain Railway Co.,Valley City,Barnes,1881-08-22,2105,323,138,2
+DT:1878-1889:138:003,Valley City Brick & Tile Co.,Valley City,Barnes,1882-01-16,2106,120,138,3
+DT:1878-1889:138:004,Valley City Building Association,Valley City,Barnes,1882-05-03,2106,310,138,4
+DT:1878-1889:138:005,Valley City Building Association,Valley City,Barnes,1882-03-17,2106,249,138,5
+DT:1878-1889:138:006,Valley City Creamery Company,Valley City,Barnes,1888-03-15,2116,564,138,6
+DT:1878-1889:138:007,Valley City Lodge No. 28 I.O.O.F.,Valley City,Barnes,1884-04-12,2110,134,138,7
+DT:1878-1889:138:008,Valley City Telephone Company,Valley City,Barnes,1882-08-22,2107,188,138,8
+DT:1878-1889:138:009,Valley Springs Cemetery Association,Valley Springs,Minnehaha,1879-05-02,2104,70,138,9
+DT:1878-1889:138:010,Valparaiso Mining Company,Central City,Lawrence,1886-05-25,2113,480,138,10
+DT:1878-1889:138:011,Van Devort and Company,Custer,Custer,1888-11-19,2118,115,138,11
+DT:1878-1889:138:012,Vangen Norwegian Lutheran Church Society of Yankton,Yankton,Yankton,1884-08-13,2110,446,138,12
+DT:1878-1889:138:013,Vermillion Cemetery Association,Vermillion,Clay,1882-08-09,2107,166,138,13
+DT:1878-1889:138:014,Vermillion Ferryboat Company,Vermillion,Clay,1883-06-22,2109,36,138,14
+DT:1878-1889:138:015,Vermillion Valley Horse Stock Improvement Company,Vermillion,Clay,1889-05-09,2119,80,138,15
+DT:1878-1889:138:016,Vermont Loan & Trust Company,Grand Forks,Grand Forks,1883-03-19,2108,175,138,16
+DT:1878-1889:138:017,Vermont Loan and Trust Company,Grand Forks,Grand Forks,1886-09-08,2114,330,138,17
+DT:1878-1889:138:018,Vermont Loan and Trust Company (increase of stock),Grand Forks,Grand Forks,1887-09-28,2116,205,138,18
+DT:1878-1889:138:019,Vermont Stone Company,Dell Rapids,Minnehaha,1888-10-12,2118,58,138,19
+DT:1878-1889:138:020,Vernon Creamery Company,Vernon,Davison,1888-06-05,2117,234,138,20
+DT:1878-1889:138:021,Verona Farmers Elevator Company,Verona,LaMoure,1889-03-12,2118,442,138,21
+DT:1878-1889:139:001,Victor Memorial Baptist Church of Cooperstown,Cooperstown,Greggs,1884-08-12,2110,444,139,1
+DT:1878-1889:139:002,Victoria Mining Company,Deadwood,Lawrence,1886-05-13,2113,294,139,2
+DT:1878-1889:139:003,Victory Mining Company,Deadwood,Lawrence,1886-05-19,2113,379,139,3
+DT:1878-1889:139:004,Vilas Union Tow Mill Co,Vilas,Miner,1884-10-11,2111,22,139,4
+DT:1878-1889:139:005,Vincent Methodist Episcopal Church of Minot,Minot,Ward,1887-09-24,2116,196,139,5
+DT:1878-1889:139:006,Volga Brick Manufacturing Company,Volga,Brookings,1887-05-26,2115,387,139,6
+DT:1878-1889:139:007,Volga Mill Company,Volga,Brookings,1883-02-03,2108,80,139,7
+DT:1878-1889:139:008,Volga Park Horticultural & Forestry Association,Volga,Brookings,1885-07-22,2112,97,139,8
+DT:1878-1889:139:009,Vulcan Silver Mining Company,Deadwood,Lawrence,1886-05-06,2113,146,139,9
+DT:1878-1889:139:010,Wacum Ditch & Flume Company,Deadwood,Lawrence,1880-12-15,2105,25,139,10
+DT:1878-1889:139:011,Wacum Mining Company,Deadwood,Lawrence,1880-12-15,2105,23,139,11
+DT:1878-1889:139:012,Wahpeton Academy,Wahpeton,Richland,1889-07-17,2119,285,139,12
+DT:1878-1889:139:013,Wahpeton and Eastern Dakota Railroad Co.,,Richland,1882-07-26,2107,120,139,13
+DT:1878-1889:139:014,Wahpeton Board of Trade,Wahpeton,Richland,1887-04-15,2115,292,139,14
+DT:1878-1889:139:015,Wahpeton Building Association,Wahpeton,Richland,1882-05-09,2106,320,139,15
+DT:1878-1889:139:016,Wahpeton Burial Association,Wahpeton,Richland,1887-04-25,2115,294,139,16
+DT:1878-1889:139:017,Wahpeton Library Association,Wahpeton,Richland,1888-04-11,2117,86,139,17
+DT:1878-1889:139:018,Wahpeton Lighting Company,Wahpeton,Richland,1887-09-28,2116,206,139,18
+DT:1878-1889:139:019,Wahpeton Mill & Elevator Co.,Wahpeton,Richland,1882-01-10,2106,118,139,19
+DT:1878-1889:139:020,Wahpeton Roller Rink Company,Wahpeton,Richland,1885-01-09,2111,147,139,20
+DT:1878-1889:139:021,Wahpeton Telephone Company,Wahpeton,Richland,1887-03-31,2115,213,139,21
+DT:1878-1889:139:022,Wahpeton Water Company,Wahpeton,Richland,1884-03-26,2110,105,139,22
+DT:1878-1889:140:001,Wall Lake Zion Gemunde,Wall Lake Township,Minnehaha,,2110,258,140,1
+DT:1878-1889:140:002,Wall Street Gold and Silver Mining Company,Lead City,Lawrence,1886-05-27,2113,502,140,2
+DT:1878-1889:140:003,Walsh County Agricultural Society,Grafton,Walsh,1886-10-15,2114,385,140,3
+DT:1878-1889:140:004,Walsh County Stock Breeders Association,Grafton,Walsh,1885-06-11,2112,1,140,4
+DT:1878-1889:140:005,Wanduska Improvement Company,Wanduska,Ramsey,1882-09-21,2107,231,140,5
+DT:1878-1889:140:006,War Eagle Silver Mining Company,Deadwood,Lawrence,1886-05-14,2113,335,140,6
+DT:1878-1889:140:007,Warner Elevator Company,Warner,Brown,1887-11-14,2116,304,140,7
+DT:1878-1889:140:008,Warner Methodist Episcopal Church,Warner,Brown,1886-09-22,2114,356,140,8
+DT:1878-1889:140:009,Warner Mill Company (increase of stock),Warner,Brown,1889-06-14,2119,190,140,9
+DT:1878-1889:140:010,Warner Mill Company of Warner Dakota,Warner,Brown,1889-01-10,2118,268,140,10
+DT:1878-1889:140:011,Washington Consolidated Gold & Silver Mining Co.,Deadwood,Lawrence,1880-11-05,2105,11,140,11
+DT:1878-1889:140:012,Watertown & Northwestern Railway Co.,,Brown,1883-06-16,2109,34,140,12
+DT:1878-1889:140:013,Watertown Alliance Company,Watertown,Codington,1887-07-28,2116,40,140,13
+DT:1878-1889:140:014,Watertown and Lake Kampeska Railway Company,Watertown,Codington,1888-06-16,2117,260,140,14
+DT:1878-1889:140:015,Watertown and Lake Kampeska Railway Company (appointment of power of attorney),Watertown,Codington,1888-06-07,2117,259,140,15
+DT:1878-1889:140:016,Watertown and Lake Shore Railroad Company,Watertown,Codington,1887-03-28,2115,201,140,16
+DT:1878-1889:140:017,Watertown Armory Company,Watertown,Codington,1887-04-04,2115,222,140,17
+DT:1878-1889:140:018,Watertown Banking and Investment Company,Watertown,Codington,1888-03-23,2117,15,140,18
+DT:1878-1889:140:019,Watertown Building & Loan Association,Watertown,Codington,1883-11-02,2109,290,140,19
+DT:1878-1889:140:020,Watertown Cemetery Association,Watertown,Codington,1880-03-18,2104,237,140,20
+DT:1878-1889:140:021,Watertown Courier News Co.,Watertown,Codington,1886-04-03,2112,500,140,21
+DT:1878-1889:141:001,Watertown Fuel and Gas Company,Watertown,Codington,1889-07-23,2119,301,141,1
+DT:1878-1889:141:002,Watertown Heating Power and Light Company,Watertown,Codington,1887-03-18,2115,177,141,2
+DT:1878-1889:141:003,Watertown Hotel Association,Watertown,Codington,1884-06-07,2110,289,141,3
+DT:1878-1889:141:004,Watertown Hotel Company,Watertown,Codington,1887-11-14,2116,296,141,4
+DT:1878-1889:141:005,Watertown Land Improvement Company,Watertown,Codington,1887-08-30,2116,126,141,5
+DT:1878-1889:141:006,Watertown Manufacturing Co.,Watertown,Codington,1886-03-29,2112,483,141,6
+DT:1878-1889:141:007,Watertown Mortgage and Trust Company,Watertown,Codington,1888-02-21,2116,488,141,7
+DT:1878-1889:141:008,Watertown Nursery Company,Watertown,Codington,1886-04-26,2113,63,141,8
+DT:1878-1889:141:009,Watertown Opera House Company,Watertown,Codington,1887-02-05,2115,38,141,9
+DT:1878-1889:141:010,Watertown Public Library Association,Watertown,Codington,1884-02-28,2110,17,141,10
+DT:1878-1889:141:011,Watertown Silver Mining Company,Deadwood,Lawrence,1886-06-21,2114,106,141,11
+DT:1878-1889:141:012,Watertown St. Paul & Minneapolis Rail Road Co.,Watertown,Codington,1881-03-01,2105,101,141,12
+DT:1878-1889:141:013,Watertown Telephone Company,Watertown,Codington,1887-04-20,2115,259,141,13
+DT:1878-1889:141:014,Watertown Town Lot Company,Watertown,Codington,1887-02-05,2115,34,141,14
+DT:1878-1889:141:015,Watertown Water Works Company,Watertown,Codington,1888-03-10,2116,531,141,15
+DT:1878-1889:141:016,Waverly Dairy Company,Waverly,Codington,1885-04-10,2111,379,141,16
+DT:1878-1889:141:017,Waverly Town Site Company,Waverly,Codington,1884-09-09,2110,497,141,17
+DT:1878-1889:141:018,Waw Beck Mining Company,Elk Mountain,Lawrence,1887-09-28,2116,203,141,18
+DT:1878-1889:141:019,Webster Chapel of Ramsey County,Freshwater (twp),Ramsey,1888-06-30,2117,334,141,19
+DT:1878-1889:141:020,Webster City Bank,Webster,Day,1888-10-02,2118,36,141,20
+DT:1878-1889:141:021,Welcome Mining Company,Deadwood,Lawrence,1889-05-14,2119,91,141,21
+DT:1878-1889:141:022,Wells County Gazette Publishing Company,Sykeston,Wells,1889-03-02,2118,433,141,22
+DT:1878-1889:141:023,Welsh Calvinistic Methodist Church of Powell,Powell,Edmunds,1885-02-27,2111,262,141,23
+DT:1878-1889:142:001,Welsh Congregational Church of Powell,Powell,Edmonds,,2112,257,142,1
+DT:1878-1889:142:002,Wesley Methodist Episcopal Church of Edgeley,Edgeley,LaMoure,1888-06-05,2117,228,142,2
+DT:1878-1889:142:003,Wesleyan Methodist Church of Northville,Northville,Spink,1882-07-01,2107,72,142,3
+DT:1878-1889:142:004,Wessington Cemetery Company,Wessington,Beadle,1887-12-08,2116,351,142,4
+DT:1878-1889:142:005,Wessington Hills Coal Mining Company,Wessington,Beadle,1888-02-04,2116,436,142,5
+DT:1878-1889:142:006,Wessington Methodist Episcopal Church of Wessington,Wessington,Beadle,1882-09-14,2107,209,142,6
+DT:1878-1889:142:007,Wessington Springs Seminary,Wessington Springs,Jerauld,1887-10-17,2116,244,142,7
+DT:1878-1889:142:008,West Galena Silver Mining Company,Deadwood,Lawrence,1881-08-30,2105,352,142,8
+DT:1878-1889:142:009,West Lilbon Mining Company,Central City,Lawrence,1886-06-10,2114,51,142,9
+DT:1878-1889:142:010,West Missouri Colony Bureau of North Dakota,Mandan,Morton,1886-06-02,2113,545,142,10
+DT:1878-1889:142:011,West Salem Gold and Silver Mining and Milling Company,Rapid City,Pennington,1887-02-05,2115,36,142,11
+DT:1878-1889:142:012,West Virginia Mining Company,Carbonate,Lawrence,1886-08-04,2114,248,142,12
+DT:1878-1889:142:013,West Yakua Silver Mining Co (certificate to increase capital),Deadwood,Lawrence,1883-08-24,2109,152,142,13
+DT:1878-1889:142:014,Western Bank and Trust Company,Sturgis,Meade,1889-08-19,2119,383,142,14
+DT:1878-1889:142:015,Western Dakota Land & Mortgage Co.,Rapid City,Pennington,1885-02-27,2111,256,142,15
+DT:1878-1889:142:016,Western Dakota Land and Horse Company,Rapid City,Pennington,1888-08-02,2117,464,142,16
+DT:1878-1889:142:017,Western Dakota Loan & Trust Co.,Deadwood,Lawrence,1886-01-19,2112,355,142,17
+DT:1878-1889:142:018,Western Dakota Loan and Trust Company,Deadwood,Lawrence,1888-04-03,2117,60,142,18
+DT:1878-1889:142:019,Western Improvement Ditch Co.,Rapid City,Pennington,1881-09-03,2105,364,142,19
+DT:1878-1889:142:020,Western Investment Company,Deadwood,Lawrence,1889-01-04,2118,176,142,20
+DT:1878-1889:142:021,Western Investment Company,Deadwood,Lawrence,1889-05-04,2119,74,142,21
+DT:1878-1889:142:022,Western Investment Company,Sioux Falls,Minnehaha,1885-02-27,2111,269,142,22

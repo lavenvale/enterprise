@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Bridge Companies. Printed page 41. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. End of Bridge Companies. Building Associations is a cross-reference, not an entity.",
+  "csv": "page-049.csv",
+  "csv_sha256": "c270c96d6d739534a8a61188f2134f69a2ffff4c6757e0dbf075e067359c7ceb",
+  "rows": 14,
+  "pages": [
+    {
+      "pdf_page": 49,
+      "printed_page": 41,
+      "rows": 14,
+      "review_render_sha256": "5897faa96dcd43fd8e896bc07855a33ce9c528a5596ca66d28f6336cc1f6849a"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Gas Companies. Printed page 51. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Statutory dates and locators checked against the printed scan; repeat headings retained.",
+  "csv": "page-059.csv",
+  "csv_sha256": "34b388093681eeb9b6b97cb898960e3d1b8a8e01db9714f231c3857b73453538",
+  "rows": 14,
+  "pages": [
+    {
+      "pdf_page": 59,
+      "printed_page": 51,
+      "rows": 14,
+      "review_render_sha256": "9d595daaeccb6d1508dbe609447726355fea612de367b7632045d272217273a1"
+    }
+  ]
+}

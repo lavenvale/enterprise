@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Canal Companies. Printed page 44. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Ends Canal Companies. Docks and Wharves begins midway down this page and is recorded separately.",
+  "csv": "page-052.csv",
+  "csv_sha256": "edca925802fdec5cd40715dd5d3cba5cb34054e5b274aaf38dfc5de9b4673309",
+  "rows": 12,
+  "pages": [
+    {
+      "pdf_page": 52,
+      "printed_page": 44,
+      "rows": 12,
+      "review_render_sha256": "ecdce90b1523de0e2c315a8b9c0bf15c4fa0c0957f6c68c053df27545584c634"
+    }
+  ]
+}

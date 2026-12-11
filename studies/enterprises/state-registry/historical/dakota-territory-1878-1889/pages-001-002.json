@@ -1,0 +1,24 @@
+{
+  "authority": "South Dakota State Archives",
+  "source_directory": "https://history.sd.gov/archives/AI.aspx",
+  "source": "https://history.sd.gov/archives/docs/ArticlesofIncorporation_byName.pdf",
+  "source_sha256": "1f3b4e049e3ca23848abedb28653425c212914784438d13eefab140921e28eb5",
+  "source_etag": "\"31ade342dbd7dc1:0\"",
+  "source_total_pdf_pages": 147,
+  "scope": "Dakota Territory articles-of-incorporation index, 1878–1889; alphabetic by corporation name. Includes amendment and name-change observations, not a count of unique entities, a modern registry, or assigned present-day states. Names as indexed with whitespace normalized; town and county as printed. Directors and stated capital not ingested. Multiline qualifier on page 1 joined into its original row.",
+  "csv": "pages-001-002.csv",
+  "csv_sha256": "4177a85dba0fa27d031639408be7bc7c9fa27616066b6c2004578091695b2f47",
+  "rows": 43,
+  "pages": [
+    {
+      "pdf_page": 1,
+      "rows": 20,
+      "review_render_sha256": "b8e3e9306c7dd1fb8d38e4a2e3ee4a72790fd2b453e4ea1608e5629ff5a30455"
+    },
+    {
+      "pdf_page": 2,
+      "rows": 23,
+      "review_render_sha256": "ff19b4da6eef554aa5efbd4a57c0e68e6e2951d90e63b5a715d0ecf6d584f69f"
+    }
+  ]
+}

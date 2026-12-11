@@ -1,0 +1,34 @@
+{
+  "state": "MN",
+  "scope": "Minnesota boom company territorial charter and state amendment; no verified completion or modern registry coverage.",
+  "publisher": "Minnesota Office of the Revisor of Statutes",
+  "csv": "pilot03-rum-river-boom.csv",
+  "csv_sha256": "4e3b6eec0d76d14822e29ff015bbc460db26603b032a68d0e36de2038fa31b8e",
+  "rows": 2,
+  "sources": [
+    {
+      "url": "https://www.revisor.mn.gov/laws/1857/1/General%2BLaws/Chapter/60/pdf/",
+      "pdf_sha256": "a2f633a215e45a76654a97e65da9f5632aff61679ba917a076a772c4afd0c578",
+      "review_pages": [
+        {
+          "pdf_page": 1,
+          "render_sha256": "81ab8f479c07059aa89214e0c641ef71fa075b12b4d684c125b2467a8ce18a69"
+        },
+        {
+          "pdf_page": 7,
+          "render_sha256": "0d6233de1875a193b67b95e6f8148f8c4a94c1dd67745a7941c6bf7adf587189"
+        }
+      ]
+    },
+    {
+      "url": "https://www.revisor.mn.gov/laws/1860/0/Special%2BLaws/Chapter/31/pdf/",
+      "pdf_sha256": "71dd9e4ab3751740d23c4d91b918a3a3387acec8f19bb16006958bda9ad9a84f",
+      "review_pages": [
+        {
+          "pdf_page": 1,
+          "render_sha256": "e568ada39ac1d31aca31646278a72fd6a89540e0b709b82384b38344790b3e0c"
+        }
+      ]
+    }
+  ]
+}

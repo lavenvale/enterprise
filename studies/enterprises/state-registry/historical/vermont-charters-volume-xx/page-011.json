@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 7 of Vermont State Papers Volume XX. Includes two undated index cross-references; these are not relationships or formations. The Allen Slate entry is an indexed name change, not a merger.",
+  "csv": "page-011.csv",
+  "csv_sha256": "17e313c7f5fb4fe5af819a13c5139f80625f2561828b5d7f4e02b16f0a291218",
+  "rows": 18,
+  "name_headings": 18,
+  "pages": [
+    {
+      "pdf_page": 11,
+      "printed_page": 7,
+      "rows": 18,
+      "review_render_sha256": "0935d65bb4a69b3cf517ffc9696148034e85043e70aa87491072c89833b2d88d"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Steamboat and Steamship Companies. Printed page 152. Dates and Public Laws locators are cited instruments, not formation dates or legal outcomes.",
+  "csv": "page-160.csv",
+  "csv_sha256": "dc85dc86a6683f72f9f0dde0e3dc531abd1356f0a23db79d6e8ab4e79de2dd5d",
+  "rows": 18,
+  "pages": [
+    {
+      "pdf_page": 160,
+      "printed_page": 152,
+      "rows": 18,
+      "review_render_sha256": "33e314eb19d34acabc7a5024e85fd5a63871f0b5e29c39a0bfaa3a63638f87ee"
+    }
+  ]
+}

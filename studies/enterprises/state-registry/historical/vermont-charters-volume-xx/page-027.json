@@ -1,0 +1,19 @@
+{
+  "authority": "Vermont State Archives and Records Administration",
+  "source": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_Volume_XX_CorporationsIndex_pub.pdf",
+  "source_sha256": "4b8bf522062045f2c3ace19008f9d8d244dcaa63db3f8e11865ecc9ac97c6f27",
+  "source_total_pdf_pages": 221,
+  "scope": "Printed page 23 of Vermont State Papers Volume XX. The Berkley branch note remains in the original heading, not in the place field. Railway permissions are not completed transactions. Dated references represent indexed legal instruments only.",
+  "csv": "page-027.csv",
+  "csv_sha256": "9cc27d7a75d6d0a1b60221699baf45664b38a1bcb3db16eb84b5af3ba670222b",
+  "rows": 21,
+  "name_headings": 16,
+  "pages": [
+    {
+      "pdf_page": 27,
+      "printed_page": 23,
+      "rows": 21,
+      "review_render_sha256": "c1bc10882c43078e787a0f7011cbc5895b08dcbb3fa935b63f78088d2298ec5a"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1901-GL:009:001,Cape Breton Boot and Shoe Manufacturing Company,"June 23, 1900",9,7,1
+ME:1901-GL:009:002,C. E. Odiorne Bottling Company,"June 27, 1900",9,7,2
+ME:1901-GL:009:003,Cushman Brothers & Company,"June 29, 1900",9,7,3
+ME:1901-GL:009:004,Columbia Remedy and Chemical Company,"June 30, 1900",9,7,4
+ME:1901-GL:009:005,Carleton Furniture Company,"August 14, 1900",9,7,5
+ME:1901-GL:009:006,Colonial Oil Company,"August 15, 1900",9,7,6
+ME:1901-GL:009:007,Clear Creek Mining and Leasing Company,"August 23, 1900",9,7,7
+ME:1901-GL:009:008,Crown Chocolate Company,"August 29, 1900",9,7,8
+ME:1901-GL:009:009,Cuban Development and Produce Company,"August 31, 1900",9,7,9
+ME:1901-GL:009:010,Corbett's Herald Company,"September 5, 1900",9,7,10
+ME:1901-GL:009:011,Consumer's Ice Company,"September 13, 1900",9,7,11
+ME:1901-GL:009:012,Consolidated Acton Mining and Milling Company,"September 15, 1900",9,7,12
+ME:1901-GL:009:013,Clark Consolidated Mining Company,"September 27, 1900",9,7,13
+ME:1901-GL:009:014,Co-operative Ice Company,"October 1, 1900",9,7,14
+ME:1901-GL:009:015,Capitol Hotel Company,"October 8, 1900",9,7,15
+ME:1901-GL:009:016,Conway Granite Company,"October 9, 1900",9,7,16
+ME:1901-GL:009:017,Combo Shirt-waist Company,"October 9, 1900",9,7,17
+ME:1901-GL:009:018,Century Machine Company,"October 12, 1900",9,7,18
+ME:1901-GL:009:019,Cooley Cycloidal Engine Company,"October 15, 1900",9,7,19
+ME:1901-GL:009:020,Carmichael Reduction Company,"October 18, 1900",9,7,20
+ME:1901-GL:009:021,Co-operative Association of America,"October 20, 1900",9,7,21
+ME:1901-GL:009:022,Cal-Bos Oil Company,"October 26, 1900",9,7,22
+ME:1901-GL:009:023,Catholic Publishing Company,"November 26, 1900",9,7,23
+ME:1901-GL:009:024,Consumers Sand Company,"December 7, 1900",9,7,24
+ME:1901-GL:009:025,Colonial Scale Company,"December 11, 1900",9,7,25
+ME:1901-GL:009:026,"Chipman Brothers, Incorporated","December 15, 1900",9,7,26
+ME:1901-GL:009:027,Clicquot Club Company,"December 15, 1900",9,7,27
+ME:1901-GL:009:028,Charles M. Cox Company,"December 19, 1900",9,7,28
+ME:1901-GL:009:029,Compressed Air Company of Massachusetts,"December 20, 1900",9,7,29
+ME:1901-GL:009:030,Culinary Topics Company,"December 22, 1900",9,7,30
+ME:1901-GL:009:031,Critchett Sibley Company,"December 22, 1900",9,7,31
+ME:1901-GL:009:032,Drill Manufacturing Company,"January 6, 1900",9,7,32
+ME:1901-GL:009:033,Dunton Chenery Company,"January 30, 1900",9,7,33
+ME:1901-GL:009:034,Dickey Spiral Molder Company,"April 10, 1900",9,7,34
+ME:1901-GL:009:035,Davis Hitch Company,"April 10, 1900",9,7,35
+ME:1901-GL:009:036,Dividend Mining Company,"April 11, 1900",9,7,36
+ME:1901-GL:010:001,Dutton's Rough Wall Cement Coating and Fire Proof Covering Company,"April 26, 1900",10,8,1
+ME:1901-GL:010:002,Deering Ice Cream Company,"May 4, 1900",10,8,2
+ME:1901-GL:010:003,Delano Planing Mill Company,"June 16, 1900",10,8,3
+ME:1901-GL:010:004,D. H. Jones Ice Cream Company,"June 18, 1900",10,8,4
+ME:1901-GL:010:005,Dexter Williams Company,"July 31, 1900",10,8,5
+ME:1901-GL:010:006,Damon Perforator Company,"August 10, 1900",10,8,6
+ME:1901-GL:010:007,Decker and Day Hardware and Coal Company,"August 10, 1900",10,8,7
+ME:1901-GL:010:008,Dean Boot and Shoe Company,"August 27, 1900",10,8,8
+ME:1901-GL:010:009,Deer Creek Gold Mining and Milling Company,"September 12, 1900",10,8,9
+ME:1901-GL:010:010,Davis Acetylene Power Company,"October 5, 1900",10,8,10
+ME:1901-GL:010:011,Draper Mining Company,"November 27, 1900",10,8,11
+ME:1901-GL:010:012,Davis Tire Company,"December 1, 1900",10,8,12
+ME:1901-GL:010:013,Enterprise Machine Company,"January 2, 1900",10,8,13
+ME:1901-GL:010:014,Equitable Mining Company,"January 8, 1900",10,8,14
+ME:1901-GL:010:015,Eastern & Southern Construction Company,"January 26, 1900",10,8,15
+ME:1901-GL:010:016,Elliott Company,"February 14, 1900",10,8,16
+ME:1901-GL:010:017,Eclipse Automobile Company,"April 4, 1900",10,8,17
+ME:1901-GL:010:018,E. C. Manufacturing Company,"April 20, 1900",10,8,18
+ME:1901-GL:010:019,Elite Novelty Company,"May 1, 1900",10,8,19
+ME:1901-GL:010:020,E. B. Drummond & Company,"May 5, 1900",10,8,20
+ME:1901-GL:010:021,E. Howard Clock Company,"May 12, 1900",10,8,21
+ME:1901-GL:010:022,Eastern States Sheep Raising Company,"May 16, 1900",10,8,22
+ME:1901-GL:010:023,Electric Cushion Shoe Company,"May 19, 1900",10,8,23
+ME:1901-GL:010:024,Elgin Dental Company,"May 21, 1900",10,8,24
+ME:1901-GL:010:025,E. Garland Grocery Company,"May 25, 1900",10,8,25
+ME:1901-GL:010:026,Eastman Car and Produce Company,"June 9, 1900",10,8,26
+ME:1901-GL:010:027,E. De F. Wilkinson Company,"June 19, 1900",10,8,27
+ME:1901-GL:010:028,Ellis Voting Machine Company,"July 31, 1900",10,8,28
+ME:1901-GL:010:029,Essex Machine Company,"August 1, 1900",10,8,29
+ME:1901-GL:010:030,Electric Fire Engine Company,"August 10, 1900",10,8,30
+ME:1901-GL:010:031,Eastern River Steamboat Company,"September 10, 1900",10,8,31
+ME:1901-GL:010:032,Engels Animal Health Food Company,"September 18, 1900",10,8,32
+ME:1901-GL:010:033,Euphrates Consolidated Mining Company,"September 25, 1900",10,8,33
+ME:1901-GL:010:034,Eagle Crown Gold Mining Company,"October 1, 1900",10,8,34
+ME:1901-GL:010:035,E. W. Bailey Company,"October 1, 1900",10,8,35
+ME:1901-GL:010:036,Eastern Argus Publishing Company,"October 18, 1900",10,8,36
+ME:1901-GL:010:037,E. F. Hodgson Company,"November 7, 1900",10,8,37
+ME:1901-GL:011:001,Enterprise Crude Oil Company,"November 19, 1900",11,9,1
+ME:1901-GL:011:002,Eastern Maine Musical Association,"November 20, 1900",11,9,2
+ME:1901-GL:011:003,Economy Car Heating Company,"December 11, 1900",11,9,3
+ME:1901-GL:011:004,Empire Laundry Machine Company,"December 18, 1900",11,9,4
+ME:1901-GL:011:005,E. Gately & Company,"December 21, 1900",11,9,5
+ME:1901-GL:011:006,F. M. Keeler Company,"January 2, 1900",11,9,6
+ME:1901-GL:011:007,Farm-Poultry Publishing Company,"January 3, 1900",11,9,7
+ME:1901-GL:011:008,Farmers' Supply and Market Company of New England,"January 11, 1900",11,9,8
+ME:1901-GL:011:009,Fidelity Shoe Company,"January 20, 1900",11,9,9
+ME:1901-GL:011:010,Fera Catering Company,"February 17, 1900",11,9,10
+ME:1901-GL:011:011,F. R. Slocum Company,"March 7, 1900",11,9,11
+ME:1901-GL:011:012,Farming Implement Manufacturing Company,"March 30, 1900",11,9,12
+ME:1901-GL:011:013,F. H. Young Company,"April 10, 1900",11,9,13
+ME:1901-GL:011:014,F. E. Allen Clothing Company,"May 7, 1900",11,9,14
+ME:1901-GL:011:015,Federal Wire Company,"May 8, 1900",11,9,15
+ME:1901-GL:011:016,F. E. Daggett Company,"May 26, 1900",11,9,16
+ME:1901-GL:011:017,"F. W. Kinsman, Jr., Company","June 7, 1900",11,9,17
+ME:1901-GL:011:018,Farmington Shoe Company,"July 2, 1900",11,9,18
+ME:1901-GL:011:019,F. L. Straw Company,"July 17, 1900",11,9,19
+ME:1901-GL:011:020,Fancy Feather and Novelty Manufacturing Company,"July 20, 1900",11,9,20
+ME:1901-GL:011:021,Fletcher & Crowell Company,"August 1, 1900",11,9,21
+ME:1901-GL:011:022,F. G. Tobey & Company,"August 2, 1900",11,9,22
+ME:1901-GL:011:023,"Flint, Eddy & American Trading Company","August 2, 1900",11,9,23
+ME:1901-GL:011:024,Franklin Printing Company,"August 17, 1900",11,9,24
+ME:1901-GL:011:025,Fessenden Park Company,"September 13, 1900",11,9,25
+ME:1901-GL:011:026,Frenchman's Bay Steamboat Company,"September 14, 1900",11,9,26
+ME:1901-GL:011:027,Frank H. Emery Company,"October 3, 1900",11,9,27
+ME:1901-GL:011:028,Frank B. Clark Company,"October 17, 1900",11,9,28
+ME:1901-GL:011:029,Franklin Real Estate Company,"October 27, 1900",11,9,29
+ME:1901-GL:011:030,Forest Springs Water Company,"November 28, 1900",11,9,30
+ME:1901-GL:011:031,Fiber Casket Company,"December 15, 1900",11,9,31
+ME:1901-GL:011:032,Federated Improvements Company,"December 31, 1900",11,9,32
+ME:1901-GL:011:033,Gledhill Chainless Lever Bicycle Company,"January 2, 1900",11,9,33
+ME:1901-GL:011:034,Gray-Thomas Company,"January 18, 1900",11,9,34
+ME:1901-GL:011:035,Globe City Land and Improvement Company,"February 3, 1900",11,9,35
+ME:1901-GL:011:036,Guilford Manufacturing Company,"February 23, 1900",11,9,36
+ME:1901-GL:011:037,Gloucester Publishing Company,"February 27, 1900",11,9,37

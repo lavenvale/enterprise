@@ -1,0 +1,19 @@
+source_row_id,index_title_normalized,index_pdf_page,target_manuscript_locator,verified_record_id,resolution
+OH:UNION:1859-1891:INDEX:007:001,German Evangelical Lutheran St. John Church,7,25,OH:UNION:1859-1891:007:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:007:002,Union Building and Loan Association,7,32-33,OH:UNION:1859-1891:032:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:007:003,Union Building and Loan Association,7,37-38,,unresolved: target page does not confirm indexed organization
+OH:UNION:1859-1891:INDEX:007:004,American Hotel Association,7,46,OH:UNION:1859-1891:046:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:007:005,Freewill Baptist Church,7,39,OH:UNION:1859-1891:039:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:009:001,"Congregational Organization, Marysville",9,27,OH:UNION:1859-1891:009:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:009:002,"Cheese Manufactory, Marysville",9,35,OH:UNION:1859-1891:035:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:009:003,Methodist Church of Richwood,9,44,,unresolved: target page does not confirm indexed organization
+OH:UNION:1859-1891:INDEX:009:004,"St. John Lutheran Church, Marysville",9,56,OH:UNION:1859-1891:056:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:009:005,Camp & Randall Manufacturing Co.,9,65,OH:UNION:1859-1891:065:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:010:001,Enterprise Building and Loan Association,10,54,OH:UNION:1859-1891:054:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:010:002,Evangelical Lutheran German Trinity Church,10,64,OH:UNION:1859-1891:064:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:013:001,"Grange Joint-Stock Co., Pharisburg",13,53,OH:UNION:1859-1891:053:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:013:002,"Gas Light Company, Marysville",13,62,OH:UNION:1859-1891:062:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:017:001,"Methodist Episcopal Church, Richwood",17,29,OH:UNION:1859-1891:029:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:017:002,Marysville Library Association,17,30,OH:UNION:1859-1891:030:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:017:003,Marysville Literary and Library Association,17,45,OH:UNION:1859-1891:045:001,matched by organization and manuscript locator
+OH:UNION:1859-1891:INDEX:017:004,Bank of Marysville,17,71,OH:UNION:1859-1891:071:001,matched by organization and manuscript locator

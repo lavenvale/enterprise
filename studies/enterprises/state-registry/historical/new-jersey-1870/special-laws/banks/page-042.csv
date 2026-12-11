@@ -1,0 +1,25 @@
+source_row_id,company_name_as_indexed,heading_as_indexed,reference_date,locator_as_indexed,qualifier_as_indexed,pdf_page,printed_page,row
+NJ:1870-SL:042:001,Newark City Bank,Banks,1855-03-29,P. L. p. 519,,42,34,1
+NJ:1870-SL:042:002,Newark Sparverein,Banks,1868-02-13,P. L. p. 9,,42,34,2
+NJ:1870-SL:042:003,New Jersey Trust Company,Banks,1868-04-16,P. L. p. 1094,,42,34,3
+NJ:1870-SL:042:004,New Jersey Trust Company,Banks,1869-04-02,P. L. p. 1234,,42,34,4
+NJ:1870-SL:042:005,"Orange Bank, in the County of Essex",Banks,1828-02-26,P. L. p. 128,,42,34,5
+NJ:1870-SL:042:006,"Orange Bank, in the County of Essex",Banks,1836-03-02,P. L. p. 239,,42,34,6
+NJ:1870-SL:042:007,"Orange Bank, in the County of Essex",Banks,1845-03-19,P. L. p. 108,,42,34,7
+NJ:1870-SL:042:008,"Orange Bank, in the County of Essex",Banks,1864-02-26,P. L. p. 129,,42,34,8
+NJ:1870-SL:042:009,Orange Savings Bank,Banks,1854-03-21,P. L. p. 536,,42,34,9
+NJ:1870-SL:042:010,People's Bank of Paterson,Banks,1824-12-11,P. L. p. 35,,42,34,10
+NJ:1870-SL:042:011,People's Bank of Paterson,Banks,1835-03-03,P. L. p. 147,,42,34,11
+NJ:1870-SL:042:012,People's Bank of Paterson,Banks,1841-03-02,P. L. p. 54,,42,34,12
+NJ:1870-SL:042:013,Princeton Bank,Banks,1834-02-27,P. L. p. 150,,42,34,13
+NJ:1870-SL:042:014,Plainfield Bank,Banks,1837-03-01,P. L. p. 254,,42,34,14
+NJ:1870-SL:042:015,Plainfield Bank,Banks,1847-02-10,P. L. p. 43,,42,34,15
+NJ:1870-SL:042:016,"Provident Institution for Savings, in Jersey City",Banks,1839-02-27,P. L. p. 83,,42,34,16
+NJ:1870-SL:042:017,"Provident Institution for Savings, in Jersey City",Banks,1853-02-25,P. L. p. 178,,42,34,17
+NJ:1870-SL:042:018,Paterson Savings Bank,Banks,1848-02-23,P. L. p. 71,,42,34,18
+NJ:1870-SL:042:019,Paterson Savings Bank,Banks,1851-03-15,P. L. p. 315,,42,34,19
+NJ:1870-SL:042:020,Paterson Savings Bank,Banks,1860-03-17,P. L. p. 408,,42,34,20
+NJ:1870-SL:042:021,Princeton Bank,Banks,1855-04-06,P. L. p. 728,,42,34,21
+NJ:1870-SL:042:022,Phillipsburg Bank,Banks,1856-03-19,P. L. p. 395,,42,34,22
+NJ:1870-SL:042:023,Paterson Savings Institution,Banks,1869-04-02,P. L. p. 1265,,42,34,23
+NJ:1870-SL:042:024,Perth Amboy Savings Institution,Banks,1869-04-02,P. L. p. 1453,,42,34,24

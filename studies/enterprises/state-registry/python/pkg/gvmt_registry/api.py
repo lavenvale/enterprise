@@ -62,7 +62,7 @@ class ConfiguredAdapter:
         source_record_id = values.get("source_record_identifier")
         if "source_record_identifier" in values and not source_record_id:
             raise ValueError("The source row identifier is missing.")
-        if not identity or (source.kind is Kind.FILING and not filing):
+        if not identity or (source.kind is Kind.FILING and not (filing or source_record_id)):
             return None
         clean = {}
         invalid_dates = {}

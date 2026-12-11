@@ -1,0 +1,41 @@
+{
+  "source": "https://www.unioncountyohio.gov/media/Services/Records/Recorder/Incorporation_Record_1859-1891.pdf",
+  "source_sha256": "5ccad4be42d936fca1f381c51c91d862b3c67ec22b8234b46b2abcc3027d671a",
+  "scope": "Supplemental banking articles from Union County, Ohio volume 1859-1891, manuscript pages 71-75/PDF pages 77-81. County record dates are distinct from incorporation or state filing dates. No ownership or capitalization beyond the terms stated in the articles is inferred.",
+  "rows": 2,
+  "csv_sha256": "fe99e2cd1e5a8a0bc0b26b6de25fcc840d0b97c7bc42349c13fce8bf8accd9a1",
+  "source_pdf_pages": 84,
+  "verified_body_pdf_pages": [
+    77,
+    78,
+    79,
+    80,
+    81
+  ],
+  "review_receipts": [
+    {
+      "source_row_id": "OH:UNION:1859-1891:071:001",
+      "pdf_pages": [
+        77,
+        78,
+        79
+      ],
+      "review_render_sha256": {
+        "77": "6632bf4f34e299d58ba3fb036cc56c8105a611d9583e53c5da8a824215875da6",
+        "78": "c1ccc33b672e79b93a5ba7df2bb6de38da7955be74c2e349f2de1fe62fa11d5b",
+        "79": "4d6f7807238137e8ab0ec1872872e18c0272fdb86e74d5c2ebdcf8bc99d67664"
+      }
+    },
+    {
+      "source_row_id": "OH:UNION:1859-1891:074:001",
+      "pdf_pages": [
+        80,
+        81
+      ],
+      "review_render_sha256": {
+        "80": "ff781189376c6ae467bf5fbd8a132cdd9fe68e7a87b31fae5da7cc8d608177f0",
+        "81": "c1a15e0ed557602c50f55c506e7ef83f72cd959fff10623b9173759628c97551"
+      }
+    }
+  ]
+}

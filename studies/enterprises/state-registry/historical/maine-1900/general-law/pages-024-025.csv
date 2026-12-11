@@ -1,0 +1,73 @@
+source_row_id,company_name_as_indexed,date_or_reference_as_indexed,pdf_page,printed_page,row
+ME:1900-GL:024:001,"Tympalyn Company, (Limited,)","January 31, 1899.",24,22,1
+ME:1900-GL:024:002,Typewriter Inspection Company,"February 18, 1899.",24,22,2
+ME:1900-GL:024:003,T. F. Homsted Company,"March 2, 1899.",24,22,3
+ME:1900-GL:024:004,Triple Trap Heating Company,"March 17, 1899.",24,22,4
+ME:1900-GL:024:005,Tolosa Coffee and Rubber Company of Mexico,"April 18, 1899.",24,22,5
+ME:1900-GL:024:006,T. D. Baker Company,"May 16, 1899.",24,22,6
+ME:1900-GL:024:007,Tilson Manufacturing Company,"July 6, 1899.",24,22,7
+ME:1900-GL:024:008,Tunnel Mining Company,"July 17, 1899.",24,22,8
+ME:1900-GL:024:009,Taskinas Spring Company,"July 21, 1899.",24,22,9
+ME:1900-GL:024:010,Tiffany Jewelry Company,"September 30, 1899.",24,22,10
+ME:1900-GL:024:011,Tar Kiln Zinc Mines Company,"October 10, 1899.",24,22,11
+ME:1900-GL:024:012,Theta Chapter House Association,"October 10, 1899.",24,22,12
+ME:1900-GL:024:013,T. M. Chapman's Sons Company,"October 19, 1899.",24,22,13
+ME:1900-GL:024:014,Twin Spring Medicine Company,"November 3, 1899.",24,22,14
+ME:1900-GL:024:015,Thompson & Odell Music Company,"December 12, 1899.",24,22,15
+ME:1900-GL:024:016,Twin Lakes Lumber Company,"December 15, 1899.",24,22,16
+ME:1900-GL:024:017,Universal Roller Bearing Company,"March 3, 1899.",24,22,17
+ME:1900-GL:024:018,Underwood Spring,"March 4, 1899.",24,22,18
+ME:1900-GL:024:019,United States Boiler Appliance Company,"March 4, 1899.",24,22,19
+ME:1900-GL:024:020,United States Mining Company,"March 14, 1899.",24,22,20
+ME:1900-GL:024:021,United States Electric Refrigerating Company,"April 25, 1899.",24,22,21
+ME:1900-GL:024:022,United States Electric Signal Company,"May 23, 1899. (Capital stock increased November 28.)",24,22,22
+ME:1900-GL:024:023,United States Motor Carriage Company,"May 25, 1899.",24,22,23
+ME:1900-GL:024:024,United States Automatic Gas Lighting Company,"June 1, 1899.",24,22,24
+ME:1900-GL:024:025,Union Shank Company,"July 14, 1899.",24,22,25
+ME:1900-GL:024:026,Uintah Wagon Transportation Company,"August 23, 1899.",24,22,26
+ME:1900-GL:024:027,United States Car Moving Device Company,"August 26, 1899.",24,22,27
+ME:1900-GL:024:028,United Electric Construction Company,"September 7, 1899.",24,22,28
+ME:1900-GL:024:029,United States Consolidated Advertising Company,"October 19, 1899.",24,22,29
+ME:1900-GL:024:030,Vivi Company,"May 3, 1899.",24,22,30
+ME:1900-GL:024:031,Vermont and Boston Copper Mining Company,"June 24, 1899.",24,22,31
+ME:1900-GL:024:032,Van Amringe Granite Company,"July 6, 1899.",24,22,32
+ME:1900-GL:024:033,Wachusett Thread Company,"January 5, 1899.",24,22,33
+ME:1900-GL:024:034,Walter F. Willis Company,"January 21, 1899.",24,22,34
+ME:1900-GL:024:035,Winter Harbor Company,"January 25, 1899.",24,22,35
+ME:1900-GL:024:036,W. H. Gibbons Company,"February 6, 1899.",24,22,36
+ME:1900-GL:025:001,W. Emery Company,"February 11, 1899.",25,23,1
+ME:1900-GL:025:002,Washington Copper Mining and Smelting Company,"February 28, 1899.",25,23,2
+ME:1900-GL:025:003,Waltham Harness Company,"March 18, 1899.",25,23,3
+ME:1900-GL:025:004,Williams Electric Dead Lock Company,"March 27, 1899.",25,23,4
+ME:1900-GL:025:005,Wiley Electric Company,"March 29, 1899.",25,23,5
+ME:1900-GL:025:006,Wolcott Heights Corporation,"April 20, 1899.",25,23,6
+ME:1900-GL:025:007,Whitmore Coal Company,"April 21, 1899.",25,23,7
+ME:1900-GL:025:008,Willey and Files Company,"May 3, 1899.",25,23,8
+ME:1900-GL:025:009,Welchville Lumber Company,"June 8, 1899.",25,23,9
+ME:1900-GL:025:010,William P. Kingman Company,"June 14, 1899.",25,23,10
+ME:1900-GL:025:011,West Silver Company,"June 23, 1899.",25,23,11
+ME:1900-GL:025:012,Walrus Fibre Manufacturing Company,"June 23, 1899.",25,23,12
+ME:1900-GL:025:013,Wiscasset Grain Company,"June 30, 1899.",25,23,13
+ME:1900-GL:025:014,Woodbury and Sawyer Company,"June 30, 1899.",25,23,14
+ME:1900-GL:025:015,W. A. Wilde Company,"July 10, 1899.",25,23,15
+ME:1900-GL:025:016,Walter J. Bates Company,"July 28, 1899.",25,23,16
+ME:1900-GL:025:017,Washington Manufacturing Company of Cherryfield,"August 3, 1899.",25,23,17
+ME:1900-GL:025:018,Whittemore Furniture Company,"August 7, 1899.",25,23,18
+ME:1900-GL:025:019,Winter Harbor and Bar Harbor Steamboat Company,"September 1, 1899.",25,23,19
+ME:1900-GL:025:020,Wheeler Gold Mining Company,"September 26, 1899.",25,23,20
+ME:1900-GL:025:021,Worcester Liquid Air Company,"September 29, 1899.",25,23,21
+ME:1900-GL:025:022,Westboro Grocery Company,"September 30, 1899.",25,23,22
+ME:1900-GL:025:023,Woonsocket Knitting Company,"October 13, 1899.",25,23,23
+ME:1900-GL:025:024,Weber Skirt Binding Company,"October 13, 1899.",25,23,24
+ME:1900-GL:025:025,W. S. Keene Leather Company,"October 19, 1899.",25,23,25
+ME:1900-GL:025:026,Wassookeag Woolen Company,"October 24, 1899.",25,23,26
+ME:1900-GL:025:027,Westminster Pulp and Paper Company,"October 28, 1899.",25,23,27
+ME:1900-GL:025:028,White River Lumber and Mineral Company,"December 2, 1899.",25,23,28
+ME:1900-GL:025:029,W. S. King Company,"December 4, 1899.",25,23,29
+ME:1900-GL:025:030,Walker-Gordon Company,"December 6, 1899.",25,23,30
+ME:1900-GL:025:031,Webster Times Company,"December 7, 1899.",25,23,31
+ME:1900-GL:025:032,Wolcott Copper Mining Company,"December 7, 1899.",25,23,32
+ME:1900-GL:025:033,Wm. H. Gray Lumber Company,"December 26, 1899.",25,23,33
+ME:1900-GL:025:034,Weld Bobbin and Spool Company,"December 28, 1899.",25,23,34
+ME:1900-GL:025:035,Yale Dental Company,"January 25, 1899.",25,23,35
+ME:1900-GL:025:036,Yankee Trader Publishing Company,"September 4, 1899.",25,23,36
