@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. excused-returns observations only.",
+  "csv": "page-041.csv",
+  "csv_sha256": "2a1c579767a15309c44cf5a4f946fcdbe0a2e61036d42c3ce0a79c31d34b4c0c",
+  "rows": 35,
+  "pages": [
+    {
+      "pdf_page": 41,
+      "printed_page": 39,
+      "rows": 35,
+      "review_render_sha256": "a55baf91c59d464304a01b03955566a532a1c9170fe8c3042eae18ba103c3d46"
+    }
+  ],
+  "notes": [
+    "Printed page 39 ends the return-exemptions list. The Wakefield former-name note is joined across two lines; source has no closing parenthesis."
+  ]
+}

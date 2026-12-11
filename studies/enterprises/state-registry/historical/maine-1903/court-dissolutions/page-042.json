@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. court-dissolutions observations only.",
+  "csv": "page-042.csv",
+  "csv_sha256": "489ebe41ceffe97e87cd023bbaa544b24f19c914d8ab9ee47bca98a5a695d7e7",
+  "rows": 29,
+  "pages": [
+    {
+      "pdf_page": 42,
+      "printed_page": null,
+      "rows": 29,
+      "review_render_sha256": "b9d2891c2734ac3f83342b673c7060d2538c10a1a0da408d046378758ade5014"
+    }
+  ],
+  "notes": [
+    "Dissolution title page, with no visible printed page numeral. The December 16, 1902 Turner and Buckfield entry is retained alongside the separate 1903 date on the next page, not treated as two confirmed dissolutions."
+  ]
+}
