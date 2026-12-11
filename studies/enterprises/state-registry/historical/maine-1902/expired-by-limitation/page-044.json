@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "Official 1903 report: Expired by limitation. Historical index observations, not formations or a count of active entities.",
+  "csv": "page-044.csv",
+  "csv_sha256": "165525ff988f21857386f31d078b3c672fc3fb8d8d49a140696ec1ffbf6e26b2",
+  "rows": 9,
+  "pages": [
+    {
+      "pdf_page": 44,
+      "printed_page": null,
+      "rows": 9,
+      "review_render_sha256": "999aa2eeed639ba8e10af895fa7790f9fbe6defa680f08f67b00be6157086c95"
+    }
+  ],
+  "notes": [
+    "Unnumbered section opener. The source gives no per-entry dates. A matching name in another section is not an identity resolution."
+  ]
+}
