@@ -1,0 +1,16 @@
+{
+  "source": "https://archive.org/download/indexoftitlesofc00newj/indexoftitlesofc00newj_bw.pdf",
+  "source_sha256": "4d978738a8080ec18cd9629dffc157060f96964c99f1d40f84508f32d482d63f",
+  "scope": "1870 New Jersey Revenue Department corporate title index, special laws, Hall Companies. Printed page 52. Indexed dates and Public Laws locators are instrument references, not formation dates or legal outcomes. Statutory dates and locators checked against the printed scan; repeat headings retained.",
+  "csv": "page-060.csv",
+  "csv_sha256": "a32d334d147faff1b57324a7f8ee5381be117fc7878ccc121a9be21e751d1255",
+  "rows": 17,
+  "pages": [
+    {
+      "pdf_page": 60,
+      "printed_page": 52,
+      "rows": 17,
+      "review_render_sha256": "5704cb26ee3c788568930ea32de3bb229b8eea09387e9dc7ab6fc61ec86c3e9f"
+    }
+  ]
+}
