@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-029.csv",
+  "csv_sha256": "5daa01ba5a49d05dca491542709ac411ab754ecaf528643a80a028cc924c8f9e",
+  "rows": 44,
+  "pages": [
+    {
+      "pdf_page": 29,
+      "printed_page": 27,
+      "rows": 44,
+      "review_render_sha256": "db496deb9acffc2ae572b237824a9b56be933a8b01d55d0f9f5e29ffea777842"
+    }
+  ],
+  "notes": [
+    "Thomson Studded Harness Company changed to Thomson Studded Harness Manufacturing Company May 21, 1903; Tinton Company became The Tinton Company September 14. Do not count annotations as additional certificate rows."
+  ]
+}

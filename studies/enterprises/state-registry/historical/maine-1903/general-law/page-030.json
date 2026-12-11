@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-030.csv",
+  "csv_sha256": "2ff93b46c2eb9cd62feaaeacfabdc935b7d3c6258a92e33a9a1845adf76a8ad5",
+  "rows": 41,
+  "pages": [
+    {
+      "pdf_page": 30,
+      "printed_page": 28,
+      "rows": 41,
+      "review_render_sha256": "c340ec7ab64af65cf28a72e002098d2bb83a9d25a41d68a15a8eb0dbedc36b65"
+    }
+  ],
+  "notes": [
+    "United States Talc Company became United States Talc Corporation February 5, 1903; United Publishing Company became Colonial Publishing Company June 10. Corrected certificate and other changes are printed annotations rather than extra certificate rows."
+  ]
+}
