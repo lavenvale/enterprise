@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-010.csv",
+  "csv_sha256": "1b389602084c21d1b7a93bbcc74776aab74e14b4e018db6122a793e4a776db81",
+  "rows": 45,
+  "pages": [
+    {
+      "pdf_page": 10,
+      "printed_page": 8,
+      "rows": 45,
+      "review_render_sha256": "2a5ddec65fd664a570e655492387a0e2cad10142e538c61fb27fb9a53d23ac97"
+    }
+  ],
+  "notes": [
+    "Carver Cranberry Company renamed Tilson Brook Cranberry Company February 20, 1903. Chandler Paper Machinery and Cook County Iron & Lead annotations are not extra certificate rows.",
+    "Barnes Advertising and Purchasing Company's out-of-order December 27 date is retained as printed."
+  ]
+}
