@@ -1,0 +1,20 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-028.csv",
+  "csv_sha256": "e1cbb00194f48d149bf6754b43faa0544a3199f44d7c3d913ddf78cd438d560a",
+  "rows": 26,
+  "pages": [
+    {
+      "pdf_page": 28,
+      "printed_page": 30,
+      "rows": 26,
+      "review_render_sha256": "b63b510b5aec9a903ebba64a7c7b5ca004e7a4a6a46d8045c4c265a01dc23c69"
+    }
+  ],
+  "notes": [
+    "Retained three printed name references, with a closed parenthetical for the visibly open Corneer alias.",
+    "Rows 25–26 list separate same-day Chadron Telephone Exchange articles and amendment; both are filings, not separate companies."
+  ]
+}
