@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-014.csv",
+  "csv_sha256": "73dd32884f429e1f4f262246a23d609612126840bdecf32795657a45c660d526",
+  "rows": 45,
+  "pages": [
+    {
+      "pdf_page": 14,
+      "printed_page": 12,
+      "rows": 45,
+      "review_render_sha256": "8d79ce5cccb883865fce7037e9f61fedc13f19e46aa77a6c833606e7d30f6ab1"
+    }
+  ],
+  "notes": [
+    "The section includes an estate entry as indexed. Federal Fibre Goods and Figuccias Improved Storage Battery annotations are not counted as certificate rows."
+  ]
+}
