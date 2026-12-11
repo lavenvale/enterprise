@@ -1,0 +1,20 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-023.csv",
+  "csv_sha256": "1c48c92810c04f7c77973e5135e05e751bec8cf61dc6bb9a34bebf13dc351b12",
+  "rows": 30,
+  "pages": [
+    {
+      "pdf_page": 23,
+      "printed_page": 25,
+      "rows": 30,
+      "review_render_sha256": "657018b5f230e105164799b94ddc63a072cb32a7c082b5264979201a755a1401"
+    }
+  ],
+  "notes": [
+    "Two Bishop Clarkson Memorial Hospital for Children rows on the same date are different filing instruments, not different entities.",
+    "Former-name note for Baker Furniture Co. is retained as printed, not an independently verified transaction."
+  ]
+}
