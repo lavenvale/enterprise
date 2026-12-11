@@ -1,0 +1,20 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-027.csv",
+  "csv_sha256": "92a9270dd21cd268733068699e5c364eb47c48d7c2f3e7eb39997974c02e7aee",
+  "rows": 33,
+  "pages": [
+    {
+      "pdf_page": 27,
+      "printed_page": 29,
+      "rows": 33,
+      "review_render_sha256": "da5969cc084d12268edab97cc5f5e1b3b7c46c8949071ab2ea8fac6e125ca9d7"
+    }
+  ],
+  "notes": [
+    "Rejoined the wrapped Stock Table School House place name and preserved source abbreviations.",
+    "Kept the printed Crowley-Kerr to Kerr-Kipp name reference as one filing entry; same-name entries at other places remain separate."
+  ]
+}
