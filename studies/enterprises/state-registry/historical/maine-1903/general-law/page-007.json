@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-007.csv",
+  "csv_sha256": "8c8cbe26f1aaa32e130442e139b19854ecfa6982ec1654e353d52f5bbe89c3fd",
+  "rows": 37,
+  "pages": [
+    {
+      "pdf_page": 7,
+      "printed_page": 5,
+      "rows": 37,
+      "review_render_sha256": "8d478a8a3182d8e39a7923cc3cfd21a3ba5a0566ae0e858b139bd84e611648b3"
+    }
+  ],
+  "notes": [
+    "American Farmers Union name changed October 31, 1903, to American Farmers & Grain Merchants Union. Boston College of Physicological Wisdom of Life changed name March 30, 1903, to Boston College of Physiognomy & Sublime Wisdom of Life. Other parenthetical entries report director or capitalization changes and are not separate certificates. Printed Iudustrial and Algonqun retained."
+  ]
+}
