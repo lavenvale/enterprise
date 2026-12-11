@@ -1,0 +1,20 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-024.csv",
+  "csv_sha256": "c33ac410703ce0ff09d2aeeee0a1581731356998626f545e0e2ac127b13e82b1",
+  "rows": 30,
+  "pages": [
+    {
+      "pdf_page": 24,
+      "printed_page": 26,
+      "rows": 30,
+      "review_render_sha256": "21fbbf5da422c9da0a73d4f6f8476bc39f77a60ac856b85b2c8cfc328fb29e93"
+    }
+  ],
+  "notes": [
+    "Rows 12–14 show June 3, June 9, and June 12 with a damaged or illegible final year digit; left the date fields blank rather than inferring 1903 from neighboring rows.",
+    "Reciprocal Anoka and Boyd County name reference retained with its original filing locator; no count of a separately proven transaction."
+  ]
+}
