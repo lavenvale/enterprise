@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. General-law certificates only; separate corporate actions not counted as filing entries.",
+  "csv": "page-023.csv",
+  "csv_sha256": "93043d78a92ff2e496b4ccea28791ff88ba6d0ecfbc8773b98190fa9933855f5",
+  "rows": 43,
+  "pages": [
+    {
+      "pdf_page": 23,
+      "printed_page": 21,
+      "rows": 43,
+      "review_render_sha256": "99d93776cf8c7551ab541a961b6e9dcec6d8fea6ffdfe2b7f7c85e336cd43a6e"
+    }
+  ],
+  "notes": [
+    "Mowhawk and Missoura are the spellings printed in the report. Director and capital-stock annotations are not added to the certificate count."
+  ]
+}
