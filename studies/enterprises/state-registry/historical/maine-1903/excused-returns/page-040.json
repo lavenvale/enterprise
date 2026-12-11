@@ -1,0 +1,19 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1904v2/PD1904v2_07.pdf",
+  "source_sha256": "8ff4264fe98064458718723da1d86e7ee5607b4b3f66c9636520251617a6edeb",
+  "scope": "Official 1904 report covering January 1903 to January 1904. excused-returns observations only.",
+  "csv": "page-040.csv",
+  "csv_sha256": "6dfb3e4d9269169ec29471c72e38caa477f35d0c0c6e80266b049bb60d75a050",
+  "rows": 45,
+  "pages": [
+    {
+      "pdf_page": 40,
+      "printed_page": 38,
+      "rows": 45,
+      "review_render_sha256": "8db63d436e0e07fceee9cffbc57dd464ff2c67c5b904f695cb8d3674692b76f1"
+    }
+  ],
+  "notes": [
+    "Printed page 38. Soloman is retained as printed. These are return exemptions, not incorporation or name-change events."
+  ]
+}
