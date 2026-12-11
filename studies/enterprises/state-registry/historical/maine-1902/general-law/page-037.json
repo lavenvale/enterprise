@@ -1,0 +1,23 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-037.csv",
+  "csv_sha256": "d3450e89d9d85e43e398a263d3ea2a926a255136035cd8983c44beeff26eebe9",
+  "rows": 33,
+  "pages": [
+    {
+      "pdf_page": 37,
+      "printed_page": 35,
+      "rows": 33,
+      "review_render_sha256": "debac42a31d9c0f8905a9aed4c01a31db0a67a002bea11d13c9bb39341b994cb"
+    }
+  ],
+  "notes": [
+    "United States Dredging Company changed its name to Leggett-Wilcox May 15, 1902.",
+    "United Metile Company increased directors September 27, 1902.",
+    "Universal Pneumatic Transmission Company increased directors October 29, 1902.",
+    "United Die Company increased directors November 8, 1902.",
+    "United States Heyde-Brand Coal Company increased capital stock November 27, 1902."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-036.csv",
+  "csv_sha256": "098fd5f54bd526bcadcdef871fd0e29d2c0fef71d906dd5d60c703aa78a090b5",
+  "rows": 32,
+  "pages": [
+    {
+      "pdf_page": 36,
+      "printed_page": 34,
+      "rows": 32,
+      "review_render_sha256": "213a43e07adebcf82df5d2505c8dc848ab22310cc01295ffc9135183229e88f2"
+    }
+  ],
+  "notes": [
+    "Thomaston Face and Ornamental Brick Company increased capital stock May 28, 1902.",
+    "Tichon-Foster Manufacturing Company changed its name to Barker Manufacturing Company December 4, 1902."
+  ]
+}
