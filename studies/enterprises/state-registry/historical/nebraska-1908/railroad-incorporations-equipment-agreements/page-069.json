@@ -1,0 +1,17 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1908.pdf",
+  "source_sha256": "7dd9f455b300dc60d71651b5c8637a595b3af3f546ac3ca43d34b160d114687d",
+  "source_etag": "\"bab79889f6cd61:0\"",
+  "scope": "Railroad incorporations and equipment agreements index in the 1908 Secretary of State biennial report. Rows describe filed instruments; neither a unique company count nor a modern registry. Place of business does not indicate legal jurisdiction. Capital and personal identifiers omitted. Blank fields left as printed.",
+  "csv": "page-069.csv",
+  "csv_sha256": "2b1b601d14246da801b9e7b3d41c9932b7549e85f9dca8b439ecfc4ccc646c88",
+  "rows": 11,
+  "pages": [
+    {
+      "pdf_page": 69,
+      "printed_page": 71,
+      "rows": 11,
+      "review_render_sha256": "327d7568d60a5b53577282838f8002c2607c0a5adde52cf069af5822c6f846ec"
+    }
+  ]
+}
