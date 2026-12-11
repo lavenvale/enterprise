@@ -1,0 +1,21 @@
+{
+  "source": "https://lldc.mainelegislature.org/Open/Rpts/PubDocs/PubDocs1903v2/PD1903v2_07.pdf",
+  "source_sha256": "ec6aa69be9470fde00a3df116360fe7a355b8d8d3bca7b5bf4cf22f8d7e6b910",
+  "scope": "1903 state report covering January 1902 to January 1903. General-law certificates; amendments and other annotations are not counted as certification rows.",
+  "csv": "page-027.csv",
+  "csv_sha256": "ff00a6a34ca8c519d74b4ea681b17f86a73d68f22b2b54cfda21eee4b032f94e",
+  "rows": 31,
+  "pages": [
+    {
+      "pdf_page": 27,
+      "printed_page": 25,
+      "rows": 31,
+      "review_render_sha256": "142c7d51b3fc1b7ebcca8b7f0e25e5a89375eac1ef61e1c4777b42bc60eda927"
+    }
+  ],
+  "notes": [
+    "New England Grip Company changed its name to New England Athletic Company July 1, 1902.",
+    "New England Gold Mining Company increased directors and changed par value June 25, 1902.",
+    "New Mexico Gold Ore Treating Company changed capital stock July 15, 1902."
+  ]
+}
