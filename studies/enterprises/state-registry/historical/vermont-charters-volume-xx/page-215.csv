@@ -1,0 +1,25 @@
+source_row_id,corporate_name_as_indexed,place_as_indexed,reference_year,locator_as_indexed,reference_type,pdf_page,printed_page,row
+VT:VOL20:215:001,Windsor Manufacturing Co.,,1823,74-75 (61),charter.,215,211,1
+VT:VOL20:215:002,Windsor Manufacturing Co.,,1864,195-197 (140),charter.,215,211,2
+VT:VOL20:215:003,Windsor Public Library,,1886,99-101 (144),charter.,215,211,3
+VT:VOL20:215:004,Windsor Savings Bank,,1847,53-55 (10),charter.,215,211,4
+VT:VOL20:215:005,Windsor Water Co.,,1858,154-156 (96),charter.,215,211,5
+VT:VOL20:215:006,Winhall Turnpike Co.,,1815,141-143 (125),charter.,215,211,6
+VT:VOL20:215:007,Winhall Turnpike Co.,,1822,70-71 (47),charter.,215,211,7
+VT:VOL20:215:008,Winooski and Burlington Horse Railroad Co.,,1872,390-394 (226),charter.,215,211,8
+VT:VOL20:215:009,Winooski and Burlington Horse Railroad Co.,,1886,162 (189),branch lines.,215,211,9
+VT:VOL20:215:010,Winooski and Burlington Horse Railroad Co.,,1888,199 (212),powers.,215,211,10
+VT:VOL20:215:011,Winooski and Burlington Horse Railroad Co.,,1892,RFC III 414,certificate of increase of capital.,215,211,11
+VT:VOL20:215:012,Winooski and Burlington Horse Railroad Co.,,1896,343-344 (222),name changed to BURLINGTON TRACTION COMPANY.,215,211,12
+VT:VOL20:215:013,Winooski Aqueduct Co.,,1865,77-79 (76),charter.,215,211,13
+VT:VOL20:215:014,Winooski Aqueduct Co.,,1902,277 (210),capital stock.,215,211,14
+VT:VOL20:215:015,Winooski Block Manufacturing Co.,,1835,107-108 (48),charter.,215,211,15
+VT:VOL20:215:016,Winooski Cotton and Woolen Manufacturing Co.,,1822,72 (49),charter.,215,211,16
+VT:VOL20:215:017,Winooski Electric Light and Power Co.,,1894,RFC III 244,charter.,215,211,17
+VT:VOL20:215:018,Winooski Flouring Co.,,1870,230-232 (159),charter.,215,211,18
+VT:VOL20:215:019,Winooski Improvement Co.,,1887,RFC I 421-422,charter.,215,211,19
+VT:VOL20:215:020,Winooski Lime Co.,,1852,170-171 (125),charter.,215,211,20
+VT:VOL20:215:021,Winooski Lumber and Water Power Co.,,1868,256-257 (161),charter.,215,211,21
+VT:VOL20:215:022,Winooski Manufacturing Co.,Colchester,1833,93 (46),charter.,215,211,22
+VT:VOL20:215:023,Winooski Marble Co.,Burlington,1855,111-113 (81),charter.,215,211,23
+VT:VOL20:215:024,Winooski Marble Co.,Burlington,1866,173 (140),name changed to BURLINGTON MARBLE COMPANY.,215,211,24
