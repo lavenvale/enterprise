@@ -132,3 +132,11 @@ Four entered instruments across three dockets, in [DOJ district-table order](htt
 | 46 C 1289 | Automatic Sprinkler Company of America, et al. | [1948-02-20, district index](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district) | [Entered consent text](https://www.justice.gov/atr/page/file/1149016/dl?inline=#page=3) cancels specified agreements, restrains covered exclusive dealing, and imposes nonexclusive patent-licensing obligations. Exact entry date is from the DOJ district index. |
 
 **Receipt:** Four original instruments inspected, three dockets located in the termination order, zero graph identities admitted and zero markers added. Next district-table docket: American Optical Company, 46 C 1333. The separate June 1946 Rail Joint document remains an open evidence lead.
+
+
+### Northern District of Illinois: American Optical Company
+
+- **46 C 1333, U.S. v. American Optical Company, et al.** The district court entered a [final consent judgment on May 16, 1951](https://www.justice.gov/atr/page/file/1150206/dl?inline=#page=9). Its [caption and consent recitals](https://www.justice.gov/atr/page/file/1150206/dl?inline=#page=1) distinguish the corporate defendants, doctors and transferees; the signature page lists American Optical Company as both an association and a corporation. The entered order restricted rebates connected with ophthalmic dispensing, imposed specified sales-term and price restraints, and barred corporate defendants from dispensing or acquiring an interest in such a business for ten years. It was not an adjudication of past conduct.
+- The docket appears in the [separate 2019 termination order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=5); the [operative termination](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) was entered June 12, 2019. The 1951 consent and the 2019 termination are distinct events. No modern successor identity or node marker is inferred for either historic party.
+
+**Receipt:** One original instrument verified in one docket. No identity admitted and no graph marker added. Continue with Magnaflux Corporation, 51 C 859, in [district-table order](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district).
