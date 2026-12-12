@@ -1,0 +1,20 @@
+{
+  "source": "https://govdocs.nebraska.gov/epubs/S1000/A001-1904.pdf",
+  "source_sha256": "2d98e6e6f6b4051a772cb7108f52118f47bf222fc7a2db8804f62917e5d828ed",
+  "scope": "Miscellaneous incorporation index in the official Nebraska Secretary of State biennial report for the two years ending November 30, 1904. Filed instruments, not unique entities or a modern registry; capital and personal identifiers omitted. Place of business is as printed, not an assertion of jurisdiction.",
+  "csv": "page-035.csv",
+  "csv_sha256": "fb208547274fadbf21c5a5b7d6a84b6a1e47c88a213df0b00d024f4c52f306d2",
+  "rows": 33,
+  "pages": [
+    {
+      "pdf_page": 35,
+      "printed_page": 37,
+      "rows": 33,
+      "review_render_sha256": "699662b2616eb11aa8f8c3c60676cbc23f8f87d31743a16350da6c3eb0d80bd4"
+    }
+  ],
+  "notes": [
+    "Retained the printed 'etc.' in the synod name, along with source place and instrument abbreviations.",
+    "Guide Rock articles and amendment remain separate filings without asserting distinct companies."
+  ]
+}
