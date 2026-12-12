@@ -21,6 +21,19 @@ Every API page is bounded, projected on the source, checksummed and written atom
 
 For projected SODA2 shards, `python tools/projected_socrata.py <source> --output <dir> --max-pages 0` uses a version/count-checked public endpoint, persists only the curated fields and exports a manifest compatible with `import-shards`. Count equality applies to that source view, not the state's entire history. For Illinois, download the four official corporate/LLC master/name ZIPs in a scratch directory, run `python /path/to/tools/illinois_to_csv.py` there, and decompress the two projected CSVs before importing `IL corporation` and `IL llc`. File trailer and ID counts must reconcile first. A source's access and definition are available through `catalog`; the registry does not handle accounts, paid orders, document fees or credentials for state services.
 
+### Louisiana: public New Corporation newsletters
+
+The [Secretary of State's public annual listings](https://coraweb.sos.la.gov/Documents/NewCorpNewsletters.aspx) are a separate evidence source from the paid Commercial API. For example, open the [2019 listing](https://coraweb.sos.la.gov/Documents/NewCorpNewsletters.aspx?yr=2019) and save its HTML locally. Select the exact linked NewCorp text file from the listing; do not generate missing URLs, use weekly general newsletters, or automate an interactive form.
+
+```sh
+poetry run python -m gvmt_registry.states.la_newsletters \
+  --catalog-html saved-year-listing.html \
+  --issue-url "$EXACT_PUBLISHER_LINK" \
+  --issue-text saved-issue.txt
+```
+
+Use `--fetch` in place of `--issue-text` for a single bounded, direct HTTPS request. Run only one lane per publisher host, stop on errors, and honor any server-provided Retry-After before restarting manually. The command does not import a database, schedule collection or publish results. Keep downloaded text and projected receipts outside Git; the receipt deliberately excludes names and addresses. Use issue hashes and source IDs for checkpointing and reconciliation; repeated issues or IDs do not imply new registry entities. The date in an issue's filename is its publication label; row dates are source-reported filing dates, not independently verified formation or effective dates. The newsletter is not statewide or complete historical registry coverage.
+
 ## Schema and identity
 
 `attrs` supplies the typed version-1 records; a strict `cattrs` converter handles serialization and ISO dates. Default values are omitted from new payloads, and absence is not interpreted as zero or false. Unparseable agency dates are preserved in `invalid_dates`, never converted into a guessed valid date.
