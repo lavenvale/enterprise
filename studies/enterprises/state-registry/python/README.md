@@ -27,12 +27,13 @@ The [Secretary of State's public annual listings](https://coraweb.sos.la.gov/Doc
 
 ```sh
 poetry run python -m gvmt_registry.states.la_newsletters \
+  --catalog-year 2019 \
   --catalog-html saved-year-listing.html \
   --issue-url "$EXACT_PUBLISHER_LINK" \
   --issue-text saved-issue.txt
 ```
 
-Use `--fetch` in place of `--issue-text` for a single bounded, direct HTTPS request. Run only one lane per publisher host, stop on errors, and honor any server-provided Retry-After before restarting manually. The command does not import a database, schedule collection or publish results. Keep downloaded text and projected receipts outside Git; the receipt deliberately excludes names and addresses. Use issue hashes and source IDs for checkpointing and reconciliation; repeated issues or IDs do not imply new registry entities. The date in an issue's filename is its publication label; row dates are source-reported filing dates, not independently verified formation or effective dates. The newsletter is not statewide or complete historical registry coverage.
+Use `--fetch` in place of `--issue-text` for a single bounded, direct HTTPS request. Run only one lane per publisher host, stop on errors, and honor any server-provided Retry-After before restarting manually. The command does not import a database, schedule collection or publish results. Keep downloaded text and projected receipts outside Git; the receipt deliberately excludes names and addresses. Receipts preserve the listing year, its URL and a hash of the supplied listing bytes. Use issue hashes and source IDs for checkpointing and reconciliation; repeated issues or IDs do not imply new registry entities. The date in an issue's filename is its publication label; row dates are source-reported filing dates, not independently verified formation or effective dates. The newsletter is not statewide or complete historical registry coverage.
 
 ## Schema and identity
 

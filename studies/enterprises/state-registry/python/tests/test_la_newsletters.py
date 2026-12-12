@@ -1,10 +1,11 @@
 """Offline tests: all specimens and identifiers are synthetic."""
 
+import hashlib
 import json
 import unittest
-from datetime import date
+from datetime import date, timedelta
 
-from gvmt_registry.states.la_newsletters import ISSUE_BASE, LIMIT, issue_date_from_catalog, project_issue
+from gvmt_registry.states.la_newsletters import CATALOG_URL, ISSUE_BASE, LIMIT, build_receipt, issue_date_from_catalog, project_issue
 
 URL = ISSUE_BASE + "NewCorp_20000111.txt"
 CATALOG = f'<p><a href="{URL}">NewCorp_20000111</a></p>'.encode()
@@ -19,7 +20,7 @@ SYNTHETIC = (
 
 class LouisianaNewsletterTests(unittest.TestCase):
     def project(self, payload=SYNTHETIC):
-        stated_issue = issue_date_from_catalog(CATALOG, URL)
+        stated_issue = issue_date_from_catalog(CATALOG, URL, 2000)
         return project_issue(payload, stated_issue, URL)
 
     def test_projects_only_allowed_fields_and_keeps_dates_distinct(self):
@@ -35,14 +36,14 @@ class LouisianaNewsletterTests(unittest.TestCase):
         self.assertNotIn("effective_on", json.dumps(got))
 
     def test_requires_exact_publisher_link(self):
-        self.assertEqual(issue_date_from_catalog(CATALOG, URL), date(2000, 1, 11))
+        self.assertEqual(issue_date_from_catalog(CATALOG, URL, 2000), date(2000, 1, 11))
         for candidate in (
             ISSUE_BASE + "NewCorp_20000104.txt",
             URL.replace("corafiles.sos.la.gov", "example.com"),
             URL + "?download=1",
         ):
             with self.subTest(candidate=candidate), self.assertRaises(ValueError):
-                issue_date_from_catalog(CATALOG, candidate)
+                issue_date_from_catalog(CATALOG, candidate, 2000)
 
     def test_stops_on_unknown_format_or_unclassified_duplicate_row(self):
         for payload in (
@@ -56,11 +57,38 @@ class LouisianaNewsletterTests(unittest.TestCase):
             with self.subTest(payload=payload), self.assertRaises(ValueError):
                 self.project(payload)
 
+    def test_catalog_provenance_preserves_exact_year_and_hash(self):
+        got = build_receipt(CATALOG, SYNTHETIC, URL, 2000)
+        self.assertEqual(got["catalog_year"], 2000)
+        self.assertEqual(got["catalog_url"], CATALOG_URL + "?yr=2000")
+        self.assertEqual(got["catalog_sha256"], hashlib.sha256(CATALOG).hexdigest())
+        with self.assertRaisesRegex(ValueError, "catalog year"):
+            build_receipt(CATALOG, SYNTHETIC, URL, 1999)
+
+    def test_only_exact_reviewed_delayed_releases_are_allowed(self):
+        for index, start, end in (
+            (date(2020, 8, 31), "8/18/2020", "8/25/2020"),
+            (date(2020, 8, 3), "7/21/2020", "7/28/2020"),
+        ):
+            issue_url = ISSUE_BASE + f"NewCorp_{index:%Y%m%d}.txt"
+            payload = (
+                f"New Domestic Filings: {start} to {end}\n"
+                f"Domestic Charters:\n"
+                f"00000001A  {end}  SYNTHETIC TEST NAME   SYNTHETIC ADDRESS\n"
+            ).encode()
+            with self.subTest(index=index):
+                self.assertEqual(project_issue(payload, index, issue_url)["row_count"], 1)
+                with self.assertRaisesRegex(ValueError, "stale"):
+                    project_issue(payload, index + timedelta(days=1), issue_url)
+        with self.assertRaisesRegex(ValueError, "stale"):
+            project_issue(SYNTHETIC, date(2000, 1, 15), ISSUE_BASE + "NewCorp_20000115.txt")
+        self.assertEqual(project_issue(SYNTHETIC, date(2000, 1, 14), ISSUE_BASE + "NewCorp_20000114.txt")["row_count"], 2)
+
     def test_bounds_payloads(self):
         with self.assertRaises(ValueError):
             self.project(b" " * (LIMIT + 1))
         with self.assertRaises(ValueError):
-            issue_date_from_catalog(b" " * (LIMIT + 1), URL)
+            issue_date_from_catalog(b" " * (LIMIT + 1), URL, 2000)
 
     def test_redirect_handler_declines_redirect(self):
         from gvmt_registry.states.la_newsletters import _NoRedirect

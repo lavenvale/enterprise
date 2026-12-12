@@ -19,6 +19,11 @@ ROW = re.compile(rf"^\s*([0-9]{{8}}[A-Z])\s+({DATE})\s+.+?\s{{3,}}\S.*$")
 ROW_LIKE = re.compile(r"^\s*[0-9]{8}[A-Z]\b")
 SECTIONS = {"Domestic Charters:": "domestic", "Foreign Charters:": "foreign"}
 LIMIT = 2_000_000
+# These two delayed releases were reviewed against the original issue headers.
+DELAYED_RELEASES = {
+    (date(2020, 8, 31), date(2020, 8, 18), date(2020, 8, 25)),
+    (date(2020, 8, 3), date(2020, 7, 21), date(2020, 7, 28)),
+}
 
 
 class _IssueLinks(HTMLParser):
@@ -45,7 +50,7 @@ def _bounded(stream) -> bytes:
     return payload
 
 
-def issue_date_from_catalog(catalog: bytes, issue_url: str) -> date:
+def issue_date_from_catalog(catalog: bytes, issue_url: str, catalog_year: int) -> date:
     """Validate an exact publisher link; never generate links for missing issues."""
     matched = ISSUE_LINK.fullmatch(issue_url)
     if not matched or len(catalog) > LIMIT:
@@ -55,7 +60,10 @@ def issue_date_from_catalog(catalog: bytes, issue_url: str) -> date:
     parser.close()
     if issue_url not in parser.links:
         raise ValueError("Issue is not linked in the supplied official catalog page.")
-    return date.fromisoformat(matched[1])
+    issued = date.fromisoformat(matched[1])
+    if issued.year != catalog_year:
+        raise ValueError("Newsletter issue date does not match the supplied catalog year.")
+    return issued
 
 
 def _day(value: str) -> date:
@@ -76,6 +84,8 @@ def project_issue(raw: bytes, issue_date: date, issue_url: str) -> dict[str, obj
     start, end = map(_day, dates)
     if not start <= end <= issue_date or (end - start).days > 8:
         raise ValueError("Publisher report boundaries outside contract.")
+    if (issue_date - end).days > 4 and (issue_date, start, end) not in DELAYED_RELEASES:
+        raise ValueError("Report is stale for this issue date.")
     seen: set[str] = set()
     section = None
     rows = []
@@ -97,7 +107,6 @@ def project_issue(raw: bytes, issue_date: date, issue_url: str) -> dict[str, obj
         "state": "LA",
         "source_key": "new-corporation-newsletters",
         "observed_scope": "newsletter_issue",
-        "catalog_url": CATALOG_URL,
         "issue_url": issue_url,
         "issue_date": issue_date.isoformat(),
         "stated_report_start": start.isoformat(),
@@ -108,6 +117,21 @@ def project_issue(raw: bytes, issue_date: date, issue_url: str) -> dict[str, obj
         "class_counts": dict(Counter(row["charter_class"] for row in rows)),
         "filings": rows,
     }
+
+
+def build_receipt(catalog: bytes, raw: bytes, issue_url: str, catalog_year: int) -> dict[str, object]:
+    issue_date = issue_date_from_catalog(catalog, issue_url, catalog_year)
+    return _receipt_with_catalog(catalog, raw, issue_date, issue_url, catalog_year)
+
+
+def _receipt_with_catalog(catalog: bytes, raw: bytes, issue_date: date, issue_url: str, catalog_year: int) -> dict[str, object]:
+    receipt = project_issue(raw, issue_date, issue_url)
+    receipt.update(
+        catalog_year=catalog_year,
+        catalog_url=f"{CATALOG_URL}?yr={catalog_year}",
+        catalog_sha256=hashlib.sha256(catalog).hexdigest(),
+    )
+    return receipt
 
 
 def _invalid_bytes(line: str) -> bool:
@@ -124,6 +148,7 @@ def _get_issue(issue_url: str) -> bytes:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--catalog-html", type=Path, required=True, help="Locally saved official year listing.")
+    parser.add_argument("--catalog-year", type=int, required=True, help="Year of the official listing saved to --catalog-html.")
     parser.add_argument("--issue-url", required=True, help="Exact linked NewCorp text file.")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--issue-text", type=Path, help="Already saved official issue (offline).")
@@ -132,14 +157,13 @@ def main() -> None:
     try:
         with args.catalog_html.open("rb") as catalog_file:
             catalog = _bounded(catalog_file)
-        issue_date = issue_date_from_catalog(catalog, args.issue_url)
+        issue_date = issue_date_from_catalog(catalog, args.issue_url, args.catalog_year)
         if args.issue_text is not None:
             with args.issue_text.open("rb") as issue_file:
                 raw = _bounded(issue_file)
         else:
             raw = _get_issue(args.issue_url)
-        receipt = project_issue(raw, issue_date, args.issue_url)
-        receipt["catalog_sha256"] = hashlib.sha256(catalog).hexdigest()
+        receipt = _receipt_with_catalog(catalog, raw, issue_date, args.issue_url, args.catalog_year)
     except HTTPError as error:
         retry = error.headers.get("Retry-After")
         parser.exit(1, f"Publisher HTTP {error.code}; stopped. Retry-After: {retry!r}\n")
