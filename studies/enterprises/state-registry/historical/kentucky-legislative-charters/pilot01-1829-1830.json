@@ -1,0 +1,92 @@
+{
+  "state": "KY",
+  "scope": "Selected Kentucky corporate charters and statutory corporate events in the 1829\u20131830 state session laws; this is not a modern or exhaustive registry.",
+  "publisher": "Kentucky General Assembly (official published session laws, digitized archival copy)",
+  "csv": "pilot01-1829-1830.csv",
+  "csv_sha256": "d02368a97e2717023db054e50d49b8f63607039b61bbddff6444254eb2eac958",
+  "rows": 16,
+  "acts": 15,
+  "sources": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Acts_Passed_at_the_..._Session_of_the_General_Assembly_for_the_Commonwealth_..._%28IA_actspassedatses03kentgoog%29.pdf",
+      "pdf_sha256": "f396f8e00524ca5704fa355df9e944bdbb2a20a2fdcea2f1e2575c435adb6dc2",
+      "review_pages": [
+        {
+          "pdf_page": 13,
+          "printed_page": 10,
+          "render_sha256": "4c64c09049a61db3cc4ced1bd4bbc681e0f6cccdb6b7349efd07559354a2ac74"
+        },
+        {
+          "pdf_page": 108,
+          "printed_page": 105,
+          "render_sha256": "5e5862983bcc9055810bb665d03ecbfa29fbd3e3868050d0a8f145fbe1c44dda"
+        },
+        {
+          "pdf_page": 112,
+          "printed_page": 109,
+          "render_sha256": "20010cd8cc7b82cbcdfdac0ea1e46e153acfed4779aed31406fd5a9deaf2b5c3"
+        },
+        {
+          "pdf_page": 129,
+          "printed_page": 126,
+          "render_sha256": "d0461cd6b1fdd103321ac376cc81cbd947b26b9b5facbc01c5c742418089354f"
+        },
+        {
+          "pdf_page": 156,
+          "printed_page": 153,
+          "render_sha256": "d3473a0450de55765a9589e7fc7199a4df93b99bc86a0dfd627f40f1ca76c4af"
+        },
+        {
+          "pdf_page": 170,
+          "printed_page": 167,
+          "render_sha256": "40ccfb2982de3bc1a6cd2b3af70c470a6092781a6ce21ac4fff6e5f604c3d581"
+        },
+        {
+          "pdf_page": 174,
+          "printed_page": 171,
+          "render_sha256": "d7eb6d1697fef2837455772e611ead820c454b045d7753cfe83676c636ed1c99"
+        },
+        {
+          "pdf_page": 178,
+          "printed_page": 175,
+          "render_sha256": "e15bc3ea7acf4aab1733fd378d13f4cae1b7b7a367dc20b335674b144e39d37d"
+        },
+        {
+          "pdf_page": 196,
+          "printed_page": 193,
+          "render_sha256": "f8142ba1b3e2a461ef97c427902afe6cfd86ff50546f693967ce39691dfe355d"
+        },
+        {
+          "pdf_page": 202,
+          "printed_page": 199,
+          "render_sha256": "8d2595e2f17e8dc6e57e6aa7c53f59730b648dcdfc63f665b2e27a1ee91e4e52"
+        },
+        {
+          "pdf_page": 213,
+          "printed_page": 210,
+          "render_sha256": "d3dd843dfb97d0d055c2ad9723c031fec6fd8f1438e154b187a1ea6a48d3d4f2"
+        },
+        {
+          "pdf_page": 228,
+          "printed_page": 225,
+          "render_sha256": "4d38c245939e5ae5bcf641153f612fd6c3b0dbb0b00a296b8e3a597b511d01b2"
+        },
+        {
+          "pdf_page": 256,
+          "printed_page": 253,
+          "render_sha256": "327de0b23425db2d9b463b71d5e850b1efaa75d4962bd32c3cc14b50079f8ab0"
+        },
+        {
+          "pdf_page": 268,
+          "printed_page": 265,
+          "render_sha256": "98ee4f72e609b637d9600515c4bfaf05637a9d86959c19a199a4f210b7ed1ffc"
+        },
+        {
+          "pdf_page": 271,
+          "printed_page": 268,
+          "render_sha256": "e33ee3599e21a154af860e14106642cdb245fb229f47723c3877e5ac1f66d420"
+        }
+      ]
+    }
+  ]
+}
