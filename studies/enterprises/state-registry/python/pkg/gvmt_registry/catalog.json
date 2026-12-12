@@ -379,6 +379,13 @@
           "access": "order",
           "citation": "https://static.sos.la.gov/COAPI/Commercial_API_Guide.pdf",
           "coverage": "Production Commercial API requires a paid credential; test data is not registry coverage."
+        },
+        {
+          "key": "new-corporation-newsletters",
+          "title": "Louisiana Secretary of State New Corporation Newsletters",
+          "access": "manual",
+          "citation": "https://coraweb.sos.la.gov/Documents/NewCorpNewsletters.aspx",
+          "coverage": "Public publisher-linked newsletter issues; separate from the paid Commercial API. Issue dates are publication metadata, not filing dates. Not statewide registry or entity counts."
         }
       ]
     },
