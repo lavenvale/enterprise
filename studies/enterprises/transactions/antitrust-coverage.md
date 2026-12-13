@@ -140,3 +140,16 @@ Four entered instruments across three dockets, in [DOJ district-table order](htt
 - The docket appears in the [separate 2019 termination order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=5); the [operative termination](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) was entered June 12, 2019. The 1951 consent and the 2019 termination are distinct events. No modern successor identity or node marker is inferred for either historic party.
 
 **Receipt:** One original instrument verified in one docket. No identity admitted and no graph marker added. Continue with Magnaflux Corporation, 51 C 859, in [district-table order](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district).
+
+
+## Northern District of Illinois: Magnaflux and National City Lines
+
+| Docket | Party covered by the instrument | Entry | Disposition and scope |
+| --- | --- | --- | --- |
+| 51 C 859 | Magnaflux Corporation | [1957-05-06](https://www.justice.gov/atr/page/file/1147281/dl?inline=#page=1) | Final consent judgment, not a merits adjudication or admission. The court required the defendant to dedicate specified patents to public use and relinquish or convey specified patent rights. |
+| 49 C 1364 | National City Lines, Inc.; Pacific City Lines, Inc. | [1954-12-14](https://www.justice.gov/atr/page/file/1149181/dl?inline=#page=10) | Distinct consent judgment signed for the two transit companies. Its operative terms include limits on equipment and financing agreements and competitive bidding for certain supplies. Match each party to the operative clauses; do not apply it to all captioned defendants. |
+| 49 C 1364 | Standard Oil Company of California | [1955-10-31](https://www.justice.gov/atr/page/file/1149036/dl?inline=#page=1) | Post-trial judgment adopting findings and enjoining Standard Oil Company of California from enforcing three specified contracts. The court otherwise denied the requested relief and dismissed the action subject to the decision's stated reservation; do not tag the other parties based on the caption. |
+
+Both dockets appear on the [2019 order's list](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=8), and its [separate operative order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) terminated the covered judgments on June 12, 2019. These later dispositions do not supply an original remedy date.
+
+**Receipt:** Three original judicial instruments in two dockets inspected; one was a limited merits judgment and two were consent judgments. Zero new plot markers pending exact legal-entity matches. Next district-table docket: Phillips Screw Company, 47 C 147. The separate June 1946 Rail Joint instrument remains unresolved.
