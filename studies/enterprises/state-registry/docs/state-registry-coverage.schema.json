@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enterprise state registry coverage",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "as_of",
+    "scope",
+    "catalog_base",
+    "states"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "catalog_base": {
+      "type": "string",
+      "minLength": 1
+    },
+    "states": {
+      "type": "array",
+      "minItems": 50,
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "state",
+          "name",
+          "in_scope",
+          "access",
+          "capture",
+          "reason",
+          "next_action",
+          "publisher",
+          "catalog_refs",
+          "checkpoint"
+        ],
+        "properties": {
+          "state": {
+            "enum": [
+              "AK",
+              "AL",
+              "AR",
+              "AZ",
+              "CA",
+              "CO",
+              "CT",
+              "DE",
+              "FL",
+              "GA",
+              "HI",
+              "IA",
+              "ID",
+              "IL",
+              "IN",
+              "KS",
+              "KY",
+              "LA",
+              "MA",
+              "MD",
+              "ME",
+              "MI",
+              "MN",
+              "MO",
+              "MS",
+              "MT",
+              "NC",
+              "ND",
+              "NE",
+              "NH",
+              "NJ",
+              "NM",
+              "NV",
+              "NY",
+              "OH",
+              "OK",
+              "OR",
+              "PA",
+              "RI",
+              "SC",
+              "SD",
+              "TN",
+              "TX",
+              "UT",
+              "VA",
+              "VT",
+              "WA",
+              "WI",
+              "WV",
+              "WY"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "in_scope": {
+            "type": "boolean"
+          },
+          "access": {
+            "enum": [
+              "account_required",
+              "collectible",
+              "discontinued",
+              "environment_blocked",
+              "held",
+              "manual_handoff",
+              "manual_only",
+              "paid",
+              "request_required",
+              "unverified"
+            ]
+          },
+          "capture": {
+            "enum": [
+              "blocked",
+              "held",
+              "not_collected",
+              "partial_other_scope",
+              "partial_snapshot",
+              "verified_increment",
+              "verified_snapshot"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "next_action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publisher": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https://"
+          },
+          "catalog_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "key",
+                "title",
+                "declared_access",
+                "citation",
+                "endpoint",
+                "scope_note"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "key": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "declared_access": {
+                  "type": "string"
+                },
+                "citation": {
+                  "type": "string"
+                },
+                "endpoint": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "scope_note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          },
+          "checkpoint": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "required": [
+              "scope",
+              "source_revision"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "scope": {
+                "type": "string"
+              },
+              "source_revision": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "accepted_rows": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "distinct_ids_in_revision": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "observed_on": {
+                "type": "string",
+                "format": "date"
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "state": {
+                  "const": "MS"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "in_scope": {
+                  "const": false
+                },
+                "access": {
+                  "const": "held"
+                },
+                "capture": {
+                  "const": "held"
+                },
+                "publisher": {
+                  "const": null
+                },
+                "catalog_refs": {
+                  "maxItems": 0
+                },
+                "checkpoint": {
+                  "const": null
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "in_scope": {
+                  "const": true
+                },
+                "publisher": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
