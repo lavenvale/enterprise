@@ -140,3 +140,29 @@ Four entered instruments across three dockets, in [DOJ district-table order](htt
 - The docket appears in the [separate 2019 termination order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=5); the [operative termination](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) was entered June 12, 2019. The 1951 consent and the 2019 termination are distinct events. No modern successor identity or node marker is inferred for either historic party.
 
 **Receipt:** One original instrument verified in one docket. No identity admitted and no graph marker added. Continue with Magnaflux Corporation, 51 C 859, in [district-table order](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district).
+
+
+## Northern District of Illinois: Magnaflux and National City Lines
+
+| Docket | Party covered by the instrument | Entry | Disposition and scope |
+| --- | --- | --- | --- |
+| 51 C 859 | Magnaflux Corporation | [1957-05-06](https://www.justice.gov/atr/page/file/1147281/dl?inline=#page=1) | Final consent judgment, not a merits adjudication or admission. The court required the defendant to dedicate specified patents to public use and relinquish or convey specified patent rights. |
+| 49 C 1364 | National City Lines, Inc.; Pacific City Lines, Inc. | [1954-12-14](https://www.justice.gov/atr/page/file/1149181/dl?inline=#page=10) | Distinct consent judgment signed for the two transit companies. Its operative terms include limits on equipment and financing agreements and competitive bidding for certain supplies. Match each party to the operative clauses; do not apply it to all captioned defendants. |
+| 49 C 1364 | Standard Oil Company of California | [1955-10-31](https://www.justice.gov/atr/page/file/1149036/dl?inline=#page=1) | Post-trial judgment adopting findings and enjoining Standard Oil Company of California from enforcing three specified contracts. The court otherwise denied the requested relief and dismissed the action subject to the decision's stated reservation; do not tag the other parties based on the caption. |
+
+Both dockets appear on the [2019 order's list](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=8), and its [separate operative order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=15) terminated the covered judgments on June 12, 2019. These later dispositions do not supply an original remedy date.
+
+**Receipt:** Three original judicial instruments in two dockets inspected; one was a limited merits judgment and two were consent judgments. Zero new plot markers pending exact legal-entity matches. Next district-table docket: Phillips Screw Company, 47 C 147. The separate June 1946 Rail Joint instrument remains unresolved.
+
+## Northern District of Illinois: Phillips Screw and the separate Rail Joint trial judgment
+
+| Docket | Party and instrument | Date | Disposition and scope |
+| --- | --- | --- | --- |
+| 47 C 147 | Phillips Screw Company et al., [final judgment](https://www.justice.gov/atr/page/file/1149431/dl?inline=) | 1949-03-28 | Entered consent without trial, adjudication, or admission. The decree restrained specified price and market restrictions affecting cross-recessed screws and drivers. Separate clauses directed Phillips Screw Company and American Screw Company to cancel or seek cancellation of specified licenses and make nonexclusive licenses available. Apply the actual party scope in each clause rather than treating the caption as a list of merits findings. |
+| 43 C 1295 | McKenna Process Company and George Langford, [judgment after trial](https://www.justice.gov/atr/page/file/1147531/dl?inline=) | 1946-06-25 | The court made Sherman Act sections 1 and 2 findings as to these defendants after trial. It declared identified agreements and licenses void and enjoined them from continuing or enforcing specified licensing restrictions, with an express exception concerning a pending state case. This is not the same instrument or party scope as the September 1944 consent decree. |
+
+The [Phillips amendment orders](https://www.justice.gov/atr/media/1010421/dl?inline=#page=153) modified paragraph V(B) in March and June 1950 and extended the compliance deadline again in September and December 1950 and March 1951 (Appendix A, printed A-152 to A-156). Appendix A also summarizes a distinct September 1954 amendment to paragraph VII(C). None is counted as a second initial merits disposition.
+
+The [DOJ district index](https://www.justice.gov/atr/judgment-termination-initiative-illinois-northern-district) lists both Rail Joint instruments and the Phillips consent; both dockets appear in the separate [June 2019 termination order](https://www.justice.gov/atr/page/file/1176921/dl?inline=#page=4). Preserve the original date and party-specific disposition for each judgment independently of later termination.
+
+**Receipt:** The previously open June 1946 Rail Joint instrument is verified. Two final instruments checked in two dockets, plus Phillips modification history. Zero graph nodes or markers added: exact legal-entity matches remain unverified. Next district-table docket: Uhlemann Optical Company of Illinois, 48 C 608; the FTC, other districts, state and private source frontiers remain open.
